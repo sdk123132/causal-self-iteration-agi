@@ -1,0 +1,171 @@
+{
+ "Z1_controls_err0": false,
+ "diffs": [
+  {
+   "first": "decompose_at_4",
+   "first_err": 6,
+   "min_ast": "l2_2_4",
+   "min_ast_err": 0,
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "variant": "noL3",
+   "world": "const103"
+  },
+  {
+   "first": "decompose_at_4",
+   "first_err": 6,
+   "min_ast": "l2_2_4",
+   "min_ast_err": 0,
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4",
+    "l2_4_6"
+   ],
+   "variant": "withL3_wide",
+   "world": "const103"
+  }
+ ],
+ "rows": [
+  {
+   "first": "l2_2_4",
+   "first_err": 0,
+   "min_ast": "l2_2_4",
+   "min_ast_err": 0,
+   "passing": [
+    "l2_2_4"
+   ],
+   "variant": "noL3",
+   "world": "const101"
+  },
+  {
+   "first": "l2_2_4",
+   "first_err": 0,
+   "min_ast": "l2_2_4",
+   "min_ast_err": 0,
+   "passing": [
+    "l2_2_4",
+    "l2_2_6"
+   ],
+   "variant": "withL3_wide",
+   "world": "const101"
+  },
+  {
+   "first": "decompose_at_4",
+   "first_err": 6,
+   "min_ast": "l2_2_4",
+   "min_ast_err": 0,
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "variant": "noL3",
+   "world": "const103"
+  },
+  {
+   "first": "decompose_at_4",
+   "first_err": 6,
+   "min_ast": "l2_2_4",
+   "min_ast_err": 0,
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4",
+    "l2_4_6"
+   ],
+   "variant": "withL3_wide",
+   "world": "const103"
+  },
+  {
+   "first": "l2_2_4",
+   "first_err": 0,
+   "min_ast": "l2_2_4",
+   "min_ast_err": 0,
+   "passing": [
+    "l2_2_4"
+   ],
+   "variant": "noL3",
+   "world": "const107"
+  },
+  {
+   "first": "l2_2_4",
+   "first_err": 0,
+   "min_ast": "l2_2_4",
+   "min_ast_err": 0,
+   "passing": [
+    "l2_2_4"
+   ],
+   "variant": "withL3_wide",
+   "world": "const107"
+  },
+  {
+   "first": "decompose_at_6",
+   "first_err": 10,
+   "min_ast": "decompose_at_6",
+   "min_ast_err": 10,
+   "passing": [
+    "decompose_at_6",
+    "decompose_at_8"
+   ],
+   "variant": "noL3",
+   "world": "four_affine"
+  },
+  {
+   "first": "decompose_at_6",
+   "first_err": 10,
+   "min_ast": "decompose_at_6",
+   "min_ast_err": 10,
+   "passing": [
+    "decompose_at_6",
+    "decompose_at_8",
+    "l2_2_6",
+    "l2_2_8",
+    "l2_4_6",
+    "l2_6_8",
+    "l3_2_4_6"
+   ],
+   "variant": "withL3_wide",
+   "world": "four_affine"
+  },
+  {
+   "first": null,
+   "first_err": null,
+   "min_ast": null,
+   "min_ast_err": null,
+   "passing": [],
+   "variant": "noL3",
+   "world": "four_nonaffine"
+  },
+  {
+   "first": null,
+   "first_err": null,
+   "min_ast": null,
+   "min_ast_err": null,
+   "passing": [],
+   "variant": "withL3_wide",
+   "world": "four_nonaffine"
+  },
+  {
+   "first": "decompose_at_2",
+   "first_err": 0,
+   "min_ast": "decompose_at_2",
+   "min_ast_err": 0,
+   "passing": [
+    "decompose_at_2"
+   ],
+   "variant": "noL3",
+   "world": "two_seg"
+  },
+  {
+   "first": "decompose_at_2",
+   "first_err": 0,
+   "min_ast": "decompose_at_2",
+   "min_ast_err": 0,
+   "passing": [
+    "decompose_at_2"
+   ],
+   "variant": "withL3_wide",
+   "world": "two_seg"
+  }
+ ]
+}

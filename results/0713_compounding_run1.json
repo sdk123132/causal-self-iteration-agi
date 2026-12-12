@@ -1,0 +1,42 @@
+{
+ "covered_series": [
+  3,
+  3
+ ],
+ "new_chain": [
+  {
+   "eval": {
+    "covered": 3,
+    "mae": 5.921189464667501e-16,
+    "n": 3
+   },
+   "gen": 0,
+   "n_candidates": 1,
+   "status": "applied"
+  },
+  {
+   "eval": {
+    "covered": 3,
+    "mae": 5.921189464667501e-16,
+    "n": 3
+   },
+   "gen": 1,
+   "n_candidates": 1,
+   "status": "no_valid_candidate"
+  }
+ ],
+ "old_chain": [
+  {
+   "eval": {
+    "covered": 1,
+    "mae": 0.5333333333333333,
+    "n": 3
+   },
+   "gen": 0,
+   "n_candidates": 2,
+   "status": "no_valid_candidate"
+  }
+ ],
+ "schema": "causal-rsi-0713-compounding-v1",
+ "verdict": "COMPOUNDING_SATURATED"
+}

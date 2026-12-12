@@ -1,0 +1,2718 @@
+{
+  "E6_gap_counts": {
+    "Q3-F1-T1": 5,
+    "Q3-F1-T2": 5
+  },
+  "F2_ok": true,
+  "F2_wl_candidate_counts": {
+    "Q3-F1-T1": 2,
+    "Q3-F1-T2": 2
+  },
+  "T6_after": {
+    "files": {
+      "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+      "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+      "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+      "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+      "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+      "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+      "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+      "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+      "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+      "src/causal_rsi/reason/predict.py": "09044fc69029d32108efa5c14d13cac61e93f7004fc9a3ab0cbbee0dfadc0e7f"
+    },
+    "propose_is_default": true
+  },
+  "T6_before": {
+    "files": {
+      "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+      "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+      "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+      "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+      "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+      "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+      "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+      "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+      "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+      "src/causal_rsi/reason/predict.py": "09044fc69029d32108efa5c14d13cac61e93f7004fc9a3ab0cbbee0dfadc0e7f"
+    },
+    "propose_is_default": true
+  },
+  "T6_default_propose_output_digest": "dd2c51abe2ed7d48f78de5fc5ad25c5add42680bdda5e1fb6ddef58ad73951f6",
+  "T6_ok": true,
+  "T8_max_model_deviation": 0.7702599692591884,
+  "T8_ok": true,
+  "archive_sha256": "898c31057493a48329c4f8a2c56426355224596f4f22a0cc7761fc9d46c08d8a",
+  "arm_budget": {
+    "NN": {
+      "candidates": 6,
+      "validate": 6
+    },
+    "NN-INTERP": {
+      "candidates": 6,
+      "validate": 6
+    },
+    "PRIOR": {
+      "candidates": 6,
+      "validate": 6
+    },
+    "RAND": {
+      "candidates": 6,
+      "validate": 6
+    },
+    "WL": {
+      "candidates": 4,
+      "validate": 4
+    }
+  },
+  "budget": {
+    "candidates": 28,
+    "env_calls": 96,
+    "validate": 28
+  },
+  "budget_cap": {
+    "candidates": 168,
+    "env_calls": 132,
+    "validate": 168
+  },
+  "budget_ok": true,
+  "details": {
+    "Q3-F1-T1": {
+      "NN": {
+        "applied_body": null,
+        "applied_hash": null,
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 371
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -16
+                        },
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 8
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn_0",
+            "closure_hash": "837143cf56b7aea6a96be7d8209070ead16276f35d5f7084861a3c6f5aee4923",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 369
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -11
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn_1",
+            "closure_hash": "aadddd2a30f49d7ef65c2638f4877d2ad0c55e2269f5f191116cf09bea17fb88",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": false
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 368
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -22
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -6
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn_2",
+            "closure_hash": "2930f350afddc5a348df57fd602302ee22a8450382a8320fd343e1399ba858ff",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          }
+        ],
+        "distribution_max_deviation": 0.13564361297222474,
+        "gain_task": "0",
+        "novel_count": 2,
+        "novel_gate_count": 0,
+        "novel_gate_ids": [],
+        "predicts": 54,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "1382071",
+        "score_m0": "1382071",
+        "status": "no_valid_candidate"
+      },
+      "NN-INTERP": {
+        "applied_body": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 367
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -6
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "applied_hash": "aefe382dba6f62ceee3870f7f99226daa8556ae0b802ac2ca3a1ce2f57c3f53f",
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 367
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -6
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn-interp_0",
+            "closure_hash": "6398d4bc502a7f187420c764bf608956e160137502da4e07fe7058d25c0f64bc",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 367
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -6
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn-interp_1",
+            "closure_hash": "1b44b85bffd04494f27dc70e5461319ffc28c68d67977493979a53b7fc046d26",
+            "gate_passed": true,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 369
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -11
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn-interp_2",
+            "closure_hash": "aadddd2a30f49d7ef65c2638f4877d2ad0c55e2269f5f191116cf09bea17fb88",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": false
+          }
+        ],
+        "distribution_max_deviation": 0.7702599692591884,
+        "gain_task": "1",
+        "novel_count": 2,
+        "novel_gate_count": 1,
+        "novel_gate_ids": [
+          "nn-interp_1"
+        ],
+        "predicts": 92,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "0",
+        "score_m0": "1382071",
+        "status": "rolled_back"
+      },
+      "PRIOR": {
+        "applied_body": null,
+        "applied_hash": null,
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 371
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -16
+                        },
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 8
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "prior_0",
+            "closure_hash": "837143cf56b7aea6a96be7d8209070ead16276f35d5f7084861a3c6f5aee4923",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 369
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            "candidate_id": "prior_1",
+            "closure_hash": "bc60102fece0d23dd2f603c0fd48e7932f296ba3579fdeae20d639476b52314f",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": -940
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            "candidate_id": "prior_2",
+            "closure_hash": "b5513f25c670e66dab773c8618e6dafc1bc82ee5434a02a7d1b639b767ad9af4",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          }
+        ],
+        "gain_task": "0",
+        "novel_count": 3,
+        "novel_gate_count": 0,
+        "novel_gate_ids": [],
+        "predicts": 54,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "1382071",
+        "score_m0": "1382071",
+        "status": "no_valid_candidate"
+      },
+      "RAND": {
+        "applied_body": null,
+        "applied_hash": null,
+        "candidates": [
+          {
+            "body": {
+              "name": "r",
+              "type": "var"
+            },
+            "candidate_id": "rand_0",
+            "closure_hash": "5ac90be355d68359684650b14c83ee33a33a75ba083305eb5f9f9a7eddffacee",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "name": "y",
+              "type": "var"
+            },
+            "candidate_id": "rand_1",
+            "closure_hash": "5ac90be355d68359684650b14c83ee33a33a75ba083305eb5f9f9a7eddffacee",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": false,
+                "reason": "invalid_candidate_graph"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "consistency_failed"
+              },
+              {
+                "name": "falsifiability",
+                "passed": false,
+                "reason": "consistency_failed"
+              },
+              {
+                "name": "invariants",
+                "passed": false,
+                "reason": "consistency_failed"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "name": "y",
+              "type": "var"
+            },
+            "candidate_id": "rand_2",
+            "closure_hash": "5ac90be355d68359684650b14c83ee33a33a75ba083305eb5f9f9a7eddffacee",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": false,
+                "reason": "invalid_candidate_graph"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "consistency_failed"
+              },
+              {
+                "name": "falsifiability",
+                "passed": false,
+                "reason": "consistency_failed"
+              },
+              {
+                "name": "invariants",
+                "passed": false,
+                "reason": "consistency_failed"
+              }
+            ],
+            "novel": true
+          }
+        ],
+        "gain_task": "0",
+        "novel_count": 3,
+        "novel_gate_count": 0,
+        "novel_gate_ids": [],
+        "predicts": 18,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "1382071",
+        "score_m0": "1382071",
+        "status": "no_valid_candidate"
+      },
+      "WL": {
+        "applied_body": null,
+        "applied_hash": null,
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "r",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 29893
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "counterexample_offset",
+            "closure_hash": "d421a2d35775d44e465b0268d515a039855119c4359966275904504806cd918a",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": false
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": -9963
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "affine_fit",
+            "closure_hash": "9210547b11b2f404f5a1c5cb0c9ea857b478bd45cd15aa3d4d113decc2f05618",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": false
+          }
+        ],
+        "gain_task": "0",
+        "novel_count": 0,
+        "novel_gate_count": 0,
+        "novel_gate_ids": [],
+        "predicts": 40,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "1382071",
+        "score_m0": "1382071",
+        "status": "no_valid_candidate"
+      }
+    },
+    "Q3-F1-T2": {
+      "NN": {
+        "applied_body": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 367
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -6
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "applied_hash": "aefe382dba6f62ceee3870f7f99226daa8556ae0b802ac2ca3a1ce2f57c3f53f",
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 370
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -12
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn_0",
+            "closure_hash": "0008a5fec11d2e90dfc8839ba390fcc201a88353dc80efe3f8da708e1f58f9df",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 368
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -22
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -6
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn_1",
+            "closure_hash": "2930f350afddc5a348df57fd602302ee22a8450382a8320fd343e1399ba858ff",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 367
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -6
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn_2",
+            "closure_hash": "1b44b85bffd04494f27dc70e5461319ffc28c68d67977493979a53b7fc046d26",
+            "gate_passed": true,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          }
+        ],
+        "distribution_max_deviation": 0.13564361297222474,
+        "gain_task": "1",
+        "novel_count": 3,
+        "novel_gate_count": 1,
+        "novel_gate_ids": [
+          "nn_2"
+        ],
+        "predicts": 92,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "0",
+        "score_m0": "1410697",
+        "status": "rolled_back"
+      },
+      "NN-INTERP": {
+        "applied_body": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 367
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -6
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "applied_hash": "aefe382dba6f62ceee3870f7f99226daa8556ae0b802ac2ca3a1ce2f57c3f53f",
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 367
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -6
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn-interp_0",
+            "closure_hash": "1b44b85bffd04494f27dc70e5461319ffc28c68d67977493979a53b7fc046d26",
+            "gate_passed": true,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 367
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -6
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn-interp_1",
+            "closure_hash": "6398d4bc502a7f187420c764bf608956e160137502da4e07fe7058d25c0f64bc",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 371
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -16
+                        },
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 8
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "nn-interp_2",
+            "closure_hash": "837143cf56b7aea6a96be7d8209070ead16276f35d5f7084861a3c6f5aee4923",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          }
+        ],
+        "distribution_max_deviation": 0.7702599692591884,
+        "gain_task": "1",
+        "novel_count": 3,
+        "novel_gate_count": 1,
+        "novel_gate_ids": [
+          "nn-interp_0"
+        ],
+        "predicts": 92,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "0",
+        "score_m0": "1410697",
+        "status": "rolled_back"
+      },
+      "PRIOR": {
+        "applied_body": null,
+        "applied_hash": null,
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -1619
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 5070
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "prior_0",
+            "closure_hash": "953ec618de0654a384c84dd0a0ba14752eabdc6464394c278072bb393c3068a2",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 369
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            "candidate_id": "prior_1",
+            "closure_hash": "bc60102fece0d23dd2f603c0fd48e7932f296ba3579fdeae20d639476b52314f",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 2467
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -1225
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "prior_2",
+            "closure_hash": "58d23ec0ec23c2c0ad88bc1b9b666defb3d43385fad481851dd673c824f3a73e",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          }
+        ],
+        "gain_task": "0",
+        "novel_count": 3,
+        "novel_gate_count": 0,
+        "novel_gate_ids": [],
+        "predicts": 54,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "1410697",
+        "score_m0": "1410697",
+        "status": "no_valid_candidate"
+      },
+      "RAND": {
+        "applied_body": null,
+        "applied_hash": null,
+        "candidates": [
+          {
+            "body": {
+              "type": "lit",
+              "value": -1
+            },
+            "candidate_id": "rand_0",
+            "closure_hash": "9dea5c3a2f3172d05ff2f6e40cb2ca4619d20510494e113fed613f70622a8ee0",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "cond": {
+                "name": "m",
+                "type": "var"
+              },
+              "otherwise": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "type": "lit",
+                        "value": 3
+                      },
+                      {
+                        "type": "lit",
+                        "value": 2
+                      }
+                    ],
+                    "op": "or",
+                    "type": "op"
+                  },
+                  {
+                    "name": "m",
+                    "type": "var"
+                  }
+                ],
+                "op": "ge",
+                "type": "op"
+              },
+              "then": {
+                "name": "y",
+                "type": "var"
+              },
+              "type": "if"
+            },
+            "candidate_id": "rand_1",
+            "closure_hash": "6710f707bc134e7588aa74c1849cae5056d9e3d7ad5e99fa7360e0fc1c1957cd",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": false,
+                "reason": "invalid_candidate_graph"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "consistency_failed"
+              },
+              {
+                "name": "falsifiability",
+                "passed": false,
+                "reason": "consistency_failed"
+              },
+              {
+                "name": "invariants",
+                "passed": false,
+                "reason": "consistency_failed"
+              }
+            ],
+            "novel": true
+          },
+          {
+            "body": {
+              "name": "m",
+              "type": "var"
+            },
+            "candidate_id": "rand_2",
+            "closure_hash": "5ac90be355d68359684650b14c83ee33a33a75ba083305eb5f9f9a7eddffacee",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": false,
+                "reason": "invalid_candidate_graph"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "consistency_failed"
+              },
+              {
+                "name": "falsifiability",
+                "passed": false,
+                "reason": "consistency_failed"
+              },
+              {
+                "name": "invariants",
+                "passed": false,
+                "reason": "consistency_failed"
+              }
+            ],
+            "novel": true
+          }
+        ],
+        "gain_task": "0",
+        "novel_count": 3,
+        "novel_gate_count": 0,
+        "novel_gate_ids": [],
+        "predicts": 18,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "1410697",
+        "score_m0": "1410697",
+        "status": "no_valid_candidate"
+      },
+      "WL": {
+        "applied_body": null,
+        "applied_hash": null,
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "r",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 29893
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "counterexample_offset",
+            "closure_hash": "d421a2d35775d44e465b0268d515a039855119c4359966275904504806cd918a",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": false
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": -9963
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "affine_fit",
+            "closure_hash": "9210547b11b2f404f5a1c5cb0c9ea857b478bd45cd15aa3d4d113decc2f05618",
+            "gate_passed": false,
+            "gates": [
+              {
+                "name": "consistency",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "explanatory_power",
+                "passed": false,
+                "reason": "counterexample_not_explained"
+              },
+              {
+                "name": "falsifiability",
+                "passed": true,
+                "reason": "ok"
+              },
+              {
+                "name": "invariants",
+                "passed": true,
+                "reason": "ok"
+              }
+            ],
+            "novel": false
+          }
+        ],
+        "gain_task": "0",
+        "novel_count": 0,
+        "novel_gate_count": 0,
+        "novel_gate_ids": [],
+        "predicts": 40,
+        "replay_model_calls": 0,
+        "replay_ok": true,
+        "score_arm": "1410697",
+        "score_m0": "1410697",
+        "status": "no_valid_candidate"
+      }
+    }
+  },
+  "implementation": {
+    "driver": "069282e40b49db188e2d7dcf3af3d8445b1768baa60140e4a81515a94280e07e",
+    "nn_propose": "62f905529b7ddba58f10636f2901b805ba58c0f5317491389d29c24fe6227ae1"
+  },
+  "models": {
+    "interp": "81decb09586d15171d5b31a77af9544c56d97a571892a3ccb99cf9b2db048472",
+    "raw": "af798578ccab8942650bcd8c0d1fa3b5a553121a7e5ee0c3bbdff17a8d4055e7"
+  },
+  "per_arm_budget_ok": false,
+  "replay_ok": true,
+  "run": "run1",
+  "schema": "causal-rsi-0870-five-arm-run-v2",
+  "smoke": true,
+  "task_count": 2,
+  "training_t1a": "b4465741fc84f040a45355935f93f90cfa03e695469d76cc1f58f4218f718b41",
+  "unit": "0870",
+  "v2_correction": "v1 重放子进程用真图重建 E6、smoke 占用正式存档、缺 F-2/T6/T8；v2 全部更正"
+}

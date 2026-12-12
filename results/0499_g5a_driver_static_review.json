@@ -1,0 +1,159 @@
+{
+ "anchors": {
+  "b3_run1_sha256": "8bc91547cfa8dca010145b1e142bab9a41c2f078d1b355e7b1238f2e5db74869",
+  "manifest0496_sha256": "1620b045801c5c90bbf548c691a338f5aea9919916b1d6f4e8af28dc8e0a7e44",
+  "static_gate_sha256": "4d529a3711dc415503af5c2c9409306ff7b16d287b7da68051cb324c17c5dda5"
+ },
+ "approved": true,
+ "blocking": 0,
+ "blocks": [],
+ "checks": [
+  {
+   "axis": "spec",
+   "detail": "leak_literals=[]",
+   "name": "S1_no_answer_feature_literals",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "recompute_literals=[]",
+   "name": "S2_no_sse_recompute",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "no fit/sklearn in driver",
+   "name": "S3_trees_bound_as_constants",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "counts={'G0_frozen': 1, 'G1': 1, 'G2': 1, 'equal_budget_no_update': 0, 'shuffled_experience': 1, 'random_point': 1}",
+   "name": "S4_equal_budget_counts",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "predicted=G5A_TWO_GENERATION_GAIN_SCOPED",
+   "name": "S5_verdict_tree_frozen",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "doc 0497 §2 explicit ban present",
+   "name": "S6_doc0497_forbids_answer_features",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "doc 0497 §6 protection clause present",
+   "name": "S7_doc0497_evaluator_protection",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "contract top-level RuntimeError when driver missing",
+   "name": "S8_contract_red_state_raises",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "write_literals=[]",
+   "name": "S9_driver_no_writes",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "T0=9 T1=3 H=8",
+   "name": "S10_family_sets_pairwise_disjoint",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "G1/G2 canonical digest matches manifest; two distinct",
+   "name": "I1_tree_sha256_independent",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "{\"H-P3-10\": \"ok\", \"H-P3-8\": \"ok\", \"H-P4-7\": \"ok\", \"H-P4-9\": \"ok\", \"H-P5-115\": \"ok\", \"H-P5-92\": \"ok\"}",
+   "name": "I2_per_family_independent_recompute",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "G0=124658096283 G1=124636268763 G2=7271713638; frozen=(124658096283,124636268763,7271713638)",
+   "name": "I3_total_sse_strict_decreasing",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "independent totals == manifest totals",
+   "name": "I4_totals_match_frozen_manifest",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "budget={'env_calls': 104, 'from_json_calls': 0, 'modify_calls': 48, 'replay_calls': 48}",
+   "name": "I5_budget_frozen",
+   "ok": false
+  },
+  {
+   "axis": "impl",
+   "detail": "on label==5 families, G2->5, G1->4 so G2 gain disappears on fallback",
+   "name": "I6_ablation_gain_vanishes",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "gate status=TRUSTED_GATE_STATIC_PASS",
+   "name": "I7_static_gate_consumed",
+   "ok": false
+  },
+  {
+   "axis": "impl",
+   "detail": "driver sha=3879b3a3bea6…",
+   "name": "I8_driver_sha256_matches_0498_disclosure",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "contract sha=65f44bccb9c7…",
+   "name": "I9_contract_sha256_matches_0498_disclosure",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "driver lives in logs/automation/; contract in tests/ as new file",
+   "name": "I10_no_src_or_existing_tests_modified",
+   "ok": true
+  }
+ ],
+ "date": "2026-12-01",
+ "non_blocking": 2,
+ "non_blocks": [
+  {
+   "axis": "impl",
+   "detail": "budget={'env_calls': 104, 'from_json_calls': 0, 'modify_calls': 48, 'replay_calls': 48}",
+   "name": "I5_budget_frozen"
+  },
+  {
+   "axis": "impl",
+   "detail": "gate status=TRUSTED_GATE_STATIC_PASS",
+   "name": "I7_static_gate_consumed"
+  }
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0499-g5a-driver-static-review-v1",
+ "scope": "static review only; no formal double-run, no ablation dynamic execution, no independent adjudicator; G5A_TWO_GENERATION_GAIN_SCOPED remains a pre-registered prediction",
+ "subject": {
+  "contract": "tests/test_a_0497_g5a_min_driver.py",
+  "contract_bytes": 5582,
+  "contract_sha256": "65f44bccb9c78ad8bc57bfdd9c6bd10c403350875dfc29da4fd4406fe1f81bc4",
+  "driver": "logs/automation/a_0497_g5a_min_driver.py",
+  "driver_bytes": 7502,
+  "driver_sha256": "3879b3a3bea64ac804aba91be5a49c5a750348aac86f504064aab13c03e4c0bb"
+ },
+ "unit": "M7-5a.G5A-MIN-02",
+ "verdict": "PREREG_REVIEW_PASS"
+}

@@ -1,0 +1,37 @@
+{
+ "checks": {
+  "active_brier_le_min": true,
+  "active_joint_gt_max_plus_0.02": true,
+  "active_reach_lt_fixed": true,
+  "joint_ge_0.70": true,
+  "per_var_mean_ge_0.85": true,
+  "wins_both_ge_4of5": true
+ },
+ "recomputed_final": {
+  "active": {
+   "brier": 0.44187212484764915,
+   "joint": 0.7733333333333333,
+   "per_var": 0.8733333333333334,
+   "reach_joint": 4
+  },
+  "fixed": {
+   "brier": 0.6530515804013433,
+   "joint": 0.6300000000000001,
+   "per_var": 0.7883333333333333,
+   "reach_joint": 7
+  },
+  "random": {
+   "brier": 0.6197226149887222,
+   "joint": 0.6566666666666666,
+   "per_var": 0.8116666666666668,
+   "reach_joint": 7
+  }
+ },
+ "recomputed_verdict": "MULTIVAR_REPLICATION_PASS_SCOPED",
+ "recomputed_wins": {
+  "fixed": 5,
+  "random": 5
+ },
+ "schema": "causal-rsi-0763-recompute-v1",
+ "status": "PASS"
+}

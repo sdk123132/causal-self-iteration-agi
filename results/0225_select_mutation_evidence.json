@@ -1,0 +1,24 @@
+{
+ "baseline": {
+  "exit": 0,
+  "sha256": "e099e7300e6a2356a0e71665c8caac839090ab4fa430a1d7e0fe52b390614b41",
+  "tail": "6 passed in 0.30s"
+ },
+ "mutants": [
+  {
+   "exit": 1,
+   "name": "M-1-pick-largest",
+   "red": true,
+   "tail": "3 failed, 3 passed in 0.40s"
+  },
+  {
+   "exit": 1,
+   "name": "M-2-drop-gate-filter",
+   "red": true,
+   "tail": "1 failed, 5 passed in 0.26s"
+  }
+ ],
+ "restore_verified": true,
+ "restored_sha256": "e099e7300e6a2356a0e71665c8caac839090ab4fa430a1d7e0fe52b390614b41",
+ "target": "src/causal_rsi/concepts/select_smallest.py"
+}

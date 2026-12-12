@@ -1,0 +1,12 @@
+{
+ "schema": "causal-rsi-0738-c2-gate-reeval-mutations-v1",
+ "cases": [
+  {
+   "name": "bald_reversed",
+   "base_auc": 6.609999999999999,
+   "mut_auc": 5.295833333333333,
+   "red": true
+  }
+ ],
+ "all_red": true
+}

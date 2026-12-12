@@ -1,0 +1,23 @@
+{
+ "schema": "causal-rsi-0733-d0-joint-adjudication-v1",
+ "recomputed": {
+  "E1": true,
+  "E2": true,
+  "E3": true,
+  "E5": true,
+  "verdict": "D0_THREE_PROPERTIES_JOINT_PASS_SCOPED"
+ },
+ "witnesses": {
+  "byte_identical_run1_run2": true,
+  "m12_recompute_match": true,
+  "m3_recompute_match": true,
+  "policy_recompute_match": true,
+  "E1_match": true,
+  "E2_match": true,
+  "E3_match": true,
+  "E5_joint_true": true,
+  "verdict_match": true,
+  "mutation_all_red": true
+ },
+ "all_true": true
+}

@@ -1,0 +1,3 @@
+VERIFY 55 fields, 0 mismatch
+{"abort_reason": null, "elapsed_seconds": 1232.583, "event": "end", "fan_pwm": 255, "fan_rpm": 9732, "max_temp_c": 33.691, "pid": 299406, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 31.846, "pvt_cmn_pvtc1_t1": 33.691, "pvt_cmn_pvtc1_t2": 32.406, "pvt_mcu_pvtc1_t1": 30.565, "pvt_mcu_pvtc1_t2": 30.195}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_222046_767e38e5.log", "remote_trace": "logs/automation/remote_thermal/20261209_222046_767e38e5.jsonl", "returncode": 0, "run_id": "20261209_222046_767e38e5"}

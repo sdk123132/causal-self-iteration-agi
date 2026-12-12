@@ -1,0 +1,212 @@
+{
+ "at_minimal_all_pass": false,
+ "caliber": "gate-level threshold probe; no source change",
+ "candidates": 12,
+ "chosen": {
+  "ast": 16,
+  "max_node": 12,
+  "ops": 6
+ },
+ "entry_at_minimal": {
+  "applied": 6,
+  "fits_all": true,
+  "rejected": 0,
+  "replay_ok_all": true,
+  "rows": [
+   {
+    "applied_fits": true,
+    "replay_ok": true,
+    "status": "decomposed_applied",
+    "task": "s257_d1",
+    "type": "ComposedTrace"
+   },
+   {
+    "applied_fits": true,
+    "replay_ok": true,
+    "status": "decomposed_applied",
+    "task": "s257_d2",
+    "type": "ComposedTrace"
+   },
+   {
+    "applied_fits": true,
+    "replay_ok": true,
+    "status": "decomposed_applied",
+    "task": "s257_d3",
+    "type": "ComposedTrace"
+   },
+   {
+    "applied_fits": true,
+    "replay_ok": true,
+    "status": "decomposed_applied",
+    "task": "s263_d1",
+    "type": "ComposedTrace"
+   },
+   {
+    "applied_fits": true,
+    "replay_ok": true,
+    "status": "decomposed_applied",
+    "task": "s263_d2",
+    "type": "ComposedTrace"
+   },
+   {
+    "applied_fits": true,
+    "replay_ok": true,
+    "status": "decomposed_applied",
+    "task": "s263_d3",
+    "type": "ComposedTrace"
+   }
+  ]
+ },
+ "margin": {
+  "ast": 0,
+  "max_node": 0,
+  "ops": 1
+ },
+ "minimal_sufficient": {
+  "ast": 16,
+  "max_node": 12,
+  "ops": 5
+ },
+ "one_lower": [
+  {
+   "config": {
+    "ast": 15,
+    "max_node": 12,
+    "ops": 5
+   },
+   "dim": "ast",
+   "n_failures": 12,
+   "passes": false
+  },
+  {
+   "config": {
+    "ast": 16,
+    "max_node": 11,
+    "ops": 5
+   },
+   "dim": "max_node",
+   "n_failures": 12,
+   "passes": false
+  },
+  {
+   "config": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 4
+   },
+   "dim": "ops",
+   "n_failures": 12,
+   "passes": false
+  }
+ ],
+ "per_candidate": [
+  {
+   "candidate": "decompose_at_2",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s257_d1"
+  },
+  {
+   "candidate": "decompose_at_4",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s257_d1"
+  },
+  {
+   "candidate": "decompose_at_2",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s257_d2"
+  },
+  {
+   "candidate": "decompose_at_4",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s257_d2"
+  },
+  {
+   "candidate": "decompose_at_2",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s257_d3"
+  },
+  {
+   "candidate": "decompose_at_4",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s257_d3"
+  },
+  {
+   "candidate": "decompose_at_2",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s263_d1"
+  },
+  {
+   "candidate": "decompose_at_4",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s263_d1"
+  },
+  {
+   "candidate": "decompose_at_2",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s263_d2"
+  },
+  {
+   "candidate": "decompose_at_4",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s263_d2"
+  },
+  {
+   "candidate": "decompose_at_2",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s263_d3"
+  },
+  {
+   "candidate": "decompose_at_4",
+   "metrics": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 5
+   },
+   "task": "s263_d3"
+  }
+ ]
+}

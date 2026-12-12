@@ -1,0 +1,41 @@
+{
+  "doc": "0550",
+  "adjudicator": "a_0550_adjudicator.py (independent, no driver import)",
+  "run1_sha256_16": "107c69947d60bd8b",
+  "run2_sha256_16": "107c69947d60bd8b",
+  "passed": true,
+  "n_witnesses": 8,
+  "witnesses": {
+    "run1_run2_byte_identical": true,
+    "tree_sha_bound_to_0531": true,
+    "external_totals_match_driver": true,
+    "chain_g1_gt_g2_gt_g3": true,
+    "g0_gt_g1_breaks": true,
+    "g3_rescues_o2_p6": true,
+    "per_family_predictions_match": true,
+    "verdict_matches_prediction": true
+  },
+  "external_totals": {
+    "G0_frozen": "101709675378742/529",
+    "G1": "105189221445174/529",
+    "G2": "11196552902674/529",
+    "G3": "6628600762642/529"
+  },
+  "p6_rescue": [
+    [
+      "O2-P6-10",
+      4,
+      5,
+      3,
+      3
+    ],
+    [
+      "O2-P6-12",
+      4,
+      5,
+      3,
+      3
+    ]
+  ],
+  "verdict": "G5A_OPEN_THREE_GEN_REPLICATION_SCOPED"
+}

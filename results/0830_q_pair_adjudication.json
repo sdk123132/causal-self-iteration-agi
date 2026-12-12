@@ -1,0 +1,54 @@
+{
+  "double_run_byte_identical": true,
+  "driver_sha256": "1b3ca29717ea5c6f331c2f93ce068b4d137fd2d498f9aa789a305ea782a68c00",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "recomputed": {
+    "dual_positive_permutation_count": 0,
+    "dual_zero_permutation_count": 0,
+    "initial_and_production_ok": 80,
+    "n_D2_positive": 80,
+    "n_both_q_a_candidates_pass": 80,
+    "n_mirror_identity_ok": 80,
+    "n_tasks": 80,
+    "n_visible_identical": 80,
+    "predict_calls_ok": true,
+    "selection_ok": true,
+    "world_stats": {
+      "A": {
+        "invalid": 0,
+        "losses": 48,
+        "ties": 32,
+        "total_exact": "-149076/1",
+        "wins": 0
+      },
+      "Q": {
+        "invalid": 0,
+        "losses": 0,
+        "ties": 32,
+        "total_exact": "149076/1",
+        "wins": 48
+      }
+    }
+  },
+  "reported_criteria": {
+    "I1_source_hash_id_q": true,
+    "I2_initial_body_gate_binding": true,
+    "I3_complete_480_arms": true,
+    "I4_visible_information_identical": true,
+    "I5_both_candidates_pass_and_D2_positive": true,
+    "I5a_both_candidates_pass": true,
+    "I5b_D2_positive": true,
+    "I6_selection_and_predict_calls": true,
+    "I7": true,
+    "I7a_mirror_identities": true,
+    "I7b_no_dual_zero_or_positive": true
+  },
+  "reported_verdict": "Q_ONLY_PAIR_NONIDENTIFIABILITY_AND_MIRROR_CONFIRMED_SCOPED",
+  "run1_bytes": 2763422,
+  "run1_sha256": "3bb93060eeda33a1f7ce7237e6abecfb4431cc8c9df559d88c7df26093064c17",
+  "run2_bytes": 2763422,
+  "run2_sha256": "3bb93060eeda33a1f7ce7237e6abecfb4431cc8c9df559d88c7df26093064c17",
+  "schema": "causal-rsi-0830-independent-adjudication-v1",
+  "scope": "independent AST/JSON recomputation; no import driver/causal_rsi; not re-execution of four gates"
+}

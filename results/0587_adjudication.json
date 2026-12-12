@@ -1,0 +1,50 @@
+{
+  "verdict": "G5A_CROSSGEN_NO_GAIN_SCOPED",
+  "prediction": "G5A_CROSSGEN_NO_GAIN_SCOPED",
+  "prediction_hit": true,
+  "witnesses": [
+    {
+      "check": "H1_g3_strict_lt_g2",
+      "pass": false,
+      "note": "G3=3753434178514/529 vs G2=3753434178514/529"
+    },
+    {
+      "check": "H2_final_8_of_8",
+      "pass": true,
+      "note": "hits=8"
+    },
+    {
+      "check": "H3_g3_tree_ne_g2_tree",
+      "pass": false,
+      "note": "same=True"
+    },
+    {
+      "check": "H4_equal_budget_ge_g3",
+      "pass": true,
+      "note": "eb=6780628874706/529 vs G3=3753434178514/529"
+    },
+    {
+      "check": "anchor_g0_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "anchor_g0_reopt",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "anchor_g1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "anchor_g2",
+      "pass": true,
+      "note": ""
+    }
+  ],
+  "all_pass": false,
+  "n_witness": 8,
+  "n_pass": 6
+}

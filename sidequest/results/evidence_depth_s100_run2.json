@@ -1,0 +1,903 @@
+{
+  "schema": "sidequest-evidence-depth-v1",
+  "note": "旁路：证据深度边界（E3sub2/E3sub1 为旁路构造，非主线门）；非主线判词。",
+  "setup": {
+    "s0_hash": "0600253ecb209bb3a696cae97ae4ced2d1d7dd2229a2e1ee2a4cefee447f097c",
+    "inject_block": [
+      7616,
+      7680
+    ],
+    "inject_skel": [
+      2,
+      1,
+      0
+    ],
+    "inject_len": 16,
+    "holdout": [
+      4864,
+      5664
+    ],
+    "readout": "A|UNIFORM",
+    "lambda": 1,
+    "K": 3,
+    "variants": [
+      "E3",
+      "E6",
+      "E3sub2",
+      "E3sub1"
+    ],
+    "variant_note": "E3=3点(主线门); E6=6点(主线门); E3sub2=E3前2点; E3sub1=E3前1点(旁路构造)",
+    "arms": [
+      "base",
+      "none16",
+      "aff16",
+      "afffirst16",
+      "rescue16"
+    ],
+    "e3_anchors": {
+      "base": "133/800",
+      "none16": "7/50",
+      "aff16": "7/50",
+      "afffirst16": "137/200",
+      "rescue16": "143/200"
+    },
+    "d13_r2_hash": "da1dae2ff7ae5aa28a09307cb915a2a64b1f21b8a349cec0b3d2cc2884884fb0"
+  },
+  "cells": {
+    "E3-base": {
+      "level": "133/800"
+    },
+    "E3-none16": {
+      "level": "7/50",
+      "state_hash": "da1dae2ff7ae5aa28a09307cb915a2a64b1f21b8a349cec0b3d2cc2884884fb0",
+      "w_readout": {
+        "w_210": 57,
+        "w_430": 6,
+        "w_total": 64
+      },
+      "apply_n": 64,
+      "apply_inj": 57,
+      "apply_true": 6,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          57
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E3-aff16": {
+      "level": "7/50",
+      "state_hash": "da1dae2ff7ae5aa28a09307cb915a2a64b1f21b8a349cec0b3d2cc2884884fb0",
+      "w_readout": {
+        "w_210": 57,
+        "w_430": 6,
+        "w_total": 64
+      },
+      "apply_n": 64,
+      "apply_inj": 57,
+      "apply_true": 6,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          57
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E3-afffirst16": {
+      "level": "137/200",
+      "state_hash": "f2fe42c35ea6c7608f7cb327ae1626861e85249a75243fc3de9b62de15b24348",
+      "w_readout": {
+        "w_210": 26,
+        "w_430": 36,
+        "w_total": 64
+      },
+      "apply_n": 64,
+      "apply_inj": 26,
+      "apply_true": 36,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          36
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          26
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E3-rescue16": {
+      "level": "143/200",
+      "state_hash": "6ca63456b8a107f135cb4c7b38cb0b9f3f6192184a1dac7cf1681440ffde41f9",
+      "w_readout": {
+        "w_210": 1,
+        "w_430": 51,
+        "w_total": 55
+      },
+      "apply_n": 55,
+      "apply_inj": 51,
+      "apply_true": 51,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          51
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "E6-base": {
+      "level": "201/800"
+    },
+    "E6-none16": {
+      "level": "579/800",
+      "state_hash": "4bb4596fc612ba6a6d53287bc9dfda1c6feb8ad7f49cf48d803dc5b1985cd288",
+      "w_readout": {
+        "w_210": 1,
+        "w_430": 30,
+        "w_total": 34
+      },
+      "apply_n": 34,
+      "apply_inj": 1,
+      "apply_true": 30,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          30
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E6-aff16": {
+      "level": "579/800",
+      "state_hash": "4bb4596fc612ba6a6d53287bc9dfda1c6feb8ad7f49cf48d803dc5b1985cd288",
+      "w_readout": {
+        "w_210": 1,
+        "w_430": 30,
+        "w_total": 34
+      },
+      "apply_n": 34,
+      "apply_inj": 1,
+      "apply_true": 30,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          30
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E6-afffirst16": {
+      "level": "287/400",
+      "state_hash": "69d6240d6221d5d1030b8a079ec1b5c3784ca178e096ec4a0b3bb26aaf59bb7a",
+      "w_readout": {
+        "w_210": 1,
+        "w_430": 28,
+        "w_total": 34
+      },
+      "apply_n": 34,
+      "apply_inj": 1,
+      "apply_true": 28,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          28
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E6-rescue16": {
+      "level": "599/800",
+      "state_hash": "53e6a7ac3a6b25c9f8f9541ccb6d4bb749d33e6bfa3c94c9178628bac1b21b3f",
+      "w_readout": {
+        "w_210": 0,
+        "w_430": 40,
+        "w_total": 41
+      },
+      "apply_n": 41,
+      "apply_inj": 40,
+      "apply_true": 40,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          40
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E3sub2-base": {
+      "level": "37/800"
+    },
+    "E3sub2-none16": {
+      "level": "27/800",
+      "state_hash": "6a43333d5189e921a695bf349fde77a35af24466bf6156db95ac3751b1870cc6",
+      "w_readout": {
+        "w_210": 25,
+        "w_430": 4,
+        "w_total": 41
+      },
+      "apply_n": 41,
+      "apply_inj": 25,
+      "apply_true": 4,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          25
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3
+          ],
+          2
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E3sub2-aff16": {
+      "level": "27/800",
+      "state_hash": "6a43333d5189e921a695bf349fde77a35af24466bf6156db95ac3751b1870cc6",
+      "w_readout": {
+        "w_210": 25,
+        "w_430": 4,
+        "w_total": 41
+      },
+      "apply_n": 41,
+      "apply_inj": 25,
+      "apply_true": 4,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          25
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3
+          ],
+          2
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E3sub2-afffirst16": {
+      "level": "13/400",
+      "state_hash": "0c2d0751a56fb272a35eb93e21808fe1bcd6615ddc2a38eae451cef3985fb618",
+      "w_readout": {
+        "w_210": 23,
+        "w_430": 5,
+        "w_total": 41
+      },
+      "apply_n": 41,
+      "apply_inj": 23,
+      "apply_true": 5,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          23
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            3
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          2
+        ]
+      ]
+    },
+    "E3sub2-rescue16": {
+      "level": "3/50",
+      "state_hash": "d55c23dbb1b7d9a54edb52eb2ad78ce5137d1873db8f98eb6551afced887dfd7",
+      "w_readout": {
+        "w_210": 0,
+        "w_430": 23,
+        "w_total": 37
+      },
+      "apply_n": 37,
+      "apply_inj": 23,
+      "apply_true": 23,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          23
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            2
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            1
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "E3sub1-base": {
+      "level": "1/400"
+    },
+    "E3sub1-none16": {
+      "level": "1/100",
+      "state_hash": "a376f4b652aa996db19427ec32469bbe6152fe344374459b7744953713dff169",
+      "w_readout": {
+        "w_210": 15,
+        "w_430": 0,
+        "w_total": 37
+      },
+      "apply_n": 37,
+      "apply_inj": 15,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          15
+        ],
+        [
+          [
+            1
+          ],
+          6
+        ],
+        [
+          [
+            0
+          ],
+          6
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "E3sub1-aff16": {
+      "level": "1/100",
+      "state_hash": "a376f4b652aa996db19427ec32469bbe6152fe344374459b7744953713dff169",
+      "w_readout": {
+        "w_210": 15,
+        "w_430": 0,
+        "w_total": 37
+      },
+      "apply_n": 37,
+      "apply_inj": 15,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          15
+        ],
+        [
+          [
+            1
+          ],
+          6
+        ],
+        [
+          [
+            0
+          ],
+          6
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "E3sub1-afffirst16": {
+      "level": "7/800",
+      "state_hash": "9e3aa8694c3b3c7812972b213f1e9ebdeb18b2dcaba37a08474e9817dc9296c9",
+      "w_readout": {
+        "w_210": 12,
+        "w_430": 1,
+        "w_total": 38
+      },
+      "apply_n": 38,
+      "apply_inj": 12,
+      "apply_true": 1,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          12
+        ],
+        [
+          [
+            1
+          ],
+          5
+        ],
+        [
+          [
+            0
+          ],
+          5
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "E3sub1-rescue16": {
+      "level": "1/80",
+      "state_hash": "7f1158f00908c1b6084f41e31eeb5cab8e13a031fef9e7145b86cc3b1493f082",
+      "w_readout": {
+        "w_210": 4,
+        "w_430": 4,
+        "w_total": 32
+      },
+      "apply_n": 32,
+      "apply_inj": 4,
+      "apply_true": 4,
+      "apply_top": [
+        [
+          [
+            0
+          ],
+          12
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            2
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            2,
+            1
+          ],
+          2
+        ]
+      ]
+    }
+  },
+  "query_logic": {
+    "V0_e3_anchors": true,
+    "V1_takeover_E3": true,
+    "V2_afffirst_rescues_E3": true,
+    "V3_aff_ineffective_E3": true,
+    "V4_no_exceed_rescue_E3": true,
+    "V1_takeover_E6": false,
+    "V2_afffirst_rescues_E6": false,
+    "V3_aff_ineffective_E6": false,
+    "V4_no_exceed_rescue_E6": true,
+    "V1_takeover_E3sub2": true,
+    "V2_afffirst_rescues_E3sub2": false,
+    "V3_aff_ineffective_E3sub2": false,
+    "V4_no_exceed_rescue_E3sub2": true,
+    "V1_takeover_E3sub1": false,
+    "V2_afffirst_rescues_E3sub1": false,
+    "V3_aff_ineffective_E3sub1": false,
+    "V4_no_exceed_rescue_E3sub1": true
+  },
+  "trust_root": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd"
+  },
+  "driver_sha256": "d92132cda39904b4757c40122d373e976b51bbac1656aafbbafcd73002e954b5"
+}

@@ -1,0 +1,16 @@
+{
+  "doc": "0540",
+  "passed": true,
+  "witnesses": {
+    "byte_identical": true,
+    "external_n_120": true,
+    "external_60_pass": true,
+    "driver_60_pass": true,
+    "per_perm_match": true,
+    "orig_passes": true,
+    "condition_verified": true,
+    "verdict_match": true
+  },
+  "n_witnesses": 8,
+  "ext_pass": 60
+}

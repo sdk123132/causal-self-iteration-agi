@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "A5_byte_identical_r1_eq_r2": true,
+    "A1_many_witness_correct": true,
+    "A2_all_eight_picks_match_label": true,
+    "A2_hits_8_of_8": true,
+    "A3_P5_and_MANY_same_leaf": false,
+    "A4_G3_eq_G2": true
+  },
+  "leaf_paths": {
+    "O-P3-24": [
+      "R",
+      "L"
+    ],
+    "O-P3-30": [
+      "R",
+      "L"
+    ],
+    "O-P4-23": [
+      "R",
+      "R"
+    ],
+    "O-P4-25": [
+      "R",
+      "R"
+    ],
+    "O-P5-80": [
+      "L"
+    ],
+    "O-P5-90": [
+      "L"
+    ],
+    "MANY-1": [
+      "R",
+      "R"
+    ],
+    "MANY-2": [
+      "R",
+      "R"
+    ]
+  },
+  "p5_paths": {
+    "O-P5-80": [
+      "L"
+    ],
+    "O-P5-90": [
+      "L"
+    ]
+  },
+  "many_paths": {
+    "MANY-1": [
+      "R",
+      "R"
+    ],
+    "MANY-2": [
+      "R",
+      "R"
+    ]
+  },
+  "verdict": "ESCAPE_FEASIBLE_BUT_FEATURE_MISPLACED_SCOPED",
+  "all_pass": false
+}

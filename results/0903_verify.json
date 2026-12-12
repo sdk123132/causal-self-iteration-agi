@@ -1,0 +1,81 @@
+{
+  "attribution_sha256": "89391ee9252bd7abe76365c4e6bd7b8d53eea3ffa52d69520fa04a005d54e37b",
+  "cond_status": {
+    "N-BUDGET": {
+      "discriminative": false,
+      "neg_sat": 0,
+      "neg_vio": 2,
+      "pos_sat": 0,
+      "pos_vio": 4
+    },
+    "N-DEPTH": {
+      "discriminative": true,
+      "neg_sat": 1,
+      "neg_vio": 1,
+      "pos_sat": 1,
+      "pos_vio": 1
+    },
+    "N-GEN": {
+      "discriminative": true,
+      "neg_sat": 1,
+      "neg_vio": 1,
+      "pos_sat": 1,
+      "pos_vio": 1
+    },
+    "N-INT": {
+      "discriminative": true,
+      "neg_sat": 1,
+      "neg_vio": 2,
+      "pos_sat": 4,
+      "pos_vio": 0
+    },
+    "N-RANK": {
+      "discriminative": true,
+      "neg_sat": 2,
+      "neg_vio": 3,
+      "pos_sat": 2,
+      "pos_vio": 0
+    },
+    "N-REP": {
+      "discriminative": false,
+      "neg_sat": 2,
+      "neg_vio": 2,
+      "pos_sat": 0,
+      "pos_vio": 0
+    }
+  },
+  "coverage": {
+    "covered": 14,
+    "total": 14,
+    "uncovered": []
+  },
+  "diff_count": 0,
+  "diffs": [],
+  "evidence_miss": [],
+  "inputs_sha256": {
+    "0349": "6118c093eea4867ad444c0e17eab1fbe0dece43dda2d2cb2f47e758ee5673115",
+    "0364": "2978917324cc391e5734f78d5812a32aaad02cd4f298ad390e018e6b2b89e476",
+    "0394": "ab34252c6adb3492958f3a270cd6332753f9a58d769fe70a05b4868a3e62ca02",
+    "0400": "c1825eb959ccc7f7c8dc45bc2e36f4d631909654cc9590bca3c3deac9b413c87",
+    "0403": "5565c3667355d68d4714c3402ef15eaaba32f56c8d69abb71d5f95dc2269ac73",
+    "0407": "817cb9b2d0425c8ff82ff70761b72c56f37fff7738a627abc706a261084c9dcd",
+    "0409": "ed2952f1e1adaa699c0ac425a70bae30550657c459e3106f46408fd3fc0bc492",
+    "0431": "8fa7001b2eadb6d9e96e54872625e95306a53850214b8f1690b00d08e22b2e37",
+    "0444": "8bf6a6b52a4a9347ccc71c09c3f5f5d815241651da901099f260ff4e49078e22",
+    "0870": "d8b488dc022c91f4868d5351cc55f5216d647df20f5b1ac209a4ac72466fcc16",
+    "0892": "b47895a20e13fd1b162c80e94740e8e15ce89032bcbd8992b5688235c7481c3d",
+    "0895": "5d4b6e2f6cbb6881acd00505f500798e2d388d6b1297490b3dc32813a28d1554",
+    "0898": "81f373b6d0ab7735bb930818d0357e885731f99480e2eb26f5c54533350ec948",
+    "0900": "58c65156e518b7f58b2e96d85cf257a67bcfa1195451f8fffd2a9e17d088dcd9"
+  },
+  "inputs_sha256_file": "ffef235aa12cc7a5e377211a2c856bf371c9104706964e92b882dbf487b784fc",
+  "schema": "causal-rsi-0903-verify-v1",
+  "status": "CONFIRM",
+  "synthesized_set": [
+    "N-GEN",
+    "N-RANK",
+    "N-INT",
+    "N-DEPTH"
+  ],
+  "verdict": "NECESSARY_CONDITIONS_SYNTHESIZED_PARTIAL"
+}

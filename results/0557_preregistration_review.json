@@ -1,0 +1,133 @@
+{
+  "doc": "0557",
+  "doc_sha256_16": "a6437f3bb4f4d8e8",
+  "doc_bytes": 10961,
+  "n_checks": 20,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "verdict": "PREREG_REVIEW_PASS",
+  "axis": "specification+implementation_dual",
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "10961 B"
+    },
+    {
+      "check": "freezes_driver_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_adjudicator_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_training_set",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_eval_set",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_modifier_mechanism",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_feature_layout",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_stop_conditions",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": "doc 冻结 §1 纪律行 不改 src//tests/"
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "spec_g1_lt_g0",
+      "pass": true,
+      "note": "G0=74763799238540/529 G1=74466750080140/529 Δ=-561529600"
+    },
+    {
+      "check": "spec_g2_ge_g1",
+      "pass": true,
+      "note": "G1=74466750080140/529 G2=74763799238540/529 Δ=561529600 (G1 self-cancelling stump)"
+    },
+    {
+      "check": "spec_g3_equals_g2_exact",
+      "pass": true,
+      "note": "G2=74763799238540/529 G3=74763799238540/529 Δ=0"
+    },
+    {
+      "check": "spec_g3_tree_byte_identical_to_g2",
+      "pass": true,
+      "note": "G3 tree must be byte-identical to G2 tree"
+    },
+    {
+      "check": "spec_g1_stump_self_cancelling",
+      "pass": true,
+      "note": "G1 stump: left={'leaf': 4} right={'leaf': 4}"
+    }
+  ],
+  "external_recompute": {
+    "G0_sse": "74763799238540/529",
+    "G1_sse": "74466750080140/529",
+    "G2_sse": "74763799238540/529",
+    "G3_sse": "74763799238540/529",
+    "delta_g1_minus_g0": "-561529600",
+    "delta_g2_minus_g1": "561529600",
+    "delta_g3_minus_g2": "0",
+    "g1_tree": {
+      "feature": 0,
+      "threshold": "-4987600/2493850001",
+      "left": {
+        "leaf": 4
+      },
+      "right": {
+        "leaf": 4
+      }
+    },
+    "g3_tree_equals_g2_tree": true
+  }
+}

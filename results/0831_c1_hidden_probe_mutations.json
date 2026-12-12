@@ -1,0 +1,231 @@
+{
+ "auxiliary": {
+  "a_hidden": {
+   "brier_mean": 0.8326631534253475,
+   "confusion": [
+    [
+     27,
+     0,
+     0,
+     2,
+     9
+    ],
+    [
+     1,
+     17,
+     12,
+     12,
+     3
+    ],
+    [
+     1,
+     17,
+     18,
+     8,
+     7
+    ],
+    [
+     11,
+     14,
+     5,
+     18,
+     10
+    ],
+    [
+     21,
+     2,
+     2,
+     5,
+     10
+    ]
+   ],
+   "entropy_mean": 0.8371617000010676,
+   "joint_acc": 0.14655172413793102,
+   "max_confusion_offdiag": 0.525,
+   "min_recall": 0.25,
+   "n_samples": 232,
+   "n_tasks": 116,
+   "per_var_acc": 0.3879310344827586,
+   "recall": {
+    "bump": 0.25,
+    "constant": 0.7105263157894737,
+    "cubic": 0.3103448275862069,
+    "linear": 0.37777777777777777,
+    "tanh": 0.35294117647058826
+   },
+   "representation": "a_hidden"
+  },
+  "e_summary": {
+   "brier_mean": 1.19386701733472,
+   "confusion": [
+    [
+     14,
+     0,
+     0,
+     5,
+     19
+    ],
+    [
+     1,
+     12,
+     15,
+     15,
+     2
+    ],
+    [
+     0,
+     15,
+     19,
+     13,
+     4
+    ],
+    [
+     7,
+     11,
+     10,
+     22,
+     8
+    ],
+    [
+     23,
+     0,
+     3,
+     3,
+     11
+    ]
+   ],
+   "entropy_mean": 0.21709426551005317,
+   "joint_acc": 0.11206896551724138,
+   "max_confusion_offdiag": 0.575,
+   "min_recall": 0.26666666666666666,
+   "n_samples": 232,
+   "n_tasks": 116,
+   "per_var_acc": 0.33620689655172414,
+   "recall": {
+    "bump": 0.275,
+    "constant": 0.3684210526315789,
+    "cubic": 0.3793103448275862,
+    "linear": 0.26666666666666666,
+    "tanh": 0.37254901960784315
+   },
+   "representation": "e_summary"
+  },
+  "pooled": {
+   "brier_mean": 0.7788432315494714,
+   "confusion": [
+    [
+     25,
+     0,
+     0,
+     1,
+     12
+    ],
+    [
+     0,
+     17,
+     15,
+     12,
+     1
+    ],
+    [
+     0,
+     18,
+     17,
+     12,
+     4
+    ],
+    [
+     11,
+     12,
+     8,
+     18,
+     9
+    ],
+    [
+     21,
+     0,
+     1,
+     7,
+     11
+    ]
+   ],
+   "entropy_mean": 1.001258260206194,
+   "joint_acc": 0.14655172413793102,
+   "max_confusion_offdiag": 0.525,
+   "min_recall": 0.275,
+   "n_samples": 232,
+   "n_tasks": 116,
+   "per_var_acc": 0.3793103448275862,
+   "recall": {
+    "bump": 0.275,
+    "constant": 0.6578947368421053,
+    "cubic": 0.3103448275862069,
+    "linear": 0.37777777777777777,
+    "tanh": 0.3333333333333333
+   },
+   "representation": "pooled"
+  }
+ },
+ "negative_control": {
+  "max_acc": 0.27155172413793105,
+  "mean_acc": 0.19877155172413793,
+  "n_perm": 200,
+  "q95_acc": 0.24568965517241378
+ },
+ "schema": "causal-rsi-0831-hidden-mutations-v1",
+ "zero_control": {
+  "brier_mean": 0.8000000000000004,
+  "confusion": [
+   [
+    38,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    45,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    51,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    58,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    40,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "entropy_mean": 1.6094379124340998,
+  "joint_acc": 0.0,
+  "max_confusion_offdiag": 1.0,
+  "min_recall": 0.0,
+  "n_samples": 232,
+  "n_tasks": 116,
+  "per_var_acc": 0.16379310344827586,
+  "recall": {
+   "bump": 0.0,
+   "constant": 1.0,
+   "cubic": 0.0,
+   "linear": 0.0,
+   "tanh": 0.0
+  },
+  "representation": "hidden_bundle"
+ }
+}

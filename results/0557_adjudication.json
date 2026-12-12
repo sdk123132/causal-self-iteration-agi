@@ -1,0 +1,128 @@
+{
+  "adjudicator": "a_0557_adjudicator.py",
+  "driver_result": {
+    "schema": "causal-rsi-0557-modifier-no-p6-third-gen-v1",
+    "unit": "M7-5a.MODIFIER-NO-P6-THIRD-GEN-01",
+    "doc": "0557",
+    "training_set": "T0_only",
+    "n_train": 6,
+    "eval_set": "H_NO_P6",
+    "n_eval": 8,
+    "g0_is_leaf3": true,
+    "g0_sse": "74763799238540/529",
+    "g1_sse": "74466750080140/529",
+    "g2_sse": "74763799238540/529",
+    "g3_sse": "74763799238540/529",
+    "delta_g1_minus_g0": "-561529600",
+    "delta_g2_minus_g1": "561529600",
+    "delta_g3_minus_g2": "0",
+    "g1_lt_g0": true,
+    "g2_ge_g1": true,
+    "g3_equals_g2": true,
+    "g3_tree_equals_g2_tree": true,
+    "g1_stump_self_cancelling": true,
+    "g1_tree": {
+      "feature": 0,
+      "threshold": "-4987600/2493850001",
+      "left": {
+        "leaf": 4
+      },
+      "right": {
+        "leaf": 4
+      }
+    },
+    "verdict": "MODIFIER_NO_P6_G3_EQUALS_G2_SCOPED",
+    "byte_identical": true
+  },
+  "indep_recompute": {
+    "G0_sse": "74763799238540/529",
+    "G1_sse": "74466750080140/529",
+    "G2_sse": "74763799238540/529",
+    "G3_sse": "74763799238540/529",
+    "g1_tree": {
+      "feature": 0,
+      "threshold": "-4987600/2493850001",
+      "left": {
+        "leaf": 4
+      },
+      "right": {
+        "leaf": 4
+      }
+    }
+  },
+  "n_witnesses": 14,
+  "n_pass": 14,
+  "passed": true,
+  "witnesses": [
+    {
+      "witness": "g0_is_leaf3",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "witness": "driver_g0_sse_match",
+      "pass": true,
+      "note": "indep=74763799238540/529 driver=74763799238540/529"
+    },
+    {
+      "witness": "driver_g1_sse_match",
+      "pass": true,
+      "note": "indep=74466750080140/529 driver=74466750080140/529"
+    },
+    {
+      "witness": "driver_g2_sse_match",
+      "pass": true,
+      "note": "indep=74763799238540/529 driver=74763799238540/529"
+    },
+    {
+      "witness": "driver_g3_sse_match",
+      "pass": true,
+      "note": "indep=74763799238540/529 driver=74763799238540/529"
+    },
+    {
+      "witness": "g1_lt_g0",
+      "pass": true,
+      "note": "Δ=-561529600"
+    },
+    {
+      "witness": "g2_ge_g1",
+      "pass": true,
+      "note": "Δ=561529600"
+    },
+    {
+      "witness": "g3_equals_g2_exact",
+      "pass": true,
+      "note": "Δ=0"
+    },
+    {
+      "witness": "g3_tree_byte_identical_to_g2",
+      "pass": true,
+      "note": "G3 tree must be byte-identical to G2 tree"
+    },
+    {
+      "witness": "g1_stump_self_cancelling",
+      "pass": true,
+      "note": "G1: left={'leaf': 4} right={'leaf': 4}"
+    },
+    {
+      "witness": "driver_verdict_match",
+      "pass": true,
+      "note": "driver_verdict=MODIFIER_NO_P6_G3_EQUALS_G2_SCOPED"
+    },
+    {
+      "witness": "driver_byte_identical",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "witness": "n_train_is_6",
+      "pass": true,
+      "note": "n_train=6"
+    },
+    {
+      "witness": "n_eval_is_8",
+      "pass": true,
+      "note": "n_eval=8"
+    }
+  ]
+}

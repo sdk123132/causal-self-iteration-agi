@@ -1,0 +1,1 @@
+{"alias_vectors":{"constructor_input_polluted":true,"from_dict_polluted":false,"head_hash_changed":true,"input_log_event_count":2,"public_property_polluted":false,"result_event_count":2,"to_dict_polluted":false},"baseline_ref":"813a5a38153555c596b4e48c07a30555d949f4ab","schema":"causal-rsi-m191-baseline-alias-v1"}

@@ -1,0 +1,72 @@
+{
+ "caliber": "v1-outer replica; experimental arm with multi-gap tolerance ON; not comparable to default-state",
+ "flag_restored": true,
+ "rows": [
+  {
+   "arm": "L1_first",
+   "candidate": null,
+   "cost": 376003,
+   "err6": 28,
+   "seed": 101
+  },
+  {
+   "arm": "L1_L2_S1",
+   "candidate": "l2_2_4",
+   "cost": 700632,
+   "err6": 0,
+   "seed": 101
+  },
+  {
+   "arm": "L1_first",
+   "candidate": null,
+   "cost": 391129,
+   "err6": 22,
+   "seed": 103
+  },
+  {
+   "arm": "L1_L2_S1",
+   "candidate": "l2_2_4",
+   "cost": 732003,
+   "err6": 0,
+   "seed": 103
+  },
+  {
+   "arm": "L1_first",
+   "candidate": null,
+   "cost": 391129,
+   "err6": 32,
+   "seed": 107
+  },
+  {
+   "arm": "L1_L2_S1",
+   "candidate": "l2_2_4",
+   "cost": 732003,
+   "err6": 0,
+   "seed": 107
+  }
+ ],
+ "summary": {
+  "L1_L2_S1": {
+   "applied": 3,
+   "cost": 2164638,
+   "cost_per_task": 721546.0,
+   "err": 0,
+   "n": 3
+  },
+  "L1_first": {
+   "applied": 0,
+   "cost": 1158261,
+   "cost_per_task": 386087.0,
+   "err": 82,
+   "n": 3
+  },
+  "breakeven_lines_per_error_unit": 26398.0,
+  "no_change": {
+   "applied": 0,
+   "cost": 0,
+   "cost_per_task": 0.0,
+   "err": 82,
+   "n": 3
+  }
+ }
+}

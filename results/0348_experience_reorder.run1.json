@@ -1,0 +1,127 @@
+{
+  "development": {
+    "applied_candidate": "affine_fit",
+    "candidate_order": [
+      "counterexample_offset",
+      "affine_fit"
+    ],
+    "head": "13a01fe882722eedb4520a45b84bd2840d4eea603af276888016ed47bbe6a5f8",
+    "status": "applied",
+    "validation_passes": [
+      "affine_fit"
+    ]
+  },
+  "empty_experience_digest": "cb2c22b2b0603b9b6d75af3dfbd11ef94ed86dad2cfe3e9d3010cf7278619256",
+  "experience": {
+    "records": [
+      {
+        "applies": 1,
+        "candidate_id": "affine_fit",
+        "failures": 0,
+        "passes": 1
+      },
+      {
+        "applies": 0,
+        "candidate_id": "counterexample_offset",
+        "failures": 1,
+        "passes": 0
+      }
+    ],
+    "schema": "causal-rsi-proposal-experience-v1",
+    "source_heads": [
+      "13a01fe882722eedb4520a45b84bd2840d4eea603af276888016ed47bbe6a5f8"
+    ]
+  },
+  "experience_digest": "1235e6dcf29eaf0872d2fcf90518238ac15d3d9daad8a5fd0cd6e5efe7b5c3d6",
+  "old_new": {
+    "new": {
+      "apply_count": 1,
+      "candidate_order": [
+        "affine_fit",
+        "counterexample_offset"
+      ],
+      "candidate_set": [
+        "affine_fit",
+        "counterexample_offset"
+      ],
+      "changed_nodes": [
+        "y"
+      ],
+      "config": {
+        "max_node_ast_nodes": 5,
+        "max_total_ast_nodes": 11,
+        "max_total_ops": 3
+      },
+      "mutated_private_score": 2970,
+      "predict_calls": 36,
+      "private_score": 0,
+      "status": "applied",
+      "trace_head": "60ebf18dc08c683d0e78966ce97368b7c542c159a1c3cc42d2d4d44cecf7e1a2",
+      "trace_json_sha256": "0fc94603987286f4b6a05ae0f97d7a6daf54df61e6320bf0a611bb1a418c0be5",
+      "validation_count": 2,
+      "validation_passes": [
+        "affine_fit"
+      ]
+    },
+    "old": {
+      "apply_count": 1,
+      "candidate_order": [
+        "counterexample_offset",
+        "affine_fit"
+      ],
+      "candidate_set": [
+        "affine_fit",
+        "counterexample_offset"
+      ],
+      "changed_nodes": [
+        "y"
+      ],
+      "config": {
+        "max_node_ast_nodes": 5,
+        "max_total_ast_nodes": 11,
+        "max_total_ops": 3
+      },
+      "mutated_private_score": 2970,
+      "predict_calls": 36,
+      "private_score": 0,
+      "status": "applied",
+      "trace_head": "13a01fe882722eedb4520a45b84bd2840d4eea603af276888016ed47bbe6a5f8",
+      "trace_json_sha256": "4c44460ee7130ee71d99f1bc58af0ff16c3d8c118e9a7ff81ad2fb2c85e7859a",
+      "validation_count": 2,
+      "validation_passes": [
+        "affine_fit"
+      ]
+    }
+  },
+  "preregistration": "docs/0348",
+  "private_answers": {
+    "mutated": {
+      "x": 4,
+      "y": 999,
+      "z": 1998
+    },
+    "true": {
+      "x": 4,
+      "y": 9,
+      "z": 18
+    }
+  },
+  "product_gain": false,
+  "replay": {
+    "matching_exact": true,
+    "trace_head": "60ebf18dc08c683d0e78966ce97368b7c542c159a1c3cc42d2d4d44cecf7e1a2",
+    "wrong_experience_error": "modification 重放漂移：受信输入、事件、四关报告或图快照不一致",
+    "wrong_experience_rejected": true
+  },
+  "scope": "fixed two-template one-step candidate reordering; not L4 effective RSI",
+  "source_hashes": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+    "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+    "src/causal_rsi/modify/validate.py": "99b1d4d9e474c183a3b95f32160fdd804161c70c62c93d64a4f44110a84080b4",
+    "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+  },
+  "trust_roots_unchanged": true,
+  "unit": "M7-4b",
+  "verdict": "NO_PRODUCT_GAIN"
+}

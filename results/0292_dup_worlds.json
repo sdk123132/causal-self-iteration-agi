@@ -1,0 +1,34 @@
+{
+ "caliber": "four worlds, profile on predict",
+ "summary": {
+  "W1_all": true,
+  "W2_seed101": true,
+  "W3_range": 0.023,
+  "rows": [
+   {
+    "dup_rate": 0.63,
+    "total": 146,
+    "unique": 54,
+    "world": "const_101"
+   },
+   {
+    "dup_rate": 0.649,
+    "total": 154,
+    "unique": 54,
+    "world": "const_103"
+   },
+   {
+    "dup_rate": 0.649,
+    "total": 154,
+    "unique": 54,
+    "world": "const_107"
+   },
+   {
+    "dup_rate": 0.653,
+    "total": 225,
+    "unique": 78,
+    "world": "linear_2_6"
+   }
+  ]
+ }
+}

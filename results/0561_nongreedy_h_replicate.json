@@ -1,0 +1,86 @@
+{
+  "schema": "causal-rsi-0561-nongreedy-h-replicate-v1",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-H-REPLICATE-01",
+  "doc": "0561",
+  "training_set": "T0_only",
+  "n_train": 6,
+  "eval_set": "H_NO_P6",
+  "n_eval": 6,
+  "g0_frozen_leaf": 3,
+  "g0_frozen_sse": "73151975596140/529",
+  "g0_reoptimized_leaf": 4,
+  "g0_reopt_eval_sse": "72854926437740/529",
+  "generations": [
+    {
+      "gen": 0,
+      "tree": {
+        "leaf": 4
+      },
+      "sse_eval": "72854926437740/529",
+      "leaf": 4,
+      "frozen_sse": "73151975596140/529",
+      "split": null
+    },
+    {
+      "gen": 1,
+      "tree": {
+        "feature": 0,
+        "threshold": "-7323927/3543922502",
+        "left": {
+          "leaf": 3
+        },
+        "right": {
+          "leaf": 4
+        }
+      },
+      "sse_eval": "72318415822700/529",
+      "split": {
+        "fi": 0,
+        "thr": "-7323927/3543922502",
+        "Lm": 3,
+        "Rm": 4,
+        "gain": "414014976",
+        "path": []
+      },
+      "gain": "414014976"
+    }
+  ],
+  "split_history": [
+    {
+      "fi": 0,
+      "thr": "-7323927/3543922502",
+      "Lm": 3,
+      "Rm": 4,
+      "gain": "414014976",
+      "path": []
+    }
+  ],
+  "final_tree": {
+    "feature": 0,
+    "threshold": "-7323927/3543922502",
+    "left": {
+      "leaf": 3
+    },
+    "right": {
+      "leaf": 4
+    }
+  },
+  "final_sse": "72318415822700/529",
+  "hit_count": 4,
+  "picks": {
+    "H-P3-26": 3,
+    "H-P3-28": 3,
+    "H-P4-27": 4,
+    "H-P4-29": 4,
+    "H-P5-85": 4,
+    "H-P5-95": 4
+  },
+  "g1_sse": "72318415822700/529",
+  "g2_sse": "72318415822700/529",
+  "g3_sse": "72318415822700/529",
+  "delta_g1_minus_g0_frozen": "-1575727360",
+  "delta_g3_minus_g2": "0",
+  "g3_tree_equals_g2_tree": true,
+  "verdict": "MODIFIER_NONGREEDY_H_G3_EQUALS_G2_SCOPED",
+  "byte_identical": true
+}

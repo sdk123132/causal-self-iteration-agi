@@ -1,0 +1,193 @@
+{
+  "schema": "causal-rsi-0580-adjudication-v1",
+  "doc": "0580",
+  "n_checks": 36,
+  "n_pass": 36,
+  "n_fail": 0,
+  "passed": true,
+  "witnesses": [
+    {
+      "name": "byte_identical",
+      "pass": true,
+      "detail": "run1=172aec4224702937 run2=172aec4224702937"
+    },
+    {
+      "name": "BRK-P4_BRK-P4-A_signature_broken",
+      "pass": true,
+      "detail": "recomputed=[] reported=[]"
+    },
+    {
+      "name": "BRK-P4_BRK-P4-B_signature_broken",
+      "pass": true,
+      "detail": "recomputed=[] reported=[]"
+    },
+    {
+      "name": "BRK-P5_BRK-P5-A_signature_broken",
+      "pass": true,
+      "detail": "recomputed=[] reported=[]"
+    },
+    {
+      "name": "BRK-P5_BRK-P5-B_signature_broken",
+      "pass": true,
+      "detail": "recomputed=[] reported=[]"
+    },
+    {
+      "name": "BRK-P6_BRK-P6-A_signature_broken",
+      "pass": true,
+      "detail": "recomputed=[] reported=[]"
+    },
+    {
+      "name": "BRK-P6_BRK-P6-B_signature_broken",
+      "pass": true,
+      "detail": "recomputed=[] reported=[]"
+    },
+    {
+      "name": "BRK-P4_O-P3-24_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P3-24 cls=P3 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P4_O-P3-30_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P3-30 cls=P3 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P4_O-P5-80_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P5-80 cls=P5 recomputed=['S'] reported=['S']"
+    },
+    {
+      "name": "BRK-P4_O-P5-90_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P5-90 cls=P5 recomputed=['S'] reported=['S']"
+    },
+    {
+      "name": "BRK-P4_O-P6-6_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P6-6 cls=P6 recomputed=['q'] reported=['q']"
+    },
+    {
+      "name": "BRK-P4_O-P6-8_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P6-8 cls=P6 recomputed=['q'] reported=['q']"
+    },
+    {
+      "name": "BRK-P5_O-P3-24_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P3-24 cls=P3 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P5_O-P3-30_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P3-30 cls=P3 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P5_O-P4-23_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P4-23 cls=P4 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P5_O-P4-25_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P4-25 cls=P4 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P5_O-P6-6_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P6-6 cls=P6 recomputed=['q'] reported=['q']"
+    },
+    {
+      "name": "BRK-P5_O-P6-8_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P6-8 cls=P6 recomputed=['q'] reported=['q']"
+    },
+    {
+      "name": "BRK-P6_O-P3-24_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P3-24 cls=P3 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P6_O-P3-30_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P3-30 cls=P3 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P6_O-P4-23_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P4-23 cls=P4 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P6_O-P4-25_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P4-25 cls=P4 recomputed=['a'] reported=['a']"
+    },
+    {
+      "name": "BRK-P6_O-P5-80_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P5-80 cls=P5 recomputed=['S'] reported=['S']"
+    },
+    {
+      "name": "BRK-P6_O-P5-90_signature_intact",
+      "pass": true,
+      "detail": "fam=O-P5-90 cls=P5 recomputed=['S'] reported=['S']"
+    },
+    {
+      "name": "BRK-P4_g0_frozen_sse_match",
+      "pass": true,
+      "detail": "recomputed=66035525070982/529 reported=66035525070982/529"
+    },
+    {
+      "name": "BRK-P5_g0_frozen_sse_match",
+      "pass": true,
+      "detail": "recomputed=66035525070982/529 reported=66035525070982/529"
+    },
+    {
+      "name": "BRK-P6_g0_frozen_sse_match",
+      "pass": true,
+      "detail": "recomputed=67907636603782/529 reported=67907636603782/529"
+    },
+    {
+      "name": "BRK-P4_g1_lt_g0frozen",
+      "pass": true,
+      "detail": "G1=4366127158482/529 G0frozen=66035525070982/529"
+    },
+    {
+      "name": "BRK-P5_g1_lt_g0frozen",
+      "pass": true,
+      "detail": "G1=65422832091014/529 G0frozen=66035525070982/529"
+    },
+    {
+      "name": "BRK-P6_g1_lt_g0frozen",
+      "pass": true,
+      "detail": "G1=6167935894738/529 G0frozen=67907636603782/529"
+    },
+    {
+      "name": "BRK-P4_hit_count_6",
+      "pass": true,
+      "detail": "hits=6"
+    },
+    {
+      "name": "BRK-P5_hit_count_6",
+      "pass": true,
+      "detail": "hits=6"
+    },
+    {
+      "name": "BRK-P6_hit_count_6",
+      "pass": true,
+      "detail": "hits=6"
+    },
+    {
+      "name": "reg_orig_hit_8",
+      "pass": true,
+      "detail": "ok=True hits=8"
+    },
+    {
+      "name": "verdict_universal",
+      "pass": true,
+      "detail": "verdict=ALL_CONSTRUCTION_NECESSARY_UNIVERSAL_SCOPED"
+    }
+  ],
+  "byte_identical": true,
+  "run1_sha": "172aec4224702937ada0d674f3bbcec984d79d00bf37e5889ce3d13890ef538d",
+  "run2_sha": "172aec4224702937ada0d674f3bbcec984d79d00bf37e5889ce3d13890ef538d"
+}

@@ -1,0 +1,461 @@
+{
+ "approved": true,
+ "blocking": 0,
+ "checks": [
+  {
+   "check": "S1_schema",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "S2_status",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "S3_predicted_verdict",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "S4_verdict_tree_5branches",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "S5_doc_registered",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "S6_no_answer_features",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "S7_budget_equal",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "S8_six_arms",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "S9_trees_bound_to_0501",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "S10_doc_boundary",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-P3-1",
+   "detail": "O-P3-1 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-P3-1",
+   "detail": "O-P3-1 label 3!=3",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-P3-1",
+   "detail": "O-P3-1 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P3-1_3",
+   "detail": "O-P3-1 p3 122746960!=122746960",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P3-1_4",
+   "detail": "O-P3-1 p4 69350464!=69350464",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P3-1_5",
+   "detail": "O-P3-1 p5 69350464!=69350464",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-P3-2",
+   "detail": "O-P3-2 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-P3-2",
+   "detail": "O-P3-2 label 3!=3",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-P3-2",
+   "detail": "O-P3-2 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P3-2_3",
+   "detail": "O-P3-2 p3 199186128!=199186128",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P3-2_4",
+   "detail": "O-P3-2 p4 128863872!=128863872",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P3-2_5",
+   "detail": "O-P3-2 p5 128863872!=128863872",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-P4-1",
+   "detail": "O-P4-1 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-P4-1",
+   "detail": "O-P4-1 label 4!=4",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-P4-1",
+   "detail": "O-P4-1 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P4-1_3",
+   "detail": "O-P4-1 p3 34249833!=34249833",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P4-1_4",
+   "detail": "O-P4-1 p4 47097!=47097",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P4-1_5",
+   "detail": "O-P4-1 p5 34249833!=34249833",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-P4-2",
+   "detail": "O-P4-2 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-P4-2",
+   "detail": "O-P4-2 label 4!=4",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-P4-2",
+   "detail": "O-P4-2 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P4-2_3",
+   "detail": "O-P4-2 p3 22944384!=22944384",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P4-2_4",
+   "detail": "O-P4-2 p4 1062720!=1062720",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P4-2_5",
+   "detail": "O-P4-2 p5 22944384!=22944384",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-P5-1",
+   "detail": "O-P5-1 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-P5-1",
+   "detail": "O-P5-1 label 5!=5",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-P5-1",
+   "detail": "O-P5-1 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5-1_3",
+   "detail": "O-P5-1 p3 2446747825!=2446747825",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5-1_4",
+   "detail": "O-P5-1 p4 2446747825!=2446747825",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5-1_5",
+   "detail": "O-P5-1 p5 56452900!=56452900",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-P5-2",
+   "detail": "O-P5-2 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-P5-2",
+   "detail": "O-P5-2 label 5!=5",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-P5-2",
+   "detail": "O-P5-2 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5-2_3",
+   "detail": "O-P5-2 p3 2517098425!=2517098425",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5-2_4",
+   "detail": "O-P5-2 p4 2517098425!=2517098425",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5-2_5",
+   "detail": "O-P5-2 p5 67771600!=67771600",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-P5X-1",
+   "detail": "O-P5X-1 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-P5X-1",
+   "detail": "O-P5X-1 label 5!=5",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-P5X-1",
+   "detail": "O-P5X-1 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5X-1_3",
+   "detail": "O-P5X-1 p3 3359232289!=3359232289",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5X-1_4",
+   "detail": "O-P5X-1 p4 3359232289!=3359232289",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5X-1_5",
+   "detail": "O-P5X-1 p5 260554564!=260554564",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-P5X-2",
+   "detail": "O-P5X-2 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-P5X-2",
+   "detail": "O-P5X-2 label 5!=5",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-P5X-2",
+   "detail": "O-P5X-2 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5X-2_3",
+   "detail": "O-P5X-2 p3 3441996937!=3441996937",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5X-2_4",
+   "detail": "O-P5X-2 p4 3441996937!=3441996937",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-P5X-2_5",
+   "detail": "O-P5X-2 p5 284287312!=284287312",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-PN-1",
+   "detail": "O-PN-1 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-PN-1",
+   "detail": "O-PN-1 label NONE!=NONE",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-PN-1",
+   "detail": "O-PN-1 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-PN-1_3",
+   "detail": "O-PN-1 p3 429558480!=429558480",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-PN-1_4",
+   "detail": "O-PN-1 p4 429558480!=429558480",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-PN-1_5",
+   "detail": "O-PN-1 p5 429558480!=429558480",
+   "ok": true
+  },
+  {
+   "check": "I_features_O-PN-2",
+   "detail": "O-PN-2 feature mismatch",
+   "ok": true
+  },
+  {
+   "check": "I_label_O-PN-2",
+   "detail": "O-PN-2 label NONE!=NONE",
+   "ok": true
+  },
+  {
+   "check": "I_m0_O-PN-2",
+   "detail": "O-PN-2 m0",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-PN-2_3",
+   "detail": "O-PN-2 p3 557800000!=557800000",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-PN-2_4",
+   "detail": "O-PN-2 p4 557800000!=557800000",
+   "ok": true
+  },
+  {
+   "check": "I_score_O-PN-2_5",
+   "detail": "O-PN-2 p5 557800000!=557800000",
+   "ok": true
+  },
+  {
+   "check": "I_tree_g1_sha",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_tree_g2_sha",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_trees_differ",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_total_g0",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_total_g1",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_total_g2",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_strict",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_hits",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_hits_strict",
+   "detail": "",
+   "ok": true
+  },
+  {
+   "check": "I_extrapolation_miss",
+   "detail": "O-P5X-2 G2 predicted 4, expected miss",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-P3-1",
+   "detail": "O-P3-1 collides with 0501",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-P3-2",
+   "detail": "O-P3-2 collides with 0501",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-P4-1",
+   "detail": "O-P4-1 collides with 0501",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-P4-2",
+   "detail": "O-P4-2 collides with 0501",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-P5-1",
+   "detail": "O-P5-1 collides with 0501",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-P5-2",
+   "detail": "O-P5-2 collides with 0501",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-P5X-1",
+   "detail": "O-P5X-1 collides with 0501",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-P5X-2",
+   "detail": "O-P5X-2 collides with 0501",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-PN-1",
+   "detail": "O-PN-1 collides with 0501",
+   "ok": true
+  },
+  {
+   "check": "I_disjoint_O-PN-2",
+   "detail": "O-PN-2 collides with 0501",
+   "ok": true
+  }
+ ],
+ "manifest_sha256": "a38564262c4f07cdc4b5b2507eb0cfab58b249badd140fbe157647b321e97447",
+ "non_blocking": 0,
+ "reviewer": "independent_reviewer_no_project_import",
+ "reviewers": 2,
+ "schema": "0503_prereg_dual_axis_review"
+}

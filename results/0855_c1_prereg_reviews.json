@@ -1,0 +1,55 @@
+{
+  "schema": "causal-rsi-0855-prereg-reviews-v1",
+  "created_on": "2026-12-04",
+  "formal_scientific_execution_seen": false,
+  "specification": [
+    {
+      "document": "docs/0855_预注册_冻结响应逐行仿射形状充分性零训练诊断_2026-12-04.md",
+      "sha256": "63bae48dd4f90bf2c4642e1ceb48576ef68e036c50e274ed8c793c104c98e42a",
+      "verdict": "FAIL",
+      "blocking": 3,
+      "nonblocking": 1,
+      "findings": [
+        "Affine reconstruction identity formula, tolerance, and nonfinite handling were not frozen.",
+        "Independent recomputation was not explicitly required to repeat and exactly compare the complete verdict tree.",
+        "0849 continuity binding lacked the complete clean adjudication and 0849/0850 specification-chain checks."
+      ]
+    },
+    {
+      "document": "docs/0856_更正预注册_v2_冻结响应逐行仿射形状充分性零训练诊断_2026-12-04.md",
+      "sha256": "975323c92a322894748850642356766c42440e91e93f8f8e10f27c777b5ab9a1",
+      "verdict": "SPEC_PASS",
+      "blocking": 0,
+      "nonblocking": 0,
+      "finding": "All three blockers and the family-report schema note were closed without new blockers."
+    }
+  ],
+  "implementation": [
+    {
+      "round": 1,
+      "verdict": "IMPLEMENTATION_BLOCKED",
+      "blocking": 2,
+      "nonblocking": 0,
+      "findings": [
+        "Runner did not directly verify the frozen 0855/0856 SHA256 values before launch.",
+        "Dual-run mismatch returned nonzero without persisting a separate technical-failure artifact while retaining both original outputs."
+      ],
+      "disposition": "Both findings were repaired before any formal scientific execution; direct runner spec checks and a retained-output DualRunMismatch failure artifact now have contract tests. Await independent re-review."
+    },
+    {
+      "round": 2,
+      "verdict": "IMPLEMENTATION_PASS",
+      "blocking": 0,
+      "nonblocking": 0,
+      "findings": [],
+      "notes": [
+        "Runner directly verifies both frozen specification hashes and persists SpecHash failures.",
+        "DualRunMismatch persists a separate FAIL/null artifact while retaining both original outputs and the sentinel.",
+        "Independent recomputation also verifies actual 0841 source hashes and 0849 specification/implementation provenance.",
+        "Static read-only review only; no tests, formal scientific inputs/outputs, or final access."
+      ]
+    }
+  ],
+  "authorized": true,
+  "final_evaluated": false
+}

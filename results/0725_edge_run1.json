@@ -1,0 +1,35 @@
+{
+ "noisy": [
+  {
+   "acc_by_degree": {
+    "2": 0.0,
+    "4": 0.0,
+    "6": 1.0
+   },
+   "mean_acc": 0.3333333333333333,
+   "sigma": 0.1
+  },
+  {
+   "acc_by_degree": {
+    "2": 0.0,
+    "4": 0.0,
+    "6": 1.0
+   },
+   "mean_acc": 0.3333333333333333,
+   "sigma": 0.5
+  }
+ ],
+ "out_of_bound": [
+  {
+   "accuracy": 0.0,
+   "true_degree": 7
+  },
+  {
+   "accuracy": 0.0,
+   "true_degree": 8
+  }
+ ],
+ "out_of_bound_all_fail_as_predicted": true,
+ "schema": "causal-rsi-0725-edge-v1",
+ "verdict": "G5_STRUCTURE_AGNOSTIC_BOUNDED_SCOPED"
+}

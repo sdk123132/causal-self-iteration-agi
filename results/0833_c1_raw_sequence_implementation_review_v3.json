@@ -1,0 +1,27 @@
+{
+  "schema": "causal-rsi-0833-implementation-review-v3",
+  "date": "2026-12-04",
+  "axis": "implementation_axis",
+  "reviewer_agent": "880402fc-6e04-49bf-840e-b12ee8c2967e",
+  "approved": false,
+  "blocking": 2,
+  "nonblocking": 0,
+  "mode": "read-only; reviewer did not run tests or training",
+  "findings": [
+    {
+      "id": "v3-B1",
+      "severity": "blocking",
+      "issue": "Reviewer stated that dev-pass rows were one-hot/all-correct and stored metrics were overwritten with metrics.update.",
+      "current_tree_check": "Not reproduced: tests/realdata/test_m8_c1_raw_sequence_family.py:247-262 constructs 0.9/0.025 rows with deterministic errors and directly uses independent.recompute_metrics; there is no metrics.update. The actual current file passes both complete branches."
+    },
+    {
+      "id": "v3-B2",
+      "severity": "blocking",
+      "issue": "Reviewer stated that the canonical JSON test mixed np.float64 with built-in float.",
+      "current_tree_check": "Not reproduced: the current test at lines 222-238 contains no np.float64 scalars and round-trips raw.classification_metrics through sorted JSON; its arrays and numbers deserialize with the same JSON types. Actual targeted result is 12 passed in 0.36s."
+    }
+  ],
+  "confirmed_v2_production_fixes": ["dictionary key-set comparison", "explicit train/dev/final row mapping"],
+  "disposition": "Retain this non-approval verbatim in substance, but do not alter correct code to match nonexistent source. Request the same reviewer to re-read the current tree and issue v4.",
+  "evidence": "logs/automation/m8_c1_raw_sequence_targeted_12.log"
+}

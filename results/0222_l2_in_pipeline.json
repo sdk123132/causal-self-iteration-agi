@@ -1,0 +1,88 @@
+{
+ "caliber": "v1-outer; L2 wired at pipeline level (probe, no src change)",
+ "rows": [
+  {
+   "baseline_err": 58,
+   "l1": {
+    "candidate": "decompose_at_2",
+    "cost": 83279,
+    "err": 15
+   },
+   "l1_then_l2": {
+    "candidate": "decompose_at_2",
+    "cost": 83279,
+    "err": 15,
+    "used_l2": false
+   },
+   "seed": 101,
+   "world": [
+    4,
+    12,
+    23
+   ]
+  },
+  {
+   "baseline_err": 58,
+   "l1": {
+    "candidate": "decompose_at_2",
+    "cost": 83445,
+    "err": 12
+   },
+   "l1_then_l2": {
+    "candidate": "decompose_at_2",
+    "cost": 83445,
+    "err": 12,
+    "used_l2": false
+   },
+   "seed": 103,
+   "world": [
+    6,
+    14,
+    22
+   ]
+  },
+  {
+   "baseline_err": 59,
+   "l1": {
+    "candidate": "decompose_at_2",
+    "cost": 83445,
+    "err": 15
+   },
+   "l1_then_l2": {
+    "candidate": "decompose_at_2",
+    "cost": 83445,
+    "err": 15,
+    "used_l2": false
+   },
+   "seed": 107,
+   "world": [
+    3,
+    13,
+    23
+   ]
+  }
+ ],
+ "summary": {
+  "L1_only": {
+   "cost": 250169,
+   "cost_per_task": 83389.7,
+   "err": 42,
+   "n": 3,
+   "used_l2": 0
+  },
+  "L1_then_L2": {
+   "cost": 250169,
+   "cost_per_task": 83389.7,
+   "err": 42,
+   "n": 3,
+   "used_l2": 0
+  },
+  "no_change": {
+   "cost": 0,
+   "cost_per_task": 0.0,
+   "err": 175,
+   "n": 3,
+   "used_l2": 0
+  }
+ }
+}

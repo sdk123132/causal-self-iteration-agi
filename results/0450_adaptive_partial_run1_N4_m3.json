@@ -1,0 +1,52 @@
+{
+ "arm": "m3",
+ "binding_before": {
+  "loop": "causal_rsi.modify.propose.propose",
+  "replay": "causal_rsi.modify.propose.propose"
+ },
+ "calls": [
+  {
+   "cache_hit": false,
+   "outcome": {
+    "m": -10485,
+    "r": 5,
+    "y": -10482
+   },
+   "point": {
+    "r": 5
+   },
+   "seq": 1
+  },
+  {
+   "cache_hit": false,
+   "outcome": {
+    "m": -8384,
+    "r": 4,
+    "y": -8381
+   },
+   "point": {
+    "r": 4
+   },
+   "seq": 2
+  },
+  {
+   "cache_hit": false,
+   "outcome": {
+    "m": 12626,
+    "r": -6,
+    "y": 12629
+   },
+   "point": {
+    "r": -6
+   },
+   "seq": 3
+  }
+ ],
+ "error": {
+  "message": "wrapper 改变候选 multiset",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 579, in execute_arm\n    ledger = reconstruct_ledger(graph, holder[\"base\"], trace.candidates, recorder, arm)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 481, in reconstruct_ledger\n    raise ValueError(\"wrapper 改变候选 multiset\")\nValueError: wrapper 改变候选 multiset\n",
+  "type": "ValueError"
+ },
+ "family": "N4",
+ "terminal_action": "error"
+}

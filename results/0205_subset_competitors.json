@@ -1,0 +1,400 @@
+{
+ "caliber": "subset-competitor probe; no source change",
+ "rows": [
+  {
+   "delta": 1,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "P",
+   "passing": 0,
+   "seed": 257,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 2,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "history_coverage_regressed"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "P",
+   "passing": 0,
+   "seed": 257,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 3,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "P",
+   "passing": 0,
+   "seed": 257,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 1,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "N",
+   "passing": 0,
+   "seed": 257,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 2,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "history_coverage_regressed"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "N",
+   "passing": 0,
+   "seed": 257,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 3,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "N",
+   "passing": 0,
+   "seed": 257,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 1,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "P",
+   "passing": 0,
+   "seed": 263,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 2,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "history_coverage_regressed"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "P",
+   "passing": 0,
+   "seed": 263,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 3,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "P",
+   "passing": 0,
+   "seed": 263,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 1,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "N",
+   "passing": 0,
+   "seed": 263,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 2,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "history_coverage_regressed"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "N",
+   "passing": 0,
+   "seed": 263,
+   "subset_candidates": 3
+  },
+  {
+   "delta": 3,
+   "detail": [
+    {
+     "candidate": "subset_01",
+     "fails": [
+      "counterexample_not_explained",
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_02",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    {
+     "candidate": "subset_12",
+     "fails": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   ],
+   "disagreement_points": [],
+   "family": "N",
+   "passing": 0,
+   "seed": 263,
+   "subset_candidates": 3
+  }
+ ],
+ "summary": {
+  "passing_distribution": {
+   "0": 12
+  },
+  "subset_candidates_per_task": [
+   3
+  ],
+  "tasks": 12,
+  "tasks_with_disagreement": 0,
+  "tasks_with_two_or_more_passing": 0
+ }
+}

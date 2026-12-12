@@ -1,0 +1,59 @@
+{
+  "schema": "causal-rsi-s100-fan-benchmark-v1",
+  "date": "2026-11-29",
+  "device": "RDK S100 12GB",
+  "method": {
+    "idle_wait_seconds": 10,
+    "load_seconds": 30,
+    "load_workers": 6,
+    "sample_interval_seconds": 5,
+    "pwm_values": [102, 255],
+    "temperature_source": "/sys/class/thermal/thermal_zone*/temp",
+    "fan_source": "/sys/class/hwmon/hwmon1/fan1_input",
+    "pwm_source": "/sys/class/hwmon/hwmon1/pwm1"
+  },
+  "original_pwm": 77,
+  "pwm102": {
+    "idle": {
+      "pwm_readback": 102,
+      "fan_rpm": 3554,
+      "max_temp_c": 43.435
+    },
+    "load": {
+      "pwm_readback": 128,
+      "fan_rpm_range": [4572, 4592],
+      "max_temp_c_range": [44.721, 45.456],
+      "final_max_temp_c": 44.906
+    }
+  },
+  "pwm255": {
+    "idle": {
+      "pwm_readback": 255,
+      "fan_rpm": 9614,
+      "max_temp_c": 41.78
+    },
+    "load": {
+      "pwm_readback": 255,
+      "fan_rpm_range": [9566, 9614],
+      "max_temp_c_range": [41.78, 43.25],
+      "final_max_temp_c": 41.78
+    }
+  },
+  "restore_attempt": {
+    "requested_pwm": 77,
+    "readback_after_3_seconds": 255,
+    "max_temp_c": 39.759
+  },
+  "post_validation": {
+    "pwm": 255,
+    "fan_rpm": 9474,
+    "max_temp_c": 33.877,
+    "note": "S100 wrapper/thermal guard contract tests: 10 passed"
+  },
+  "conclusion": {
+    "idle_delta_c": -1.655,
+    "load_peak_delta_c": -2.206,
+    "recommendation": "fan_pwm_high=255 for all remote experiment runs",
+    "tradeoff": "higher fan noise; materially lower SoC temperature"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "INDEPENDENT_RECALC_CONFIRMED",
+  "run_bytes_identical": true,
+  "sha256": "50fee423854b20cd226bd0ce6e50e3c87cfc5748ad807f804ffb1ed2226b91b2",
+  "n_tasks": 72,
+  "approx_both_valid": 69,
+  "exact_both_valid": 0,
+  "new_better": 69,
+  "new_worse": 0,
+  "ties": 0,
+  "per_task_sse_recalc_max_error": 0.0,
+  "verdict": "APPROX_MODIFIER_QUALITY_GAIN_PASS_SCOPED",
+  "note": "Byte identity, per-task coefficients/holdout SSE, both-valid and outcome counts independently recomputed. Exact production four-gate both-valid is zero; do not claim trusted-gate RSI."
+}

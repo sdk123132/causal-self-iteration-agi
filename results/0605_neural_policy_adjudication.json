@@ -1,0 +1,86 @@
+{
+ "boundary": "仅限四动作混合世界、动作2零历史留出预测、两个种子与160步；不证明全动作建模、统计显著、因果识别、修改器增益或RSI。",
+ "checks": {
+  "behavior_weights_correct": true,
+  "four_mutations_all_red": true,
+  "intrinsic_strictly_better": true,
+  "normalized_cases_identical": true,
+  "recompute_matches": true,
+  "restored_contract_green": true,
+  "same_initial_and_budget": true,
+  "source_restored": true
+ },
+ "mutation_sha256": "a801c0c73a73d4f6cd4290f212242600d5d7669a8747d51cc5970a6b90249c02",
+ "recomputed": {
+  "23:fixed": {
+   "action2_count": 40,
+   "behavior_and_importance_ok": true,
+   "budget_ok": true,
+   "count_matches": true,
+   "holdout_mse": 0.09409677688630147,
+   "mse_matches": true
+  },
+  "23:intrinsic": {
+   "action2_count": 57,
+   "behavior_and_importance_ok": true,
+   "budget_ok": true,
+   "count_matches": true,
+   "holdout_mse": 0.05636801789067986,
+   "mse_matches": true
+  },
+  "23:random": {
+   "action2_count": 46,
+   "behavior_and_importance_ok": true,
+   "budget_ok": true,
+   "count_matches": true,
+   "holdout_mse": 0.07236325506007986,
+   "mse_matches": true
+  },
+  "31:fixed": {
+   "action2_count": 40,
+   "behavior_and_importance_ok": true,
+   "budget_ok": true,
+   "count_matches": true,
+   "holdout_mse": 0.06851420080869676,
+   "mse_matches": true
+  },
+  "31:intrinsic": {
+   "action2_count": 55,
+   "behavior_and_importance_ok": true,
+   "budget_ok": true,
+   "count_matches": true,
+   "holdout_mse": 0.04432731967285184,
+   "mse_matches": true
+  },
+  "31:random": {
+   "action2_count": 34,
+   "behavior_and_importance_ok": true,
+   "budget_ok": true,
+   "count_matches": true,
+   "holdout_mse": 0.06684670210452152,
+   "mse_matches": true
+  }
+ },
+ "run_sha256": [
+  "e208e27a1235aaf09ce08026627f75e379359b4b2d8848ad3da466604ab7e72f",
+  "9bfdee600f53d31bc70f8d0197757d6dda5f70e4f608ebc353ad34bc690c569c"
+ ],
+ "schema": "causal-rsi-0605-policy-independent-adjudication-v1",
+ "seed_checks": {
+  "23": {
+   "count_gt_fixed": true,
+   "count_gt_random": true,
+   "mse_lt_fixed": true,
+   "mse_lt_random": true,
+   "same_initial_parameters": true
+  },
+  "31": {
+   "count_gt_fixed": true,
+   "count_gt_random": true,
+   "mse_lt_fixed": true,
+   "mse_lt_random": true,
+   "same_initial_parameters": true
+  }
+ },
+ "verdict": "ENDOGENOUS_POLICY_GAIN_PASS_SCOPED"
+}

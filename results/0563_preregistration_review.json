@@ -1,0 +1,125 @@
+{
+  "schema": "causal-rsi-0563-prereg-review-v1",
+  "unit": "M7-5a.G5A-SCOPED-DEMOTION-01",
+  "doc": "0563",
+  "doc_sha256": "249b3d87e84bea02495fcb1ea210bfada405af439c30c2e0440284ffbbc699be",
+  "doc_size_bytes": 7722,
+  "spec_pass": 14,
+  "spec_total": 14,
+  "spec_blocking": 0,
+  "spec_fail": [],
+  "spec_results": [
+    {
+      "check": "S1_has_unit_line",
+      "pass": true,
+      "needle": "G5A-SCOPED-DEMOTION-01"
+    },
+    {
+      "check": "S2_has_prereg_not_executed",
+      "pass": true,
+      "needle": "PREREGISTERED_NOT_EXECUTED"
+    },
+    {
+      "check": "S3_meta_prereg_no_driver",
+      "pass": true,
+      "needle": "不跑新实验 driver"
+    },
+    {
+      "check": "S4_evidence_chain_9",
+      "pass": true,
+      "needle": "0562"
+    },
+    {
+      "check": "S5_failure_criteria_F1_F5",
+      "pass": true,
+      "needle": "F5"
+    },
+    {
+      "check": "S6_verdict_tree_L1_L7",
+      "pass": true,
+      "needle": "L7"
+    },
+    {
+      "check": "S7_verdict_L1_registered",
+      "pass": true,
+      "needle": "G5A_SCOPED_DEMOTION_REGISTERED"
+    },
+    {
+      "check": "S8_prediction_L1_frozen",
+      "pass": true,
+      "needle": "预测"
+    },
+    {
+      "check": "S9_whitelist_registered",
+      "pass": true,
+      "needle": "docs/0563*"
+    },
+    {
+      "check": "S10_no_backfill_statement",
+      "pass": true,
+      "needle": "不回填"
+    },
+    {
+      "check": "S11_scope_statement",
+      "pass": true,
+      "needle": "仍 scoped"
+    },
+    {
+      "check": "S12_gap_registered",
+      "pass": true,
+      "needle": "缺口"
+    },
+    {
+      "check": "S13_budget_zero",
+      "pass": true,
+      "needle": "零 env_calls"
+    },
+    {
+      "check": "S14_negative_closure_ref",
+      "pass": true,
+      "needle": "0556"
+    }
+  ],
+  "impl_pass": 7,
+  "impl_total": 7,
+  "impl_blocking": 0,
+  "impl_fail": [],
+  "impl_results": [
+    {
+      "check": "I1_no_inventory_script_yet",
+      "pass": true,
+      "detail": "inv=False adj=False"
+    },
+    {
+      "check": "I2_no_results_yet",
+      "pass": true,
+      "detail": "leaked=[]"
+    },
+    {
+      "check": "I3_no_src_tests_drift",
+      "pass": true,
+      "detail": "src_leaked=[]"
+    },
+    {
+      "check": "I4_doc_only_write",
+      "pass": true,
+      "detail": "doc confirmed"
+    },
+    {
+      "check": "I5_readonly_inventory_declared",
+      "pass": true,
+      "detail": "readonly inventory declared"
+    },
+    {
+      "check": "I6_budget_zero",
+      "pass": true,
+      "detail": "prereg doc only"
+    },
+    {
+      "check": "I7_dual_axis_required",
+      "pass": true,
+      "detail": "dual-axis gate required"
+    }
+  ],
+  "approved": true
+}

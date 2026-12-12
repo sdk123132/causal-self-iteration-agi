@@ -1,0 +1,88 @@
+{
+  "b3b_quintic_targeted": {
+    "passed": 18,
+    "seconds": 22.15
+  },
+  "basis": "docs/0439; executed under claimed unit 0442",
+  "boundaries": [
+    "engineering integration only; not causal identification",
+    "not effective RSI or G5 formal start",
+    "single-input reduced quintic only; multivariable rejected",
+    "default resource budget rejects quintic and falls back to affine",
+    "high budget is a frozen device-level configuration, not a relaxed validator"
+  ],
+  "cost_registry_reregistration": {
+    "changed_test": "tests/recursive/test_b3b_net_value.py",
+    "failed_regression": "3 failed, 739 passed in 595.81s",
+    "failed_regression_sha256": "f20451c232da7e4d16f35fbfbe3333246ed9557d7a79395c911103e527727e74",
+    "issue": "V12 dispatch and strict-meta checks changed B3b propose/replay line-count anchors",
+    "recheck_sha256": "ba734f10141d04602564035ce5903f5e396d219e17b6e91cbe2dd0f3f1eb55f0",
+    "resolution": "re-register measured D/H61/H67 stage costs; retain semantic and determinism assertions",
+    "targeted_log_sha256": "aff1c4cc9fcba647df25c815fb9f4b3a64a12c25d4329563e34679f81f5f43e0"
+  },
+  "formal_runs": {
+    "byte_identical": true,
+    "replay_zero_drift": true,
+    "run1_sha256": "ffb013cd7cba248f3af715ce04ca53f32b11f902fcca85a3f3d5e1d78e331690",
+    "run2_sha256": "ffb013cd7cba248f3af715ce04ca53f32b11f902fcca85a3f3d5e1d78e331690",
+    "trace_sha256": "2af0e9c2176422abb5c88c8573b2d98ff5b1e4476dd5550004dbec9243d750bf"
+  },
+  "full_regression": {
+    "exit_code": 0,
+    "passed": 742,
+    "seconds": 676.22
+  },
+  "logs": {
+    "full_regression_sha256": "2478bb1dfc3263600c0782e56f964b9b65a2fad9f2e17ac154df9cf8ee899dcf",
+    "targeted_sha256": "c256df94d33a405e342863c01a4908d58659fda988d033fda626797e75952eb6"
+  },
+  "manifest": {
+    "changed_vs_v2": {
+      "src": {
+        "added": [],
+        "changed": [
+          "src/causal_rsi/modify/propose.py",
+          "src/causal_rsi/modify/rule.py"
+        ],
+        "missing": []
+      },
+      "tests": {
+        "added": [
+          "tests/recursive/test_reduced_quintic.py"
+        ],
+        "changed": [
+          "tests/recursive/test_b3b_net_value.py"
+        ],
+        "missing": []
+      }
+    },
+    "inventory": {
+      "src_aggregate": "5df39684e449275d8169baa25f1c6c83db0215b8ff99a9e5dd347dcf16112bed",
+      "src_count": 47,
+      "tests_aggregate": "05d023a263a7e176cbde6623d20181b1800e8a009d3ebeb8b45835fd79efb4ae",
+      "tests_count": 80
+    },
+    "sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873",
+    "trust_root_count": 9
+  },
+  "preflight": {
+    "manifest_sha": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873",
+    "preflight_sha": "e3abb859eaa2611a83c0a48390658eb55887aeb6d1921d2db625fd64d0c3ce51",
+    "src_count": 47,
+    "tests_count": 80
+  },
+  "review_fix": {
+    "blocking_findings": 1,
+    "issue": "Python equality accepted version 12.0 as 12 and flag 1 as True",
+    "red_contracts": 2,
+    "resolution": "type-strict exact meta comparison for executable interfaces",
+    "rule_sha256": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "test_sha256": "79e7003916b8149dc029158e45fd3e67ca9a964e5d8a459c198a303c8564d96a"
+  },
+  "schema": "causal-rsi-quintic-adjudication-v1",
+  "targeted": {
+    "passed": 14,
+    "seconds": 0.2
+  },
+  "verdict": "SRC_INTEGRATION_REGISTERED_V3"
+}

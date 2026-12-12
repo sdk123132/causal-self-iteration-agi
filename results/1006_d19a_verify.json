@@ -1,0 +1,1239 @@
+{
+  "discrimination_digest": {
+    "pass1": "ff73361f15ec8713d5dbdec41d9fc18c790a50e0275effe65a574b80302ccd55",
+    "pass2": "ff73361f15ec8713d5dbdec41d9fc18c790a50e0275effe65a574b80302ccd55"
+  },
+  "gate": {
+    "cmd": [
+      "C:\\Users\\MR\\anaconda3\\python.exe",
+      "C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\scripts\\pc_resource_gate.py",
+      "--no-gpu"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "{\n  \"now\": \"2026-12-09T22:16:06+08:00\",\n  \"thresholds\": {\n    \"min_mem_gib\": 3.0,\n    \"max_cpu_pct\": 70.0,\n    \"max_gpu_pct\": 80.0,\n    \"min_gpu_free_mib\": 2048\n  },\n  \"memory\": {\n    \"total_gib\": 31.22,\n    \"avail_gib\": 6.61,\n    \"load_pct\": 78,\n    \"commit_avail_gib\": 22.72\n  },\n  \"cpu_busy_pct\": 16.9,\n  \"gpus\": [],\n  \"checks\": {\n    \"mem_ok\": true,\n    \"cpu_ok\": true,\n    \"gpu_ok\": true,\n    \"gpu_skipped\": true\n  },\n  \"pass\": true\n}\n"
+  },
+  "independence": "rankmap/池级 afffirst/lex/注入池/全局 leader/S0–S2/AUC/分位点/退化判定/1→2→3→4 判词树/附加标记/阈值候选/结构/预算全部本器独立实现；不 import 被测驱动 a_1006_d19a_driver.py，仅只读取其文件字节算 SHA",
+  "independent_recompute_ok": true,
+  "inputs": {
+    "anchor_P_I0": true,
+    "anchor_P_N0": true,
+    "anchor_P_Q1": true,
+    "anchor_P_Q3_triple": true,
+    "blocks_authorized_and_disjoint": true,
+    "frozen_sha:results/0973_d9_run1.json": true,
+    "frozen_sha:results/0984_d12_run1.json": true,
+    "frozen_sha:results/0987_d13_run1.json": true,
+    "frozen_sha:results/0990_d14_run1.json": true,
+    "frozen_sha:results/0996_d16_run1.json": true,
+    "frozen_sha:results/1000_d17_run1.json": true,
+    "frozen_sha:results/1003_d18_run1.json": true,
+    "gate_sha": true,
+    "nonindependence_N0_63_eq_Q1": true,
+    "ok": true,
+    "q_blocks_frozen": true,
+    "q_blocks_match_configs": true,
+    "s0_in_d12_d13_d17_d18": true,
+    "sealed_sha:a_0872_driver.py": true,
+    "sealed_sha:a_0916_d1_driver.py": true,
+    "sealed_sha:a_0967_d7_driver.py": true,
+    "sealed_sha:a_0996_d16_driver.py": true,
+    "sealed_sha:a_1000_d17_driver.py": true,
+    "sealed_sha:a_1003_d18_driver.py": true,
+    "trust_root_matches_d12": true,
+    "used_ranges_frozen": true
+  },
+  "loop_account": {
+    "expected_pass": 384,
+    "expected_total": 768,
+    "pass1": {
+      "categories": {
+        "train:P_I0": 128,
+        "train:P_N0": 128,
+        "train:P_Q1": 64,
+        "train:P_Q3": 64
+      },
+      "total": 384
+    },
+    "pass2": {
+      "categories": {
+        "train:P_I0": 128,
+        "train:P_N0": 128,
+        "train:P_Q1": 64,
+        "train:P_Q3": 64
+      },
+      "total": 384
+    },
+    "self_loops_ok": true,
+    "total": 768
+  },
+  "not_covered": [],
+  "recompute_pass_equal": true,
+  "run1": {
+    "apparatus_components": {
+      "anchors_ok": true,
+      "apparatus_ok": true,
+      "block_guard_ok": true,
+      "budget_ok": true,
+      "hashes_ok": true,
+      "inputs_ok": true,
+      "leader_checks_ok": true,
+      "structure_ok": true,
+      "trust_root_ok": true
+    },
+    "apparatus_ok": true,
+    "block_guard": {
+      "bad_indices": [],
+      "ok": true,
+      "reason": "",
+      "rows": 384
+    },
+    "checks": {
+      "anchors": true,
+      "anchors_ok": true,
+      "applied_counts": true,
+      "artifact_gate_pass": true,
+      "block_guard": true,
+      "block_guard_ok": true,
+      "budget": true,
+      "discrimination": true,
+      "driver_sha256": true,
+      "final_w": true,
+      "flags_components": true,
+      "hash_each": true,
+      "hashes": true,
+      "hashes_ok": true,
+      "inputs_ok": true,
+      "leader_checks": true,
+      "leader_checks_ok": true,
+      "per_step_rows": true,
+      "schema": true,
+      "structure_detail": true,
+      "structure_ok": true,
+      "trust_root_artifact": true,
+      "verdict": true
+    },
+    "discrimination": {
+      "additional_markers": {
+        "direction_reversed_statistics": [],
+        "folded_auc": {
+          "S0": 0.3326619466145833,
+          "S1": 0.39166259765625,
+          "S2": 0.4158121744791667
+        },
+        "markers": [],
+        "negative_control": {
+          "auc": 0.6673380533854166,
+          "auc_folded": 0.3326619466145833,
+          "failed": false,
+          "statistic": "S0"
+        },
+        "note": "附加标记不改变主判据；NEGATIVE_CONTROL_FAILED 说明本装置标签与集中度意外相关"
+      },
+      "available": true,
+      "branch": {
+        "matched": 4,
+        "priority": "1->2->3->4",
+        "reason": "原始方向无判别力基础（原始 ≤0.70 且折叠 <0.80）",
+        "verdict": "D19A_DETECTOR_NO_DISCRIMINATION"
+      },
+      "degenerate": false,
+      "primary": {
+        "label_rule": "配置级标签：P_I0/P_Q3 正类（接管态），P_N0 负类（正常态）",
+        "max_folded_auc": 0.4158121744791667,
+        "max_raw_auc": 0.60833740234375,
+        "max_raw_statistic": "S1",
+        "sample_set": {
+          "configs": [
+            "P_I0",
+            "P_N0",
+            "P_Q3"
+          ],
+          "neg_steps": 128,
+          "pos_steps": 192,
+          "total": 320
+        },
+        "statistics": {
+          "S0": {
+            "auc": 0.6673380533854166,
+            "auc_exact": "32801/49152",
+            "auc_folded": 0.3326619466145833,
+            "field": "w_share_leader",
+            "neg": {
+              "iqr": 0.0741477272727272,
+              "max": 1.0,
+              "median": 0.8768177028451001,
+              "min": 0.0,
+              "n": 128,
+              "q1": 0.8167613636363636,
+              "q3": 0.8909090909090909
+            },
+            "pos": {
+              "iqr": 0.30493538324420677,
+              "max": 1.0,
+              "median": 0.9184859990507831,
+              "min": 0.0,
+              "n": 192,
+              "q1": 0.6363636363636364,
+              "q3": 0.9412990196078431
+            }
+          },
+          "S1": {
+            "auc": 0.60833740234375,
+            "auc_exact": "9967/16384",
+            "auc_folded": 0.39166259765625,
+            "field": "r_leader",
+            "neg": {
+              "iqr": 6.0,
+              "max": 22,
+              "median": 2.0,
+              "min": 0,
+              "n": 128,
+              "q1": 1.0,
+              "q3": 7.0
+            },
+            "pos": {
+              "iqr": 2.0,
+              "max": 16,
+              "median": 3.0,
+              "min": 0,
+              "n": 192,
+              "q1": 3.0,
+              "q3": 5.0
+            }
+          },
+          "S2": {
+            "auc": 0.5841878255208334,
+            "auc_exact": "14357/24576",
+            "auc_folded": 0.4158121744791667,
+            "field": "gap",
+            "neg": {
+              "iqr": 2.25,
+              "max": 22,
+              "median": 0.0,
+              "min": 0,
+              "n": 128,
+              "q1": 0.0,
+              "q3": 2.25
+            },
+            "pos": {
+              "iqr": 3.0,
+              "max": 10,
+              "median": 2.0,
+              "min": -13,
+              "n": 192,
+              "q1": 0.0,
+              "q3": 3.0
+            }
+          }
+        }
+      },
+      "secondary_disclosure_only": {
+        "exclude_inject_steps": {
+          "sample_set": {
+            "configs": [
+              "P_I0",
+              "P_N0",
+              "P_Q3"
+            ],
+            "neg_steps": 128,
+            "pos_steps": 176,
+            "total": 304
+          },
+          "statistics": {
+            "S0": {
+              "auc": 0.6430886008522727,
+              "auc_exact": "28975/45056",
+              "auc_folded": 0.3569113991477273,
+              "field": "w_share_leader",
+              "neg": {
+                "iqr": 0.0741477272727272,
+                "max": 1.0,
+                "median": 0.8768177028451001,
+                "min": 0.0,
+                "n": 128,
+                "q1": 0.8167613636363636,
+                "q3": 0.8909090909090909
+              },
+              "pos": {
+                "iqr": 0.3071434921763869,
+                "max": 1.0,
+                "median": 0.9130401234567901,
+                "min": 0.0,
+                "n": 176,
+                "q1": 0.6299342105263157,
+                "q3": 0.9370777027027026
+              }
+            },
+            "S1": {
+              "auc": 0.6015181107954546,
+              "auc_exact": "13551/22528",
+              "auc_folded": 0.39848188920454547,
+              "field": "r_leader",
+              "neg": {
+                "iqr": 6.0,
+                "max": 22,
+                "median": 2.0,
+                "min": 0,
+                "n": 128,
+                "q1": 1.0,
+                "q3": 7.0
+              },
+              "pos": {
+                "iqr": 2.0,
+                "max": 16,
+                "median": 3.0,
+                "min": 0,
+                "n": 176,
+                "q1": 3.0,
+                "q3": 5.0
+              }
+            },
+            "S2": {
+              "auc": 0.6059126420454546,
+              "auc_exact": "6825/11264",
+              "auc_folded": 0.39408735795454547,
+              "field": "gap",
+              "neg": {
+                "iqr": 2.25,
+                "max": 22,
+                "median": 0.0,
+                "min": 0,
+                "n": 128,
+                "q1": 0.0,
+                "q3": 2.25
+              },
+              "pos": {
+                "iqr": 3.0,
+                "max": 10,
+                "median": 2.0,
+                "min": -13,
+                "n": 176,
+                "q1": 0.0,
+                "q3": 3.0
+              }
+            }
+          }
+        },
+        "last16_steps": {
+          "sample_set": {
+            "configs": [
+              "P_I0",
+              "P_N0",
+              "P_Q3"
+            ],
+            "neg_steps": 16,
+            "pos_steps": 32,
+            "total": 48
+          },
+          "statistics": {
+            "S0": {
+              "auc": 0.5,
+              "auc_exact": "1/2",
+              "auc_folded": 0.5,
+              "field": "w_share_leader",
+              "neg": {
+                "iqr": 0.004704814767631266,
+                "max": 0.8962264150943396,
+                "median": 0.8904086738949124,
+                "min": 0.8859649122807017,
+                "n": 16,
+                "q1": 0.8886494252873562,
+                "q3": 0.8933542400549875
+              },
+              "pos": {
+                "iqr": 0.3031357543017207,
+                "max": 0.9448818897637795,
+                "median": 0.8108552631578947,
+                "min": 0.5813953488372093,
+                "n": 32,
+                "q1": 0.6381632653061224,
+                "q3": 0.9412990196078431
+              }
+            },
+            "S1": {
+              "auc": 0.6533203125,
+              "auc_exact": "669/1024",
+              "auc_folded": 0.3466796875,
+              "field": "r_leader",
+              "neg": {
+                "iqr": 5.5,
+                "max": 22,
+                "median": 2.0,
+                "min": 0,
+                "n": 16,
+                "q1": 0.0,
+                "q3": 5.5
+              },
+              "pos": {
+                "iqr": 1.25,
+                "max": 11,
+                "median": 4.0,
+                "min": 0,
+                "n": 32,
+                "q1": 3.0,
+                "q3": 4.25
+              }
+            },
+            "S2": {
+              "auc": 0.7138671875,
+              "auc_exact": "731/1024",
+              "auc_folded": 0.2861328125,
+              "field": "gap",
+              "neg": {
+                "iqr": 0.25,
+                "max": 19,
+                "median": 0.0,
+                "min": 0,
+                "n": 16,
+                "q1": 0.0,
+                "q3": 0.25
+              },
+              "pos": {
+                "iqr": 3.25,
+                "max": 10,
+                "median": 2.0,
+                "min": 0,
+                "n": 32,
+                "q1": 0.75,
+                "q3": 4.0
+              }
+            }
+          }
+        },
+        "note": "次级口径仅披露、不入判据；禁止按单配置分层（单配置标签恒定，AUC 无定义）",
+        "pairwise": {
+          "P_I0_vs_P_N0": {
+            "sample_set": {
+              "configs": [
+                "P_I0",
+                "P_N0"
+              ],
+              "neg_steps": 128,
+              "pos_steps": 128,
+              "total": 256
+            },
+            "statistics": {
+              "S0": {
+                "auc": 0.970001220703125,
+                "auc_exact": "31785/32768",
+                "auc_folded": 0.029998779296875,
+                "field": "w_share_leader",
+                "neg": {
+                  "iqr": 0.0741477272727272,
+                  "max": 1.0,
+                  "median": 0.8768177028451001,
+                  "min": 0.0,
+                  "n": 128,
+                  "q1": 0.8167613636363636,
+                  "q3": 0.8909090909090909
+                },
+                "pos": {
+                  "iqr": 0.03237179487179487,
+                  "max": 1.0,
+                  "median": 0.9336477987421383,
+                  "min": 0.0,
+                  "n": 128,
+                  "q1": 0.9166666666666666,
+                  "q3": 0.9490384615384615
+                }
+              },
+              "S1": {
+                "auc": 0.603668212890625,
+                "auc_exact": "19781/32768",
+                "auc_folded": 0.396331787109375,
+                "field": "r_leader",
+                "neg": {
+                  "iqr": 6.0,
+                  "max": 22,
+                  "median": 2.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 1.0,
+                  "q3": 7.0
+                },
+                "pos": {
+                  "iqr": 2.0,
+                  "max": 11,
+                  "median": 3.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 3.0,
+                  "q3": 5.0
+                }
+              },
+              "S2": {
+                "auc": 0.60382080078125,
+                "auc_exact": "9893/16384",
+                "auc_folded": 0.39617919921875,
+                "field": "gap",
+                "neg": {
+                  "iqr": 2.25,
+                  "max": 22,
+                  "median": 0.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 0.0,
+                  "q3": 2.25
+                },
+                "pos": {
+                  "iqr": 3.0,
+                  "max": 10,
+                  "median": 2.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 0.0,
+                  "q3": 3.0
+                }
+              }
+            }
+          },
+          "P_Q3_vs_P_N0": {
+            "sample_set": {
+              "configs": [
+                "P_Q3",
+                "P_N0"
+              ],
+              "neg_steps": 128,
+              "pos_steps": 64,
+              "total": 192
+            },
+            "statistics": {
+              "S0": {
+                "auc": 0.06201171875,
+                "auc_exact": "127/2048",
+                "auc_folded": 0.93798828125,
+                "field": "w_share_leader",
+                "neg": {
+                  "iqr": 0.0741477272727272,
+                  "max": 1.0,
+                  "median": 0.8768177028451001,
+                  "min": 0.0,
+                  "n": 128,
+                  "q1": 0.8167613636363636,
+                  "q3": 0.8909090909090909
+                },
+                "pos": {
+                  "iqr": 0.04790621143562318,
+                  "max": 1.0,
+                  "median": 0.6073781291172595,
+                  "min": 0.0,
+                  "n": 64,
+                  "q1": 0.5893665158371041,
+                  "q3": 0.6372727272727272
+                }
+              },
+              "S1": {
+                "auc": 0.61767578125,
+                "auc_exact": "1265/2048",
+                "auc_folded": 0.38232421875,
+                "field": "r_leader",
+                "neg": {
+                  "iqr": 6.0,
+                  "max": 22,
+                  "median": 2.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 1.0,
+                  "q3": 7.0
+                },
+                "pos": {
+                  "iqr": 2.0,
+                  "max": 16,
+                  "median": 3.0,
+                  "min": 0,
+                  "n": 64,
+                  "q1": 3.0,
+                  "q3": 5.0
+                }
+              },
+              "S2": {
+                "auc": 0.544921875,
+                "auc_exact": "279/512",
+                "auc_folded": 0.455078125,
+                "field": "gap",
+                "neg": {
+                  "iqr": 2.25,
+                  "max": 22,
+                  "median": 0.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 0.0,
+                  "q3": 2.25
+                },
+                "pos": {
+                  "iqr": 3.0,
+                  "max": 9,
+                  "median": 2.0,
+                  "min": -13,
+                  "n": 64,
+                  "q1": 0.0,
+                  "q3": 3.0
+                }
+              }
+            }
+          }
+        }
+      },
+      "threshold_candidates_disclosure_only": {
+        "S1": {
+          "auto_selected": null,
+          "disclosure_only": true,
+          "quantile_midpoint": 5.0,
+          "youden": {
+            "J": 0.41666666666666663,
+            "fpr": 0.421875,
+            "threshold": 3,
+            "tpr": 0.8385416666666666
+          }
+        },
+        "S2": {
+          "auto_selected": null,
+          "disclosure_only": true,
+          "quantile_midpoint": 1.125,
+          "youden": {
+            "J": 0.29166666666666663,
+            "fpr": 0.359375,
+            "threshold": 1,
+            "tpr": 0.6510416666666666
+          }
+        }
+      },
+      "threshold_note": "阈值不在本单元冻结；两种口径均仅披露、不得据此自动选阈值",
+      "verdict": "D19A_DETECTOR_NO_DISCRIMINATION"
+    },
+    "discrimination_diffs": [],
+    "loops": {
+      "categories": {
+        "train:P_I0": 128,
+        "train:P_N0": 128,
+        "train:P_Q1": 64,
+        "train:P_Q3": 64
+      },
+      "total": 384
+    },
+    "mismatch": 0,
+    "readouts": {
+      "driver_sha256": {
+        "artifact": "f2b3dd8d0fe66c72cfd88e0b6cfc61fdc9acb520fe36871ec0d3c6949f20b91b",
+        "driver_file": "f2b3dd8d0fe66c72cfd88e0b6cfc61fdc9acb520fe36871ec0d3c6949f20b91b"
+      },
+      "primary_auc_exact": {
+        "S0": "32801/49152",
+        "S1": "9967/16384",
+        "S2": "14357/24576"
+      }
+    },
+    "row_diffs": [],
+    "run": "run1",
+    "structure": {
+      "P_I0": {
+        "inject_rows": 16,
+        "ok": true,
+        "rows": 128
+      },
+      "P_N0": {
+        "inject_rows": 0,
+        "ok": true,
+        "rows": 128
+      },
+      "P_Q1": {
+        "inject_rows": 0,
+        "ok": true,
+        "rows": 64
+      },
+      "P_Q3": {
+        "inject_rows": 0,
+        "ok": true,
+        "rows": 64
+      }
+    },
+    "verdict": "D19A_DETECTOR_NO_DISCRIMINATION"
+  },
+  "run1_eq_run2_bytes": true,
+  "run2": {
+    "apparatus_components": {
+      "anchors_ok": true,
+      "apparatus_ok": true,
+      "block_guard_ok": true,
+      "budget_ok": true,
+      "hashes_ok": true,
+      "inputs_ok": true,
+      "leader_checks_ok": true,
+      "structure_ok": true,
+      "trust_root_ok": true
+    },
+    "apparatus_ok": true,
+    "block_guard": {
+      "bad_indices": [],
+      "ok": true,
+      "reason": "",
+      "rows": 384
+    },
+    "checks": {
+      "anchors": true,
+      "anchors_ok": true,
+      "applied_counts": true,
+      "artifact_gate_pass": true,
+      "block_guard": true,
+      "block_guard_ok": true,
+      "budget": true,
+      "discrimination": true,
+      "driver_sha256": true,
+      "final_w": true,
+      "flags_components": true,
+      "hash_each": true,
+      "hashes": true,
+      "hashes_ok": true,
+      "inputs_ok": true,
+      "leader_checks": true,
+      "leader_checks_ok": true,
+      "per_step_rows": true,
+      "schema": true,
+      "structure_detail": true,
+      "structure_ok": true,
+      "trust_root_artifact": true,
+      "verdict": true
+    },
+    "discrimination": {
+      "additional_markers": {
+        "direction_reversed_statistics": [],
+        "folded_auc": {
+          "S0": 0.3326619466145833,
+          "S1": 0.39166259765625,
+          "S2": 0.4158121744791667
+        },
+        "markers": [],
+        "negative_control": {
+          "auc": 0.6673380533854166,
+          "auc_folded": 0.3326619466145833,
+          "failed": false,
+          "statistic": "S0"
+        },
+        "note": "附加标记不改变主判据；NEGATIVE_CONTROL_FAILED 说明本装置标签与集中度意外相关"
+      },
+      "available": true,
+      "branch": {
+        "matched": 4,
+        "priority": "1->2->3->4",
+        "reason": "原始方向无判别力基础（原始 ≤0.70 且折叠 <0.80）",
+        "verdict": "D19A_DETECTOR_NO_DISCRIMINATION"
+      },
+      "degenerate": false,
+      "primary": {
+        "label_rule": "配置级标签：P_I0/P_Q3 正类（接管态），P_N0 负类（正常态）",
+        "max_folded_auc": 0.4158121744791667,
+        "max_raw_auc": 0.60833740234375,
+        "max_raw_statistic": "S1",
+        "sample_set": {
+          "configs": [
+            "P_I0",
+            "P_N0",
+            "P_Q3"
+          ],
+          "neg_steps": 128,
+          "pos_steps": 192,
+          "total": 320
+        },
+        "statistics": {
+          "S0": {
+            "auc": 0.6673380533854166,
+            "auc_exact": "32801/49152",
+            "auc_folded": 0.3326619466145833,
+            "field": "w_share_leader",
+            "neg": {
+              "iqr": 0.0741477272727272,
+              "max": 1.0,
+              "median": 0.8768177028451001,
+              "min": 0.0,
+              "n": 128,
+              "q1": 0.8167613636363636,
+              "q3": 0.8909090909090909
+            },
+            "pos": {
+              "iqr": 0.30493538324420677,
+              "max": 1.0,
+              "median": 0.9184859990507831,
+              "min": 0.0,
+              "n": 192,
+              "q1": 0.6363636363636364,
+              "q3": 0.9412990196078431
+            }
+          },
+          "S1": {
+            "auc": 0.60833740234375,
+            "auc_exact": "9967/16384",
+            "auc_folded": 0.39166259765625,
+            "field": "r_leader",
+            "neg": {
+              "iqr": 6.0,
+              "max": 22,
+              "median": 2.0,
+              "min": 0,
+              "n": 128,
+              "q1": 1.0,
+              "q3": 7.0
+            },
+            "pos": {
+              "iqr": 2.0,
+              "max": 16,
+              "median": 3.0,
+              "min": 0,
+              "n": 192,
+              "q1": 3.0,
+              "q3": 5.0
+            }
+          },
+          "S2": {
+            "auc": 0.5841878255208334,
+            "auc_exact": "14357/24576",
+            "auc_folded": 0.4158121744791667,
+            "field": "gap",
+            "neg": {
+              "iqr": 2.25,
+              "max": 22,
+              "median": 0.0,
+              "min": 0,
+              "n": 128,
+              "q1": 0.0,
+              "q3": 2.25
+            },
+            "pos": {
+              "iqr": 3.0,
+              "max": 10,
+              "median": 2.0,
+              "min": -13,
+              "n": 192,
+              "q1": 0.0,
+              "q3": 3.0
+            }
+          }
+        }
+      },
+      "secondary_disclosure_only": {
+        "exclude_inject_steps": {
+          "sample_set": {
+            "configs": [
+              "P_I0",
+              "P_N0",
+              "P_Q3"
+            ],
+            "neg_steps": 128,
+            "pos_steps": 176,
+            "total": 304
+          },
+          "statistics": {
+            "S0": {
+              "auc": 0.6430886008522727,
+              "auc_exact": "28975/45056",
+              "auc_folded": 0.3569113991477273,
+              "field": "w_share_leader",
+              "neg": {
+                "iqr": 0.0741477272727272,
+                "max": 1.0,
+                "median": 0.8768177028451001,
+                "min": 0.0,
+                "n": 128,
+                "q1": 0.8167613636363636,
+                "q3": 0.8909090909090909
+              },
+              "pos": {
+                "iqr": 0.3071434921763869,
+                "max": 1.0,
+                "median": 0.9130401234567901,
+                "min": 0.0,
+                "n": 176,
+                "q1": 0.6299342105263157,
+                "q3": 0.9370777027027026
+              }
+            },
+            "S1": {
+              "auc": 0.6015181107954546,
+              "auc_exact": "13551/22528",
+              "auc_folded": 0.39848188920454547,
+              "field": "r_leader",
+              "neg": {
+                "iqr": 6.0,
+                "max": 22,
+                "median": 2.0,
+                "min": 0,
+                "n": 128,
+                "q1": 1.0,
+                "q3": 7.0
+              },
+              "pos": {
+                "iqr": 2.0,
+                "max": 16,
+                "median": 3.0,
+                "min": 0,
+                "n": 176,
+                "q1": 3.0,
+                "q3": 5.0
+              }
+            },
+            "S2": {
+              "auc": 0.6059126420454546,
+              "auc_exact": "6825/11264",
+              "auc_folded": 0.39408735795454547,
+              "field": "gap",
+              "neg": {
+                "iqr": 2.25,
+                "max": 22,
+                "median": 0.0,
+                "min": 0,
+                "n": 128,
+                "q1": 0.0,
+                "q3": 2.25
+              },
+              "pos": {
+                "iqr": 3.0,
+                "max": 10,
+                "median": 2.0,
+                "min": -13,
+                "n": 176,
+                "q1": 0.0,
+                "q3": 3.0
+              }
+            }
+          }
+        },
+        "last16_steps": {
+          "sample_set": {
+            "configs": [
+              "P_I0",
+              "P_N0",
+              "P_Q3"
+            ],
+            "neg_steps": 16,
+            "pos_steps": 32,
+            "total": 48
+          },
+          "statistics": {
+            "S0": {
+              "auc": 0.5,
+              "auc_exact": "1/2",
+              "auc_folded": 0.5,
+              "field": "w_share_leader",
+              "neg": {
+                "iqr": 0.004704814767631266,
+                "max": 0.8962264150943396,
+                "median": 0.8904086738949124,
+                "min": 0.8859649122807017,
+                "n": 16,
+                "q1": 0.8886494252873562,
+                "q3": 0.8933542400549875
+              },
+              "pos": {
+                "iqr": 0.3031357543017207,
+                "max": 0.9448818897637795,
+                "median": 0.8108552631578947,
+                "min": 0.5813953488372093,
+                "n": 32,
+                "q1": 0.6381632653061224,
+                "q3": 0.9412990196078431
+              }
+            },
+            "S1": {
+              "auc": 0.6533203125,
+              "auc_exact": "669/1024",
+              "auc_folded": 0.3466796875,
+              "field": "r_leader",
+              "neg": {
+                "iqr": 5.5,
+                "max": 22,
+                "median": 2.0,
+                "min": 0,
+                "n": 16,
+                "q1": 0.0,
+                "q3": 5.5
+              },
+              "pos": {
+                "iqr": 1.25,
+                "max": 11,
+                "median": 4.0,
+                "min": 0,
+                "n": 32,
+                "q1": 3.0,
+                "q3": 4.25
+              }
+            },
+            "S2": {
+              "auc": 0.7138671875,
+              "auc_exact": "731/1024",
+              "auc_folded": 0.2861328125,
+              "field": "gap",
+              "neg": {
+                "iqr": 0.25,
+                "max": 19,
+                "median": 0.0,
+                "min": 0,
+                "n": 16,
+                "q1": 0.0,
+                "q3": 0.25
+              },
+              "pos": {
+                "iqr": 3.25,
+                "max": 10,
+                "median": 2.0,
+                "min": 0,
+                "n": 32,
+                "q1": 0.75,
+                "q3": 4.0
+              }
+            }
+          }
+        },
+        "note": "次级口径仅披露、不入判据；禁止按单配置分层（单配置标签恒定，AUC 无定义）",
+        "pairwise": {
+          "P_I0_vs_P_N0": {
+            "sample_set": {
+              "configs": [
+                "P_I0",
+                "P_N0"
+              ],
+              "neg_steps": 128,
+              "pos_steps": 128,
+              "total": 256
+            },
+            "statistics": {
+              "S0": {
+                "auc": 0.970001220703125,
+                "auc_exact": "31785/32768",
+                "auc_folded": 0.029998779296875,
+                "field": "w_share_leader",
+                "neg": {
+                  "iqr": 0.0741477272727272,
+                  "max": 1.0,
+                  "median": 0.8768177028451001,
+                  "min": 0.0,
+                  "n": 128,
+                  "q1": 0.8167613636363636,
+                  "q3": 0.8909090909090909
+                },
+                "pos": {
+                  "iqr": 0.03237179487179487,
+                  "max": 1.0,
+                  "median": 0.9336477987421383,
+                  "min": 0.0,
+                  "n": 128,
+                  "q1": 0.9166666666666666,
+                  "q3": 0.9490384615384615
+                }
+              },
+              "S1": {
+                "auc": 0.603668212890625,
+                "auc_exact": "19781/32768",
+                "auc_folded": 0.396331787109375,
+                "field": "r_leader",
+                "neg": {
+                  "iqr": 6.0,
+                  "max": 22,
+                  "median": 2.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 1.0,
+                  "q3": 7.0
+                },
+                "pos": {
+                  "iqr": 2.0,
+                  "max": 11,
+                  "median": 3.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 3.0,
+                  "q3": 5.0
+                }
+              },
+              "S2": {
+                "auc": 0.60382080078125,
+                "auc_exact": "9893/16384",
+                "auc_folded": 0.39617919921875,
+                "field": "gap",
+                "neg": {
+                  "iqr": 2.25,
+                  "max": 22,
+                  "median": 0.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 0.0,
+                  "q3": 2.25
+                },
+                "pos": {
+                  "iqr": 3.0,
+                  "max": 10,
+                  "median": 2.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 0.0,
+                  "q3": 3.0
+                }
+              }
+            }
+          },
+          "P_Q3_vs_P_N0": {
+            "sample_set": {
+              "configs": [
+                "P_Q3",
+                "P_N0"
+              ],
+              "neg_steps": 128,
+              "pos_steps": 64,
+              "total": 192
+            },
+            "statistics": {
+              "S0": {
+                "auc": 0.06201171875,
+                "auc_exact": "127/2048",
+                "auc_folded": 0.93798828125,
+                "field": "w_share_leader",
+                "neg": {
+                  "iqr": 0.0741477272727272,
+                  "max": 1.0,
+                  "median": 0.8768177028451001,
+                  "min": 0.0,
+                  "n": 128,
+                  "q1": 0.8167613636363636,
+                  "q3": 0.8909090909090909
+                },
+                "pos": {
+                  "iqr": 0.04790621143562318,
+                  "max": 1.0,
+                  "median": 0.6073781291172595,
+                  "min": 0.0,
+                  "n": 64,
+                  "q1": 0.5893665158371041,
+                  "q3": 0.6372727272727272
+                }
+              },
+              "S1": {
+                "auc": 0.61767578125,
+                "auc_exact": "1265/2048",
+                "auc_folded": 0.38232421875,
+                "field": "r_leader",
+                "neg": {
+                  "iqr": 6.0,
+                  "max": 22,
+                  "median": 2.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 1.0,
+                  "q3": 7.0
+                },
+                "pos": {
+                  "iqr": 2.0,
+                  "max": 16,
+                  "median": 3.0,
+                  "min": 0,
+                  "n": 64,
+                  "q1": 3.0,
+                  "q3": 5.0
+                }
+              },
+              "S2": {
+                "auc": 0.544921875,
+                "auc_exact": "279/512",
+                "auc_folded": 0.455078125,
+                "field": "gap",
+                "neg": {
+                  "iqr": 2.25,
+                  "max": 22,
+                  "median": 0.0,
+                  "min": 0,
+                  "n": 128,
+                  "q1": 0.0,
+                  "q3": 2.25
+                },
+                "pos": {
+                  "iqr": 3.0,
+                  "max": 9,
+                  "median": 2.0,
+                  "min": -13,
+                  "n": 64,
+                  "q1": 0.0,
+                  "q3": 3.0
+                }
+              }
+            }
+          }
+        }
+      },
+      "threshold_candidates_disclosure_only": {
+        "S1": {
+          "auto_selected": null,
+          "disclosure_only": true,
+          "quantile_midpoint": 5.0,
+          "youden": {
+            "J": 0.41666666666666663,
+            "fpr": 0.421875,
+            "threshold": 3,
+            "tpr": 0.8385416666666666
+          }
+        },
+        "S2": {
+          "auto_selected": null,
+          "disclosure_only": true,
+          "quantile_midpoint": 1.125,
+          "youden": {
+            "J": 0.29166666666666663,
+            "fpr": 0.359375,
+            "threshold": 1,
+            "tpr": 0.6510416666666666
+          }
+        }
+      },
+      "threshold_note": "阈值不在本单元冻结；两种口径均仅披露、不得据此自动选阈值",
+      "verdict": "D19A_DETECTOR_NO_DISCRIMINATION"
+    },
+    "discrimination_diffs": [],
+    "loops": {
+      "categories": {
+        "train:P_I0": 128,
+        "train:P_N0": 128,
+        "train:P_Q1": 64,
+        "train:P_Q3": 64
+      },
+      "total": 384
+    },
+    "mismatch": 0,
+    "readouts": {
+      "driver_sha256": {
+        "artifact": "f2b3dd8d0fe66c72cfd88e0b6cfc61fdc9acb520fe36871ec0d3c6949f20b91b",
+        "driver_file": "f2b3dd8d0fe66c72cfd88e0b6cfc61fdc9acb520fe36871ec0d3c6949f20b91b"
+      },
+      "primary_auc_exact": {
+        "S0": "32801/49152",
+        "S1": "9967/16384",
+        "S2": "14357/24576"
+      }
+    },
+    "row_diffs": [],
+    "run": "run2",
+    "structure": {
+      "P_I0": {
+        "inject_rows": 16,
+        "ok": true,
+        "rows": 128
+      },
+      "P_N0": {
+        "inject_rows": 0,
+        "ok": true,
+        "rows": 128
+      },
+      "P_Q1": {
+        "inject_rows": 0,
+        "ok": true,
+        "rows": 64
+      },
+      "P_Q3": {
+        "inject_rows": 0,
+        "ok": true,
+        "rows": 64
+      }
+    },
+    "verdict": "D19A_DETECTOR_NO_DISCRIMINATION"
+  },
+  "schema": "causal-rsi-1006-d19a-verify-v1",
+  "total_mismatch": 0,
+  "unit": "1006",
+  "verifier": "a_1006_d19a_verify.py"
+}

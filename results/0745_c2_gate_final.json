@@ -1,0 +1,18 @@
+{
+ "schema": "causal-rsi-0745-c2-gate-final-v1",
+ "brier_cal": {
+  "active": 0.1750917873560246,
+  "fixed": 0.1894265429807378,
+  "random": 0.20913797458718184
+ },
+ "N5prime_rule": "active calibrated brier <= min(fixed,random)",
+ "checks": {
+  "N3prime_sample_eff(from0738)": true,
+  "Ht_contraction(from0738)": true,
+  "abstention(from0738)": true,
+  "N5prime_active_best_calibrated(复核门槛)": true
+ },
+ "n_pass": 4,
+ "verdict": "C2_GATE_IDENTIFICATION_REACHABLE_SCOPED",
+ "note": "识别层可达 scoped（N5 复核门槛）；非端到端 C2 门总通过"
+}

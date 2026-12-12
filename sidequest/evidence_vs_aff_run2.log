@@ -1,0 +1,11 @@
+Warning: Permanently added '192.168.214.14' (ED25519) to the list of known hosts.
+base level = 133/800 violations = 0
+Q3_none    D=  11/800 level=    9/50 hash=154573acda01 w210= 40 apply=58 via= 786
+Q3_aff     D=  99/200 level= 529/800 hash=4f4610a33fe6 w210=  5 apply=56 via= 726
+Q1_none    D= 109/200 level= 569/800 hash=3d5ae6470876 w210=  1 apply=57 via= 717
+Q3_up16    D=   12/25 level= 517/800 hash=1d4fde8e4564 w210= 10 apply=44 via= 745
+Q3_up64    D= 399/800 level= 133/200 hash=1b8db278a409 w210=  0 apply=48 via= 704
+Q1_up16    D= 213/400 level= 559/800 hash=b2e30c8344dc w210=  0 apply=47 via= 699
+Q1_up64    D= 209/400 level= 551/800 hash=dfae9099057c w210=  0 apply=45 via= 690
+verdict = EVIDENCE_UPGRADE_PARTIAL | anchors = {'s0': True, 'base': True, 'Q3_none_hash': True, 'Q3_none_D': True, 'Q1_none_hash': True, 'Q3_aff_D_in_band': True}
+wrote sidequest/results/evidence_vs_aff_run2.json

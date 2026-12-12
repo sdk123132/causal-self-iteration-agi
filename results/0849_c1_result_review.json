@@ -1,0 +1,35 @@
+{
+  "schema": "causal-rsi-0849-result-review-v1",
+  "created_on": "2026-12-04",
+  "report": "docs/0850_结果_冻结响应中心平移与形状误差零训练分解_2026-12-04.md",
+  "report_sha256": "c482e665f54c7b772f16a370bc9e7758506dd0c97ce66d3e9b4208130c8aa73f",
+  "verdict": "CONFIRM",
+  "blocking": 0,
+  "nonblocking": 0,
+  "files_read_by_final_reviewer": [
+    "docs/0850_结果_冻结响应中心平移与形状误差零训练分解_2026-12-04.md",
+    "results/0849_c1_response_decomposition_adjudication.json",
+    "docs/0849_预注册_冻结响应中心平移与形状误差零训练分解_2026-12-04.md",
+    "docs/0850_更正预注册_v2_冻结响应中心平移与形状误差零训练分解_2026-12-04.md"
+  ],
+  "review_transport_note": "The first broad result-review attempt was interrupted before a verdict because full multi-megabyte run files made it unsuitable; a bounded independent reviewer then checked the report against the small adjudication and both specifications. No scientific execution was repeated.",
+  "independent_recompute": {
+    "technical_status": "PASS",
+    "mismatches": [],
+    "technical_failures": [],
+    "scientific_verdict": "CENTER_TRANSLATION_NOT_CONSISTENTLY_DOMINANT",
+    "all_eight_shape_greater_than_center": true,
+    "minimum_shape_nmse": 18.722333450925856,
+    "selected_arm": null,
+    "gate_pass_arms": [],
+    "final_evaluated": false
+  },
+  "dual_run": {
+    "byte_identical": true,
+    "bytes_each": 2297759,
+    "sha256_each": "064401832cd1cd764954f862defacece4946e973d7b14775f93461350bd90373",
+    "stderr_zero_files": 2
+  },
+  "adjudication_sha256": "073c8857809cd58623725686343f75c0735553cdb1dfff9436cefadfbd167a91",
+  "final_evaluated": false
+}

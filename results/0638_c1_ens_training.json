@@ -1,0 +1,38 @@
+{
+ "epochs": 60,
+ "experts": {
+  "constant": {
+   "bytes": 110698,
+   "loss_first": 0.22649749355587162,
+   "loss_last": 7.222445467159984e-05,
+   "sha256": "257aafec9afeb6378136105d77beca7fec740c44eec98ed8dd8af471e0406e53"
+  },
+  "cubic": {
+   "bytes": 110518,
+   "loss_first": 0.583950709088917,
+   "loss_last": 0.05499299377568182,
+   "sha256": "26e8cb0f7bf124fba79a24e3db21256e7e0066ea7d372f955533f526ec996451"
+  },
+  "linear": {
+   "bytes": 110328,
+   "loss_first": 0.4715739661735937,
+   "loss_last": 0.003468253070954174,
+   "sha256": "fe99efe64cac65a2f46e8fc6b189ce02f6a1941d1f57b5cd8afb1ac759ae63df"
+  },
+  "tanh": {
+   "bytes": 110413,
+   "loss_first": 1.1564718841714783,
+   "loss_last": 0.00258659938286011,
+   "sha256": "ca287cda0d5dc485a60fa77aa90e700264f8f02f4da4b402822c7442a5f18dd4"
+  }
+ },
+ "families": [
+  "linear",
+  "cubic",
+  "tanh",
+  "constant"
+ ],
+ "n_per_family": 4000,
+ "prediction_mode": "attention",
+ "schema": "causal-rsi-0638-c1-ens-training-v1"
+}

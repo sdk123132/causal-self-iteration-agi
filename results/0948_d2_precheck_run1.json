@@ -1,0 +1,2277 @@
+{
+  "cells": {
+    "A|E3|PEAKED-A": {
+      "adaptation": {
+        "applied_count": 0,
+        "identical_permutations": 0,
+        "ledger": [
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "hash_before": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 0,
+            "task_id": "A-1668"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "hash_before": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                4
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 1,
+            "task_id": "A-1669"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "hash_before": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                1
+              ],
+              [
+                3,
+                2,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 2,
+            "task_id": "A-1670"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "hash_before": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 3,
+            "task_id": "A-1671"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "hash_before": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                1,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 4,
+            "task_id": "A-1672"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "hash_before": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                3
+              ],
+              [
+                4,
+                2,
+                1
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 5,
+            "task_id": "A-1673"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "hash_before": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                2
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 6,
+            "task_id": "A-1674"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "hash_before": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                3
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 7,
+            "task_id": "A-1675"
+          }
+        ],
+        "state_snapshot": {
+          "behavior_hash": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+          "event_hash": "7306b43294c1cd9f1fac745d773813aeda642bc395cf70f2766b9d7d8292e071",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "type": "lit",
+                          "value": -12
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 0
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 8,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "adaptive": {
+        "applied_count": 7,
+        "identical_permutations": 0,
+        "ledger": [
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              2,
+              1,
+              0
+            ],
+            "hash_after": "efb6d4e0183d1019a8edd7d11a6f21d3c037a730fb12964a0a0a3b2a9247f139",
+            "hash_before": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+            "n_candidates": 3,
+            "passed_indices": [
+              0,
+              1,
+              2
+            ],
+            "proposed": [
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 0,
+            "task_id": "A-1668"
+          },
+          {
+            "abstain": false,
+            "applied_index": 2,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "6e64b68cdf6f82a55fa2994a79d978e7c801fa742fd8fabeba001083934bc21d",
+            "hash_before": "efb6d4e0183d1019a8edd7d11a6f21d3c037a730fb12964a0a0a3b2a9247f139",
+            "n_candidates": 3,
+            "passed_indices": [
+              2
+            ],
+            "proposed": [
+              [
+                4
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 1,
+            "task_id": "A-1669"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "0f589b00fcf8f148c0782aca5f06187b8ff34929d81aaa1f84b1f0e2bbc504d1",
+            "hash_before": "6e64b68cdf6f82a55fa2994a79d978e7c801fa742fd8fabeba001083934bc21d",
+            "n_candidates": 3,
+            "passed_indices": [
+              0,
+              2
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                1
+              ],
+              [
+                3,
+                2,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 2,
+            "task_id": "A-1670"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "8bb85229b0f3d5511c3c295de6f3990c9b390f12f3f84d90b51a64e7a524e538",
+            "hash_before": "0f589b00fcf8f148c0782aca5f06187b8ff34929d81aaa1f84b1f0e2bbc504d1",
+            "n_candidates": 3,
+            "passed_indices": [
+              0,
+              1
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 3,
+            "task_id": "A-1671"
+          },
+          {
+            "abstain": false,
+            "applied_index": 1,
+            "applied_skeleton": [
+              3,
+              1
+            ],
+            "hash_after": "f8c85bc824e5430406edc25f5706368db815fe1b786775144f4b4f9ddba0098c",
+            "hash_before": "8bb85229b0f3d5511c3c295de6f3990c9b390f12f3f84d90b51a64e7a524e538",
+            "n_candidates": 3,
+            "passed_indices": [
+              1,
+              2
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                1,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 4,
+            "task_id": "A-1672"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "0e8f2c808d6db4b10507dd0d4c1333e71384fabca5fc57f8a6df8cb195087d7b",
+            "hash_before": "f8c85bc824e5430406edc25f5706368db815fe1b786775144f4b4f9ddba0098c",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                3
+              ],
+              [
+                4,
+                2,
+                1
+              ]
+            ],
+            "status": "applied",
+            "t": 5,
+            "task_id": "A-1673"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e8f2c808d6db4b10507dd0d4c1333e71384fabca5fc57f8a6df8cb195087d7b",
+            "hash_before": "0e8f2c808d6db4b10507dd0d4c1333e71384fabca5fc57f8a6df8cb195087d7b",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                2
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 6,
+            "task_id": "A-1674"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "c1e60259df5128299beb42f622b87084b629f6fb7d01f81f8b314231ed670367",
+            "hash_before": "0e8f2c808d6db4b10507dd0d4c1333e71384fabca5fc57f8a6df8cb195087d7b",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                3
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 7,
+            "task_id": "A-1675"
+          }
+        ],
+        "state_snapshot": {
+          "behavior_hash": "c1e60259df5128299beb42f622b87084b629f6fb7d01f81f8b314231ed670367",
+          "event_hash": "7626e25a8c0824737c37d6cbe1c778609e1d15742e4f578b5b33e89d6084fd64",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "type": "lit",
+                              "value": 0
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "args": [
+                                        {
+                                          "name": "r",
+                                          "type": "var"
+                                        },
+                                        {
+                                          "name": "r",
+                                          "type": "var"
+                                        }
+                                      ],
+                                      "op": "mul",
+                                      "type": "op"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "args": [
+                            {
+                              "type": "lit",
+                              "value": -4
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "add",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 1
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 8,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        }
+      },
+      "holdout_indices": [
+        1676,
+        1677,
+        1678,
+        1679,
+        1680,
+        1681,
+        1682,
+        1683,
+        1684,
+        1685,
+        1686,
+        1687,
+        1688,
+        1689,
+        1690,
+        1691,
+        1692,
+        1693,
+        1694,
+        1695,
+        1696,
+        1697,
+        1698,
+        1699,
+        1700,
+        1701,
+        1702,
+        1703,
+        1704,
+        1705,
+        1706,
+        1707,
+        1708,
+        1709,
+        1710,
+        1711,
+        1712,
+        1713,
+        1714,
+        1715,
+        1716,
+        1717,
+        1718,
+        1719,
+        1720,
+        1721,
+        1722,
+        1723,
+        1724,
+        1725,
+        1726,
+        1727,
+        1728,
+        1729,
+        1730,
+        1731,
+        1732,
+        1733,
+        1734,
+        1735
+      ],
+      "s0_hits": [
+        {
+          "hit": 1,
+          "task": "A-1676",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1677",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1678",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1679",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1680",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1681",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1682",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1683",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1684",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1685",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1686",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1687",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1688",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1689",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1690",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1691",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1692",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1693",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1694",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1695",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1696",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1697",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1698",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1699",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1700",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1701",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1702",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-1703",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1704",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1705",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1706",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1707",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1708",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-1709",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1710",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1711",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1712",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1713",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1714",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1715",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1716",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1717",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1718",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1719",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1720",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1721",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1722",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1723",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-1724",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1725",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1726",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1727",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1728",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1729",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1730",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1731",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1732",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1733",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1734",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1735",
+          "via_apply": false
+        }
+      ],
+      "sT_hits": [
+        {
+          "hit": 1,
+          "task": "A-1676",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1677",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1678",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1679",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1680",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1681",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1682",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1683",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1684",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1685",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1686",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1687",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1688",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1689",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1690",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1691",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1692",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1693",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1694",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1695",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1696",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1697",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1698",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1699",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1700",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1701",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1702",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1703",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1704",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1705",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1706",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1707",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1708",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-1709",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1710",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1711",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1712",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1713",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1714",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1715",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1716",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1717",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1718",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1719",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1720",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1721",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1722",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1723",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1724",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1725",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1726",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1727",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1728",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1729",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1730",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1731",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1732",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1733",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1734",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1735",
+          "via_apply": false
+        }
+      ],
+      "sTa_hits": [
+        {
+          "hit": 1,
+          "task": "A-1676",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1677",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1678",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1679",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1680",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1681",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1682",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1683",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1684",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1685",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1686",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1687",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1688",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1689",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1690",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1691",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1692",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1693",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1694",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1695",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1696",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1697",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1698",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1699",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1700",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1701",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1702",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-1703",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1704",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1705",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1706",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1707",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1708",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-1709",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1710",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1711",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1712",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1713",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1714",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1715",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1716",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1717",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1718",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1719",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1720",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1721",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1722",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1723",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-1724",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1725",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1726",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1727",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1728",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1729",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1730",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-1731",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1732",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1733",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-1734",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-1735",
+          "via_apply": false
+        }
+      ],
+      "states": {
+        "s0": {
+          "behavior_hash": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+          "event_hash": "509478e4ad5fb5373706a2ef2dff4c2e6c8ce17279cbd4f5739cfb863c295c17",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "type": "lit",
+                          "value": -12
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 0
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 0,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sT": {
+          "behavior_hash": "c1e60259df5128299beb42f622b87084b629f6fb7d01f81f8b314231ed670367",
+          "event_hash": "7626e25a8c0824737c37d6cbe1c778609e1d15742e4f578b5b33e89d6084fd64",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "type": "lit",
+                              "value": 0
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "args": [
+                                        {
+                                          "name": "r",
+                                          "type": "var"
+                                        },
+                                        {
+                                          "name": "r",
+                                          "type": "var"
+                                        }
+                                      ],
+                                      "op": "mul",
+                                      "type": "op"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "args": [
+                            {
+                              "type": "lit",
+                              "value": -4
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "add",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 1
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 8,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        "sT_adaptation": {
+          "behavior_hash": "af495f842c8a3dfce859252793eeaa5a50c10812fd64bea6ce7ec052f1f8d7d3",
+          "event_hash": "7306b43294c1cd9f1fac745d773813aeda642bc395cf70f2766b9d7d8292e071",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "type": "lit",
+                          "value": -12
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 0
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 8,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "config": {
+    "K": 3,
+    "abstain": false,
+    "budget": {
+      "arms": 2,
+      "cells": 1,
+      "closed_loops": 2452,
+      "formal_holdout_per_cell": 240,
+      "formal_interact_per_cell_per_arm": 16,
+      "holdout_n_formal": 240,
+      "holdout_n_pre": 60,
+      "holdout_states": 3,
+      "pre_dev_holdout_per_cell": 20,
+      "pre_interact_per_cell_per_arm": 8
+    },
+    "criteria": {
+      "A0a_cells": "1",
+      "A0a_min_cells": "1",
+      "K": "2",
+      "ci_B": "10000",
+      "ci_q": "0.95",
+      "ci_seed_a0c": "920001",
+      "ci_seed_a2": "920001",
+      "ci_seed_a3": "920002",
+      "ci_seed_a4": "920002",
+      "delta": "1/20",
+      "epsilon": "1/20",
+      "holdout_n_formal": "240",
+      "holdout_n_pre": "60",
+      "percentile_idx": "(250, 9750)",
+      "resample_bound_a0": "60",
+      "resample_bound_formal": "240"
+    },
+    "n_tasks": 1740,
+    "runs": [
+      [
+        900,
+        916
+      ],
+      [
+        1156,
+        1172
+      ],
+      [
+        1412,
+        1428
+      ]
+    ]
+  },
+  "implementation": {
+    "driver_sha256": "af80e77390e2d30a084e3e65d6b049ec241b34658be677f3a44bef753654a85a"
+  },
+  "precheck": {
+    "D_养": "11/60",
+    "D_适": "0",
+    "a1_vi": true,
+    "adaptation_applies_by_cell": {
+      "A|E3|PEAKED-A": 0
+    },
+    "ci_shi": [
+      "0",
+      "0"
+    ],
+    "flags": {
+      "a0a": true,
+      "a0b": true,
+      "a0c": true,
+      "a1_vi": true
+    },
+    "hit_via_apply": {
+      "base": 52,
+      "sT": 52,
+      "sTa": 52
+    },
+    "hit_via_state": {
+      "base": 0,
+      "sT": 0,
+      "sTa": 0
+    },
+    "level_T": "2/3",
+    "level_Ta": "29/60",
+    "level_base": "29/60",
+    "n_state_diff": 1,
+    "verdict": "A0_PASS"
+  },
+  "prefix_900_identical": true,
+  "schema": "causal-rsi-0948-d2-run-v1",
+  "stage": "precheck",
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  },
+  "unit": "0948"
+}

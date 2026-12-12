@@ -1,0 +1,10 @@
+skel-none level= 7/50 w= {'w_210': 57, 'w_430': 6} apply_bad= 41
+skel-abstain level= 33/160 w= {'w_210': 21, 'w_430': 7} apply_bad= 5
+skel-decay level= 133/800 w= {'w_210': 0, 'w_430': 0} apply_bad= 8
+skel-cap level= 199/800 w= {'w_210': 2, 'w_430': 2} apply_bad= 11
+class-mdl level= 419/800 w= {'wf_shared_class': 62} apply_bad= 5
+class-evguide level= 261/400 w= {'wf_shared_class': 64} apply_bad= 8
+skel-rescue level= 143/200 w= {'w_210': 1, 'w_430': 51} apply_bad= 1
+{"event": "Z1_MITIGATION_WRITTEN", "out": "sidequest/results/z1_mitigation_s100_run1.json", "logic": {"B0_baseline_hash_match": true, "B0b_baseline_level_match": true, "B1_collapse_below_base": true, "B2_abstain_mitigates": true, "B2_decay_mitigates": true, "B2_cap_mitigates": true, "B2_mdl_mitigates": true, "B2_evguide_mitigates": true, "B3_no_exceed_rescue": true}}
+{"abort_reason": null, "elapsed_seconds": 724.502, "event": "end", "fan_pwm": 255, "fan_rpm": 9684, "max_temp_c": 32.956, "pid": 88524, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 31.846, "pvt_cmn_pvtc1_t1": 32.956, "pvt_cmn_pvtc1_t2": 32.406, "pvt_mcu_pvtc1_t1": 30.565, "pvt_mcu_pvtc1_t2": 30.195}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261208_231002_b2b05df0.log", "remote_trace": "logs/automation/remote_thermal/20261208_231002_b2b05df0.jsonl", "returncode": 0, "run_id": "20261208_231002_b2b05df0"}

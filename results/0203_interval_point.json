@@ -1,0 +1,253 @@
+{
+ "caliber": "interval-restricted query-point selection; no source change",
+ "rows": [
+  {
+   "acts": false,
+   "argmax_count": 0,
+   "delta": 1,
+   "disagree_interval": [
+    null,
+    null
+   ],
+   "dist_in_interval": {},
+   "err6": 1,
+   "family": "P",
+   "interval_points": 0,
+   "no_disagreement": true,
+   "seed": 257,
+   "x_star": null
+  },
+  {
+   "acts": false,
+   "argmax_count": 1,
+   "delta": 2,
+   "disagree_interval": [
+    0,
+    10
+   ],
+   "dist_in_interval": {
+    "0": 1.0,
+    "10": 7.0,
+    "2": 1.0,
+    "4": 3.0,
+    "6": 3.0,
+    "7": 4.0,
+    "8": 5.0,
+    "9": 6.0
+   },
+   "err6": 2,
+   "family": "P",
+   "interval_points": 8,
+   "seed": 257,
+   "x_star": 10
+  },
+  {
+   "acts": false,
+   "argmax_count": 0,
+   "delta": 3,
+   "disagree_interval": [
+    null,
+    null
+   ],
+   "dist_in_interval": {},
+   "err6": 3,
+   "family": "P",
+   "interval_points": 0,
+   "no_disagreement": true,
+   "seed": 257,
+   "x_star": null
+  },
+  {
+   "acts": false,
+   "argmax_count": 0,
+   "delta": 1,
+   "disagree_interval": [
+    null,
+    null
+   ],
+   "dist_in_interval": {},
+   "err6": 0,
+   "family": "N",
+   "interval_points": 0,
+   "no_disagreement": true,
+   "seed": 257,
+   "x_star": null
+  },
+  {
+   "acts": false,
+   "argmax_count": 1,
+   "delta": 2,
+   "disagree_interval": [
+    0,
+    10
+   ],
+   "dist_in_interval": {
+    "0": 1.0,
+    "10": 7.0,
+    "2": 1.0,
+    "4": 3.0,
+    "6": 3.0,
+    "7": 4.0,
+    "8": 5.0,
+    "9": 6.0
+   },
+   "err6": 0,
+   "family": "N",
+   "interval_points": 8,
+   "seed": 257,
+   "x_star": 10
+  },
+  {
+   "acts": false,
+   "argmax_count": 0,
+   "delta": 3,
+   "disagree_interval": [
+    null,
+    null
+   ],
+   "dist_in_interval": {},
+   "err6": 0,
+   "family": "N",
+   "interval_points": 0,
+   "no_disagreement": true,
+   "seed": 257,
+   "x_star": null
+  },
+  {
+   "acts": false,
+   "argmax_count": 0,
+   "delta": 1,
+   "disagree_interval": [
+    null,
+    null
+   ],
+   "dist_in_interval": {},
+   "err6": 1,
+   "family": "P",
+   "interval_points": 0,
+   "no_disagreement": true,
+   "seed": 263,
+   "x_star": null
+  },
+  {
+   "acts": false,
+   "argmax_count": 1,
+   "delta": 2,
+   "disagree_interval": [
+    0,
+    10
+   ],
+   "dist_in_interval": {
+    "0": 1.0,
+    "10": 7.0,
+    "2": 1.0,
+    "4": 3.0,
+    "6": 3.0,
+    "7": 4.0,
+    "8": 5.0,
+    "9": 6.0
+   },
+   "err6": 2,
+   "family": "P",
+   "interval_points": 8,
+   "seed": 263,
+   "x_star": 10
+  },
+  {
+   "acts": false,
+   "argmax_count": 0,
+   "delta": 3,
+   "disagree_interval": [
+    null,
+    null
+   ],
+   "dist_in_interval": {},
+   "err6": 3,
+   "family": "P",
+   "interval_points": 0,
+   "no_disagreement": true,
+   "seed": 263,
+   "x_star": null
+  },
+  {
+   "acts": false,
+   "argmax_count": 0,
+   "delta": 1,
+   "disagree_interval": [
+    null,
+    null
+   ],
+   "dist_in_interval": {},
+   "err6": 0,
+   "family": "N",
+   "interval_points": 0,
+   "no_disagreement": true,
+   "seed": 263,
+   "x_star": null
+  },
+  {
+   "acts": false,
+   "argmax_count": 1,
+   "delta": 2,
+   "disagree_interval": [
+    0,
+    10
+   ],
+   "dist_in_interval": {
+    "0": 1.0,
+    "10": 7.0,
+    "2": 1.0,
+    "4": 3.0,
+    "6": 3.0,
+    "7": 4.0,
+    "8": 5.0,
+    "9": 6.0
+   },
+   "err6": 0,
+   "family": "N",
+   "interval_points": 8,
+   "seed": 263,
+   "x_star": 10
+  },
+  {
+   "acts": false,
+   "argmax_count": 0,
+   "delta": 3,
+   "disagree_interval": [
+    null,
+    null
+   ],
+   "dist_in_interval": {},
+   "err6": 0,
+   "family": "N",
+   "interval_points": 0,
+   "no_disagreement": true,
+   "seed": 263,
+   "x_star": null
+  }
+ ],
+ "summary": {
+  "actions": {
+   "N": 0,
+   "P": 0
+  },
+  "baseline_err6": {
+   "N": 0,
+   "P": 12
+  },
+  "err6": {
+   "N": 0,
+   "P": 12
+  },
+  "intervals": [
+   "[0, 10]",
+   "[None, None]"
+  ],
+  "no_disagreement_tasks": 8,
+  "tasks": 12,
+  "x_star_equals_4": 0,
+  "x_star_values": [
+   10
+  ]
+ }
+}

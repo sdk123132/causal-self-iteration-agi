@@ -1,0 +1,147 @@
+{
+ "caliber": "two-point sequential query probe; no source change",
+ "rows": [
+  {
+   "acts": false,
+   "delta": 1,
+   "err6": 1,
+   "family": "P",
+   "gain1": 0.0,
+   "passing": 0,
+   "queries": 2,
+   "seed": 257
+  },
+  {
+   "acts": true,
+   "delta": 2,
+   "err6": 1,
+   "family": "P",
+   "gain1": 1.0,
+   "passing": 2,
+   "queries": 1,
+   "seed": 257
+  },
+  {
+   "acts": true,
+   "delta": 3,
+   "err6": 1,
+   "family": "P",
+   "gain1": 2.0,
+   "passing": 1,
+   "queries": 1,
+   "seed": 257
+  },
+  {
+   "acts": false,
+   "delta": 1,
+   "err6": 0,
+   "family": "N",
+   "gain1": 0.0,
+   "passing": 0,
+   "queries": 2,
+   "seed": 257
+  },
+  {
+   "acts": false,
+   "delta": 2,
+   "err6": 0,
+   "family": "N",
+   "gain1": -1.0,
+   "passing": 2,
+   "queries": 2,
+   "seed": 257
+  },
+  {
+   "acts": false,
+   "delta": 3,
+   "err6": 0,
+   "family": "N",
+   "gain1": -4.0,
+   "passing": 1,
+   "queries": 2,
+   "seed": 257
+  },
+  {
+   "acts": false,
+   "delta": 1,
+   "err6": 1,
+   "family": "P",
+   "gain1": 0.0,
+   "passing": 0,
+   "queries": 2,
+   "seed": 263
+  },
+  {
+   "acts": true,
+   "delta": 2,
+   "err6": 1,
+   "family": "P",
+   "gain1": 1.0,
+   "passing": 2,
+   "queries": 1,
+   "seed": 263
+  },
+  {
+   "acts": true,
+   "delta": 3,
+   "err6": 1,
+   "family": "P",
+   "gain1": 2.0,
+   "passing": 1,
+   "queries": 1,
+   "seed": 263
+  },
+  {
+   "acts": false,
+   "delta": 1,
+   "err6": 0,
+   "family": "N",
+   "gain1": 0.0,
+   "passing": 0,
+   "queries": 2,
+   "seed": 263
+  },
+  {
+   "acts": false,
+   "delta": 2,
+   "err6": 0,
+   "family": "N",
+   "gain1": -1.0,
+   "passing": 2,
+   "queries": 2,
+   "seed": 263
+  },
+  {
+   "acts": false,
+   "delta": 3,
+   "err6": 0,
+   "family": "N",
+   "gain1": -4.0,
+   "passing": 1,
+   "queries": 2,
+   "seed": 263
+  }
+ ],
+ "summary": {
+  "actions": {
+   "N": 0,
+   "P": 4
+  },
+  "err6": {
+   "N": 0,
+   "P": 6
+  },
+  "no_query_reference": {
+   "N_err6": 0,
+   "P_err6": 12
+  },
+  "queries_mean": 1.67,
+  "queries_total": 20,
+  "single_query_reference": {
+   "N_err6": 0,
+   "P_err6": 6,
+   "queries_mean": 1.0
+  },
+  "tasks": 12
+ }
+}

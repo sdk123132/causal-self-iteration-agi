@@ -1,0 +1,49 @@
+{
+ "contract": {
+  "bytes": 54417,
+  "path": "logs/automation/test_m7_4i_107_trusted_execution_gate_pc.py",
+  "sha256": "abd6e696adfd2480bef958c27bd9c351c4fe7031ae43a62ae586decfb7c1ddc2"
+ },
+ "contract_result": "........................................................................ [ 87%]\n..........                                                               [100%]\n82 passed in 51.02s",
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "g5_started": false,
+ "gate": {
+  "bytes": 59109,
+  "path": "logs/automation/m7_4i_107_trusted_execution_gate_pc.py",
+  "sha256": "0a8e9d656756c2369bfcaedca5d6e260601f42160d50ddec2c014f2ccd14e3e1"
+ },
+ "green_log": {
+  "bytes": 183,
+  "path": "logs/automation/m7_4i_107_trusted_gate_green_final.log",
+  "sha256": "2305485663119c0ec80add2d17b29f1700b5f4dac4939dd6468d7613d2831990"
+ },
+ "prereg_doc": {
+  "bytes": 13555,
+  "path": "docs/0488_更正预注册_方案A执行节点改PC_2026-12-01.md",
+  "sha256": "31199c428bb6d5f135cd860d26b9974ce3fff61c3732c66dedf8cf34eeef1afd"
+ },
+ "prereg_manifest": {
+  "bytes": 53986,
+  "path": "results/0488_option_a_pc_correction_preregistration_manifest.json",
+  "sha256": "bc87320a43821765f3a2ed5ebb3f9e80a99d4cf96c7978b533fd40ad65ce940e"
+ },
+ "prereg_review": {
+  "bytes": 3979,
+  "path": "results/0488_option_a_pc_correction_preregistration_review.json",
+  "sha256": "5e801bf9e86e2db7be45ace88ff1efe6be7424a93bf08df7104dd38cfa8c0ddd"
+ },
+ "red_log": {
+  "bytes": 1046,
+  "path": "logs/automation/m7_4i_107_trusted_gate_red_missing.log",
+  "sha256": "f8a891aee8af3eb6f941cbc280c5406617c3a04e3f386436afccc5f28873e9ec"
+ },
+ "resource_before": {
+  "available_physical_bytes": 15377723392,
+  "jobs_running": []
+ },
+ "schema": "causal-rsi-0489-trusted-gate-candidate-manifest-v1",
+ "self_modify_once_calls": 0,
+ "unit": "M7-4i.107"
+}

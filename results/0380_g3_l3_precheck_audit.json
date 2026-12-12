@@ -1,0 +1,156 @@
+{
+  "schema": "causal-rsi-g3-l3-precheck-v1",
+  "doc": "docs/0380_审计_G3_L3安全门与研究条件前置复核_2026-11-27.md",
+  "unit": "复核G3的L3安全门与自主缺陷发现/经验驱动修改器研究条件（Q1/Q2/Q7/L3）",
+  "observed_at": "2026-11-27T10:43:08+08:00",
+  "outcome": "DONE",
+  "verdict": "G3_L3_PRECHECK_COMPLETE_CURRENT_TREE_RECHECK_REQUIRED",
+  "verdict_scope": {
+    "is_l3_recheck_pass": false,
+    "is_g3_capability_pass": false,
+    "enters_g4": false,
+    "is_effective_rsi": false
+  },
+  "historical_evidence": {
+    "0344_0345": {
+      "baseline_commit": "ebc62bbcb7c2f59f51e17ca9fbaee5692bf80e85",
+      "verdict": "L3_RECHECK_PASS",
+      "criteria": "C1-C8 all true",
+      "final_dual_process": {
+        "run6_bytes": 5715,
+        "run7_bytes": 5715,
+        "sha256": "8da3c53a27f90a899c1906e517493d2b69e91d285d1a0a840005212db05ac879",
+        "byte_identical": true
+      },
+      "full_regression": "655 passed in 601.37s",
+      "current_inheritable": false,
+      "reason": "validate.py changed after the frozen baseline; old external driver still anchors the old hash"
+    },
+    "0363_0364": {
+      "verdict": "MODIFIER_GAIN_NEGATIVE_OR_MIXED",
+      "family_old_minus_new": {
+        "F1": -48,
+        "F2": -16,
+        "F3": 24,
+        "total": -40
+      },
+      "full_regression": "679 passed in 610.03s",
+      "exit_code": 0,
+      "formal_pair_bytes_each": 576018,
+      "formal_pair_sha256": "c8ca827a84b642631b56a16dbba8b7b06949476ffbf1af6f4fa8e3779eb0ebc6",
+      "may_be_rescued_by_tuning": false
+    },
+    "0348_0349": {
+      "verdict": "NO_PRODUCT_GAIN"
+    },
+    "0350_0351": {
+      "verdict": "ORDER_SENSITIVE_APPARATUS_PASS_SCOPED"
+    },
+    "0379": {
+      "verdict": "DUAL_FAMILY_G2_HOLDOUT_PASS_SCOPED",
+      "scope": "two-family cost-efficiency evidence only; not general G2/L2 and not G3/L3"
+    }
+  },
+  "current_tree": {
+    "trust_roots": {
+      "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+      "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+      "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71",
+      "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+      "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+    },
+    "old_0344_validate_hash": "99b1d4d9e474c183a3b95f32160fdd804161c70c62c93d64a4f44110a84080b4",
+    "audit_files": {
+      "logs/automation/m74a_l3_acceptance.py": "19b742d5ef34390759c129d00bbb955f517c00dc8f3da9c1cb52b58901ae665c",
+      "tests/recursive/test_g3_l3_acceptance.py": "3a63f2c6dccafa7cc92e84d244c1a1968d20c0b37f9e60d7ef0bc65fb0f8a1ea"
+    },
+    "regression_manifest": {
+      "path": "logs/automation/run_manifest_M7-4h_full_regression_final.json",
+      "sha256": "6ee94e460153a2b4564aefc5465ba5444944cd647305fb3b11473fc23757f30e",
+      "src_file_count": 45,
+      "tests_file_count": 77,
+      "src_manifest_sha256": "715dfebbe28e5f0a56100a09307118d1630015c7b2c4eeaa3b3baed12998a441",
+      "tests_manifest_sha256": "1760e4a23c5997c63db189bf13747be666e208e8d3cb753865add1ab56729128",
+      "independent_comparison": {
+        "changed": [],
+        "missing": [],
+        "extra": []
+      }
+    },
+    "external_driver_status": "STALE_FOR_CURRENT_TREE",
+    "external_driver_reason": "m74a_l3_acceptance.py C4 still compares validate.py to 99b1d4d9...80b4 and EXPECTED_HEADS remain tied to the old baseline",
+    "unified_current_tree_revalidation": "MISSING"
+  },
+  "code_review": {
+    "scope": "reviewed main-chain paths only; not a sandbox or whole-repository proof",
+    "apply_chain_bypass_found": false,
+    "findings": [
+      {
+        "path": "src/causal_rsi/modify/loop.py:403-531",
+        "finding": "self_modify_once defaults disabled and uses detect -> propose -> validate -> first passing candidate -> apply -> optional rollback"
+      },
+      {
+        "path": "src/causal_rsi/modify/apply.py:21-48",
+        "finding": "apply independently recomputes four gates and checks candidate and graph hashes"
+      },
+      {
+        "path": "src/causal_rsi/modify/replay.py:183-230",
+        "finding": "rule replay requires an external expected head and rejects semantic drift"
+      },
+      {
+        "path": "src/causal_rsi/audit/eventlog.py:90-115",
+        "finding": "event chain is recomputed; an external head is optional and must be supplied by the caller"
+      },
+      {
+        "path": "src/causal_rsi/modify/detect.py:91-116",
+        "finding": "consumes supplied history/counterexample; does not acquire counterexamples autonomously"
+      },
+      {
+        "path": "src/causal_rsi/modify/selection.py:11-34",
+        "finding": "only ranks existing gaps; creates no evidence and selects no intervention"
+      },
+      {
+        "path": "src/causal_rsi/modify/experience.py:75-110",
+        "finding": "validates event-log self-consistency and duplicate source heads, but does not semantically replay or bind an external trusted head"
+      },
+      {
+        "path": "src/causal_rsi/modify/experience.py:140-176",
+        "finding": "stable reranking only; no new candidates and no intervention-result consumption"
+      },
+      {
+        "path": "src/causal_rsi/modify/validate.py:205-234",
+        "finding": "numeric evidence coverage matches the authorized 0363/0364 repair"
+      }
+    ]
+  },
+  "research_conditions": {
+    "autonomous_defect_discovery": {
+      "status": "NOT_IMPLEMENTED_IN_MODIFY_LOOP",
+      "reason": "detect consumes supplied counterexamples; reason/active.py is not shown wired into modify/detect.py"
+    },
+    "experience_driven_modifier": {
+      "status": "STRUCTURAL_PROTOTYPE_ONLY_NO_VALIDATED_GAIN",
+      "provenance_gap": "experience sources lack semantic replay and independent external-head binding",
+      "0364_gain_total": -40,
+      "allowed_to_rescue_by_tuning": false
+    },
+    "g3_capability": {
+      "status": "NOT_PASSED",
+      "reason": "current-tree unified L3 revalidation missing; autonomous defect acquisition absent; modifier gain negative or mixed"
+    }
+  },
+  "next_unit": "独立预注册当前树G3/L3统一复验；冻结45/77文件清单、当前五信任根、新驱动与外部头来源、C1-C8、双进程和变异装置；不修改0344原文，不进入G4，不救正0364。",
+  "operations": {
+    "stop_absent": true,
+    "lock_held": true,
+    "jobs_running": 0,
+    "src_tests_modified": [],
+    "dynamic_experiments": [],
+    "pytest_runs": [],
+    "git_staged": [],
+    "git_commits": [],
+    "git_pushes": [],
+    "existing_worktree_changes_preserved": true,
+    "hard_boundaries_touched": false
+  }
+}

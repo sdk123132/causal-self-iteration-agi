@@ -1,0 +1,93 @@
+{
+ "I1_offspring_covered": 3,
+ "I2_four_gates": true,
+ "I3_replay_identical": true,
+ "T": 2,
+ "mut_right_only": {
+  "applied_eval": null,
+  "arm": "M_new_mut_right_only",
+  "candidates": [
+   "right_only"
+  ],
+  "gates": [
+   {
+    "cand": "right_only",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      false,
+      "history_coverage_regressed"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": false
+   }
+  ],
+  "status": "no_valid_candidate"
+ },
+ "mut_status": "no_valid_candidate",
+ "new": {
+  "applied_eval": {
+   "covered": 3,
+   "mae": 0.0,
+   "n": 3
+  },
+  "arm": "M_new_interaction",
+  "candidates": [
+   "piecewise_fit"
+  ],
+  "gates": [
+   {
+    "cand": "piecewise_fit",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      true,
+      "ok"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": true
+   }
+  ],
+  "status": "applied"
+ },
+ "old": {
+  "applied_eval": null,
+  "arm": "M_old_propose",
+  "candidates": [],
+  "gates": [],
+  "status": "propose_failed"
+ },
+ "schema": "causal-rsi-0705-interaction-exchange-v1",
+ "trace_sha": "6de6901e1d8a5ba81a8db322f6221115acb1f95ca2b1345f51dc84da5dae59d8",
+ "verdict": "SRC_MODIFIER_EXCHANGE_INTERACTION_SCOPED"
+}

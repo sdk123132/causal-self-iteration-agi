@@ -1,0 +1,80 @@
+{
+ "candidate_manifest": {
+  "bytes": 1848,
+  "path": "results/0489_adaptive_trusted_gate_candidate_manifest.json",
+  "sha256": "1bc438f2ccf52d0b7eaf4a885b509b7f8b9240c6da6ef0037c1be529c5b6653b"
+ },
+ "contract": {
+  "bytes": 54417,
+  "path": "logs/automation/test_m7_4i_107_trusted_execution_gate_pc.py",
+  "sha256": "abd6e696adfd2480bef958c27bd9c351c4fe7031ae43a62ae586decfb7c1ddc2"
+ },
+ "contract_result": "........................................................................ [ 87%]\n..........                                                               [100%]\n82 passed in 61.71s (0:01:01)",
+ "dry_run_exit": 0,
+ "dry_run_verdict": "READ_ONLY_DRY_RUN_PASS",
+ "dynamic_count_checks": {
+  "pre_dynamic_zero": true,
+  "run1_8_8_40_1": true,
+  "run2_16_16_80_2": true,
+  "unknown_after_start_null": true
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "formal_outputs_absent": true,
+ "formal_runs": 0,
+ "g5_started": false,
+ "gate": {
+  "bytes": 59077,
+  "path": "logs/automation/m7_4i_107_trusted_execution_gate_pc.py",
+  "sha256": "611b124235aeae626f52f30765c31b292a052266e1d457938ccadbc80685412e"
+ },
+ "input_binding_checks": {
+  "adjudicate": true,
+  "check": true,
+  "dry-run": true,
+  "run1": true,
+  "run2": true
+ },
+ "mutation_matrix": {
+  "M1": true,
+  "M10": true,
+  "M11": true,
+  "M12": true,
+  "M2": true,
+  "M3": true,
+  "M4": true,
+  "M5": true,
+  "M6": true,
+  "M7": true,
+  "M8": true,
+  "M9": true
+ },
+ "red_exit": 2,
+ "resource_after": {
+  "available_physical_bytes": 16432676864,
+  "jobs_running": []
+ },
+ "resource_before": {
+  "available_physical_bytes": 15939022848,
+  "jobs_running": []
+ },
+ "schema": "causal-rsi-0489-trusted-gate-static-check-v1",
+ "self_modify_once_calls": 0,
+ "snapshot_differences": {
+  "added": [],
+  "changed": [],
+  "deleted": []
+ },
+ "terminal_set_checks": {
+  "186": true,
+  "187": true,
+  "219": true,
+  "220": true,
+  "221": true
+ },
+ "unit": "M7-4i.107",
+ "verdict": "TRUSTED_GATE_STATIC_PASS",
+ "windows_concurrency_checks": {
+  "test_windows_independent_child_write_delete_rename_denied_and_unlocked_control": true
+ }
+}

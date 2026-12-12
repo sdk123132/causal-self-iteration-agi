@@ -1,0 +1,317 @@
+{
+ "run1_run2_byte_identical": true,
+ "sha256": "55df5fe207d2d2833d360d51383e41f37b056587b3b2f1dfd1d52d7680ad39f3",
+ "verdict": "INDEPENDENT_RECOMPUTE_PASS",
+ "versions": {
+  "estimated_both": {
+   "active": {
+    "brier": 0.7174183426427818,
+    "joint": 0.39,
+    "losses": {
+     "fixed": 2,
+     "random": 2
+    },
+    "paired_effects": {
+     "fixed": {
+      "losses": 49,
+      "mean_joint_diff": 0.013333333333333334,
+      "n_tasks": 300,
+      "ties": 198,
+      "wins": 53
+     },
+     "random": {
+      "losses": 48,
+      "mean_joint_diff": 0.03,
+      "n_tasks": 300,
+      "ties": 195,
+      "wins": 57
+     }
+    },
+    "per_var": 0.6233333333333333,
+    "reach": 7,
+    "wins": {
+     "fixed": 3,
+     "random": 3
+    }
+   },
+   "fixed": {
+    "brier": 0.6885567383569905,
+    "joint": 0.37666666666666665,
+    "losses": {
+     "fixed": 2,
+     "random": 2
+    },
+    "paired_effects": {},
+    "per_var": 0.6183333333333334,
+    "reach": 7,
+    "wins": {
+     "fixed": 3,
+     "random": 3
+    }
+   },
+   "random": {
+    "brier": 0.6663204486448295,
+    "joint": 0.36,
+    "losses": {
+     "fixed": 2,
+     "random": 2
+    },
+    "paired_effects": {},
+    "per_var": 0.6133333333333334,
+    "reach": 7,
+    "wins": {
+     "fixed": 3,
+     "random": 3
+    }
+   }
+  },
+  "known_both": {
+   "active": {
+    "brier": 0.23842534478811764,
+    "joint": 0.73,
+    "losses": {
+     "fixed": 0,
+     "random": 0
+    },
+    "paired_effects": {
+     "fixed": {
+      "losses": 27,
+      "mean_joint_diff": 0.07333333333333333,
+      "n_tasks": 300,
+      "ties": 224,
+      "wins": 49
+     },
+     "random": {
+      "losses": 32,
+      "mean_joint_diff": 0.14,
+      "n_tasks": 300,
+      "ties": 194,
+      "wins": 74
+     }
+    },
+    "per_var": 0.8550000000000001,
+    "reach": 6,
+    "wins": {
+     "fixed": 5,
+     "random": 5
+    }
+   },
+   "fixed": {
+    "brier": 0.3191268220669687,
+    "joint": 0.6566666666666666,
+    "losses": {
+     "fixed": 0,
+     "random": 0
+    },
+    "paired_effects": {},
+    "per_var": 0.8133333333333332,
+    "reach": 7,
+    "wins": {
+     "fixed": 5,
+     "random": 5
+    }
+   },
+   "random": {
+    "brier": 0.3312882241848947,
+    "joint": 0.5900000000000001,
+    "losses": {
+     "fixed": 0,
+     "random": 0
+    },
+    "paired_effects": {},
+    "per_var": 0.78,
+    "reach": 7,
+    "wins": {
+     "fixed": 5,
+     "random": 5
+    }
+   }
+  },
+  "known_fit_unknown_query": {
+   "active": {
+    "brier": 0.25647970440307655,
+    "joint": 0.7266666666666667,
+    "losses": {
+     "fixed": 0,
+     "random": 0
+    },
+    "paired_effects": {
+     "fixed": {
+      "losses": 32,
+      "mean_joint_diff": 0.07,
+      "n_tasks": 300,
+      "ties": 215,
+      "wins": 53
+     },
+     "random": {
+      "losses": 25,
+      "mean_joint_diff": 0.13666666666666666,
+      "n_tasks": 300,
+      "ties": 209,
+      "wins": 66
+     }
+    },
+    "per_var": 0.85,
+    "reach": 6,
+    "wins": {
+     "fixed": 5,
+     "random": 5
+    }
+   },
+   "fixed": {
+    "brier": 0.3191268220669687,
+    "joint": 0.6566666666666666,
+    "losses": {
+     "fixed": 0,
+     "random": 0
+    },
+    "paired_effects": {},
+    "per_var": 0.8133333333333332,
+    "reach": 7,
+    "wins": {
+     "fixed": 5,
+     "random": 5
+    }
+   },
+   "random": {
+    "brier": 0.3312882241848947,
+    "joint": 0.5900000000000001,
+    "losses": {
+     "fixed": 0,
+     "random": 0
+    },
+    "paired_effects": {},
+    "per_var": 0.78,
+    "reach": 7,
+    "wins": {
+     "fixed": 5,
+     "random": 5
+    }
+   }
+  },
+  "unknown_both": {
+   "active": {
+    "brier": 0.7055266938714893,
+    "joint": 0.3466666666666667,
+    "losses": {
+     "fixed": 2,
+     "random": 0
+    },
+    "paired_effects": {
+     "fixed": {
+      "losses": 31,
+      "mean_joint_diff": 0.043333333333333335,
+      "n_tasks": 300,
+      "ties": 225,
+      "wins": 44
+     },
+     "random": {
+      "losses": 20,
+      "mean_joint_diff": 0.10666666666666667,
+      "n_tasks": 300,
+      "ties": 228,
+      "wins": 52
+     }
+    },
+    "per_var": 0.5966666666666667,
+    "reach": 7,
+    "wins": {
+     "fixed": 3,
+     "random": 4
+    }
+   },
+   "fixed": {
+    "brier": 0.7604239090640685,
+    "joint": 0.30333333333333334,
+    "losses": {
+     "fixed": 2,
+     "random": 0
+    },
+    "paired_effects": {},
+    "per_var": 0.54,
+    "reach": 7,
+    "wins": {
+     "fixed": 3,
+     "random": 4
+    }
+   },
+   "random": {
+    "brier": 0.7854809974427118,
+    "joint": 0.24,
+    "losses": {
+     "fixed": 2,
+     "random": 0
+    },
+    "paired_effects": {},
+    "per_var": 0.5033333333333333,
+    "reach": 7,
+    "wins": {
+     "fixed": 3,
+     "random": 4
+    }
+   }
+  },
+  "unknown_fit_known_query": {
+   "active": {
+    "brier": 0.7219782330146889,
+    "joint": 0.3466666666666667,
+    "losses": {
+     "fixed": 0,
+     "random": 0
+    },
+    "paired_effects": {
+     "fixed": {
+      "losses": 24,
+      "mean_joint_diff": 0.043333333333333335,
+      "n_tasks": 300,
+      "ties": 239,
+      "wins": 37
+     },
+     "random": {
+      "losses": 21,
+      "mean_joint_diff": 0.10666666666666667,
+      "n_tasks": 300,
+      "ties": 226,
+      "wins": 53
+     }
+    },
+    "per_var": 0.595,
+    "reach": 7,
+    "wins": {
+     "fixed": 5,
+     "random": 4
+    }
+   },
+   "fixed": {
+    "brier": 0.7604239090640685,
+    "joint": 0.30333333333333334,
+    "losses": {
+     "fixed": 0,
+     "random": 0
+    },
+    "paired_effects": {},
+    "per_var": 0.54,
+    "reach": 7,
+    "wins": {
+     "fixed": 5,
+     "random": 4
+    }
+   },
+   "random": {
+    "brier": 0.7854809974427118,
+    "joint": 0.24,
+    "losses": {
+     "fixed": 0,
+     "random": 0
+    },
+    "paired_effects": {},
+    "per_var": 0.5033333333333333,
+    "reach": 7,
+    "wins": {
+     "fixed": 5,
+     "random": 4
+    }
+   }
+  }
+ }
+}

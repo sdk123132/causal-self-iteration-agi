@@ -1,0 +1,10 @@
+skel-D12 level= 9/50 apply_bad= 40 apply_true= 13
+class-lex level= 143/800 apply_bad= 30 apply_true= 9
+class-mdl level= 1/2 apply_bad= 12 apply_true= 34
+class-evg level= 517/800 apply_bad= 15 apply_true= 28
+skel-Baligned level= 563/800 apply_bad= 40 apply_true= 13
+skel-afffirst level= 529/800 apply_bad= 5 apply_true= 35
+skel-aff level= 277/400 apply_bad= 6 apply_true= 43
+WRITTEN sidequest/results/q3_afffirst_s100_run1.json logic= {"Q0_anchor_d12": true, "Q0_anchor_oracle": true, "Q0_anchor_all": true, "Q1_afffirst_rescues": true, "Q2_beats_prev_best": true, "Q3_negctrl_no_better": false, "Q4_no_exceed_oracle": true}
+{"abort_reason": null, "elapsed_seconds": 771.812, "event": "end", "fan_pwm": 255, "fan_rpm": 9756, "max_temp_c": 32.221, "pid": 184765, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 30.375, "pvt_cmn_pvtc1_t1": 32.221, "pvt_cmn_pvtc1_t2": 31.671, "pvt_mcu_pvtc1_t1": 29.095, "pvt_mcu_pvtc1_t2": 29.46}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_095001_1e0ad9f9.log", "remote_trace": "logs/automation/remote_thermal/20261209_095001_1e0ad9f9.jsonl", "returncode": 0, "run_id": "20261209_095001_1e0ad9f9"}

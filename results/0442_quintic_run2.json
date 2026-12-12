@@ -1,0 +1,144 @@
+{
+  "default_budget": {
+    "applied_body": {
+      "args": [
+        {
+          "args": [
+            {
+              "name": "x",
+              "type": "var"
+            },
+            {
+              "type": "lit",
+              "value": 16
+            }
+          ],
+          "op": "mul",
+          "type": "op"
+        },
+        {
+          "type": "lit",
+          "value": 2
+        }
+      ],
+      "op": "add",
+      "type": "op"
+    },
+    "boundary": "quintic rejected by resource budget; affine fallback applied",
+    "candidate_ids": [
+      "quintic_fit",
+      "counterexample_offset",
+      "affine_fit"
+    ],
+    "passed": [
+      false,
+      false,
+      true
+    ],
+    "status": "applied"
+  },
+  "fixture": {
+    "counterexample": {
+      "x": -2,
+      "y": -30,
+      "z": -60
+    },
+    "history": {
+      "x": 0,
+      "y": 2,
+      "z": 4
+    },
+    "probe": {
+      "x": 3
+    },
+    "truth": "x^5+2"
+  },
+  "flags": {
+    "exact_v12_meta": true,
+    "quadratic_target_enabled": true,
+    "quintic_target_enabled": true
+  },
+  "formal": {
+    "applied_body": {
+      "args": [
+        {
+          "args": [
+            {
+              "type": "lit",
+              "value": 1
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "x",
+                              "type": "var"
+                            },
+                            {
+                              "name": "x",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "x",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "name": "x",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "name": "x",
+                  "type": "var"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            }
+          ],
+          "op": "mul",
+          "type": "op"
+        },
+        {
+          "type": "lit",
+          "value": 2
+        }
+      ],
+      "op": "add",
+      "type": "op"
+    },
+    "candidate_ids": [
+      "quintic_fit",
+      "counterexample_offset",
+      "affine_fit"
+    ],
+    "event_log_head_hash": "1004a792f7e4f92c74e234f404b35268b73387e7a0acb0b063dfd4f02603b00a",
+    "passed": [
+      true,
+      false,
+      true
+    ],
+    "replay_zero_drift": true,
+    "status": "applied",
+    "trace_sha256": "2af0e9c2176422abb5c88c8573b2d98ff5b1e4476dd5550004dbec9243d750bf"
+  },
+  "schema": "causal-rsi-quintic-integration-v1",
+  "unbound_candidate_ids": [],
+  "verdict": "QUINTIC_INTEGRATION_VERIFIED"
+}

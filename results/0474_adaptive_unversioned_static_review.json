@@ -1,0 +1,21 @@
+{
+ "approved": true,
+ "blocking": 0,
+ "contract_seal_sha256": "c468b04dc54b0a6a4e7789980d7b90b5295109dd89da71360ad77b92e18d63f2",
+ "contract_sha256": "0d317b55f1201d3f0797ef7576a0b75a7fd2b0ff4806850ebf29d6a53e9bae29",
+ "driver_sha256": "b58c71e34e541809d7b5abe5879c6c8bf2b14887a0798574b39096fda9021fd0",
+ "full_green_log_sha256": "d962a9b61d458d1e0b7f956a465685a32cf79aba1d01f8399ed4b1d9755b7acc",
+ "implementation_manifest_sha256": "565449c5b71fa5a95cfcc635d0cf4e579512a74fe6303ebd6b52519efddaacef",
+ "non_blocking": 0,
+ "prereg_doc_sha256": "3134e9a01044c252da4acbbaeb0bf96c532765e4f6c35c68661c0998696d01c7",
+ "prereg_manifest_sha256": "b3d76619ed6a4986710ddf74d0ab044bb8d5cbe53b4c51a7dad068773d57e995",
+ "preseal_log_sha256": "8840815845102ca75a490bc83c2f162ffd92911ac6f5601e08fe5967bc87904e",
+ "red_missing_log_sha256": "39ada77411966bde85107d3494b0e2dca82fb80957db704b0053886c76757adf",
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0474-unversioned-static-review-v1",
+ "static_preflight_sha256": "93ce811b2d8fb17ff807424444f93d0ba0560211d0bcf596caf12fe4f2ccdada"
+}

@@ -1,0 +1,151 @@
+{
+ "schema": "causal-rsi-B-attribution-necessity-synthesis-v2",
+ "unit": "B-1 只读增益归因与必要条件合成（更正版）",
+ "charter": "00_CHARTER_B.md §9 第一个单元；更正依据为用户对 v1 的四点审计",
+ "date": "2026-11-29",
+ "mode": "READ_ONLY",
+ "supersedes": "results/B_attribution_necessity_synthesis_v1.json",
+ "v1_preserved": true,
+ "verdict": "DESCRIPTIVE_COVERAGE_ONLY",
+ "section_8_2_attribution_unreachable": true,
+ "work_hypothesis_status": "NOT_TESTED",
+ "corrections": [
+  {
+   "id": "R1",
+   "target": "v1 C7",
+   "finding": "C7（描述长度不随族数增长）就是 B §4.2 待检验的工作假设本身，把它当必要条件再用 N3/N4/N5/N6 违反它来支持假设，是循环论证；N5 是 reduced 族饱和，称其违反 C7 是定义性的。",
+   "additional": "P4–P7 的增益依赖 V11→V12 的逐类扩张（reduced-cubic 由 0408 证明需新增候选类；quintic 由 0439/0442 扩域），因此 P4–P7 也不满足 C7；v1 只检查 P1–P3，漏检 P4–P7。",
+   "action": "C7 从必要条件表移除，单列为待检验假设；不得在证据表中再次出现。"
+  },
+  {
+   "id": "R2",
+   "target": "v1 C1–C5",
+   "finding": "候选项全部是事后标注：先有 N6 失败，再写 C4 被违反，是把结果改名。必要条件必须有事前判定程序：拿到装置、不看结果即可判定是否满足。",
+   "action": "为每条候选项单列事前判定程序；给不出的降级为事后归因标签；判词降为描述性覆盖。"
+  },
+  {
+   "id": "R3",
+   "target": "v1 负例池",
+   "finding": "0349 是装置判别力不足，0364 的 M-score-sign 是装置失败，0394 是接口/支持域外，N1/N4/N5/N6 的能力部分才是能力不成立；三类混入同一负例池支撑条件，违反 AGENTS.md 的三类分开报告。",
+   "action": "负例按装置失败、接口未实现/支持域、能力不成立三类重分；任何条件不得跨类借用。"
+  },
+  {
+   "id": "R4",
+   "target": "v1 跨代归因",
+   "finding": "0412/0415 的 M1 为每族 1 次干预（点3）、M2 为每族 2 次（点3+点5），M2 每族多 1 次；+351376 未拆分策略贡献与干预次数贡献。",
+   "action": "新增最高优先单元：M1 等干预次数对照（M1+ 与 M2 同实际干预次数，保持预算上限相等），先预注册后执行；装置现成。"
+  }
+ ],
+ "pre_ex_post_audit": [
+  {
+   "id": "C1",
+   "post_hoc_label": "同起点可测差异",
+   "pre_judgeable_form": "两臂共享相同初始 artifact、同一证据、同一预算上限",
+   "pre_judgeable": true,
+   "negative_satisfaction": "N1/N2/N3/N4/N5/N6 全部满足该事前形式；无负例违反",
+   "result_label_only": "存在可观测留出差异（N1/N6 违反）",
+   "status": "methodology_constraint"
+  },
+  {
+   "id": "C2",
+   "post_hoc_label": "留出可判别、负迁移不计正",
+   "pre_judgeable_form": "留出族未参与开发且哈希冻结",
+   "pre_judgeable": true,
+   "negative_satisfaction": "N4/N5 的族均为冻结留出族，满足事前形式；无负例违反",
+   "result_label_only": "该族上存在可区分候选、负迁移被识别（N4/N5 违反）",
+   "status": "methodology_constraint"
+  },
+  {
+   "id": "C3",
+   "post_hoc_label": "判据可失败且独立裁决",
+   "pre_judgeable_form": "预注册判据、变异矩阵、独立评价器",
+   "pre_judgeable": true,
+   "negative_satisfaction": "全部负例均有预注册判据；0364 的 M-score-sign 是装置实现失败，不是判据不可失败",
+   "result_label_only": "装置假报正被独立复算纠正（N2）、能力链不可达（N3）",
+   "status": "methodology_constraint"
+  },
+  {
+   "id": "C4",
+   "post_hoc_label": "独立复现",
+   "pre_judgeable_form": "存在第二电池、跨参数重复或干净室计划",
+   "pre_judgeable": true,
+   "negative_satisfaction": "N6 有独立双跑；0349 无独立电池但失败机制与复现无关；无机制性负例违反",
+   "result_label_only": "第二电池/干净室复现成立（P5/P7/P8）、旧对照不可复现（N6）",
+   "status": "methodology_constraint"
+  },
+  {
+   "id": "C5",
+   "post_hoc_label": "增益可归因",
+   "pre_judgeable_form": "预注册归因分解与机制承重变异",
+   "pre_judgeable": true,
+   "negative_satisfaction": "多数负例有变异/契约检查；失败并非因缺归因计划",
+   "result_label_only": "增益归因到干预选择/搜索深度（P4–P7）、无可归因增益（N1/N2/N6）",
+   "status": "methodology_constraint"
+  }
+ ],
+ "conclusion": "没有任何一条候选条件同时满足（i）事前可判定、（ii）至少一个正例满足、（iii）至少一个负例违反。事前可判定项全部被负例满足（负例在同一方法学下失败），能区分正负例的表述全部是结果标签。按 B §8.2，归因不可达：当前证据不足以合成事前可判定的必要条件，不得强行出理论。",
+ "negative_classification": {
+  "apparatus_failure_or_no_discriminability": ["0349", "0364:M-score-sign"],
+  "interface_or_support_domain": ["0394:SB_propose_support_domain", "0394:SA_four_gate_cover"],
+  "capability_not_established": ["N1", "N4", "N5", "N6", "0364:capability_part"]
+ },
+ "crossgen_equal_intervention_gap": {
+  "verdict_now": "G4_CROSSGEN_ATTRIBUTION_OPEN",
+  "facts": {
+   "M1_interventions_per_family": 1,
+   "M2_interventions_per_family": 2,
+   "M1_total": 4,
+   "M2_total": 8,
+   "total_gain": "+351376",
+   "batches": ["0412:D5-D8", "0415:D9-D12"]
+  },
+  "required_control": "M1+：与 M2 实际干预次数相等（每族 2 次），但保持 M1 的固定判别策略，不使用 M2 的分歧点加深决策；预算上限相等",
+  "falsifiable_criteria": {
+   "gain_from_budget": "M1+ 达到 M2 的 +351376 或同量级正差 → 跨代增益主要由干预次数/预算解释，策略独立贡献未证",
+   "gain_from_strategy": "M2 > M1+ 且四族严格为正、总差为正 → 策略在等次数下有独立贡献",
+   "mixed": "M1+ 部分增益 → 按族/点分账，不得合并为单一正判词"
+  },
+  "status": "PREREGISTER_NEXT",
+  "scope": "仅 D 系 slope-anchored 4 次差装置；不外推 G5a/G5b"
+ },
+ "b2_design_correction": {
+  "withdrawn_design": "固定候选词汇与旗标后记录每新增族是否需新增模板/旗标/候选类",
+  "why_invalid": "固定表示后新增族必须新增表示是定义，曲线恒真，不能判死任何命题",
+  "restored_design": "冻结全部表示（模板、旗标、算子、候选类），禁止任何新增；给一个未预见且非同构的族，冻结时附非同构性证明；判据是行为：提出正确候选 → 假设削弱；propose_failed 或错候选 → 假设成立；描述长度曲线只作辅助记录",
+  "source": "00_CHARTER_B.md §4.3"
+ },
+ "counters": {
+  "new_experiments": 0,
+  "src_changes": 0,
+  "test_changes": 0,
+  "pytest_runs": 0,
+  "dynamic_calls": 0,
+  "g5_started": false
+ },
+ "next_units": [
+  {
+   "priority": 1,
+   "id": "B-1a",
+   "task": "跨代等干预次数对照预注册（M1+ vs M2，同实际干预次数、同预算上限）",
+   "requires_owner": false,
+   "note": "只预注册，不执行；执行需 S100 与完整预检"
+  },
+  {
+   "priority": 2,
+   "id": "B-2",
+   "task": "描述长度行为实验预注册（按 B §4.3 冻结表示+非同构族+行为判据）",
+   "requires_owner": true
+  },
+  {
+   "priority": 3,
+   "id": "A-0488",
+   "task": "方案 A 预留链静态实现",
+   "status": "pending"
+  }
+ ],
+ "limits": [
+  "v1 原文保留，不回改；本 v2 只更正判词与分类",
+  "不声称必要条件已合成、不声称表示根因成立、不声称 G4 跨代归因已闭合",
+  "全部结论限定在原判词范围"
+ ]
+}

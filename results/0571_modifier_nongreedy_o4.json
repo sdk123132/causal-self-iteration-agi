@@ -1,0 +1,135 @@
+{
+  "schema": "causal-rsi-0571-nongreedy-o4-v1",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-OPEN-04",
+  "doc": "0571",
+  "eval_set": "O4_open_8",
+  "n_eval": 8,
+  "g0_frozen_leaf": 3,
+  "g0_frozen_sse": "255398829061816/529",
+  "g0_reoptimized_leaf": 5,
+  "g0_reopt_sse": "47045790539972/529",
+  "generations": [
+    {
+      "gen": 0,
+      "tree": {
+        "leaf": 5
+      },
+      "sse": "47045790539972/529",
+      "leaf": 5,
+      "frozen_sse": "255398829061816/529",
+      "split": null
+    },
+    {
+      "gen": 1,
+      "tree": {
+        "feature": 0,
+        "threshold": "536779375/358599511273",
+        "left": {
+          "leaf": 5
+        },
+        "right": {
+          "leaf": 3
+        }
+      },
+      "sse": "23606954149316/529",
+      "split": {
+        "fi": 0,
+        "thr": "536779375/358599511273",
+        "Lm": 5,
+        "Rm": 3,
+        "gain": "44307819264",
+        "path": []
+      },
+      "gain": "44307819264"
+    },
+    {
+      "gen": 2,
+      "tree": {
+        "feature": 0,
+        "threshold": "536779375/358599511273",
+        "left": {
+          "feature": 0,
+          "threshold": "-14850126/13922111251",
+          "left": {
+            "leaf": 4
+          },
+          "right": {
+            "leaf": 5
+          }
+        },
+        "right": {
+          "leaf": 3
+        }
+      },
+      "sse": "22152206519236/529",
+      "split": {
+        "fi": 0,
+        "thr": "-14850126/13922111251",
+        "Lm": 4,
+        "Rm": 5,
+        "gain": "2749995520",
+        "path": [
+          "L"
+        ]
+      },
+      "gain": "2749995520"
+    }
+  ],
+  "split_history": [
+    {
+      "fi": 0,
+      "thr": "536779375/358599511273",
+      "Lm": 5,
+      "Rm": 3,
+      "gain": "44307819264",
+      "path": []
+    },
+    {
+      "fi": 0,
+      "thr": "-14850126/13922111251",
+      "Lm": 4,
+      "Rm": 5,
+      "gain": "2749995520",
+      "path": [
+        "L"
+      ]
+    }
+  ],
+  "final_tree": {
+    "feature": 0,
+    "threshold": "536779375/358599511273",
+    "left": {
+      "feature": 0,
+      "threshold": "-14850126/13922111251",
+      "left": {
+        "leaf": 4
+      },
+      "right": {
+        "leaf": 5
+      }
+    },
+    "right": {
+      "leaf": 3
+    }
+  },
+  "final_sse": "22152206519236/529",
+  "hit_count": 6,
+  "picks": {
+    "O4-P3-20": 5,
+    "O4-P3-22": 4,
+    "O4-P4-36": 4,
+    "O4-P4-38": 4,
+    "O4-P5-160": 5,
+    "O4-P5-170": 5,
+    "O4-P6-24": 3,
+    "O4-P6-26": 3
+  },
+  "g1_sse": "23606954149316/529",
+  "g2_sse": "22152206519236/529",
+  "g3_sse": "22152206519236/529",
+  "g3_tree_equals_g2_tree": true,
+  "g0_frozen_matches_baseline": true,
+  "final_matches_baseline": true,
+  "verdict": "MODIFIER_NONGREEDY_O4_GAIN_PARTIAL_P3_CONFLATED_SCOPED",
+  "byte_identical": true
+}

@@ -1,0 +1,27 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "local_poly_includes_observations",
+   "target_output": "2 failed, 1 passed in 0.34s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "abstain_constant",
+   "target_output": "1 failed in 0.34s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "reload_skips_encoder",
+   "target_output": "1 failed in 0.35s"
+  }
+ ],
+ "original_sha256": "136a0e5fd929fd8a2dbd710e17a426bcd82663865a297439385faebdcb57b8a6",
+ "restored_sha256": "136a0e5fd929fd8a2dbd710e17a426bcd82663865a297439385faebdcb57b8a6",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "15 passed in 0.34s",
+ "schema": "causal-rsi-0618-multivariable-mutations-v1"
+}

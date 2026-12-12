@@ -1,0 +1,12 @@
+{
+ "schema": "causal-rsi-0729-bald-mutations-v1",
+ "cases": [
+  {
+   "name": "bald_reversed",
+   "base_active_acc": 0.94,
+   "mut_active_acc": 0.9,
+   "red": true
+  }
+ ],
+ "all_red": true
+}

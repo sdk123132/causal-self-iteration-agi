@@ -1,0 +1,116 @@
+{
+ "active_variable_counts": {
+  "X": 3000,
+  "Z": 3000
+ },
+ "boundary": "仅限三变量固定结构族、非线性边函数、41点网格、等起点等预算；不判图发现／开放域／优先变量偏好／RSI。",
+ "byte_identical": true,
+ "checks": {
+  "Q1_equal_start_equal_budget_10": true,
+  "Q2_selection_witness": true,
+  "Q3_active_better_075": true,
+  "Q4a_effective_targets_085": true,
+  "Q4b_zero_effect_targets_20": true,
+  "Q5_posterior_consistency": true,
+  "Q6_mutations_and_restore": true,
+  "runs_byte_identical": true
+ },
+ "global_mse": {
+  "active": 0.0006864807907601032,
+  "fixed": 0.014134299936188208,
+  "random": 0.04382498847509371
+ },
+ "mutation_sha256": "2d9d34ee0b9263a870e226173ecbc068e68bde9c745e9f59ad16c55eb736b408",
+ "per_structure_target": {
+  "chain": {
+   "x": {
+    "effective": true,
+    "mse": {
+     "active": 0.0017553984628785918,
+     "fixed": 0.08959628004673337,
+     "random": 0.18978125209993968
+    },
+    "ratio": 0.019592314122449918
+   },
+   "z": {
+    "effective": true,
+    "mse": {
+     "active": 0.0005779377102499298,
+     "fixed": 0.00782365658722326,
+     "random": 0.04850725452288561
+    },
+    "ratio": 0.07387053659713981
+   }
+  },
+  "collider": {
+   "x": {
+    "effective": false,
+    "mse": {
+     "active": 0.0005171092932709844,
+     "fixed": 0.0003347394302357605,
+     "random": 0.0019471218144826953
+    },
+    "ratio": 1.544811416171614
+   },
+   "z": {
+    "effective": false,
+    "mse": {
+     "active": 0.0004928559618195189,
+     "fixed": 0.0004132324253703512,
+     "random": 0.0037047596196439756
+    },
+    "ratio": 1.1926846286997124
+   }
+  },
+  "direct": {
+   "x": {
+    "effective": true,
+    "mse": {
+     "active": 0.0005967193757047666,
+     "fixed": 0.006763599247542851,
+     "random": 0.051945940114685604
+    },
+    "ratio": 0.08822512302477839
+   },
+   "z": {
+    "effective": false,
+    "mse": {
+     "active": 0.0005110643948294006,
+     "fixed": 0.00040563680289754843,
+     "random": 0.003878318275659791
+    },
+    "ratio": 1.2599063772782964
+   }
+  },
+  "fork": {
+   "x": {
+    "effective": false,
+    "mse": {
+     "active": 0.0005214567576846075,
+     "fixed": 0.0004240469681601186,
+     "random": 0.00337606855114648
+    },
+    "ratio": 1.2297146232341587
+   },
+   "z": {
+    "effective": true,
+    "mse": {
+     "active": 0.0005193043696430247,
+     "fixed": 0.007313207981342424,
+     "random": 0.04745919280230588
+    },
+    "ratio": 0.0710091072164066
+   }
+  }
+ },
+ "ratios": {
+  "active_over_fixed": 0.04856843238500257,
+  "active_over_random": 0.015664140816608288
+ },
+ "run_sha256": [
+  "3ff28eaacea2b06944b753390ca0d89e86c279a789f79865a10a8e2b336d1de8",
+  "3ff28eaacea2b06944b753390ca0d89e86c279a789f79865a10a8e2b336d1de8"
+ ],
+ "schema": "causal-rsi-0625-c2b-independent-adjudication-v1",
+ "verdict": "ACTIVE_VARIABLE_AND_QUESTION_PASS_SCOPED"
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "causal-rsi-0600-adjudication-v1",
+  "run1_sha256": "f9bf9b6a770b3505771235a199d7ae53a23b7d52d97637a3016bc7532b2cab46",
+  "checks": [
+    {
+      "name": "A1_byte_identical",
+      "pass": true,
+      "detail": "run1=2841B run2=2841B"
+    },
+    {
+      "name": "A2_MANY1_pt3_Q5",
+      "pass": true,
+      "detail": "pt3=['Q5']"
+    },
+    {
+      "name": "A3_MANY1_pt4_none",
+      "pass": true,
+      "detail": "pt4=[]"
+    },
+    {
+      "name": "A4_SSE5_lt_SSE4_lt_SSE3",
+      "pass": true,
+      "detail": "@5=53778064 @4=72058660 @3=79207780"
+    },
+    {
+      "name": "A5_MANY1_fi0_pos",
+      "pass": true,
+      "detail": "fi0=1/3124"
+    },
+    {
+      "name": "A6_MANY1_picked_3",
+      "pass": true,
+      "detail": "picked=3 (true=5, misclassified)"
+    },
+    {
+      "name": "A7_G3_lt_G2",
+      "pass": true,
+      "detail": "G2=3242996212962/529 G3=2962134352994/529"
+    },
+    {
+      "name": "A8_MANY_with_P3_not_P5",
+      "pass": true,
+      "detail": "with_P3=True with_P5=False"
+    },
+    {
+      "name": "A9_final_hits_6_8",
+      "pass": true,
+      "detail": "hits=6/8"
+    },
+    {
+      "name": "A10_byte_identical_flag",
+      "pass": true,
+      "detail": "flag=True"
+    }
+  ],
+  "all_pass": true,
+  "verdict": "ESCAPE_PARTIAL_GAIN_MECHANISM_CONFLICT_SCOPED"
+}

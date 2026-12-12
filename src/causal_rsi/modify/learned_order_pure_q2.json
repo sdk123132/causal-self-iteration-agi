@@ -1,0 +1,8 @@
+{
+  "schema": "causal-rsi-learned-order-v1",
+  "rule_id": "pure_q2_quadratic_first",
+  "q_a_exact": "2",
+  "source_result_sha256": "24cfc3f4d71c1337780425337b3977358a8d726cb55b6808fc540e97bec76ccc",
+  "history_result_sha256": "9e565f94cad035a64eb7cf283384d0f7f65bcb0c34ed8fc643d197359f831a94",
+  "scope": "single-input quadratic_fit versus affine_fit ordering; no truth/holdout access"
+}

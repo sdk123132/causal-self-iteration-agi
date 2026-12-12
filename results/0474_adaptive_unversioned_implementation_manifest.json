@@ -1,0 +1,263 @@
+{
+ "allowed_constant_updates": [
+  "FORMAL_MANIFEST_PATH",
+  "FORMAL_MANIFEST_SHA256",
+  "FORMAL_CONTRACT_PATH",
+  "FORMAL_EXECUTION_PREFLIGHT_PATH",
+  "FORMAL_REVIEW_PATH",
+  "FORMAL_STATIC_PREFLIGHT_PATH",
+  "ARTIFACT_PREFIX"
+ ],
+ "ast_diff": {
+  "changed_nodes": "38 exact str Constant replacement rows (35 active, 3 inactive audit rows) and seven top-level constant values only",
+  "classes_zero_diff_after_allowed_changes": true,
+  "functions_zero_diff_after_allowed_changes": true
+ },
+ "baseline_contract": {
+  "bytes": 34358,
+  "path": "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py",
+  "sha256": "7323eef62fa970fa781ebaabb1ea991f62960489237fed662adb44adb5a85219"
+ },
+ "baseline_driver": {
+  "bytes": 72111,
+  "path": "logs/automation/m7_4i_85_schemasafe_adaptive_committee.py",
+  "sha256": "44519e16ef8d0f4f566fadc44d6ed976f1405fa4617e49b93d8fa469b73c0bbc"
+ },
+ "contract": {
+  "bytes": 34369,
+  "path": "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py",
+  "sha256": "0d317b55f1201d3f0797ef7576a0b75a7fd2b0ff4806850ebf29d6a53e9bae29"
+ },
+ "contract_seal_sha256": "c468b04dc54b0a6a4e7789980d7b90b5295109dd89da71360ad77b92e18d63f2",
+ "driver": {
+  "bytes": 72130,
+  "path": "logs/automation/m7_4i_91_unversioned_adaptive_committee.py",
+  "sha256": "b58c71e34e541809d7b5abe5879c6c8bf2b14887a0798574b39096fda9021fd0"
+ },
+ "expected_boolean_keys": [
+  "N1_all_typed_int",
+  "N1_coefficients",
+  "N1_corrected_score",
+  "N1_correction_ledger",
+  "N1_four_gates_static",
+  "N1_query",
+  "N1_single_gap",
+  "N2_all_typed_int",
+  "N2_coefficients",
+  "N2_corrected_score",
+  "N2_correction_ledger",
+  "N2_four_gates_static",
+  "N2_query",
+  "N2_single_gap",
+  "N3_all_typed_int",
+  "N3_coefficients",
+  "N3_corrected_score",
+  "N3_correction_ledger",
+  "N3_four_gates_static",
+  "N3_query",
+  "N3_single_gap",
+  "N4_all_typed_int",
+  "N4_coefficients",
+  "N4_corrected_score",
+  "N4_correction_ledger",
+  "N4_four_gates_static",
+  "N4_query",
+  "N4_single_gap",
+  "all",
+  "config",
+  "correction_doc_hash",
+  "correction_ledger_contract",
+  "correction_ledger_hash",
+  "current_prereg_hash",
+  "default_binding",
+  "failure_artifact_aggregate",
+  "failure_artifact_bytes",
+  "failure_artifact_count",
+  "failure_doc_hash",
+  "failure_has_no_ledger_or_replay",
+  "failure_verdict_preserved",
+  "formal_0454_doc_hash",
+  "formal_0454_manifest_hash",
+  "formal_entrypoints_enabled",
+  "formal_lock_binding",
+  "formal_prefix_exclusive",
+  "formal_run_payload_no_run_index",
+  "frozen_0447_artifacts",
+  "frozen_0449_contract",
+  "frozen_0449_driver",
+  "frozen_0453_contract_hash",
+  "frozen_0453_driver_hash",
+  "frozen_0453_preflight_hash",
+  "frozen_algorithm_ast",
+  "frozen_constants",
+  "frozen_function_set",
+  "manifest_hash",
+  "manifest_src_inventory",
+  "pool_wiring_source",
+  "prereg_hash",
+  "query_grid",
+  "recorder_ast",
+  "source_hashes",
+  "stop_absent",
+  "trust_roots"
+ ],
+ "forbidden_dynamic_calls": 0,
+ "formal_outputs_allowed": false,
+ "literal_replacements_applied": [
+  {
+   "new": "results/0474_adaptive_unversioned_preregistration_manifest.json",
+   "old": "results/0468_adaptive_schemasafe_preregistration_manifest_v3.json"
+  },
+  {
+   "new": "results/0474_adaptive_unversioned_preregistration_manifest.json",
+   "old": "results/0468_adaptive_schemasafe_preregistration_manifest.json"
+  },
+  {
+   "new": "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py",
+   "old": "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py"
+  },
+  {
+   "new": "results/0474_adaptive_unversioned_preflight_execution.json",
+   "old": "results/0468_adaptive_schemasafe_preflight_execution.json"
+  },
+  {
+   "new": "results/0474_adaptive_unversioned_review.json",
+   "old": "results/0468_adaptive_schemasafe_review.json"
+  },
+  {
+   "new": "results/0474_adaptive_unversioned_preflight_static.json",
+   "old": "results/0468_adaptive_schemasafe_preflight_static.json"
+  },
+  {
+   "new": "0474_adaptive_unversioned",
+   "old": "0468_adaptive_schemasafe"
+  },
+  {
+   "new": "logs/automation/m7_4i_91_unversioned_adaptive_committee.py",
+   "old": "logs/automation/m7_4i_85_schemasafe_adaptive_committee.py"
+  },
+  {
+   "new": "0474_adaptive_unversioned_preflight_execution.json",
+   "old": "0468_adaptive_schemasafe_preflight_execution.json"
+  },
+  {
+   "new": "0474_adaptive_unversioned_preflight_static.json",
+   "old": "0468_adaptive_schemasafe_preflight_static.json"
+  },
+  {
+   "new": "causal-rsi-0474-unversioned-preregistration-manifest-v1",
+   "old": "causal-rsi-0468-schemasafe-preregistration-manifest-v1"
+  },
+  {
+   "new": "causal-rsi-0474-unversioned-preflight-v1",
+   "old": "causal-rsi-0468-schemasafe-preflight-v1"
+  },
+  {
+   "new": "causal-rsi-0474-unversioned-run-v1",
+   "old": "causal-rsi-0468-schemasafe-run-v1"
+  },
+  {
+   "new": "causal-rsi-0474-unversioned-review-v1",
+   "old": "causal-rsi-0468-schemasafe-review-v1"
+  },
+  {
+   "new": "causal-rsi-0474-unversioned-adjudication-v1",
+   "old": "causal-rsi-0468-schemasafe-adjudication-v1"
+  },
+  {
+   "new": "缺少 M772_LOCK_TOKEN",
+   "old": "缺少 M766_LOCK_TOKEN"
+  },
+  {
+   "new": "os.environ.get('M772_LOCK_TOKEN')",
+   "old": "os.environ.get('M766_LOCK_TOKEN')"
+  },
+  {
+   "new": "os.environ.get(\"M772_LOCK_TOKEN\")",
+   "old": "os.environ.get(\"M766_LOCK_TOKEN\")"
+  },
+  {
+   "new": "M772_LOCK_TOKEN",
+   "old": "M766_LOCK_TOKEN"
+  },
+  {
+   "new": "M772",
+   "old": "M766"
+  },
+  {
+   "new": "docs/0474_更正预注册_无版本清单绑定与顺序封存协议_2026-11-29.md",
+   "old": "docs/0468_更正预注册_旧schema负例排除映射与顺序封存协议_2026-11-29.md"
+  },
+  {
+   "new": "results/0474_adaptive_unversioned_contract_seal.json",
+   "old": "results/0468_adaptive_schemasafe_contract_seal.json"
+  },
+  {
+   "new": "results/0474_adaptive_unversioned_implementation_manifest.json",
+   "old": "results/0468_adaptive_schemasafe_implementation_manifest.json"
+  },
+  {
+   "new": "0474_adaptive_unversioned*adjudication*.json",
+   "old": "0468_adaptive_schemasafe*adjudication*.json"
+  },
+  {
+   "new": "0474_adaptive_unversioned_*",
+   "old": "0468_adaptive_schemasafe_*"
+  },
+  {
+   "new": "0474_adaptive_unversioned_*ledger.json",
+   "old": "0468_adaptive_schemasafe_*ledger.json"
+  },
+  {
+   "new": "0474_adaptive_unversioned_*trace.json",
+   "old": "0468_adaptive_schemasafe_*trace.json"
+  },
+  {
+   "new": "0474_adaptive_unversioned_run*.json",
+   "old": "0468_adaptive_schemasafe_run*.json"
+  },
+  {
+   "new": "causal-rsi-0474-unversioned-contract-seal-v1",
+   "old": "causal-rsi-0468-schemasafe-contract-seal-v1"
+  },
+  {
+   "new": "causal-rsi-0474-unversioned-implementation-manifest-v1",
+   "old": "causal-rsi-0468-schemasafe-implementation-manifest-v1"
+  },
+  {
+   "new": "causal-rsi-0474-unversioned-static-review-v1",
+   "old": "causal-rsi-0468-schemasafe-static-review-v1"
+  },
+  {
+   "new": "adaptive_committee_0475",
+   "old": "adaptive_committee_0467"
+  },
+  {
+   "new": "m7_4i_91_fixture_",
+   "old": "m7_4i_84_fixture_"
+  },
+  {
+   "new": "缺少 M770_LOCK_TOKEN",
+   "old": "缺少 M760_LOCK_TOKEN"
+  },
+  {
+   "new": "M770_LOCK_TOKEN",
+   "old": "M760_LOCK_TOKEN"
+  },
+  {
+   "new": "M770",
+   "old": "M760"
+  },
+  {
+   "new": "logs/automation/m7_4i_85_schemasafe_adaptive_committee.py",
+   "old": "logs/automation/m7_4i_80_ordered_lockfix_adaptive_committee.py"
+  },
+  {
+   "new": "44519e16ef8d0f4f566fadc44d6ed976f1405fa4617e49b93d8fa469b73c0bbc",
+   "old": "d4434d90af4ae3e72d92010a4e8d4a5502c3813d0f193d846ffff8db61bd346b"
+  }
+ ],
+ "prereg_doc_sha256": "3134e9a01044c252da4acbbaeb0bf96c532765e4f6c35c68661c0998696d01c7",
+ "prereg_manifest_sha256": "b3d76619ed6a4986710ddf74d0ab044bb8d5cbe53b4c51a7dad068773d57e995",
+ "schema": "causal-rsi-0474-unversioned-implementation-manifest-v1"
+}

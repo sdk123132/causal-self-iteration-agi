@@ -1,0 +1,31 @@
+{
+ "D1_all_equal": true,
+ "D2_deterministic": true,
+ "D3_predict_restored": true,
+ "rows": [
+  {
+   "cache_vs_nocache": true,
+   "len": 23847,
+   "same_twice": true,
+   "world": "const_101"
+  },
+  {
+   "cache_vs_nocache": true,
+   "len": 24117,
+   "same_twice": true,
+   "world": "const_103"
+  },
+  {
+   "cache_vs_nocache": true,
+   "len": 24114,
+   "same_twice": true,
+   "world": "const_107"
+  },
+  {
+   "cache_vs_nocache": true,
+   "len": 34107,
+   "same_twice": true,
+   "world": "linear"
+  }
+ ]
+}

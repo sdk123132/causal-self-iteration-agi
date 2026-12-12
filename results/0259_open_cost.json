@@ -1,0 +1,44 @@
+{
+ "caliber": "line-count tracer, same as 0234",
+ "summary": {
+  "E1_deterministic": true,
+  "E2_identity": false,
+  "gate_share_of_total": 0.456,
+  "open_over_closed": 5.934,
+  "per_seed": [
+   {
+    "readings": {
+     "C": 1003780,
+     "G": 462611,
+     "I": 174705,
+     "T": 1005562
+    },
+    "residual": -635534,
+    "seed": 101,
+    "status": "decomposed_applied"
+   },
+   {
+    "readings": {
+     "C": 1050457,
+     "G": 477729,
+     "I": 174705,
+     "T": 1052239
+    },
+    "residual": -650652,
+    "seed": 103,
+    "status": "decomposed_applied"
+   },
+   {
+    "readings": {
+     "C": 1050457,
+     "G": 477729,
+     "I": 174705,
+     "T": 1052239
+    },
+    "residual": -650652,
+    "seed": 107,
+    "status": "decomposed_applied"
+   }
+  ]
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "caliber": "downstream held-out probe; scoped budget 16/12/6; oracle arm diagnostic only",
+ "rows": [
+  {
+   "a1_candidate": "decompose_at_4",
+   "a1_err": [
+    0,
+    1
+   ],
+   "baseline_err": [
+    0,
+    1
+   ],
+   "delta": 1,
+   "family": "P",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    1
+   ],
+   "replay_ok": true,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_2",
+   "a1_err": [
+    1,
+    1
+   ],
+   "baseline_err": [
+    0,
+    2
+   ],
+   "delta": 2,
+   "family": "P",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    1
+   ],
+   "replay_ok": true,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_4",
+   "a1_err": [
+    0,
+    1
+   ],
+   "baseline_err": [
+    0,
+    3
+   ],
+   "delta": 3,
+   "family": "P",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    1
+   ],
+   "replay_ok": true,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_4",
+   "a1_err": [
+    0,
+    2
+   ],
+   "baseline_err": [
+    0,
+    0
+   ],
+   "delta": 1,
+   "family": "N",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    2
+   ],
+   "replay_ok": true,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_2",
+   "a1_err": [
+    1,
+    1
+   ],
+   "baseline_err": [
+    0,
+    0
+   ],
+   "delta": 2,
+   "family": "N",
+   "oracle_candidate": "decompose_at_2",
+   "oracle_err": [
+    1,
+    1
+   ],
+   "replay_ok": true,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_4",
+   "a1_err": [
+    0,
+    4
+   ],
+   "baseline_err": [
+    0,
+    0
+   ],
+   "delta": 3,
+   "family": "N",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    4
+   ],
+   "replay_ok": true,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_4",
+   "a1_err": [
+    0,
+    1
+   ],
+   "baseline_err": [
+    0,
+    1
+   ],
+   "delta": 1,
+   "family": "P",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    1
+   ],
+   "replay_ok": true,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_2",
+   "a1_err": [
+    1,
+    1
+   ],
+   "baseline_err": [
+    0,
+    2
+   ],
+   "delta": 2,
+   "family": "P",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    1
+   ],
+   "replay_ok": true,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_4",
+   "a1_err": [
+    0,
+    1
+   ],
+   "baseline_err": [
+    0,
+    3
+   ],
+   "delta": 3,
+   "family": "P",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    1
+   ],
+   "replay_ok": true,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_4",
+   "a1_err": [
+    0,
+    2
+   ],
+   "baseline_err": [
+    0,
+    0
+   ],
+   "delta": 1,
+   "family": "N",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    2
+   ],
+   "replay_ok": true,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_2",
+   "a1_err": [
+    1,
+    1
+   ],
+   "baseline_err": [
+    0,
+    0
+   ],
+   "delta": 2,
+   "family": "N",
+   "oracle_candidate": "decompose_at_2",
+   "oracle_err": [
+    1,
+    1
+   ],
+   "replay_ok": true,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "a1_candidate": "decompose_at_4",
+   "a1_err": [
+    0,
+    4
+   ],
+   "baseline_err": [
+    0,
+    0
+   ],
+   "delta": 3,
+   "family": "N",
+   "oracle_candidate": "decompose_at_4",
+   "oracle_err": [
+    0,
+    4
+   ],
+   "replay_ok": true,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  }
+ ],
+ "summary": {
+  "N": {
+   "a1_total": 16,
+   "baseline_total": 0,
+   "n": 6,
+   "oracle_total": 16
+  },
+  "P": {
+   "a1_total": 8,
+   "baseline_total": 12,
+   "n": 6,
+   "oracle_total": 6
+  },
+  "d1_positive_benefit": true,
+  "d2_no_help_on_affine": true,
+  "replay_ok_all": true
+ }
+}

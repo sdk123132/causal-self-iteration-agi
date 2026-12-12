@@ -1,0 +1,44 @@
+{
+ "approved": true,
+ "blocking": 0,
+ "candidate_manifest": {
+  "bytes": 1838,
+  "path": "results/0489_adaptive_trusted_gate_candidate_manifest.json",
+  "sha256": "992af58f6b70e23b3cf287c0928a1d008f0185902afbdc57aa267d9f19cf11a4"
+ },
+ "contract": {
+  "bytes": 54417,
+  "path": "logs/automation/test_m7_4i_107_trusted_execution_gate_pc.py",
+  "sha256": "abd6e696adfd2480bef958c27bd9c351c4fe7031ae43a62ae586decfb7c1ddc2"
+ },
+ "dry_run_witness": {
+  "bytes": 1652,
+  "path": "results/0489_adaptive_trusted_gate_dry_run.json",
+  "sha256": "839873299be3f99326e858d3353fcbe492923735d29c161cce62d758c72ccc11"
+ },
+ "findings": [],
+ "gate": {
+  "bytes": 59109,
+  "path": "logs/automation/m7_4i_107_trusted_execution_gate_pc.py",
+  "sha256": "0a8e9d656756c2369bfcaedca5d6e260601f42160d50ddec2c014f2ccd14e3e1"
+ },
+ "non_blocking": 0,
+ "prereg_review": {
+  "bytes": 3979,
+  "path": "results/0488_option_a_pc_correction_preregistration_review.json",
+  "sha256": "5e801bf9e86e2db7be45ace88ff1efe6be7424a93bf08df7104dd38cfa8c0ddd"
+ },
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0489-trusted-gate-static-review-v1",
+ "static_check": {
+  "bytes": 2083,
+  "path": "results/0489_adaptive_trusted_gate_static_check.json",
+  "sha256": "40ea385679be7950274cfef66bcd0b4a3791264c95aa843cdbe9e4fdff760fce"
+ },
+ "unit": "M7-4i.107",
+ "verdict": "TRUSTED_GATE_STATIC_PASS"
+}

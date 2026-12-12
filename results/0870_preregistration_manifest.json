@@ -1,0 +1,239 @@
+{
+  "A2_record": {
+    "A1_wl_novel_zero": true,
+    "A2_static_cover": true,
+    "bindings_default": true,
+    "closure_seal_hash": "6b366eb888167eb1fc093dee9ad269ce7c3c1e391f3c5ae7491b40b981967896",
+    "sk_count": 23,
+    "status": "STATIC_CHECK_PASS",
+    "task_count": 12
+  },
+  "F4_whole_graph_budget": {
+    "caps": [
+      24,
+      19,
+      10
+    ],
+    "max_node_ast": 19,
+    "slack": [
+      1,
+      0,
+      0
+    ],
+    "task_id": "Q3-F1-T1",
+    "total_ast": 23,
+    "total_ops": 10
+  },
+  "appendix_a": {
+    "path": "results/0864_appendix_A_manifest.json",
+    "sha256": "08519428de37bc95c75c2a792991bd6a0132d8b969c5a818e4d0d77044ca45fb"
+  },
+  "config_constants": {
+    "RPOINTS": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "SCORE": [
+      6,
+      7
+    ],
+    "WL_candidates_frozen_F2": 2,
+    "apply_per_arm": 1,
+    "budget_cap": {
+      "candidates": 168,
+      "env_calls": 132,
+      "validate": 168
+    },
+    "candidates_per_arm": 3,
+    "probes": {
+      "probe_a": {
+        "r": 3
+      },
+      "probe_b": {
+        "r": 4
+      }
+    },
+    "validate_per_arm": 3,
+    "validation": {
+      "max_node_ast_nodes": 19,
+      "max_total_ast_nodes": 24,
+      "max_total_ops": 10
+    }
+  },
+  "contract_v1_correction": {
+    "path": "results/0870_contract_checks.json",
+    "reason": "检查器自身两处缺陷：AST 之外的 docstring SCORE 字符串误判；§5 未要求训练内规格唯一却要求 unique_specs==n。v1 原文保留，v2 更正后重跑。",
+    "status": "CONTRACT_FAIL"
+  },
+  "contract_v2_sha256": "676e2753a4d98d3be7ab955f2810813f09ae902568dfbd1513d71eec587f1f64",
+  "contract_v2_status": "CONTRACT_PASS",
+  "disclosure": [
+    "骨架文法、训练循环、任务分布与预算由实验者固定；本单元不证明 RSI 或因果内化。",
+    "NN-INTERP 使用求解器辅助特征，不作 C 纲领内化证据。",
+    "T1 逐字节口径为训练报告核心，wall-clock timing 与进程标签排除。",
+    "F-2 WL 候选数冻结为每任务恰 2；实测不符即 APPARATUS_FAIL。",
+    "F-4 整图预算余量为 0，族图若改动须另立预注册重核。",
+    "静态检查 v1（results/0870_static_check.json）在 F-2 更正前写入，v2 为封存引用版本；v1 原文保留，状态同为 PASS。",
+    "E6 产生 5 个 gap，默认 propose 要求恰好 1 个；F-2 预期 WL=2 与 E6 不可同时成立，按 0877 判 APPARATUS_FAIL，不改 E6/预算。"
+  ],
+  "execution_node": "Windows PC / C:\\Users\\MR\\anaconda3\\python.exe",
+  "grid": {
+    "H": [
+      64,
+      128
+    ],
+    "adam": {
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "eps": 1e-08,
+      "lr": 0.002
+    },
+    "batch": 256,
+    "configs": 8,
+    "epochs": [
+      200,
+      800
+    ],
+    "feature_modes": [
+      "raw",
+      "interp"
+    ]
+  },
+  "regression": {
+    "failed": null,
+    "log_sha256": "b188961bc96f39e42bd07918e9dcc2609f06d67e7de8b017cf95ec0079898db7",
+    "passed": null,
+    "seconds": null,
+    "skipped": null,
+    "status": "UNPARSED"
+  },
+  "schema": "causal-rsi-0870-preregistration-manifest-v1",
+  "seeds": {
+    "dev_tasks": 870002,
+    "namespaces": [
+      "0870-NN",
+      "0870-PRIOR",
+      "0870-INTERP"
+    ],
+    "shuffle": 870004,
+    "train_tasks": 870001,
+    "weight_init": 870003
+  },
+  "skeletons": [
+    [
+      4,
+      3,
+      0
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      2,
+      1
+    ],
+    [
+      4,
+      2,
+      0
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      1,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4
+    ],
+    [
+      3,
+      2,
+      1
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "source_closure": {
+    "logs/automation/a_0864_driver.py": "06d64b9ae5fb1eaf2afd601306f11d2b23fef8dee4814c2234474cb85dd4be04",
+    "logs/automation/a_0864_random_proposer.py": "50cc0d04d0825831087e52600a036b851ffc63719c4fa71e9a09e3514382ae8a",
+    "logs/automation/a_0870_adjudicate.py": "7fb522d6c54573e23485f67ac1ee00dda67531ed7472dae94257ba9ff2f3cd7c",
+    "logs/automation/a_0870_contract.py": "e5a762430bddced976aa8b6465ef61f819a6689ed8ac74a7ce2941ee3ac178b3",
+    "logs/automation/a_0870_driver.py": "984df451050ef515c1116d3c09632ee494982a4870293617bdd3a8a563114e63",
+    "logs/automation/a_0870_manifest.py": "15de9e8987d7843b0d30c9e7583ac31a525a7303eeaebe4e2be2627f0ebb09a3",
+    "logs/automation/a_0870_trainer.py": "89ccaac48963ea4eff3b09775a3031956cf8ce18b5586768b9039902fd364340",
+    "src/causal_rsi/modify/ast_shape.py": "3957ef18146b1f9b3689e4a309dabcee0969caff35dee07e5b12e2b9df74a442",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/nn_propose.py": "62f905529b7ddba58f10636f2901b805ba58c0f5317491389d29c24fe6227ae1",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+    "src/causal_rsi/reason/predict.py": "09044fc69029d32108efa5c14d13cac61e93f7004fc9a3ab0cbbee0dfadc0e7f",
+    "tests/test_nn_propose.py": "f7cf5774f3c586123ebac289cb839f40d4ad2799509c7adce7f23ae269582b3e"
+  },
+  "unit": "0870"
+}

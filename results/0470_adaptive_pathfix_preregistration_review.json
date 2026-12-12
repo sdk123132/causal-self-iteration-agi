@@ -1,0 +1,92 @@
+{
+  "approved": false,
+  "axis_reviews": {
+    "implementation": {
+      "approved": false,
+      "blocking": 1,
+      "final_result": "1/0",
+      "non_blocking": 0,
+      "summary": "38 full-string mappings, R2 baseline update, namespace/L14 repair, lock dead-check repair, seven constants, manifest SHA derivation, driver AST invariance, old schema negatives and zero-execution boundary pass. Blocking: the 79-row path preview scans only docs/results/logs and accepts unresolved path fragments; it misses src dependencies and the 16 dynamically assembled trace/partial files plus 18 failure artifacts read by the frozen contract/driver, so it is not a complete conservative superset for all 14 preseal node-ids."
+    },
+    "specification": {
+      "approved": true,
+      "blocking": 0,
+      "final_result": "0/1",
+      "non_blocking": 1,
+      "summary": "0470 remains preregistration-only, preserves the red-first exit 2 order, O1/O2/O4 name gate, 35/47/65/19, both old schema negatives, algorithm/budget/trust boundaries and all historical stop rulings. Non-blocking: the document lists five path classes while the manifest also contains path_fragment, sentinel_absent and source_guard_literal; this classification wording does not affect approval by itself."
+    }
+  },
+  "baseline_contract": {
+    "bytes": 34358,
+    "path": "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py",
+    "sha256": "7323eef62fa970fa781ebaabb1ea991f62960489237fed662adb44adb5a85219"
+  },
+  "baseline_driver": {
+    "bytes": 72111,
+    "path": "logs/automation/m7_4i_85_schemasafe_adaptive_committee.py",
+    "sha256": "44519e16ef8d0f4f566fadc44d6ed976f1405fa4617e49b93d8fa469b73c0bbc"
+  },
+  "blocking": 1,
+  "git": {
+    "committed": false,
+    "pushed": false,
+    "staged_files": 0,
+    "status_entries_before_review": 422
+  },
+  "manifest_builder": {
+    "bytes": 32265,
+    "path": "logs/automation/m7_4i_86_pathfix_manifest_builder.py",
+    "sha256": "2248a5b44dd47af6bda51a80cb1422df326631183d45c8a876fb2f5f650ce6f2"
+  },
+  "mechanical_checks": {
+    "active_literal_replacements": 35,
+    "added_contract_tests_sha256": "f79cb00d2609ca252557233feb17350a9dfd9f7150b1ff64c5089a7eefb3b152",
+    "contract_seal_fields": 19,
+    "expected_boolean_keys": 65,
+    "full_expected_passed_cases": 47,
+    "future_paths_present": 0,
+    "inactive_literal_replacements": 3,
+    "literal_replacement_rows": 38,
+    "path_dependency_rows": 79,
+    "preseal_expected_passed_cases": 35,
+    "preseal_node_ids": 14,
+    "preserved_artifacts": 27,
+    "src_py_count": 47,
+    "tests_py_count": 80
+  },
+  "non_blocking": 1,
+  "prereg_doc": {
+    "bytes": 19417,
+    "path": "docs/0470_更正预注册_清单路径命名空间负例与锁绑定检查修复_2026-11-29.md",
+    "sha256": "d3630df8e8478cd3faf717a864214fa37ef1e56be4f739ef6caf051a5c1477a3"
+  },
+  "prereg_manifest": {
+    "bytes": 38077,
+    "path": "results/0470_adaptive_pathfix_preregistration_manifest.json",
+    "sha256": "83fb4eb1e9316179b6774fcb80404724a0780c092c8a1b0644eb1314796b9152"
+  },
+  "process_deviations": [
+    "Task prompt remained at 0446/0447; repository breakpoint 0469/0470 took precedence and the drift was reported.",
+    "The manifest builder failed three times before any write on path-fragment, STOP sentinel and round.guard literal classification; each failure was distinct, zero-write and fail-closed. The fourth run produced the manifest.",
+    "Implementation review found one blocking path-preview coverage gap; 0470 is not approved and no 0471 driver/contract was created."
+  ],
+  "reviewer_axes": [
+    "implementation",
+    "specification"
+  ],
+  "reviewers": 2,
+  "schema": "causal-rsi-0470-pathfix-preregistration-review-v1",
+  "scope": "PREREGISTRATION_ONLY",
+  "verdict": "PREREG_REVIEW_BLOCKED",
+  "zero_execution": {
+    "environment_calls": 0,
+    "formal_review_created": false,
+    "formal_runs": 0,
+    "full_pytest_run": 0,
+    "g5_started": false,
+    "new_contract_created": false,
+    "new_driver_created": false,
+    "self_modify_once_calls": 0,
+    "tests_run": 0
+  }
+}

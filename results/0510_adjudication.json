@@ -1,0 +1,30 @@
+{
+  "doc": "0510",
+  "verdict": "EXTRAPOLATION_BOUNDARY_LEARNT_SCOPED",
+  "passed": true,
+  "external_summary": {
+    "ctrl_misses": 3,
+    "loo_hits": 3,
+    "pos_hits": 2,
+    "to1_hits": 6,
+    "to1_total": 6
+  },
+  "stored_summary": {
+    "ctrl_misses": 3,
+    "loo_hits": 3,
+    "pos_hits": 2,
+    "to1_hits": 6,
+    "to1_total": 6
+  },
+  "witnesses": {
+    "byte_identical": true,
+    "sha_run1": "3a2a0343867c29b9",
+    "sha_run2": "3a2a0343867c29b9",
+    "external_recompute_ok": true,
+    "ctrl_reproduces_0506": true,
+    "loo_hits_3of3": true,
+    "pos_controls_unaffected": true,
+    "train_on_1_generalizes": true,
+    "prediction_match": true
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "doc": "0530",
+  "doc_sha256_16": "c796de55a6b6fafe",
+  "doc_bytes": 8438,
+  "n_checks": 21,
+  "impl_blocking": 0,
+  "spec_blocking": 1,
+  "approved": false,
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "8438 B"
+    },
+    {
+      "check": "freezes_p6_spec",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_family_table",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_driver_reuse",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_stop_conditions",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "p6_unique_at_3",
+      "pass": true,
+      "note": "ips=[[3], [3], [3]]"
+    },
+    {
+      "check": "p3_corrected_b45t_unique_at_3",
+      "pass": true,
+      "note": "bad=[]"
+    },
+    {
+      "check": "p4_unique_at_4",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "p5_unique_at_5",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "pn_none",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "dryrun_three_generation_strict",
+      "pass": false,
+      "note": "G0=59954505922 G1=59829753474 G2=59829753474 G3=58378778562"
+    },
+    {
+      "check": "dryrun_g3_learns_p6_to_3",
+      "pass": true,
+      "note": "h_p6_g3_preds=[('H-P6-1', 3), ('H-P6-2', 3)] h_p6_g2_preds=[('H-P6-1', 5), ('H-P6-2', 5)]"
+    },
+    {
+      "check": "dryrun_g2_preds_5_on_h_p6",
+      "pass": true,
+      "note": "h_p6_g2_preds=[('H-P6-1', 5), ('H-P6-2', 5)]"
+    },
+    {
+      "check": "disjoint_vs_0528_p3_B",
+      "pass": true,
+      "note": "overlap=set()"
+    }
+  ],
+  "external_recompute": {
+    "totals": {
+      "G0_frozen": "59954505922",
+      "G1": "59829753474",
+      "G2": "59829753474",
+      "G3": "58378778562"
+    },
+    "h_p6_g2_preds": [
+      [
+        "H-P6-1",
+        5
+      ],
+      [
+        "H-P6-2",
+        5
+      ]
+    ],
+    "h_p6_g3_preds": [
+      [
+        "H-P6-1",
+        3
+      ],
+      [
+        "H-P6-2",
+        3
+      ]
+    ]
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "schema": "causal-rsi-0540-perm-census-v1",
+  "unit": "M7-5a.G5A-FEAT-CENSUS-01.1",
+  "doc": "0540",
+  "n_total": 120,
+  "n_pass": 60,
+  "orig_passes": true,
+  "pass_condition_verified": true,
+  "results": [
+    {
+      "order": "D1-D2-TR-CA-RE",
+      "pass": true
+    },
+    {
+      "order": "D1-D2-TR-RE-CA",
+      "pass": true
+    },
+    {
+      "order": "D1-D2-CA-TR-RE",
+      "pass": true
+    },
+    {
+      "order": "D1-D2-CA-RE-TR",
+      "pass": true
+    },
+    {
+      "order": "D1-D2-RE-TR-CA",
+      "pass": true
+    },
+    {
+      "order": "D1-D2-RE-CA-TR",
+      "pass": true
+    },
+    {
+      "order": "D1-TR-D2-CA-RE",
+      "pass": true
+    },
+    {
+      "order": "D1-TR-D2-RE-CA",
+      "pass": true
+    },
+    {
+      "order": "D1-TR-CA-D2-RE",
+      "pass": true
+    },
+    {
+      "order": "D1-TR-CA-RE-D2",
+      "pass": true
+    },
+    {
+      "order": "D1-TR-RE-D2-CA",
+      "pass": true
+    },
+    {
+      "order": "D1-TR-RE-CA-D2",
+      "pass": true
+    },
+    {
+      "order": "D1-CA-D2-TR-RE",
+      "pass": true
+    },
+    {
+      "order": "D1-CA-D2-RE-TR",
+      "pass": true
+    },
+    {
+      "order": "D1-CA-TR-D2-RE",
+      "pass": true
+    },
+    {
+      "order": "D1-CA-TR-RE-D2",
+      "pass": true
+    },
+    {
+      "order": "D1-CA-RE-D2-TR",
+      "pass": true
+    },
+    {
+      "order": "D1-CA-RE-TR-D2",
+      "pass": true
+    },
+    {
+      "order": "D1-RE-D2-TR-CA",
+      "pass": true
+    },
+    {
+      "order": "D1-RE-D2-CA-TR",
+      "pass": true
+    },
+    {
+      "order": "D1-RE-TR-D2-CA",
+      "pass": true
+    },
+    {
+      "order": "D1-RE-TR-CA-D2",
+      "pass": true
+    },
+    {
+      "order": "D1-RE-CA-D2-TR",
+      "pass": true
+    },
+    {
+      "order": "D1-RE-CA-TR-D2",
+      "pass": true
+    },
+    {
+      "order": "D2-D1-TR-CA-RE",
+      "pass": true
+    },
+    {
+      "order": "D2-D1-TR-RE-CA",
+      "pass": true
+    },
+    {
+      "order": "D2-D1-CA-TR-RE",
+      "pass": true
+    },
+    {
+      "order": "D2-D1-CA-RE-TR",
+      "pass": true
+    },
+    {
+      "order": "D2-D1-RE-TR-CA",
+      "pass": true
+    },
+    {
+      "order": "D2-D1-RE-CA-TR",
+      "pass": true
+    },
+    {
+      "order": "D2-TR-D1-CA-RE",
+      "pass": true
+    },
+    {
+      "order": "D2-TR-D1-RE-CA",
+      "pass": true
+    },
+    {
+      "order": "D2-TR-CA-D1-RE",
+      "pass": true
+    },
+    {
+      "order": "D2-TR-CA-RE-D1",
+      "pass": true
+    },
+    {
+      "order": "D2-TR-RE-D1-CA",
+      "pass": true
+    },
+    {
+      "order": "D2-TR-RE-CA-D1",
+      "pass": true
+    },
+    {
+      "order": "D2-CA-D1-TR-RE",
+      "pass": true
+    },
+    {
+      "order": "D2-CA-D1-RE-TR",
+      "pass": true
+    },
+    {
+      "order": "D2-CA-TR-D1-RE",
+      "pass": true
+    },
+    {
+      "order": "D2-CA-TR-RE-D1",
+      "pass": true
+    },
+    {
+      "order": "D2-CA-RE-D1-TR",
+      "pass": true
+    },
+    {
+      "order": "D2-CA-RE-TR-D1",
+      "pass": true
+    },
+    {
+      "order": "D2-RE-D1-TR-CA",
+      "pass": true
+    },
+    {
+      "order": "D2-RE-D1-CA-TR",
+      "pass": true
+    },
+    {
+      "order": "D2-RE-TR-D1-CA",
+      "pass": true
+    },
+    {
+      "order": "D2-RE-TR-CA-D1",
+      "pass": true
+    },
+    {
+      "order": "D2-RE-CA-D1-TR",
+      "pass": true
+    },
+    {
+      "order": "D2-RE-CA-TR-D1",
+      "pass": true
+    },
+    {
+      "order": "TR-D1-D2-CA-RE",
+      "pass": false
+    },
+    {
+      "order": "TR-D1-D2-RE-CA",
+      "pass": false
+    },
+    {
+      "order": "TR-D1-CA-D2-RE",
+      "pass": false
+    },
+    {
+      "order": "TR-D1-CA-RE-D2",
+      "pass": false
+    },
+    {
+      "order": "TR-D1-RE-D2-CA",
+      "pass": false
+    },
+    {
+      "order": "TR-D1-RE-CA-D2",
+      "pass": false
+    },
+    {
+      "order": "TR-D2-D1-CA-RE",
+      "pass": false
+    },
+    {
+      "order": "TR-D2-D1-RE-CA",
+      "pass": false
+    },
+    {
+      "order": "TR-D2-CA-D1-RE",
+      "pass": false
+    },
+    {
+      "order": "TR-D2-CA-RE-D1",
+      "pass": false
+    },
+    {
+      "order": "TR-D2-RE-D1-CA",
+      "pass": false
+    },
+    {
+      "order": "TR-D2-RE-CA-D1",
+      "pass": false
+    },
+    {
+      "order": "TR-CA-D1-D2-RE",
+      "pass": false
+    },
+    {
+      "order": "TR-CA-D1-RE-D2",
+      "pass": false
+    },
+    {
+      "order": "TR-CA-D2-D1-RE",
+      "pass": false
+    },
+    {
+      "order": "TR-CA-D2-RE-D1",
+      "pass": false
+    },
+    {
+      "order": "TR-CA-RE-D1-D2",
+      "pass": false
+    },
+    {
+      "order": "TR-CA-RE-D2-D1",
+      "pass": false
+    },
+    {
+      "order": "TR-RE-D1-D2-CA",
+      "pass": false
+    },
+    {
+      "order": "TR-RE-D1-CA-D2",
+      "pass": false
+    },
+    {
+      "order": "TR-RE-D2-D1-CA",
+      "pass": false
+    },
+    {
+      "order": "TR-RE-D2-CA-D1",
+      "pass": false
+    },
+    {
+      "order": "TR-RE-CA-D1-D2",
+      "pass": false
+    },
+    {
+      "order": "TR-RE-CA-D2-D1",
+      "pass": false
+    },
+    {
+      "order": "CA-D1-D2-TR-RE",
+      "pass": true
+    },
+    {
+      "order": "CA-D1-D2-RE-TR",
+      "pass": true
+    },
+    {
+      "order": "CA-D1-TR-D2-RE",
+      "pass": true
+    },
+    {
+      "order": "CA-D1-TR-RE-D2",
+      "pass": true
+    },
+    {
+      "order": "CA-D1-RE-D2-TR",
+      "pass": true
+    },
+    {
+      "order": "CA-D1-RE-TR-D2",
+      "pass": true
+    },
+    {
+      "order": "CA-D2-D1-TR-RE",
+      "pass": true
+    },
+    {
+      "order": "CA-D2-D1-RE-TR",
+      "pass": true
+    },
+    {
+      "order": "CA-D2-TR-D1-RE",
+      "pass": true
+    },
+    {
+      "order": "CA-D2-TR-RE-D1",
+      "pass": true
+    },
+    {
+      "order": "CA-D2-RE-D1-TR",
+      "pass": true
+    },
+    {
+      "order": "CA-D2-RE-TR-D1",
+      "pass": true
+    },
+    {
+      "order": "CA-TR-D1-D2-RE",
+      "pass": false
+    },
+    {
+      "order": "CA-TR-D1-RE-D2",
+      "pass": false
+    },
+    {
+      "order": "CA-TR-D2-D1-RE",
+      "pass": false
+    },
+    {
+      "order": "CA-TR-D2-RE-D1",
+      "pass": false
+    },
+    {
+      "order": "CA-TR-RE-D1-D2",
+      "pass": false
+    },
+    {
+      "order": "CA-TR-RE-D2-D1",
+      "pass": false
+    },
+    {
+      "order": "CA-RE-D1-D2-TR",
+      "pass": false
+    },
+    {
+      "order": "CA-RE-D1-TR-D2",
+      "pass": false
+    },
+    {
+      "order": "CA-RE-D2-D1-TR",
+      "pass": false
+    },
+    {
+      "order": "CA-RE-D2-TR-D1",
+      "pass": false
+    },
+    {
+      "order": "CA-RE-TR-D1-D2",
+      "pass": false
+    },
+    {
+      "order": "CA-RE-TR-D2-D1",
+      "pass": false
+    },
+    {
+      "order": "RE-D1-D2-TR-CA",
+      "pass": false
+    },
+    {
+      "order": "RE-D1-D2-CA-TR",
+      "pass": false
+    },
+    {
+      "order": "RE-D1-TR-D2-CA",
+      "pass": false
+    },
+    {
+      "order": "RE-D1-TR-CA-D2",
+      "pass": false
+    },
+    {
+      "order": "RE-D1-CA-D2-TR",
+      "pass": false
+    },
+    {
+      "order": "RE-D1-CA-TR-D2",
+      "pass": false
+    },
+    {
+      "order": "RE-D2-D1-TR-CA",
+      "pass": false
+    },
+    {
+      "order": "RE-D2-D1-CA-TR",
+      "pass": false
+    },
+    {
+      "order": "RE-D2-TR-D1-CA",
+      "pass": false
+    },
+    {
+      "order": "RE-D2-TR-CA-D1",
+      "pass": false
+    },
+    {
+      "order": "RE-D2-CA-D1-TR",
+      "pass": false
+    },
+    {
+      "order": "RE-D2-CA-TR-D1",
+      "pass": false
+    },
+    {
+      "order": "RE-TR-D1-D2-CA",
+      "pass": false
+    },
+    {
+      "order": "RE-TR-D1-CA-D2",
+      "pass": false
+    },
+    {
+      "order": "RE-TR-D2-D1-CA",
+      "pass": false
+    },
+    {
+      "order": "RE-TR-D2-CA-D1",
+      "pass": false
+    },
+    {
+      "order": "RE-TR-CA-D1-D2",
+      "pass": false
+    },
+    {
+      "order": "RE-TR-CA-D2-D1",
+      "pass": false
+    },
+    {
+      "order": "RE-CA-D1-D2-TR",
+      "pass": false
+    },
+    {
+      "order": "RE-CA-D1-TR-D2",
+      "pass": false
+    },
+    {
+      "order": "RE-CA-D2-D1-TR",
+      "pass": false
+    },
+    {
+      "order": "RE-CA-D2-TR-D1",
+      "pass": false
+    },
+    {
+      "order": "RE-CA-TR-D1-D2",
+      "pass": false
+    },
+    {
+      "order": "RE-CA-TR-D2-D1",
+      "pass": false
+    }
+  ],
+  "verdict": "G5A_FEAT_PERM_REGION_SCOPED"
+}

@@ -1,0 +1,90 @@
+{
+ "added_contract_tests": [
+  "test_o1_preseal_contract_is_finalizable",
+  "test_o2_implementation_manifest_binds_prior_contract_seal",
+  "test_o3_static_gate_binds_same_final_contract",
+  "test_o4_contract_seal_mutations_rejected",
+  "test_o5_implementation_manifest_mutations_rejected"
+ ],
+ "added_contract_tests_sha256": "f79cb00d2609ca252557233feb17350a9dfd9f7150b1ff64c5089a7eefb3b152",
+ "contract": {
+  "bytes": 34369,
+  "path": "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py",
+  "sha256": "0d317b55f1201d3f0797ef7576a0b75a7fd2b0ff4806850ebf29d6a53e9bae29"
+ },
+ "creation_order": [
+  "contract_final",
+  "red_missing_exit2",
+  "driver_final",
+  "preseal_green",
+  "contract_seal_xb",
+  "implementation_manifest_xb",
+  "static_preflight_xb",
+  "full_contract_and_mutation",
+  "compile",
+  "independent_review"
+ ],
+ "driver": {
+  "bytes": 72130,
+  "path": "logs/automation/m7_4i_91_unversioned_adaptive_committee.py",
+  "sha256": "b58c71e34e541809d7b5abe5879c6c8bf2b14887a0798574b39096fda9021fd0"
+ },
+ "formal_outputs_absent": true,
+ "implementation_manifest_absent": true,
+ "prereg_doc_sha256": "3134e9a01044c252da4acbbaeb0bf96c532765e4f6c35c68661c0998696d01c7",
+ "prereg_manifest_sha256": "b3d76619ed6a4986710ddf74d0ab044bb8d5cbe53b4c51a7dad068773d57e995",
+ "preseal_command": [
+  "C:/Users/MR/anaconda3/python.exe",
+  "-m",
+  "pytest",
+  "-p",
+  "no:cacheprovider",
+  "-q",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r1_derived_driver_exists",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r2_baseline_and_only_allowed_ast_changes",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r3_writer_and_verifier_agree",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r4_old_run1_is_only_a_read_only_byte_witness",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r5_surrounding_whitespace_rejected",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r6_exact_single_lf_required",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r7_noncanonical_serialization_rejected",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r8_strict_json_rejected_with_specific_reason",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r9_raw_and_object_are_bound_even_for_unchecked_field",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r10_independent_recompute_rejects_canonical_tampering",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r11_verify_run_never_calls_preflight",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r12a_zero_dynamic",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r12c_lock_binding",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_o1_preseal_contract_is_finalizable"
+ ],
+ "preseal_exit_code": 0,
+ "preseal_failed_cases": 0,
+ "preseal_log": {
+  "bytes": 102,
+  "path": "logs/automation/m7_4i_91_unversioned_preseal_green.log",
+  "sha256": "8840815845102ca75a490bc83c2f162ffd92911ac6f5601e08fe5967bc87904e"
+ },
+ "preseal_node_ids": [
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r1_derived_driver_exists",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r2_baseline_and_only_allowed_ast_changes",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r3_writer_and_verifier_agree",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r4_old_run1_is_only_a_read_only_byte_witness",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r5_surrounding_whitespace_rejected",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r6_exact_single_lf_required",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r7_noncanonical_serialization_rejected",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r8_strict_json_rejected_with_specific_reason",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r9_raw_and_object_are_bound_even_for_unchecked_field",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r10_independent_recompute_rejects_canonical_tampering",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r11_verify_run_never_calls_preflight",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r12a_zero_dynamic",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_r12c_lock_binding",
+  "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py::test_o1_preseal_contract_is_finalizable"
+ ],
+ "preseal_passed_cases": 35,
+ "red_missing_exit_code": 2,
+ "red_missing_log": {
+  "bytes": 925,
+  "path": "logs/automation/m7_4i_91_unversioned_red_missing.log",
+  "sha256": "39ada77411966bde85107d3494b0e2dca82fb80957db704b0053886c76757adf"
+ },
+ "schema": "causal-rsi-0474-unversioned-contract-seal-v1",
+ "static_preflight_absent": true
+}

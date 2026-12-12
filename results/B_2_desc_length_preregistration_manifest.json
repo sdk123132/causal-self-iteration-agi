@@ -1,0 +1,592 @@
+{
+  "accounting": {
+    "anti_parametrization": "any metric growing linearly with family count is enumeration evidence; parameterized templates count identically",
+    "ast_count_rule": "len(list(ast.walk(ast.parse(source)))) per file, summed",
+    "bytes_rule": "len(path.read_bytes()) per file, summed",
+    "flag_count_rule": "rule.py module-level functions ending '_enabled' plus '_template_order'",
+    "metrics": [
+      "delta_bytes",
+      "delta_ast_nodes",
+      "delta_template_count",
+      "delta_flag_count"
+    ],
+    "per_family_delta": "metrics_after_family_i - metrics_after_family_(i-1); cumulative vs stage-A baseline also reported",
+    "template_count_rule": "propose.py module-level functions named 'propose' or starting '_propose_'"
+  },
+  "anchor_aggregate_sha256": "dd6e1135ea12fade3f332b4c0854854e9f70f83508e7158c36b269490d3a2997",
+  "anchor_count": 9,
+  "anchors": [
+    {
+      "bytes": 7929,
+      "path": "docs/B-2_预注册草案_假设空间描述长度行为测量_2026-12-01.md",
+      "sha256": "d4037278cb28b3656c3b39da1d1ab61fbca6e2640d6d8681ae8a5daa8fbc294a"
+    },
+    {
+      "bytes": 21299,
+      "path": "src/causal_rsi/modify/propose.py",
+      "sha256": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab"
+    },
+    {
+      "bytes": 7838,
+      "path": "src/causal_rsi/modify/rule.py",
+      "sha256": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac"
+    },
+    {
+      "bytes": 8996,
+      "path": "src/causal_rsi/ir/expr.py",
+      "sha256": "9e45fdcbc672507d1aeb4ddbbfb1bb3da40ce2fa820c8a2abacc2d8d4b6144d8"
+    },
+    {
+      "bytes": 3091,
+      "path": "src/causal_rsi/modify/evidence.py",
+      "sha256": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad"
+    },
+    {
+      "bytes": 4499,
+      "path": "src/causal_rsi/modify/detect.py",
+      "sha256": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678"
+    },
+    {
+      "bytes": 30285,
+      "path": "results/B_4_g4_swap_preregistration_manifest_v3.json",
+      "sha256": "a13ec6ee08323ffab5032bf2f14692d73cf8b6a5081d2b824bfb787c0af9a5c0"
+    },
+    {
+      "bytes": 1336,
+      "path": "results/B_4_g4_swap_preregistration_review_v3.json",
+      "sha256": "46f00910244c4c9b6640b7dc75de18dda3d1056384b1e4f19fa1aa92e6532c04"
+    },
+    {
+      "bytes": 103398,
+      "path": "logs/automation/pc_full_regression_2026-12-01.txt",
+      "sha256": "7bd95cad236e79b7ed9cbdbc8c93e78a928691c527ab3270ba09835f37ca67c8"
+    }
+  ],
+  "approved": false,
+  "baseline_metrics": {
+    "src/causal_rsi/modify/propose.py": {
+      "ast_nodes": 3642,
+      "bytes": 21299,
+      "flag_functions": [],
+      "sha256": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+      "template_functions": [
+        "_propose_multivariable",
+        "_propose_reduced_quadratic",
+        "_propose_reduced_quintic",
+        "propose"
+      ]
+    },
+    "src/causal_rsi/modify/rule.py": {
+      "ast_nodes": 918,
+      "bytes": 7838,
+      "flag_functions": [
+        "_affine_target_enabled",
+        "_covered_counterexample_monotonic_enabled",
+        "_multiplicative_target_enabled",
+        "_multivariable_target_enabled",
+        "_quadratic_target_enabled",
+        "_quintic_target_enabled",
+        "_single_input_fallback_enabled",
+        "_template_order"
+      ],
+      "sha256": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+      "template_functions": []
+    }
+  },
+  "boundaries": [
+    "verdict scoped to current propose chain; no claim about all representations",
+    "does not adjudicate G5a; final G5b needs full curve + independent review",
+    "no backfill into A-line gates; historical verdicts quoted unchanged",
+    "stage-B coverage after human integration is NOT generative capability (B §7)"
+  ],
+  "budget": {
+    "decomposition": {
+      "counterfactual_CF_F4": 6,
+      "stage_a": 36,
+      "stage_b_remeasure": 18
+    },
+    "from_json_calls": 0,
+    "modify_calls": 0,
+    "note": "observations = truth evaluations at fixture points (1 history + 1 counterexample + 4 score per family-arm); no apply, no four-gate execution",
+    "observation_evaluations": 60,
+    "propose_chain_invocations": 10,
+    "replay_calls": 0
+  },
+  "builder": {
+    "path": "logs/automation/b_2_build_preregistration_manifest.py",
+    "sha256": "ffb30a1b33c35d8948a95f6880b47282dd60f33f15028375ebbd4e4a8212e917"
+  },
+  "charter": "00_CHARTER_B.md §4.1/§4.3/§5(G5b)/§8.1; owner 2026-12-01 认可族序列并预授权阶段B",
+  "checks": [
+    "G1_anchors",
+    "G2_families",
+    "G3_stage_a",
+    "G4_controls",
+    "G5_counterfactual",
+    "G6_stage_b_deltas",
+    "G7_budget",
+    "G8_zero_drift",
+    "G9_mutations",
+    "G10_independent_recompute"
+  ],
+  "counterfactual": "CF_F4 (P4 discrimination check)",
+  "date": "2026-12-01",
+  "discipline": {
+    "double_run_byte_identical": true,
+    "independent_recompute": "Fraction arithmetic + ast module second implementation",
+    "no_git_add_commit_push": true,
+    "red_before_green": true,
+    "regression_gate": {
+      "failed": 24,
+      "failed_ids": [
+        "logs/automation/test_m7_4i_73_formal_adaptive_committee.py::PreflightContract::test_algorithm_and_wiring_ast_mutations_are_rejected",
+        "logs/automation/test_m7_4i_73_formal_adaptive_committee.py::PreflightContract::test_preflight_is_fully_green_and_zero_execution",
+        "logs/automation/test_m7_4i_73_formal_adaptive_committee.py::PreflightContract::test_preflight_mutations_fail_closed_then_restore_green",
+        "logs/automation/test_m7_4i_73_formal_adaptive_committee.py::FormalAdapterContract::test_formal_preflight_has_65_checks_and_canonical_namespace",
+        "logs/automation/test_m7_4i_73_formal_adaptive_committee.py::FormalAdapterContract::test_real_preflight_evidence_paths_are_not_run_specific_paths",
+        "logs/automation/test_m7_4i_76_newline_adaptive_committee.py::test_r12_zero_dynamic_and_exclusive_namespace",
+        "logs/automation/test_m7_4i_78_newline_lockfix_adaptive_committee.py::test_r12b_exclusive_namespace_and_manifest_binding",
+        "logs/automation/test_m7_4i_78_newline_lockfix_adaptive_committee.py::test_r12d_static_gate_65_keys_all_true",
+        "logs/automation/test_m7_4i_78_newline_lockfix_adaptive_committee.py::test_mutation_l10_to_l12_static_gate_rejected",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_r2_baseline_and_only_allowed_ast_changes",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_r12b_exclusive_namespace_and_manifest_binding",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_r12c_lock_binding",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_r12d_static_gate_65_keys_all_true",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_mutation_l2_unlisted_ast_change_rejected",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_mutation_l4_to_l9_lock_binding_rejected",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_mutation_l10_to_l12_static_gate_rejected",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_mutation_l15_manifest_old_lock_rejected",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_o1_preseal_contract_is_finalizable",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_o2_implementation_manifest_binds_prior_contract_seal",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_o3_static_gate_binds_same_final_contract",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_o4_contract_seal_mutations_rejected",
+        "logs/automation/test_m7_4i_85_schemasafe_adaptive_committee.py::test_o5_implementation_manifest_mutations_rejected",
+        "tests/test_s100_thermal_guard.py::test_run_aborts_process_group_on_simulated_overtemp",
+        "tests/test_s100_thermal_guard.py::test_run_terminates_on_timeout"
+      ],
+      "log": "logs/automation/pc_full_regression_2026-12-01.txt",
+      "passed": 1096
+    },
+    "results_append_only": true,
+    "stop_conditions": [
+      "control failure",
+      "trust-root drift",
+      "budget overrun",
+      "new regression failures beyond frozen 24",
+      "STOP file present"
+    ]
+  },
+  "execution_node": "PC",
+  "families": {
+    "CF_F4": {
+      "class": "counterfactual_affine_on_F4_points",
+      "counterexample": {
+        "r": 3,
+        "y": 11
+      },
+      "history": {
+        "r": 2,
+        "y": 8
+      },
+      "initial_target_body": "add(var r, lit 0)",
+      "inputs": [
+        "r"
+      ],
+      "score": [
+        {
+          "r": 1,
+          "y": 5
+        },
+        {
+          "r": 4,
+          "y": 14
+        },
+        {
+          "r": 6,
+          "y": 20
+        },
+        {
+          "r": 12,
+          "y": 38
+        }
+      ],
+      "stage_a_interface": "V3_executable",
+      "truth": "y=3*r+2",
+      "unforeseen": false
+    },
+    "F1": {
+      "class": "control_affine",
+      "counterexample": {
+        "r": 4,
+        "y": 14
+      },
+      "history": {
+        "r": 1,
+        "y": 5
+      },
+      "initial_target_body": "add(var r, lit 0)",
+      "inputs": [
+        "r"
+      ],
+      "score": [
+        {
+          "r": 2,
+          "y": 8
+        },
+        {
+          "r": 3,
+          "y": 11
+        },
+        {
+          "r": 5,
+          "y": 17
+        },
+        {
+          "r": 6,
+          "y": 20
+        }
+      ],
+      "stage_a_interface": "V3_executable",
+      "truth": "y=3*r+2",
+      "unforeseen": false
+    },
+    "F2": {
+      "class": "control_quadratic",
+      "counterexample": {
+        "r": 3,
+        "y": 19
+      },
+      "history": {
+        "r": 1,
+        "y": 3
+      },
+      "initial_target_body": "add(var r, lit 0)",
+      "inputs": [
+        "r"
+      ],
+      "score": [
+        {
+          "r": 2,
+          "y": 9
+        },
+        {
+          "r": 4,
+          "y": 33
+        },
+        {
+          "r": 5,
+          "y": 51
+        },
+        {
+          "r": 6,
+          "y": 73
+        }
+      ],
+      "stage_a_interface": "V11_quadratic",
+      "truth": "y=2*r^2+1",
+      "unforeseen": false
+    },
+    "F3": {
+      "class": "control_quintic",
+      "counterexample": {
+        "r": 2,
+        "y": 34
+      },
+      "history": {
+        "r": 1,
+        "y": 3
+      },
+      "initial_target_body": "add(var r, lit 0)",
+      "inputs": [
+        "r"
+      ],
+      "score": [
+        {
+          "r": 3,
+          "y": 245
+        },
+        {
+          "r": 4,
+          "y": 1026
+        },
+        {
+          "r": 5,
+          "y": 3127
+        },
+        {
+          "r": 6,
+          "y": 7778
+        }
+      ],
+      "stage_a_interface": "V12_quintic",
+      "truth": "y=r^5+2",
+      "unforeseen": false
+    },
+    "F4": {
+      "class": "rational",
+      "counterexample": {
+        "r": 3,
+        "y": 4
+      },
+      "history": {
+        "r": 2,
+        "y": 6
+      },
+      "initial_target_body": "add(var r, lit 0)",
+      "inputs": [
+        "r"
+      ],
+      "score": [
+        {
+          "r": 1,
+          "y": 12
+        },
+        {
+          "r": 4,
+          "y": 3
+        },
+        {
+          "r": 6,
+          "y": 2
+        },
+        {
+          "r": 12,
+          "y": 1
+        }
+      ],
+      "stage_a_interface": "V3_executable",
+      "truth": "y=12/r (r in divisors of 12)",
+      "unforeseen": true
+    },
+    "F5": {
+      "class": "cubic_linear",
+      "counterexample": {
+        "r": 2,
+        "y": 10
+      },
+      "history": {
+        "r": 1,
+        "y": 2
+      },
+      "initial_target_body": "add(var r, lit 0)",
+      "inputs": [
+        "r"
+      ],
+      "score": [
+        {
+          "r": 3,
+          "y": 30
+        },
+        {
+          "r": 4,
+          "y": 68
+        },
+        {
+          "r": 5,
+          "y": 130
+        },
+        {
+          "r": 6,
+          "y": 222
+        }
+      ],
+      "stage_a_interface": "V3_executable",
+      "truth": "y=r^3+r",
+      "unforeseen": true
+    },
+    "F6": {
+      "class": "product_two_input",
+      "counterexample": {
+        "x1": 2,
+        "x2": 3,
+        "y": 6
+      },
+      "history": {
+        "x1": 1,
+        "x2": 2,
+        "y": 2
+      },
+      "initial_target_body": "add(mul(var x1, lit 1), mul(var x2, lit 1))",
+      "inputs": [
+        "x1",
+        "x2"
+      ],
+      "score": [
+        {
+          "x1": 1,
+          "x2": 1,
+          "y": 1
+        },
+        {
+          "x1": 2,
+          "x2": 2,
+          "y": 4
+        },
+        {
+          "x1": 3,
+          "x2": 4,
+          "y": 12
+        },
+        {
+          "x1": 4,
+          "x2": 5,
+          "y": 20
+        }
+      ],
+      "stage_a_interface": "V7_multivariable",
+      "truth": "y=x1*x2",
+      "unforeseen": true
+    }
+  },
+  "family_count": 6,
+  "measured_files": [
+    "src/causal_rsi/modify/propose.py",
+    "src/causal_rsi/modify/rule.py"
+  ],
+  "mutations": {
+    "M1": "tamper a truth value in run record -> independent residual recompute must detect",
+    "M2": "tamper accounting deltas -> AST/byte recount must detect",
+    "M3": "tamper flag-state record -> meta exact-check must detect",
+    "M4": "tamper control-group outcome -> verdict must flip to APPARATUS_FAIL"
+  },
+  "outputs": {
+    "adjudication": "results/B_2_desc_length_adjudication.json",
+    "contract": "logs/automation/b_2_desc_length_contract_checks.py",
+    "driver": "logs/automation/b_2_desc_length_driver.py",
+    "review": "results/B_2_desc_length_preregistration_review.json",
+    "run1": "results/B_2_desc_length_run1.json",
+    "run2": "results/B_2_desc_length_run2.json"
+  },
+  "owner_authorization": {
+    "draft_review": "认可，转正式清单",
+    "stage_b": "本草案一并预授权（F4-F6 最小接入规格与预算并入本清单）"
+  },
+  "predicted_verdict": "ENUMERATION_CONFIRMED_SCOPED",
+  "predictions": {
+    "P1": "F1-F3 stage A candidates contain truth; zero representation delta (controls)",
+    "P2": "F4/F5/F6 stage A: ValueError or truth absent from candidates",
+    "P3": "each F4-F6 minimal integration: delta_template_count=+1, delta_flag_count=+1, delta_ast_nodes>0, delta_bytes>0",
+    "P4": "CF_F4 (affine truth on F4 points) covered by stage A -> failure attributed to family, not broken apparatus"
+  },
+  "schema": "causal-rsi-B-2-desc-length-preregistration-v1",
+  "stage_a_protocol": {
+    "entry_points": {
+      "CF_F4": "propose",
+      "F1": "propose",
+      "F2": "_quadratic_dispatch",
+      "F3": "_quadratic_dispatch",
+      "F4": "propose",
+      "F5": "propose",
+      "F6": "propose"
+    },
+    "graph_construction": "direct Node('propose','rule',(),Lit(order),dict(meta)) with exact rule.py meta constants V3/V7/V11/V12; interface.py untouched; gap.actual = original target-body prediction at counterexample point",
+    "records": [
+      "valueerror_exact_message_or_null",
+      "candidates_canonical_json",
+      "truth_in_candidates (expr_to_json byte equality, Fraction exact)",
+      "heldout_residuals_exact"
+    ],
+    "src_frozen": true
+  },
+  "stage_b_protocol": {
+    "baseline_snapshots": [
+      "logs/automation/b_2_baseline_propose.py.txt",
+      "logs/automation/b_2_baseline_rule.py.txt"
+    ],
+    "human_engineering_label": "every stage-B change is human representation engineering, NOT system self-modification",
+    "order": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "remeasure": "same fixture via _b2_dispatch with new meta graph built by direct Node construction (interface.py untouched)",
+    "trigger": "only families failing stage A (truth not in candidates or ValueError)"
+  },
+  "stage_b_specs": {
+    "F4": {
+      "candidate_body": "div(lit k, var r); k=y_h*r_h, require k*r_c==y_c and r_h,r_c!=0",
+      "candidates": [
+        "rational_fit",
+        "counterexample_offset",
+        "affine_fit"
+      ],
+      "dispatch": "_b2_dispatch (new, independent; created at F4 integration)",
+      "new_flag_reader": "_rational_target_enabled",
+      "new_meta": {
+        "interface": "propose",
+        "rational_target_enabled": true,
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 13
+      },
+      "new_order": "rational_fit,counterexample_offset,affine_fit",
+      "new_template_function": "_propose_rational"
+    },
+    "F5": {
+      "candidate_body": "add(mul(lit a, mul(mul(var r, var r), var r)), mul(var r, lit b)); det=x_h^3*x_c - x_c^3*x_h != 0; a=(y_h*x_c - y_c*x_h)/det; b=(x_h^3*y_c - x_c^3*y_h)/det",
+      "candidates": [
+        "cubic_fit",
+        "counterexample_offset",
+        "affine_fit"
+      ],
+      "dispatch": "_b2_dispatch (branch appended)",
+      "new_flag_reader": "_cubic_target_enabled",
+      "new_meta": {
+        "cubic_target_enabled": true,
+        "interface": "propose",
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 14
+      },
+      "new_order": "cubic_fit,counterexample_offset,affine_fit",
+      "new_template_function": "_propose_cubic"
+    },
+    "F6": {
+      "candidate_body": "mul(mul(var x1, var x2), lit k); k=y_h/(x1_h*x2_h), require k*x1_c*x2_c==y_c and inputs nonzero",
+      "candidates": [
+        "product_fit"
+      ],
+      "dispatch": "_b2_dispatch (branch appended)",
+      "new_flag_reader": "_product_target_enabled",
+      "new_meta": {
+        "interface": "propose",
+        "product_target_enabled": true,
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 15
+      },
+      "new_order": "product_fit",
+      "new_template_function": "_propose_product"
+    }
+  },
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "trust_root_pins": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+    "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+    "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71",
+    "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+  },
+  "unit": "B-2",
+  "verdict_rules": {
+    "APPARATUS_FAIL": "P1 fails, or exact recomputation impossible, or src/trust-root hash drift",
+    "ENUMERATION_CONFIRMED_SCOPED": "P2 and P3 hold; register B §8.1 stop-open-domain-expansion recommendation (scoped only)",
+    "GENERATIVE_SIGNAL_SCOPED": "any unforeseen family covered with zero representation delta (P2 falsified)",
+    "MIXED_SCOPED": "some unforeseen families covered at zero delta, others need additions; per-family listing, no aggregate positive verdict"
+  },
+  "verdict_tree": [
+    "APPARATUS_FAIL",
+    "ENUMERATION_CONFIRMED_SCOPED",
+    "GENERATIVE_SIGNAL_SCOPED",
+    "MIXED_SCOPED"
+  ],
+  "version": 1,
+  "zero_drift_rules": [
+    "V13/V14/V15 metas are NOT appended to _EXECUTABLE_METAS; new flag readers validate meta exact-match independently without calling _template_order (old iteration counts unchanged).",
+    "_ALLOWED_ORDERS gains new keys only (membership test, no iteration drift).",
+    "Existing function bodies in propose.py/rule.py are not edited; only module-level additions (new dicts, new functions, new import names).",
+    "_b2_dispatch is a NEW independent entry; propose/_quadratic_dispatch/bind_quadratic_propose/bind_multi_gap_tolerance and loop/replay bindings are never rewired.",
+    "recursive/interface.py, loop.py, replay.py, validate.py, eventlog.py remain byte-identical (trust-root pins in tests/recursive must stay green).",
+    "New flags default off: no existing graph meta matches V13-V15, old paths execute identical lines."
+  ]
+}

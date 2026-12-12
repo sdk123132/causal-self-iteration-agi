@@ -1,0 +1,69 @@
+{
+ "schema": "causal-rsi-B-1c-1-fc-equal-intervention-prereg-review-v1",
+ "unit": "B-1c-1",
+ "date": "2026-11-29",
+ "verdict": "PREREG_REVIEW_PASS",
+ "approved": true,
+ "implementation_approved": true,
+ "blocking": 0,
+ "non_blocking": 0,
+ "reviewers": 2,
+ "reviewer_axes": ["specification", "implementation"],
+ "doc": {
+  "path": "docs/B-1c-1_预注册_FC不饱和族等消耗对照_2026-11-29.md",
+  "bytes": 6915,
+  "sha256": "02dd19f2c36cff315f306b717687f14646344f44454fe7e8edbaba6874e7da60"
+ },
+ "manifest": {
+  "path": "results/B_1c1_fc_equal_intervention_preregistration_manifest.json",
+  "bytes": 8455,
+  "sha256": "b12bcafe4a9afe7f93136577f2b33c2ccc70752416f871e09515c9c447b47de2"
+ },
+ "builder": {
+  "path": "logs/automation/b_1c1_build_preregistration_manifest.py",
+  "bytes": 11781,
+  "sha256": "34b285a02df777f3914ec3c69c7760aaa8b78d66b45a1e8f56748a21fc77faf5"
+ },
+ "upstream_b1b_correction_v2": {
+  "path": "docs/B-1b_更正登记v2_预算策略未分离与G4挂起_2026-11-29.md",
+  "bytes": 3630,
+  "sha256": "c528ea65d6dc248c0b4cad003b6558ce977bee4e599b09e7c5dff468628716b1",
+  "g4_status": "GATE_UNDER_REVIEW"
+ },
+ "mechanical_verification": {
+  "verify_passed": true,
+  "anchor_count": 13,
+  "future_paths_absent": 14,
+  "battery_drivers_sha_matched": true,
+  "src_sha_matched": true,
+  "tests_sha_matched": true,
+  "src_count": 47,
+  "trust_root_count": 9,
+  "budget_decomposition_9_3_3": true,
+  "unsaturated_precheck_no_extra_run": true,
+  "verdict_tree_complete": true
+ },
+ "axes": {
+  "specification": {
+   "blocking": 0,
+   "non_blocking": 0,
+   "approved": true,
+   "findings": []
+  },
+  "implementation": {
+   "blocking": 0,
+   "non_blocking": 0,
+   "approved": true,
+   "findings": []
+  }
+ },
+ "counters": {
+  "implementation_artifacts_created": 0,
+  "pytest_runs": 0,
+  "dry_runs": 0,
+  "dynamic_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false
+ },
+ "next_unit": "领取 B-1c-1b：派生 F/C 三臂驱动（M0/M1/M0+），先契约后驱动红态，S100 双电池双跑与裁决；不得改 0403/0407 基线驱动，不得启动 G5a/G5b。"
+}

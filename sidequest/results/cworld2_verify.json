@@ -1,0 +1,16 @@
+{
+  "schema": "sidequest-cworld2-verify-v1",
+  "frozen": "sidequest/results/cworld2_s100_run1.json",
+  "n_fields_checked": 42,
+  "n_mismatch": 0,
+  "mismatches": [],
+  "recomputed_levels": {
+    "B|pkA-inj-none(anchor)": "101/800",
+    "C|pkA-inj-afffirst(anchor)": "69/400",
+    "C|pkC-base(anchor)": "259/400",
+    "C|pkC-rescue(anchor)": "51/80",
+    "C|pkC-inj-none": "4/25",
+    "C|pkC-inj-afffirst": "463/800"
+  },
+  "driver_sha256": "fcf29f19c6329cc0923374c0459e9209d20b184a7f5f9548c9cb9d510c987ab9"
+}

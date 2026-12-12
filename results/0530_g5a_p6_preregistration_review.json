@@ -1,0 +1,146 @@
+{
+  "approved": true,
+  "axis": "dual_axis_specification_and_implementation",
+  "blocking": 0,
+  "spec_blocking": 0,
+  "impl_blocking": 0,
+  "non_blocking": 0,
+  "spec_checks": [
+    {
+      "check": "S1_schema",
+      "detail": "doc starts with '# 0530'",
+      "ok": true
+    },
+    {
+      "check": "S2_status",
+      "detail": "verdict declared PREREGISTERED_NOT_EXECUTED",
+      "ok": true
+    },
+    {
+      "check": "S3_predicted_verdict",
+      "detail": "predicted verdict in verdict tree",
+      "ok": true
+    },
+    {
+      "check": "S4_verdict_APPARATUS_FAIL",
+      "detail": "verdict leaf APPARATUS_FAIL",
+      "ok": true
+    },
+    {
+      "check": "S4_verdict_APPARATUS_FAIL_TREE_GROWTH",
+      "detail": "verdict leaf APPARATUS_FAIL_TREE_GROWTH",
+      "ok": true
+    },
+    {
+      "check": "S4_verdict_G5A_THREE_GENERATION_GAIN_SCOPED",
+      "detail": "verdict leaf G5A_THREE_GENERATION_GAIN_SCOPED",
+      "ok": true
+    },
+    {
+      "check": "S4_verdict_G5A_TWO_GENERATION_ONLY_G3_NO_GAIN",
+      "detail": "verdict leaf G5A_TWO_GENERATION_ONLY_G3_NO_GAIN",
+      "ok": true
+    },
+    {
+      "check": "S4_verdict_UNCLASSIFIED_APPARATUS_FAILURE",
+      "detail": "verdict leaf UNCLASSIFIED_APPARATUS_FAILURE",
+      "ok": true
+    },
+    {
+      "check": "S5_doc_registered",
+      "detail": "unit M7-5a.G5A-MIN-11 + gate coordinate Q1/Q2/Q6/Q7/L5",
+      "ok": true
+    },
+    {
+      "check": "S6_no_answer_features",
+      "detail": "feature discipline present (禁答案特征)",
+      "ok": true
+    },
+    {
+      "check": "S7_budget_equal",
+      "detail": "budget declared (零 env_calls)",
+      "ok": true
+    },
+    {
+      "check": "S8_family_sets_disjoint",
+      "detail": "disjointness discipline (显式不交校验)",
+      "ok": true
+    },
+    {
+      "check": "S9_discrimination_first",
+      "detail": "discrimination probe condition (dry-run 已证)",
+      "ok": true
+    },
+    {
+      "check": "S10_doc_boundary",
+      "detail": "boundary clauses present (不回填/不判正式 G5)",
+      "ok": true
+    },
+    {
+      "check": "S11_p6_consistency",
+      "detail": "P6 q consistent only at r=3 verified",
+      "ok": true
+    },
+    {
+      "check": "S12_p3_fix_disclosed",
+      "detail": "P3 B=4.5t fix disclosed",
+      "ok": true
+    }
+  ],
+  "impl_checks": [
+    {
+      "check": "I1_driver_path",
+      "detail": "driver path declared logs/automation/a_0530_*",
+      "ok": true
+    },
+    {
+      "check": "I2_white_list",
+      "detail": "write whitelist declared",
+      "ok": true
+    },
+    {
+      "check": "I3_dual_run",
+      "detail": "dual-run byte-identical declared",
+      "ok": true
+    },
+    {
+      "check": "I4_independent_adjudicator",
+      "detail": "independent adjudicator declared (no import driver)",
+      "ok": true
+    },
+    {
+      "check": "I5_tree_growth_spec",
+      "detail": "G1/G2/G3 tree growth spec declared",
+      "ok": true
+    },
+    {
+      "check": "I6_verdict_tree_failure_priority",
+      "detail": "verdict tree FAILURE_PRIORITY",
+      "ok": true
+    },
+    {
+      "check": "I7_stop_conditions",
+      "detail": "stop conditions present",
+      "ok": true
+    },
+    {
+      "check": "I8_no_src_tests_change",
+      "detail": "no src/tests change declared",
+      "ok": true
+    },
+    {
+      "check": "I9_execution_node",
+      "detail": "execution node PC declared",
+      "ok": true
+    },
+    {
+      "check": "I10_resource_gate",
+      "detail": "6 GiB resource gate declared",
+      "ok": true
+    }
+  ],
+  "doc": "docs\\0530_预注册_G5a三代复合P6新class装置_2026-12-02.md",
+  "doc_sha256": "c796de55a6b6fafeaf1db358162675e81974bea64f8b2fb4658d83fc02b8c90d",
+  "reviewer": "independent_reviewer_no_project_import",
+  "note": "0530 preregistration dual-axis static review"
+}

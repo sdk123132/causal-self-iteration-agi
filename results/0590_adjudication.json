@@ -1,0 +1,86 @@
+{
+  "schema": "causal-rsi-0590-adjudication-v1",
+  "unit": "M7-5a.G5A-SCOPED-TO-FORMAL-02",
+  "doc": "0590",
+  "h_flags": {
+    "H1": false,
+    "H2": true,
+    "H3": false,
+    "H4": true
+  },
+  "f_flags": {
+    "F1": true,
+    "F2": false,
+    "F3": true,
+    "F4": false,
+    "F5": false
+  },
+  "leaf": "L2",
+  "verdict": "G5A_CROSSGEN_NO_GAIN_O2_REPLICATED_SCOPED",
+  "prediction_leaf": "L2",
+  "prediction_hit": true,
+  "n_witnesses": 12,
+  "n_witnesses_pass": 12,
+  "witnesses": [
+    {
+      "witness": "byte_identical_run1_run2",
+      "pass": true,
+      "detail": "run1=1483B run2=1483B"
+    },
+    {
+      "witness": "ext_g0_frozen_match",
+      "pass": true,
+      "detail": "101709675378742/529"
+    },
+    {
+      "witness": "ext_g1_match",
+      "pass": true,
+      "detail": "7717006836242/529"
+    },
+    {
+      "witness": "ext_g2_match",
+      "pass": true,
+      "detail": "6628600762642/529"
+    },
+    {
+      "witness": "ext_g3_equals_g2",
+      "pass": true,
+      "detail": "G3=6628600762642/529 G2=6628600762642/529"
+    },
+    {
+      "witness": "ext_eight_hits",
+      "pass": true,
+      "detail": "hits=8"
+    },
+    {
+      "witness": "driver_g0_frozen_match_ext",
+      "pass": true,
+      "detail": "101709675378742/529"
+    },
+    {
+      "witness": "driver_g1_match_ext",
+      "pass": true,
+      "detail": "7717006836242/529"
+    },
+    {
+      "witness": "driver_g2_match_ext",
+      "pass": true,
+      "detail": "6628600762642/529"
+    },
+    {
+      "witness": "driver_g3_match_ext",
+      "pass": true,
+      "detail": "6628600762642/529"
+    },
+    {
+      "witness": "driver_hits_match_ext",
+      "pass": true,
+      "detail": "driver=8 ext=8"
+    },
+    {
+      "witness": "driver_byte_identical_flag",
+      "pass": true,
+      "detail": "True"
+    }
+  ]
+}

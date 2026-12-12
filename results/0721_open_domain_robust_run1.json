@@ -1,0 +1,112 @@
+{
+ "batches": {
+  "Batch-A": {
+   "argmin_ratio": 1.0,
+   "rows": [
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P7-30"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P7-32"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P7-34"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P7-36"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P7-38"
+    }
+   ]
+  },
+  "Batch-B": {
+   "argmin_ratio": 1.0,
+   "rows": [
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P8-40"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P8-42"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P8-44"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P8-46"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P8-48"
+    }
+   ]
+  },
+  "Batch-C": {
+   "argmin_ratio": 1.0,
+   "rows": [
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P9-50"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P9-52"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P9-54"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P9-56"
+    },
+    {
+     "best": 3,
+     "chosen": 3,
+     "is_argmin": true,
+     "name": "NEW-P9-58"
+    }
+   ]
+  }
+ },
+ "schema": "causal-rsi-0721-open-domain-robust-v1",
+ "total_argmin_ratio": 1.0,
+ "verdict": "G5_OPEN_DOMAIN_TRANSFER_ROBUST_SCOPED"
+}

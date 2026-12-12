@@ -1,0 +1,12 @@
+{
+  "schema": "causal-rsi-0543-g1-crack-v1",
+  "unit": "M7-5a.G1-COVER-CRACK-01.1",
+  "doc": "0543",
+  "baseline_root_feature": 0,
+  "crack_root_feature": 2,
+  "h_p6_correct": true,
+  "h_p4_no_regress": true,
+  "h_p3_ok": true,
+  "verdict": "G1_COVER_CRACK_PASS_SCOPED",
+  "synthetic_samples": 3
+}

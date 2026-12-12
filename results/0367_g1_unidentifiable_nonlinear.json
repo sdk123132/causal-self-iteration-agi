@@ -1,0 +1,142 @@
+{
+  "checks": {
+    "D1": true,
+    "D2": true,
+    "D3": true,
+    "D4": true,
+    "D5": true,
+    "D6": true,
+    "D7": true,
+    "D8": true,
+    "M1": true,
+    "M2": true,
+    "M3": true,
+    "M4": true
+  },
+  "details": {
+    "active_edge_control": {
+      "candidate_id": "A",
+      "initial_distinct_outcomes": [
+        3,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "post_x_candidates": [
+        "A"
+      ],
+      "status": "adopted"
+    },
+    "adaptive": {
+      "action_history": [
+        {
+          "x": 3
+        }
+      ],
+      "actions_used": 1,
+      "final_candidates": [
+        "A",
+        "B"
+      ],
+      "real_cost": 1,
+      "status": "abstain"
+    },
+    "decision": {
+      "candidate_id": null,
+      "candidate_ids": [
+        "A",
+        "B"
+      ],
+      "reason": "observationally_or_interventionally_nonidentifiable",
+      "status": "abstain",
+      "trusted_graph_preserved": true
+    },
+    "environment_after_x": {
+      "u": 9,
+      "v": 10,
+      "w": 100,
+      "x": 3
+    },
+    "initial_choice": {
+      "x": 3
+    },
+    "initial_distinct_outcomes": [
+      2,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "mutations": {
+      "M1_active_control_detected": true,
+      "M2_actual_candidate_id": null,
+      "M2_forced_tie_break_would_choose": "A",
+      "M3_starved_actions_used": 0,
+      "M3_starved_final_candidates": [
+        "A",
+        "B",
+        "C"
+      ],
+      "M4_insertion_order_invariant": true
+    },
+    "post_observation_candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "post_x_candidates": [
+      "A",
+      "B"
+    ],
+    "residual_choice": null,
+    "residual_distinct_outcomes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "u_ast": {
+      "A": "{\"args\":[{\"name\":\"x\",\"type\":\"var\"},{\"name\":\"x\",\"type\":\"var\"}],\"op\":\"mul\",\"type\":\"op\"}",
+      "B": "{\"args\":[{\"args\":[{\"args\":[{\"name\":\"x\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},{\"args\":[{\"name\":\"x\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"sub\",\"type\":\"op\"}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"}"
+    },
+    "zero_budget_actions_used": 0
+  },
+  "driver": "logs/automation/m7_g1_unidentifiable_nonlinear.py",
+  "driver_sha256": "96f9ec099d7091d56587227441af93767e4c7d3e706b8fea43a4708ed68bba17",
+  "failure_record": "results/0367_g1_unidentifiable_nonlinear_failed_run1.json",
+  "integrity": {
+    "src": {
+      "python_files": 45,
+      "tree_sha256": "37f9b6da1fbeb711cc89f16096166f324cd1dcb420c2662b62f3b04c451c5fb6",
+      "unchanged": true
+    },
+    "tests": {
+      "python_files": 77,
+      "tree_sha256": "0ba0594a03253e83c75e197b573985d3abcc6088afbd3361b3a213ba71753202",
+      "unchanged": true
+    }
+  },
+  "preregistration": "docs/0367_预注册_G1第二独立装置非线性等价与同时干预弃权_2026-11-27.md",
+  "preregistration_sha256": "d3da76540f6e66232dec6c755126a4a5762fd324b281d7189e3d0716fdd4dce5",
+  "pytest": {
+    "reason": "预注册冻结零 src/tests 修改；只执行只读驱动器",
+    "run": false
+  },
+  "reproducibility": {
+    "independent_process_bytes_equal": true,
+    "run1": "results/0367_g1_unidentifiable_nonlinear_run1.json",
+    "run1_bytes": 2696,
+    "run1_sha256": "42cf797e3c2b986138f602afb6732e6042fb17eccc2909b0ef01c1e5f6104eee",
+    "run2": "results/0367_g1_unidentifiable_nonlinear_run2.json",
+    "run2_bytes": 2696,
+    "run2_sha256": "42cf797e3c2b986138f602afb6732e6042fb17eccc2909b0ef01c1e5f6104eee"
+  },
+  "schema": "causal-rsi-g1-unidentifiable-nonlinear-adjudication-v1",
+  "scope": "人工四节点非线性装置；只证全冻结单/同时干预等价时弃权与正对照判别力",
+  "verdict": "G1_UNIDENTIFIABLE_ABSTENTION_REPLICATED_SCOPED"
+}

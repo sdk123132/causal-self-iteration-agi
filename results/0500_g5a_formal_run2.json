@@ -1,0 +1,290 @@
+{
+  "budget": {
+    "env_calls": 104,
+    "from_json_calls": 0,
+    "modify_calls": 48,
+    "replay_calls": 48
+  },
+  "details": {
+    "H-P3-10": {
+      "G0_frozen": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "6350400"
+      },
+      "G1": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "6350400"
+      },
+      "G2": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "6350400"
+      },
+      "equal_budget_no_update": {
+        "interventions": 0,
+        "point": 3,
+        "sse": "6350400"
+      },
+      "random_point": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "152442000"
+      },
+      "shuffled_experience": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "6350400"
+      }
+    },
+    "H-P3-8": {
+      "G0_frozen": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "4064256"
+      },
+      "G1": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "4064256"
+      },
+      "G2": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "4064256"
+      },
+      "equal_budget_no_update": {
+        "interventions": 0,
+        "point": 3,
+        "sse": "4064256"
+      },
+      "random_point": {
+        "interventions": 1,
+        "point": 5,
+        "sse": "97562880"
+      },
+      "shuffled_experience": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "4064256"
+      }
+    },
+    "H-P4-7": {
+      "G0_frozen": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "25786593"
+      },
+      "G1": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "17559297"
+      },
+      "G2": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "17559297"
+      },
+      "equal_budget_no_update": {
+        "interventions": 0,
+        "point": 3,
+        "sse": "25786593"
+      },
+      "random_point": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "25786593"
+      },
+      "shuffled_experience": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "17559297"
+      }
+    },
+    "H-P4-9": {
+      "G0_frozen": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "42626817"
+      },
+      "G1": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "29026593"
+      },
+      "G2": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "29026593"
+      },
+      "equal_budget_no_update": {
+        "interventions": 0,
+        "point": 3,
+        "sse": "42626817"
+      },
+      "random_point": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "29026593"
+      },
+      "shuffled_experience": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "29026593"
+      }
+    },
+    "H-P5-115": {
+      "G0_frozen": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "75962968425"
+      },
+      "G1": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "75962968425"
+      },
+      "G2": {
+        "interventions": 1,
+        "point": 5,
+        "sse": "4399215300"
+      },
+      "equal_budget_no_update": {
+        "interventions": 0,
+        "point": 3,
+        "sse": "75962968425"
+      },
+      "random_point": {
+        "interventions": 1,
+        "point": 5,
+        "sse": "4399215300"
+      },
+      "shuffled_experience": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "75962968425"
+      }
+    },
+    "H-P5-92": {
+      "G0_frozen": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "48616299792"
+      },
+      "G1": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "48616299792"
+      },
+      "G2": {
+        "interventions": 1,
+        "point": 5,
+        "sse": "2815497792"
+      },
+      "equal_budget_no_update": {
+        "interventions": 0,
+        "point": 3,
+        "sse": "48616299792"
+      },
+      "random_point": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "48616299792"
+      },
+      "shuffled_experience": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "48616299792"
+      }
+    },
+    "H-PN-10": {
+      "G0_frozen": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "907491600"
+      },
+      "G1": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "907491600"
+      },
+      "G2": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "907491600"
+      },
+      "equal_budget_no_update": {
+        "interventions": 0,
+        "point": 3,
+        "sse": "907491600"
+      },
+      "random_point": {
+        "interventions": 1,
+        "point": 4,
+        "sse": "907491600"
+      },
+      "shuffled_experience": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "907491600"
+      }
+    },
+    "H-PN-8": {
+      "G0_frozen": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "580794624"
+      },
+      "G1": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "580794624"
+      },
+      "G2": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "580794624"
+      },
+      "equal_budget_no_update": {
+        "interventions": 0,
+        "point": 3,
+        "sse": "580794624"
+      },
+      "random_point": {
+        "interventions": 1,
+        "point": 5,
+        "sse": "580794624"
+      },
+      "shuffled_experience": {
+        "interventions": 1,
+        "point": 3,
+        "sse": "580794624"
+      }
+    }
+  },
+  "informative_hits": {
+    "G0_frozen": 2,
+    "G1": 4,
+    "G2": 6
+  },
+  "schema": "causal-rsi-0500-g5a-formal-run-v1",
+  "total_sse": {
+    "G0_frozen": "126146382507",
+    "G1": "126124554987",
+    "G2": "8759999862",
+    "equal_budget_no_update": "126146382507",
+    "random_point": "54808619382",
+    "shuffled_experience": "126124554987"
+  },
+  "tree_G1_sha256": "cfbfe1edf5f6033cef4543e2b617f3d3b55cb48b2b31a42ae11e3bbe7361c052",
+  "tree_G2_sha256": "152dfa98cc24d79315106764f8f2fd0e1fb9a52b5ee677e6162cb0df5412dac7",
+  "unit": "0500/M7-5a.G5A-MIN-02",
+  "verdict_tree": [
+    "APPARATUS_FAIL",
+    "G5A_TWO_GENERATION_GAIN_SCOPED",
+    "G5A_ONE_GENERATION_ONLY",
+    "G5A_STABILITY_ONLY",
+    "G5A_NO_GAIN"
+  ]
+}

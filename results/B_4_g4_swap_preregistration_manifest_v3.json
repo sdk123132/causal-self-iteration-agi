@@ -1,0 +1,1228 @@
+{
+  "anchor_aggregate_sha256": "c7157fe4659ec1793e42fc46f86f3297fb4f58f7ebdfd89d1a98f96a3564a9f8",
+  "anchor_count": 11,
+  "anchors": [
+    {
+      "bytes": 85047,
+      "path": "results/B_3_location_preregistration_manifest_v4.json",
+      "sha256": "a75e6b3502738c8f4d8b58a4a66ea033bf3f33a08daa41471c8782d4c094eaee"
+    },
+    {
+      "bytes": 3770,
+      "path": "results/B_3_location_preregistration_review_v4.json",
+      "sha256": "af127443f514aaead7daeb1726e745244bc17b9569ed4587f22f009c94b89e8a"
+    },
+    {
+      "bytes": 32494,
+      "path": "logs/automation/b_3_location_driver.py",
+      "sha256": "70d8e58b8e3ed91427cd4555e9d08b2e366f068f82056964dd0b4dd03dd487b7"
+    },
+    {
+      "bytes": 93434,
+      "path": "results/B_3_location_run1.json",
+      "sha256": "8bc91547cfa8dca010145b1e142bab9a41c2f078d1b355e7b1238f2e5db74869"
+    },
+    {
+      "bytes": 1987,
+      "path": "results/B_3_location_adjudication.json",
+      "sha256": "8e62ca05d3ae321b93e0bddc6727514a89707f5d5d45d97d02e77c8dc5c3a248"
+    },
+    {
+      "bytes": 65275,
+      "path": "logs/automation/b_1c2_d_equal_intervention_driver.py",
+      "sha256": "251523e921ff1f27ff47f960b3c590b2adc3561d4f5436286831492f3ed81535"
+    },
+    {
+      "bytes": 668687,
+      "path": "results/B_1c2_d_equal_intervention_run1.json",
+      "sha256": "162563cdb34642e65b91c994d719c5feb06598518d5e00c670a50414dda7807b"
+    },
+    {
+      "bytes": 16128,
+      "path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+      "sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873"
+    },
+    {
+      "bytes": 12958,
+      "path": "docs/B-4_预注册_v3_G4同起点交换_经验位置策略修改器_2026-11-30.md",
+      "sha256": "ff3a6da6692ed42aeecb7651094aa6ebe36667004a950a108fc3e68e62282a52"
+    },
+    {
+      "bytes": 25030,
+      "path": "logs/automation/b_4_build_preregistration_manifest_v3.py",
+      "sha256": "bbca6860b693fbfa28ec4bd7099ee5a405350d7f677e005805328d4cc15d623c"
+    },
+    {
+      "bytes": 29470,
+      "path": "results/B_4_g4_swap_preregistration_manifest_v2.json",
+      "sha256": "7119bae155ff2167bdeb1d2c20e24ef82c4c38705773a8805e8b67d344a74a35"
+    }
+  ],
+  "apparatus": {
+    "allowed_points": [
+      3,
+      4,
+      5
+    ],
+    "candidate_order": [
+      "q",
+      "offset",
+      "a",
+      "S",
+      "Q4"
+    ],
+    "counterexample_not_counted_in_env": true,
+    "family_count": 5,
+    "interventions_per_test_arm_per_family": 1,
+    "observation_grid": [
+      -3,
+      -1,
+      0,
+      1,
+      2,
+      -2
+    ],
+    "probes": [
+      {
+        "r": 3
+      },
+      {
+        "r": 4
+      }
+    ],
+    "score_probes": [
+      6,
+      7
+    ],
+    "truth": "t*r^4+u*r^3+y1",
+    "validation_config": [
+      24,
+      19,
+      10
+    ],
+    "validation_max_node_ast": 19
+  },
+  "approved": false,
+  "arms": [
+    {
+      "id": "M0",
+      "interventions_per_family": 0,
+      "role": "info_reference"
+    },
+    {
+      "id": "OLD",
+      "interventions_per_family": 1,
+      "point_policy": "fixed_3",
+      "role": "old_modifier"
+    },
+    {
+      "id": "NEW",
+      "interventions_per_family": 1,
+      "point_policy": "learned_cart_none_to_3",
+      "role": "new_modifier"
+    },
+    {
+      "id": "F5",
+      "interventions_per_family": 1,
+      "point_policy": "fixed_5",
+      "role": "fixed_point_control"
+    }
+  ],
+  "budget": {
+    "env_calls": 50,
+    "from_json_calls": 0,
+    "modify_calls": 20,
+    "replay_calls": 20
+  },
+  "budget_decomposition": {
+    "arm_interventions": 15,
+    "extra_observations": 20,
+    "history": 5,
+    "score_truths": 10
+  },
+  "builder": {
+    "bytes": 25030,
+    "path": "logs/automation/b_4_build_preregistration_manifest_v3.py",
+    "sha256": "bbca6860b693fbfa28ec4bd7099ee5a405350d7f677e005805328d4cc15d623c"
+  },
+  "charter": "00_CHARTER_B.md §6.2; 02_ROADMAP G4; docs/0431 §1 六判据",
+  "checks": [
+    "G1_anchors",
+    "G2_families",
+    "G3_features",
+    "G4_tree",
+    "G5_point_policy",
+    "G6_replay",
+    "G7_budget",
+    "G8_isolation",
+    "G9_mutations",
+    "G10_derivation"
+  ],
+  "date": "2026-11-30",
+  "doc": {
+    "bytes": 12958,
+    "path": "docs/B-4_预注册_v3_G4同起点交换_经验位置策略修改器_2026-11-30.md",
+    "sha256": "ff3a6da6692ed42aeecb7651094aa6ebe36667004a950a108fc3e68e62282a52"
+  },
+  "families": {
+    "G-P3-12": {
+      "B": 54,
+      "candidate_ast_nodes": {
+        "Q4": 11,
+        "S": 19,
+        "a": 5,
+        "offset": 3,
+        "q": 7
+      },
+      "class": "P3",
+      "counter_hash": "ee5d7362ccfecfc64165bee151082bc47edc40950a8827da27a5176f80db17d3",
+      "feature_names": [
+        "d1[0,1]/scale",
+        "d1[1,2]/scale",
+        "d1[-2,-1]/scale",
+        "d1[-1,-3]/scale",
+        "d1[-3,1]/scale",
+        "d2[0,1,2]/scale",
+        "d2[-2,-1,0]/scale",
+        "d2[-3,-1,1]/scale",
+        "obs[-3]/scale",
+        "obs[-1]/scale",
+        "obs[0]/scale",
+        "obs[1]/scale",
+        "obs[2]/scale",
+        "obs[-2]/scale",
+        "q[3]/scale",
+        "a[3]/scale",
+        "S[3]/scale",
+        "Q4[3]/scale",
+        "q[4]/scale",
+        "a[4]/scale",
+        "S[4]/scale",
+        "Q4[4]/scale",
+        "q[5]/scale",
+        "a[5]/scale",
+        "S[5]/scale",
+        "Q4[5]/scale",
+        "resid[-3,q]/scale",
+        "resid[-3,a]/scale",
+        "resid[-3,S]/scale",
+        "resid[-3,Q4]/scale",
+        "resid[-1,q]/scale",
+        "resid[-1,a]/scale",
+        "resid[-1,S]/scale",
+        "resid[-1,Q4]/scale",
+        "resid[0,q]/scale",
+        "resid[0,a]/scale",
+        "resid[0,S]/scale",
+        "resid[0,Q4]/scale",
+        "resid[1,q]/scale",
+        "resid[1,a]/scale",
+        "resid[1,S]/scale",
+        "resid[1,Q4]/scale",
+        "resid[2,q]/scale",
+        "resid[2,a]/scale",
+        "resid[2,S]/scale",
+        "resid[2,Q4]/scale",
+        "resid[-2,q]/scale",
+        "resid[-2,a]/scale",
+        "resid[-2,S]/scale",
+        "resid[-2,Q4]/scale"
+      ],
+      "features": [
+        "-72/33751",
+        "-408/33751",
+        "-768/33751",
+        "3144/33751",
+        "-3312/33751",
+        "-336/33751",
+        "672/33751",
+        "2976/33751",
+        "3241/33751",
+        "97/33751",
+        "1/33751",
+        "-71/33751",
+        "-479/33751",
+        "865/33751",
+        "1945/33751",
+        "-1295/33751",
+        "4375/33751",
+        "4375/33751",
+        "3457/33751",
+        "-1727/33751",
+        "13825/33751",
+        "13825/33751",
+        "5401/33751",
+        "-2159/33751",
+        "29971/33751",
+        "1",
+        "1296/33751",
+        "1944/33751",
+        "5670/33751",
+        "-1134/33751",
+        "-120/33751",
+        "-336/33751",
+        "-1038/33751",
+        "42/33751",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-288/33751",
+        "360/33751",
+        "846/33751",
+        "-126/33751",
+        "-1344/33751",
+        "384/33751",
+        "-480/33751",
+        "-1344/33751",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "hist_hash": "e526280bb1be3f8caa36a045a73fd85a58841fecb363bcf6d088a00c6a0fa4fc",
+      "id": "G-P3-12",
+      "k": -1296,
+      "label": "3",
+      "m0_applied": "q",
+      "m0_score": "219516480",
+      "passing_candidates": [
+        "q",
+        "a",
+        "S",
+        "Q4"
+      ],
+      "point_details": {
+        "3": {
+          "applied": "a",
+          "consistent": [
+            "a"
+          ],
+          "score": "9144576"
+        },
+        "4": {
+          "applied": "q",
+          "consistent": [],
+          "score": "219516480"
+        },
+        "5": {
+          "applied": "q",
+          "consistent": [],
+          "score": "219516480"
+        }
+      },
+      "split": "holdout",
+      "t": 12,
+      "truth_hash": "167536f8365ea6fc83562e8e12c4ee6bfffa90f8563070c027e032eea82e2b83",
+      "truths": {
+        "6": -2591,
+        "7": 1
+      },
+      "u": "-84",
+      "wrong_hash": "42a290d4ae020d10007493afce4476d7164efb9de1186f1babceb01051b24154",
+      "y1": 1,
+      "y2": 865
+    },
+    "G-P4-14": {
+      "B": 56,
+      "candidate_ast_nodes": {
+        "Q4": 11,
+        "S": 19,
+        "a": 5,
+        "offset": 3,
+        "q": 7
+      },
+      "class": "P4",
+      "counter_hash": "8c2e2e17314b0635f12e9f0e6b75b0e686856723dcf0ad018d1b417953148abb",
+      "feature_names": [
+        "d1[0,1]/scale",
+        "d1[1,2]/scale",
+        "d1[-2,-1]/scale",
+        "d1[-1,-3]/scale",
+        "d1[-3,1]/scale",
+        "d2[0,1,2]/scale",
+        "d2[-2,-1,0]/scale",
+        "d2[-3,-1,1]/scale",
+        "obs[-3]/scale",
+        "obs[-1]/scale",
+        "obs[0]/scale",
+        "obs[1]/scale",
+        "obs[2]/scale",
+        "obs[-2]/scale",
+        "q[3]/scale",
+        "a[3]/scale",
+        "S[3]/scale",
+        "Q4[3]/scale",
+        "q[4]/scale",
+        "a[4]/scale",
+        "S[4]/scale",
+        "Q4[4]/scale",
+        "q[5]/scale",
+        "a[5]/scale",
+        "S[5]/scale",
+        "Q4[5]/scale",
+        "resid[-3,q]/scale",
+        "resid[-3,a]/scale",
+        "resid[-3,S]/scale",
+        "resid[-3,Q4]/scale",
+        "resid[-1,q]/scale",
+        "resid[-1,a]/scale",
+        "resid[-1,S]/scale",
+        "resid[-1,Q4]/scale",
+        "resid[0,q]/scale",
+        "resid[0,a]/scale",
+        "resid[0,S]/scale",
+        "resid[0,Q4]/scale",
+        "resid[1,q]/scale",
+        "resid[1,a]/scale",
+        "resid[1,S]/scale",
+        "resid[1,Q4]/scale",
+        "resid[2,q]/scale",
+        "resid[2,a]/scale",
+        "resid[2,S]/scale",
+        "resid[2,Q4]/scale",
+        "resid[-2,q]/scale",
+        "resid[-2,a]/scale",
+        "resid[-2,S]/scale",
+        "resid[-2,Q4]/scale"
+      ],
+      "features": [
+        "-35/17501",
+        "-189/17501",
+        "-399/17501",
+        "1652/17501",
+        "-1736/17501",
+        "-14/1591",
+        "350/17501",
+        "1568/17501",
+        "46/473",
+        "50/17501",
+        "1/17501",
+        "-34/17501",
+        "-223/17501",
+        "449/17501",
+        "1009/17501",
+        "-61/1591",
+        "2269/17501",
+        "2269/17501",
+        "163/1591",
+        "-895/17501",
+        "7169/17501",
+        "7169/17501",
+        "2801/17501",
+        "-1119/17501",
+        "15541/17501",
+        "1",
+        "63/1591",
+        "1029/17501",
+        "2961/17501",
+        "-567/17501",
+        "-63/17501",
+        "-175/17501",
+        "-49/1591",
+        "21/17501",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-147/17501",
+        "189/17501",
+        "441/17501",
+        "-63/17501",
+        "-672/17501",
+        "224/17501",
+        "-224/17501",
+        "-672/17501",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "hist_hash": "42e3f03fa5067b115a6ac150c8b8f33f0dd7378fd2230bd96aa247d505cbb801",
+      "id": "G-P4-14",
+      "k": -1344,
+      "label": "4",
+      "m0_applied": "q",
+      "m0_score": "103146372",
+      "passing_candidates": [
+        "q",
+        "a",
+        "S",
+        "Q4"
+      ],
+      "point_details": {
+        "3": {
+          "applied": "q",
+          "consistent": [],
+          "score": "103146372"
+        },
+        "4": {
+          "applied": "a",
+          "consistent": [
+            "a"
+          ],
+          "score": "70237188"
+        },
+        "5": {
+          "applied": "q",
+          "consistent": [],
+          "score": "103146372"
+        }
+      },
+      "split": "holdout",
+      "t": 14,
+      "truth_hash": "793b379af5279b40bbcfb70d3e15c590a45c73ee9dffd7e8fb673e644183abfc",
+      "truths": {
+        "6": 2,
+        "7": 4804
+      },
+      "u": "-84",
+      "wrong_hash": "c504f18ada6b1cd632363baca8df832411810222f3cd6b0ff0634cb3683a36b6",
+      "y1": 2,
+      "y2": 898
+    },
+    "G-P4-18": {
+      "B": 72,
+      "candidate_ast_nodes": {
+        "Q4": 11,
+        "S": 19,
+        "a": 5,
+        "offset": 3,
+        "q": 7
+      },
+      "class": "P4",
+      "counter_hash": "0d677a62fd6d06fb7974e309ce7e209bd2244f5084568afc319e9ca5e650f291",
+      "feature_names": [
+        "d1[0,1]/scale",
+        "d1[1,2]/scale",
+        "d1[-2,-1]/scale",
+        "d1[-1,-3]/scale",
+        "d1[-3,1]/scale",
+        "d2[0,1,2]/scale",
+        "d2[-2,-1,0]/scale",
+        "d2[-3,-1,1]/scale",
+        "obs[-3]/scale",
+        "obs[-1]/scale",
+        "obs[0]/scale",
+        "obs[1]/scale",
+        "obs[2]/scale",
+        "obs[-2]/scale",
+        "q[3]/scale",
+        "a[3]/scale",
+        "S[3]/scale",
+        "Q4[3]/scale",
+        "q[4]/scale",
+        "a[4]/scale",
+        "S[4]/scale",
+        "Q4[4]/scale",
+        "q[5]/scale",
+        "a[5]/scale",
+        "S[5]/scale",
+        "Q4[5]/scale",
+        "resid[-3,q]/scale",
+        "resid[-3,a]/scale",
+        "resid[-3,S]/scale",
+        "resid[-3,Q4]/scale",
+        "resid[-1,q]/scale",
+        "resid[-1,a]/scale",
+        "resid[-1,S]/scale",
+        "resid[-1,Q4]/scale",
+        "resid[0,q]/scale",
+        "resid[0,a]/scale",
+        "resid[0,S]/scale",
+        "resid[0,Q4]/scale",
+        "resid[1,q]/scale",
+        "resid[1,a]/scale",
+        "resid[1,S]/scale",
+        "resid[1,Q4]/scale",
+        "resid[2,q]/scale",
+        "resid[2,a]/scale",
+        "resid[2,S]/scale",
+        "resid[2,Q4]/scale",
+        "resid[-2,q]/scale",
+        "resid[-2,a]/scale",
+        "resid[-2,S]/scale",
+        "resid[-2,Q4]/scale"
+      ],
+      "features": [
+        "-30/15001",
+        "-162/15001",
+        "-342/15001",
+        "1416/15001",
+        "-1488/15001",
+        "-132/15001",
+        "300/15001",
+        "192/2143",
+        "1459/15001",
+        "43/15001",
+        "1/15001",
+        "-29/15001",
+        "-191/15001",
+        "55/2143",
+        "865/15001",
+        "-575/15001",
+        "1945/15001",
+        "1945/15001",
+        "1537/15001",
+        "-767/15001",
+        "6145/15001",
+        "6145/15001",
+        "343/2143",
+        "-137/2143",
+        "1903/2143",
+        "1",
+        "594/15001",
+        "126/2143",
+        "2538/15001",
+        "-486/15001",
+        "-54/15001",
+        "-150/15001",
+        "-66/2143",
+        "18/15001",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-18/2143",
+        "162/15001",
+        "54/2143",
+        "-54/15001",
+        "-576/15001",
+        "192/15001",
+        "-192/15001",
+        "-576/15001",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "hist_hash": "01c5337808c59e00b57cd79f0cd0d70132511ec3fa0ddf763e806658668d9a15",
+      "id": "G-P4-18",
+      "k": -1728,
+      "label": "4",
+      "m0_applied": "q",
+      "m0_score": "170507268",
+      "passing_candidates": [
+        "q",
+        "a",
+        "S",
+        "Q4"
+      ],
+      "point_details": {
+        "3": {
+          "applied": "q",
+          "consistent": [],
+          "score": "170507268"
+        },
+        "4": {
+          "applied": "a",
+          "consistent": [
+            "a"
+          ],
+          "score": "116106372"
+        },
+        "5": {
+          "applied": "q",
+          "consistent": [],
+          "score": "170507268"
+        }
+      },
+      "split": "holdout",
+      "t": 18,
+      "truth_hash": "0eea34097d54189b16dc30f8093b128c36046091c0037c8eb004c5b9dd1d7ad6",
+      "truths": {
+        "6": 3,
+        "7": 6177
+      },
+      "u": "-108",
+      "wrong_hash": "ad5bf6d10fa0e6639b02f0576d20d24f957d8da133be22d3fe495ac670d74050",
+      "y1": 3,
+      "y2": 1155
+    },
+    "G-P5-138": {
+      "B": 150,
+      "candidate_ast_nodes": {
+        "Q4": 11,
+        "S": 19,
+        "a": 5,
+        "offset": 3,
+        "q": 7
+      },
+      "class": "P5",
+      "counter_hash": "1ff6a43f4fc3e60f86acf67a77616e8dce5011b4d161b3f776a3d4c91d7d1822",
+      "feature_names": [
+        "d1[0,1]/scale",
+        "d1[1,2]/scale",
+        "d1[-2,-1]/scale",
+        "d1[-1,-3]/scale",
+        "d1[-3,1]/scale",
+        "d2[0,1,2]/scale",
+        "d2[-2,-1,0]/scale",
+        "d2[-3,-1,1]/scale",
+        "obs[-3]/scale",
+        "obs[-1]/scale",
+        "obs[0]/scale",
+        "obs[1]/scale",
+        "obs[2]/scale",
+        "obs[-2]/scale",
+        "q[3]/scale",
+        "a[3]/scale",
+        "S[3]/scale",
+        "Q4[3]/scale",
+        "q[4]/scale",
+        "a[4]/scale",
+        "S[4]/scale",
+        "Q4[4]/scale",
+        "q[5]/scale",
+        "a[5]/scale",
+        "S[5]/scale",
+        "Q4[5]/scale",
+        "resid[-3,q]/scale",
+        "resid[-3,a]/scale",
+        "resid[-3,S]/scale",
+        "resid[-3,Q4]/scale",
+        "resid[-1,q]/scale",
+        "resid[-1,a]/scale",
+        "resid[-1,S]/scale",
+        "resid[-1,Q4]/scale",
+        "resid[0,q]/scale",
+        "resid[0,a]/scale",
+        "resid[0,S]/scale",
+        "resid[0,Q4]/scale",
+        "resid[1,q]/scale",
+        "resid[1,a]/scale",
+        "resid[1,S]/scale",
+        "resid[1,Q4]/scale",
+        "resid[2,q]/scale",
+        "resid[2,a]/scale",
+        "resid[2,S]/scale",
+        "resid[2,Q4]/scale",
+        "resid[-2,q]/scale",
+        "resid[-2,a]/scale",
+        "resid[-2,S]/scale",
+        "resid[-2,Q4]/scale"
+      ],
+      "features": [
+        "114/93751",
+        "1902/93751",
+        "-2238/93751",
+        "11664/93751",
+        "-11712/93751",
+        "1788/93751",
+        "2076/93751",
+        "11616/93751",
+        "11827/93751",
+        "163/93751",
+        "1/93751",
+        "115/93751",
+        "2017/93751",
+        "343/13393",
+        "5401/93751",
+        "-61/1589",
+        "12151/93751",
+        "12151/93751",
+        "9601/93751",
+        "-4799/93751",
+        "38401/93751",
+        "38401/93751",
+        "2143/13393",
+        "-857/13393",
+        "11893/13393",
+        "1",
+        "918/13393",
+        "8226/93751",
+        "18576/93751",
+        "-324/93751",
+        "-438/93751",
+        "-1038/93751",
+        "-2988/93751",
+        "12/93751",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-486/93751",
+        "1314/93751",
+        "2664/93751",
+        "-36/93751",
+        "-384/93751",
+        "4416/93751",
+        "288/13393",
+        "-384/93751",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "hist_hash": "775fc066226a8eef36fc7f4d4764b84aea53724fc47d82bd7fe0620e1b3f7ef6",
+      "id": "G-P5-138",
+      "k": -3600,
+      "label": "5",
+      "m0_applied": "q",
+      "m0_score": "109386674532",
+      "passing_candidates": [
+        "q",
+        "a",
+        "S",
+        "Q4"
+      ],
+      "point_details": {
+        "3": {
+          "applied": "q",
+          "consistent": [],
+          "score": "109386674532"
+        },
+        "4": {
+          "applied": "q",
+          "consistent": [],
+          "score": "109386674532"
+        },
+        "5": {
+          "applied": "S",
+          "consistent": [
+            "S"
+          ],
+          "score": "6334870032"
+        }
+      },
+      "split": "holdout",
+      "t": 138,
+      "truth_hash": "97adabf555acfab35c48be12cc1cc7ce7f0f9fbd228ce1bdff0e4018c200e9cb",
+      "truths": {
+        "6": 173665,
+        "7": 323107
+      },
+      "u": "-24",
+      "wrong_hash": "19549a21927f2546207a8a8485d7f8144f433661774e149ba7c38c3ef604e594",
+      "y1": 1,
+      "y2": 2401
+    },
+    "G-PN-12": {
+      "B": 6,
+      "candidate_ast_nodes": {
+        "Q4": 11,
+        "S": 19,
+        "a": 5,
+        "offset": 3,
+        "q": 7
+      },
+      "class": "PN",
+      "counter_hash": "fdb5d9552d52f0215e8756c9fe3e562830eb112554cf3de7f63ce43fa02d1c34",
+      "feature_names": [
+        "d1[0,1]/scale",
+        "d1[1,2]/scale",
+        "d1[-2,-1]/scale",
+        "d1[-1,-3]/scale",
+        "d1[-3,1]/scale",
+        "d2[0,1,2]/scale",
+        "d2[-2,-1,0]/scale",
+        "d2[-3,-1,1]/scale",
+        "obs[-3]/scale",
+        "obs[-1]/scale",
+        "obs[0]/scale",
+        "obs[1]/scale",
+        "obs[2]/scale",
+        "obs[-2]/scale",
+        "q[3]/scale",
+        "a[3]/scale",
+        "S[3]/scale",
+        "Q4[3]/scale",
+        "q[4]/scale",
+        "a[4]/scale",
+        "S[4]/scale",
+        "Q4[4]/scale",
+        "q[5]/scale",
+        "a[5]/scale",
+        "S[5]/scale",
+        "Q4[5]/scale",
+        "resid[-3,q]/scale",
+        "resid[-3,a]/scale",
+        "resid[-3,S]/scale",
+        "resid[-3,Q4]/scale",
+        "resid[-1,q]/scale",
+        "resid[-1,a]/scale",
+        "resid[-1,S]/scale",
+        "resid[-1,Q4]/scale",
+        "resid[0,q]/scale",
+        "resid[0,a]/scale",
+        "resid[0,S]/scale",
+        "resid[0,Q4]/scale",
+        "resid[1,q]/scale",
+        "resid[1,a]/scale",
+        "resid[1,S]/scale",
+        "resid[1,Q4]/scale",
+        "resid[2,q]/scale",
+        "resid[2,a]/scale",
+        "resid[2,S]/scale",
+        "resid[2,Q4]/scale",
+        "resid[-2,q]/scale",
+        "resid[-2,a]/scale",
+        "resid[-2,S]/scale",
+        "resid[-2,Q4]/scale"
+      ],
+      "features": [
+        "3/469",
+        "33/469",
+        "-12/469",
+        "81/469",
+        "-78/469",
+        "30/469",
+        "12/469",
+        "12/67",
+        "325/1876",
+        "1/1876",
+        "1/1876",
+        "13/1876",
+        "145/1876",
+        "7/268",
+        "109/1876",
+        "-71/1876",
+        "61/469",
+        "61/469",
+        "193/1876",
+        "-95/1876",
+        "769/1876",
+        "769/1876",
+        "43/268",
+        "-17/268",
+        "119/134",
+        "1",
+        "54/469",
+        "9/67",
+        "459/1876",
+        "81/1876",
+        "-3/469",
+        "-6/469",
+        "-9/268",
+        "-3/1876",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "9/469",
+        "9/268",
+        "9/1876",
+        "24/469",
+        "48/469",
+        "36/469",
+        "24/469",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "hist_hash": "53855c2484323cc953f03eed9a2804a0c0c174d87c10b7fc55cf1b2b1882bf02",
+      "id": "G-PN-12",
+      "k": -144,
+      "label": "NONE",
+      "m0_applied": "q",
+      "m0_score": "1306787904",
+      "passing_candidates": [
+        "q",
+        "a",
+        "S",
+        "Q4"
+      ],
+      "point_details": {
+        "3": {
+          "applied": "q",
+          "consistent": [],
+          "score": "1306787904"
+        },
+        "4": {
+          "applied": "q",
+          "consistent": [],
+          "score": "1306787904"
+        },
+        "5": {
+          "applied": "q",
+          "consistent": [],
+          "score": "1306787904"
+        }
+      },
+      "split": "holdout",
+      "t": 12,
+      "truth_hash": "e911bf3ba64a53ee08a6c248483773391dae1de9a42f9dcdc85b6fd4945c5f2c",
+      "truths": {
+        "6": 18146,
+        "7": 32930
+      },
+      "u": "12",
+      "wrong_hash": "fad3e1c83153ca83823ab57f0eef803970381e32f7e80ddf038396c9c85cc32a",
+      "y1": 2,
+      "y2": 98
+    }
+  },
+  "fixture_disclosure": {
+    "S_candidate_exactly_at_ast_limit_19": true,
+    "S_passing_boundary_sensitive": "G-P5-138 增益依赖 S 恰以 19 节点通过 max_node_ast=19 门",
+    "adverse_family_claim_removed_in_v2": true,
+    "adverse_point5_family_impossible_under_score_6_7": true,
+    "constructed_not_sampled": true,
+    "graph_hashes_disjoint_from_b3": true,
+    "holdout_probes_private": true,
+    "no_new_candidate_class_or_flag": true,
+    "t_disjoint_from_b3_train_and_holdout": true
+  },
+  "future_paths": [
+    "logs/automation/b_4_g4_swap_driver.py",
+    "logs/automation/b_4_g4_swap_contract_checks.py",
+    "results/B_4_g4_swap_preregistration_review_v3.json",
+    "results/B_4_g4_swap_implementation_manifest.json",
+    "results/B_4_g4_swap_preflight.json",
+    "results/B_4_g4_swap_run1.json",
+    "results/B_4_g4_swap_run2.json",
+    "results/B_4_g4_swap_adjudication.json"
+  ],
+  "future_paths_absent": true,
+  "g4_criteria_mapping": {
+    "c1_same_start_info_budget_evaluator": [
+      "G1_anchors",
+      "G2_families",
+      "G7_budget"
+    ],
+    "c2_three_unmodified_holdout_families": [
+      "G8_isolation"
+    ],
+    "c3_new_modifier_better_holdout_offspring": [
+      "gain_old_new",
+      "verdict_tree"
+    ],
+    "c4_cost_separate": "两臂干预次数恒等；predicts 计数单列披露",
+    "c5_independent_repetition": [
+      "G6_replay",
+      "run1_run2_byte_identical",
+      "adjudication_recompute"
+    ],
+    "c6_product_vs_modifier_separate": [
+      "delta_info",
+      "delta_fixed_choice",
+      "delta_old_new"
+    ]
+  },
+  "g4_status_at_creation": "GATE_UNDER_REVIEW",
+  "inventories": {
+    "src_count": 47,
+    "tests_count": 82,
+    "tests_drift": [
+      "tests/test_s100_exec.py",
+      "tests/test_s100_thermal_guard.py"
+    ],
+    "trust_root_count": 9
+  },
+  "learner": {
+    "adjudicate_retrains_and_compares_tree_bytes_and_sha": true,
+    "arithmetic": "Fraction only; no float",
+    "gini": "(n^2-sum(n_c^2))/n^2",
+    "leaf_tie_order": [
+      "3",
+      "4",
+      "5",
+      "NONE"
+    ],
+    "left": "<=",
+    "max_depth": 3,
+    "none_fallback_point": 3,
+    "right": ">",
+    "run1_trains_and_freezes": true,
+    "run2_retrains": false,
+    "split_metric": "parent Gini minus weighted child Gini",
+    "stop_rules": [
+      "pure labels",
+      "depth=3",
+      "n<2",
+      "no feature with two distinct values",
+      "best decrease<=0"
+    ],
+    "threshold": "(v_i+v_{i+1})/2 for adjacent distinct sorted training values",
+    "tie_break": [
+      "feature index ascending",
+      "threshold ascending"
+    ],
+    "tree_schema": {
+      "internal": {
+        "feature": "0..49",
+        "left": "node",
+        "right": "node",
+        "threshold": "Fraction string"
+      },
+      "leaf": {
+        "leaf": "3|4|5|NONE"
+      }
+    },
+    "tree_serialization": "UTF-8 json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=True,allow_nan=False)",
+    "type": "deterministic CART",
+    "valid_split": "both children nonempty and decrease>0"
+  },
+  "mutations": [
+    "V1_feature_leak",
+    "V2_isolation_break",
+    "V3_score_truth_leak",
+    "V4_intervention_count",
+    "V5_fixed3_bypass",
+    "V6_family_count_drop",
+    "V7_tree_tamper"
+  ],
+  "owner_instruction": "2026-11-30 owner 直接指示：那就去做，试着让g4成功吧",
+  "predicted_aggregate": {
+    "gains_positive_families": [
+      "G-P4-14",
+      "G-P4-18",
+      "G-P5-138"
+    ],
+    "no_regression_all": true,
+    "p4_p5_positive": true,
+    "pn_applied_same": true,
+    "verdict": "MODIFIER_GAIN_PASS_SCOPED"
+  },
+  "predicted_verdict": "MODIFIER_GAIN_PASS_SCOPED",
+  "predictions": {
+    "G-P3-12": {
+      "applied_old_new_same": true,
+      "delta_fixed_choice": "210371904",
+      "delta_info": "0",
+      "delta_old_new": "0",
+      "f5_applied": "q",
+      "gain_old_new": "0",
+      "m0_applied": "q",
+      "new_applied": "a",
+      "new_point": 3,
+      "no_regression": true,
+      "old_applied": "a",
+      "score_f5": "219516480",
+      "score_m0": "219516480",
+      "score_new": "9144576",
+      "score_old": "9144576",
+      "tree_prediction": "3"
+    },
+    "G-P4-14": {
+      "applied_old_new_same": false,
+      "delta_fixed_choice": "32909184",
+      "delta_info": "0",
+      "delta_old_new": "32909184",
+      "f5_applied": "q",
+      "gain_old_new": "18656/58473",
+      "m0_applied": "q",
+      "new_applied": "a",
+      "new_point": 4,
+      "no_regression": true,
+      "old_applied": "q",
+      "score_f5": "103146372",
+      "score_m0": "103146372",
+      "score_new": "70237188",
+      "score_old": "103146372",
+      "tree_prediction": "4"
+    },
+    "G-P4-18": {
+      "applied_old_new_same": false,
+      "delta_fixed_choice": "54400896",
+      "delta_info": "0",
+      "delta_old_new": "54400896",
+      "f5_applied": "q",
+      "gain_old_new": "18656/58473",
+      "m0_applied": "q",
+      "new_applied": "a",
+      "new_point": 4,
+      "no_regression": true,
+      "old_applied": "q",
+      "score_f5": "170507268",
+      "score_m0": "170507268",
+      "score_new": "116106372",
+      "score_old": "170507268",
+      "tree_prediction": "4"
+    },
+    "G-P5-138": {
+      "applied_old_new_same": false,
+      "delta_fixed_choice": "0",
+      "delta_info": "103051804500",
+      "delta_old_new": "103051804500",
+      "f5_applied": "S",
+      "gain_old_new": "35340125/37512577",
+      "m0_applied": "q",
+      "new_applied": "S",
+      "new_point": 5,
+      "no_regression": true,
+      "old_applied": "q",
+      "score_f5": "6334870032",
+      "score_m0": "109386674532",
+      "score_new": "6334870032",
+      "score_old": "109386674532",
+      "tree_prediction": "5"
+    },
+    "G-PN-12": {
+      "applied_old_new_same": true,
+      "delta_fixed_choice": "0",
+      "delta_info": "0",
+      "delta_old_new": "0",
+      "f5_applied": "q",
+      "gain_old_new": "0",
+      "m0_applied": "q",
+      "new_applied": "q",
+      "new_point": 3,
+      "no_regression": true,
+      "old_applied": "q",
+      "score_f5": "1306787904",
+      "score_m0": "1306787904",
+      "score_new": "1306787904",
+      "score_old": "1306787904",
+      "tree_prediction": "NONE"
+    }
+  },
+  "schema": "causal-rsi-B-4-g4-swap-preregistration-manifest-v3",
+  "scope_exclusions": [
+    "不外推一般因果发现",
+    "不宣称开放域",
+    "不等于 G5a 复合",
+    "不回填 A 线判词",
+    "不重判 0431/B-1b/B-1c/B-3 历史判词",
+    "不证明策略符号判别能力（特征空间不可达）"
+  ],
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "supersedes": {
+    "path": "results/B_4_g4_swap_preregistration_manifest_v2.json",
+    "reason": "env budget 6-family multiplier corrected to 5 families (50)",
+    "sha256": "7119bae155ff2167bdeb1d2c20e24ef82c4c38705773a8805e8b67d344a74a35"
+  },
+  "training": {
+    "count": 12,
+    "new_interventions": 0,
+    "source": "B-3 manifest v4 frozen features/labels",
+    "tree_matches_b3_run1": true,
+    "tree_sha256": "152dfa98cc24d79315106764f8f2fd0e1fb9a52b5ee677e6162cb0df5412dac7"
+  },
+  "tree": {
+    "feature": 0,
+    "left": {
+      "leaf": "3"
+    },
+    "right": {
+      "feature": 0,
+      "left": {
+        "leaf": "4"
+      },
+      "right": {
+        "feature": 0,
+        "left": {
+          "leaf": "5"
+        },
+        "right": {
+          "leaf": "NONE"
+        },
+        "threshold": "37199/9781876"
+      },
+      "threshold": "-22963/58613126"
+    },
+    "threshold": "-29068/14067813"
+  },
+  "unit": "B-4",
+  "verdict": "PREREG_REVIEW_PENDING",
+  "verdict_tree": [
+    "APPARATUS_FAIL",
+    "MODIFIER_GAIN_PASS_SCOPED",
+    "MODIFIER_GAIN_PARTIAL_SCOPED",
+    "NO_MODIFIER_GAIN",
+    "MODIFIER_REGRESSION"
+  ],
+  "version": 3
+}

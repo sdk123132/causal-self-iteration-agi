@@ -1,0 +1,134 @@
+{
+ "boundary": "仅三变量固定结构族、非线性边函数、41点网格、等起点等预算；不判图发现/开放域/联合干预/RSI。",
+ "byte_identical": true,
+ "checks": {
+  "Q1_equal_start_budget_10": true,
+  "Q2_selection_witness": true,
+  "Q3_evidence_better_075": true,
+  "Q4a_effective_085": true,
+  "Q4b_zero_effect_20": true,
+  "Q5a_effective_allocation_075": true,
+  "Q5b_evidence_le_half_alt": true,
+  "Q5c_chain_le_15alt": true,
+  "Q6_posterior_consistency": true,
+  "Q7_mutations_restore": true,
+  "runs_byte_identical": true
+ },
+ "global_mse": {
+  "alt": 0.0006435716550748996,
+  "evidence": 0.000630621636860446,
+  "fixed": 0.013836824924612977,
+  "random": 0.045066423845427944
+ },
+ "mutation_sha256": "7b834bb5c7bad38f397b4810cafde4e652b0dcebf3702c98590ddf0c4c4fc883",
+ "per_structure_target": {
+  "chain": {
+   "x": {
+    "effective": true,
+    "mse": {
+     "alt": 0.0015954607167012243,
+     "evidence": 0.002193817484214871,
+     "fixed": 0.0873559477116743,
+     "random": 0.19337438595503723
+    },
+    "ratio_evidence_over_baseline": 0.025113544545996472
+   },
+   "z": {
+    "effective": true,
+    "mse": {
+     "alt": 0.0005311568806980735,
+     "evidence": 0.0004380184289237788,
+     "fixed": 0.0074718807458801365,
+     "random": 0.047336226988011404
+    },
+    "ratio_evidence_over_baseline": 0.0586222456996914
+   }
+  },
+  "collider": {
+   "x": {
+    "effective": false,
+    "mse": {
+     "alt": 0.0005382176602430755,
+     "evidence": 0.0005332953323869178,
+     "fixed": 0.0003642223890901508,
+     "random": 0.0037103099540018994
+    },
+    "ratio_evidence_over_baseline": 1.4642024992453684
+   },
+   "z": {
+    "effective": false,
+    "mse": {
+     "alt": 0.0004739806276065039,
+     "evidence": 0.0004984644521452488,
+     "fixed": 0.00037541732128451236,
+     "random": 0.0030608299391192877
+    },
+    "ratio_evidence_over_baseline": 1.3277609313276315
+   }
+  },
+  "direct": {
+   "x": {
+    "effective": true,
+    "mse": {
+     "alt": 0.0005039055167583274,
+     "evidence": 0.00014363148793974782,
+     "fixed": 0.006957709393277124,
+     "random": 0.04774746274259445
+    },
+    "ratio_evidence_over_baseline": 0.02064350202360155
+   },
+   "z": {
+    "effective": false,
+    "mse": {
+     "alt": 0.00045744985042424363,
+     "evidence": 0.0005227011919445836,
+     "fixed": 0.0003727306472729238,
+     "random": 0.002904290069144376
+    },
+    "ratio_evidence_over_baseline": 1.402356355102314
+   }
+  },
+  "fork": {
+   "x": {
+    "effective": false,
+    "mse": {
+     "alt": 0.0004906008069831705,
+     "evidence": 0.0005460250304839005,
+     "fixed": 0.000393696736144567,
+     "random": 0.0038219719546647864
+    },
+    "ratio_evidence_over_baseline": 1.3869178490811718
+   },
+   "z": {
+    "effective": true,
+    "mse": {
+     "alt": 0.0005578011811845777,
+     "evidence": 0.00016901968684452086,
+     "fixed": 0.00740299445228008,
+     "random": 0.058575913160850146
+    },
+    "ratio_evidence_over_baseline": 0.022831259422660212
+   }
+  }
+ },
+ "ratios_evidence_over_baseline": {
+  "alt_over_evidence": 1.0205353217484343,
+  "over_fixed": 0.04557560280600897,
+  "over_random": 0.013993159053919997
+ },
+ "run_sha256": [
+  "7ac8fd3ba43e864805e1e972e59f1cb40d3f51198bb17ff935460078b6a278bf",
+  "7ac8fd3ba43e864805e1e972e59f1cb40d3f51198bb17ff935460078b6a278bf"
+ ],
+ "schema": "causal-rsi-0627-c2b-v2-independent-adjudication-v1",
+ "variable_selection": {
+  "alt": 0.0005308533489714526,
+  "chain_alt": 0.001063308798699649,
+  "chain_mse_evidence": 0.001315917956569325,
+  "chain_ratio": 1.2375689528560274,
+  "effective_allocation_ratio_single_effect": 0.8333333333333334,
+  "ratio": 0.29447979879004393,
+  "single_effect_effective_mse_evidence": 0.00015632558739213435
+ },
+ "verdict": "ACTIVE_VARIABLE_SELECTION_PASS_SCOPED"
+}

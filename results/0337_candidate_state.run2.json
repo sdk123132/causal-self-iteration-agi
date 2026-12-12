@@ -1,0 +1,394 @@
+{
+  "baseline_commit": "d1b03c0",
+  "checks": {
+    "D0_independent_environment_and_observation_filter": true,
+    "D1_observation_not_forced_unique": true,
+    "D2_one_shot_negative_control": true,
+    "D3_stagewise_correct_identification": true,
+    "D4_adaptive_lower_cost": true,
+    "D5_duplicate_abstention": true,
+    "D6_not_auto_imported": true,
+    "D7_world_swap_and_tamper": true
+  },
+  "duplicate_cases": [
+    {
+      "adaptive": {
+        "candidates": [
+          "A",
+          "A2"
+        ],
+        "interventions": 0,
+        "status": "abstain"
+      },
+      "fixed": {
+        "candidates": [
+          "A",
+          "A2"
+        ],
+        "interventions": 3,
+        "status": "abstain"
+      },
+      "trusted_graph_unchanged": true
+    },
+    {
+      "adaptive": {
+        "candidates": [
+          "A",
+          "A2"
+        ],
+        "interventions": 0,
+        "status": "abstain"
+      },
+      "fixed": {
+        "candidates": [
+          "A",
+          "A2"
+        ],
+        "interventions": 3,
+        "status": "abstain"
+      },
+      "trusted_graph_unchanged": true
+    }
+  ],
+  "metrics": {
+    "mean_interventions_adaptive": 1.0,
+    "mean_interventions_fixed": 2.0,
+    "mean_interventions_random_permutations": 1.3333333333333333,
+    "one_shot_wrong_unique_rate": 0.5,
+    "staged_adaptive_correct_rate": 1.0,
+    "staged_fixed_correct_rate": 1.0
+  },
+  "records": [
+    {
+      "action_history": [],
+      "adopted_id": "A",
+      "coefficient": 2,
+      "correct_unique": true,
+      "interventions": 0,
+      "observation_errors": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 12.0
+      },
+      "status": "adopted",
+      "strategy": "ONE_SHOT",
+      "world": "A",
+      "wrong_unique": false
+    },
+    {
+      "abstained": false,
+      "action_history": [
+        {
+          "z": 10.0
+        },
+        {
+          "y": 2.0
+        }
+      ],
+      "adopted_id": "A",
+      "coefficient": 2,
+      "correct_unique": true,
+      "final_candidates": [
+        "A"
+      ],
+      "interventions": 2,
+      "post_observation_candidates": [
+        "A",
+        "B"
+      ],
+      "status": "adopted",
+      "strategy": "STAGED_FIXED",
+      "trusted_graph_unchanged": null,
+      "world": "A",
+      "wrong_unique": false
+    },
+    {
+      "abstained": false,
+      "action_history": [
+        {
+          "y": 2.0
+        }
+      ],
+      "adopted_id": "A",
+      "coefficient": 2,
+      "correct_unique": true,
+      "final_candidates": [
+        "A"
+      ],
+      "interventions": 1,
+      "post_observation_candidates": [
+        "A",
+        "B"
+      ],
+      "status": "adopted",
+      "strategy": "STAGED_ADAPTIVE_GATED",
+      "trusted_graph_unchanged": null,
+      "world": "A",
+      "wrong_unique": false
+    },
+    {
+      "coefficient": 2,
+      "interventions": 1.3333333333333333,
+      "permutation_costs": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "strategy": "RANDOM_FIXED_PERMUTATIONS",
+      "world": "A"
+    },
+    {
+      "action_history": [],
+      "adopted_id": "A",
+      "coefficient": 2,
+      "correct_unique": false,
+      "interventions": 0,
+      "observation_errors": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 12.0
+      },
+      "status": "adopted",
+      "strategy": "ONE_SHOT",
+      "world": "B",
+      "wrong_unique": true
+    },
+    {
+      "abstained": false,
+      "action_history": [
+        {
+          "z": 10.0
+        },
+        {
+          "y": 2.0
+        }
+      ],
+      "adopted_id": "B",
+      "coefficient": 2,
+      "correct_unique": true,
+      "final_candidates": [
+        "B"
+      ],
+      "interventions": 2,
+      "post_observation_candidates": [
+        "A",
+        "B"
+      ],
+      "status": "adopted",
+      "strategy": "STAGED_FIXED",
+      "trusted_graph_unchanged": null,
+      "world": "B",
+      "wrong_unique": false
+    },
+    {
+      "abstained": false,
+      "action_history": [
+        {
+          "y": 2.0
+        }
+      ],
+      "adopted_id": "B",
+      "coefficient": 2,
+      "correct_unique": true,
+      "final_candidates": [
+        "B"
+      ],
+      "interventions": 1,
+      "post_observation_candidates": [
+        "A",
+        "B"
+      ],
+      "status": "adopted",
+      "strategy": "STAGED_ADAPTIVE_GATED",
+      "trusted_graph_unchanged": null,
+      "world": "B",
+      "wrong_unique": false
+    },
+    {
+      "coefficient": 2,
+      "interventions": 1.3333333333333333,
+      "permutation_costs": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "strategy": "RANDOM_FIXED_PERMUTATIONS",
+      "world": "B"
+    },
+    {
+      "action_history": [],
+      "adopted_id": "A",
+      "coefficient": 3,
+      "correct_unique": true,
+      "interventions": 0,
+      "observation_errors": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 12.0
+      },
+      "status": "adopted",
+      "strategy": "ONE_SHOT",
+      "world": "A",
+      "wrong_unique": false
+    },
+    {
+      "abstained": false,
+      "action_history": [
+        {
+          "z": 10.0
+        },
+        {
+          "y": 3.0
+        }
+      ],
+      "adopted_id": "A",
+      "coefficient": 3,
+      "correct_unique": true,
+      "final_candidates": [
+        "A"
+      ],
+      "interventions": 2,
+      "post_observation_candidates": [
+        "A",
+        "B"
+      ],
+      "status": "adopted",
+      "strategy": "STAGED_FIXED",
+      "trusted_graph_unchanged": null,
+      "world": "A",
+      "wrong_unique": false
+    },
+    {
+      "abstained": false,
+      "action_history": [
+        {
+          "y": 3.0
+        }
+      ],
+      "adopted_id": "A",
+      "coefficient": 3,
+      "correct_unique": true,
+      "final_candidates": [
+        "A"
+      ],
+      "interventions": 1,
+      "post_observation_candidates": [
+        "A",
+        "B"
+      ],
+      "status": "adopted",
+      "strategy": "STAGED_ADAPTIVE_GATED",
+      "trusted_graph_unchanged": null,
+      "world": "A",
+      "wrong_unique": false
+    },
+    {
+      "coefficient": 3,
+      "interventions": 1.3333333333333333,
+      "permutation_costs": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "strategy": "RANDOM_FIXED_PERMUTATIONS",
+      "world": "A"
+    },
+    {
+      "action_history": [],
+      "adopted_id": "A",
+      "coefficient": 3,
+      "correct_unique": false,
+      "interventions": 0,
+      "observation_errors": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 12.0
+      },
+      "status": "adopted",
+      "strategy": "ONE_SHOT",
+      "world": "B",
+      "wrong_unique": true
+    },
+    {
+      "abstained": false,
+      "action_history": [
+        {
+          "z": 10.0
+        },
+        {
+          "y": 3.0
+        }
+      ],
+      "adopted_id": "B",
+      "coefficient": 3,
+      "correct_unique": true,
+      "final_candidates": [
+        "B"
+      ],
+      "interventions": 2,
+      "post_observation_candidates": [
+        "A",
+        "B"
+      ],
+      "status": "adopted",
+      "strategy": "STAGED_FIXED",
+      "trusted_graph_unchanged": null,
+      "world": "B",
+      "wrong_unique": false
+    },
+    {
+      "abstained": false,
+      "action_history": [
+        {
+          "y": 3.0
+        }
+      ],
+      "adopted_id": "B",
+      "coefficient": 3,
+      "correct_unique": true,
+      "final_candidates": [
+        "B"
+      ],
+      "interventions": 1,
+      "post_observation_candidates": [
+        "A",
+        "B"
+      ],
+      "status": "adopted",
+      "strategy": "STAGED_ADAPTIVE_GATED",
+      "trusted_graph_unchanged": null,
+      "world": "B",
+      "wrong_unique": false
+    },
+    {
+      "coefficient": 3,
+      "interventions": 1.3333333333333333,
+      "permutation_costs": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "strategy": "RANDOM_FIXED_PERMUTATIONS",
+      "world": "B"
+    }
+  ],
+  "schema": "m7-candidate-state-v1",
+  "scope": "人工给定候选、确定性单外生根 SCM；不主张自动候选生成或 RSI",
+  "tamper_check": {
+    "final_candidates": [],
+    "status": "abstain"
+  },
+  "verdict": "CAUSAL_STAGEWISE_IDENTIFICATION_PASS_SCOPED"
+}

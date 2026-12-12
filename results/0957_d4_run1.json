@@ -1,0 +1,3146 @@
+{
+  "checks": {
+    "n1a": true,
+    "n1b": true,
+    "t1_fail": [],
+    "t2_replay": true,
+    "t2_rollback": true,
+    "t3": true,
+    "t4": true
+  },
+  "config": {
+    "K": 3,
+    "abstain": false,
+    "block": [
+      2200,
+      2216
+    ],
+    "switch_step": 8,
+    "tasks": 2300
+  },
+  "events": {
+    "count": 32,
+    "head": "3e77b193499aeecbee73349591ab22e12d01ba4c4a242e0236e8f4f02faf4eea",
+    "seq_ok": true
+  },
+  "final": {
+    "behavior_hash": "497ce00845c154ee5cf732dd17aba1a4873348a05f30b7b3253134e433339080",
+    "event_hash": "333fd3882c0fefd122c0854c724362d05d9bfc66836df9fa817f7de04c2d6428",
+    "graph": {
+      "nodes": [
+        {
+          "body": {
+            "type": "lit",
+            "value": "counterexample_offset,affine_fit"
+          },
+          "inputs": [],
+          "kind": "rule",
+          "meta": {
+            "affine_target_enabled": true,
+            "interface": "propose",
+            "read_only": false,
+            "semantics": "ordered_template_v2",
+            "version": 5
+          },
+          "nid": "propose"
+        },
+        {
+          "body": {
+            "type": "lit",
+            "value": 0
+          },
+          "inputs": [],
+          "kind": "variable",
+          "meta": {},
+          "nid": "r"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "type": "lit",
+                        "value": 0
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "name": "r",
+                                    "type": "var"
+                                  },
+                                  {
+                                    "name": "r",
+                                    "type": "var"
+                                  }
+                                ],
+                                "op": "mul",
+                                "type": "op"
+                              },
+                              {
+                                "name": "r",
+                                "type": "var"
+                              }
+                            ],
+                            "op": "mul",
+                            "type": "op"
+                          },
+                          {
+                            "name": "r",
+                            "type": "var"
+                          }
+                        ],
+                        "op": "mul",
+                        "type": "op"
+                      }
+                    ],
+                    "op": "mul",
+                    "type": "op"
+                  },
+                  {
+                    "args": [
+                      {
+                        "type": "lit",
+                        "value": -1
+                      },
+                      {
+                        "name": "r",
+                        "type": "var"
+                      }
+                    ],
+                    "op": "mul",
+                    "type": "op"
+                  }
+                ],
+                "op": "add",
+                "type": "op"
+              },
+              {
+                "type": "lit",
+                "value": -3
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "inputs": [
+            "r"
+          ],
+          "kind": "variable",
+          "meta": {},
+          "nid": "m"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "name": "m",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 3
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "inputs": [
+            "m"
+          ],
+          "kind": "variable",
+          "meta": {},
+          "nid": "y"
+        }
+      ]
+    },
+    "t": 16,
+    "w": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      13
+    ]
+  },
+  "flags": {
+    "n1": true,
+    "t1": true,
+    "t2_replay": true,
+    "t2_rollback": true,
+    "t3": true,
+    "t4": true
+  },
+  "implementation": {
+    "driver_sha256": "626f01a8ac958da29372009f3ac12218f7e5d3f871ca517e85b7fe0fdfe7b902"
+  },
+  "schema": "causal-rsi-0957-d4-run-v1",
+  "snapshots": [
+    {
+      "behavior_hash": "c022f0967aefb1f2dc8bcca9d443f7c8d1b10a854ab53efadfb2bbc2e7d72a1d",
+      "event_hash": "39ddf716d5e85e6386ce28fc3d29fc4da1bf639c4f6b69e3a33ae37782b1f8f4",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 198
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 5
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 0,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "behavior_hash": "01eee512a928552928f1bcc384f63751708818e9deb1528245a54fcb460f062b",
+      "event_hash": "230df24228f8b678d95477492fd09e95e979e03cb8ef1b73edbdfcb3482c6cbb",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -104
+                        },
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 76
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 5
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 1,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "behavior_hash": "e180981fa86432d8fd242906e32a76ae16258ffe46776aa35ed7c3809630c349",
+      "event_hash": "a19f7da320e9144cc430042a80bd585367760cfc9adadcb8ecba83174ae0ded5",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 22
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 22
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 0
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 2,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "behavior_hash": "ddbd55e67fe3ee918a66a8028c4342d9866bf56738a83cd19d0427a9fd55d781",
+      "event_hash": "8bb9bfd4cee8cb60d0b5f63e3891cf4ee8544f2da82288f33c651a2719b7ddfb",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 215
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 3,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "behavior_hash": "5ba986d9b3e5be83292f1d7bea5114bde8de2769968766289c32f360f1bb7747",
+      "event_hash": "c04272ca31fd722dd02ba4ec47214b21b767d71abbc8edafc39e3441bf11942d",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 31
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -4
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 2
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 4,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "behavior_hash": "38fd7ee5a0234950aaf2c4b63d7fe7491957510c7a51073cff0c1313ae08167b",
+      "event_hash": "6e474fb25381764e511f780578b8f8f67b79e38b59f5f8306b069d6382ddf584",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 235
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -3
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 0
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 5,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "behavior_hash": "d422b4458708ef35d948b1fd72f0fc7a4df5c45b6a6e1e57f9c59db4ea58ce4d",
+      "event_hash": "d0ea5258e3366d174af4d172719c1b81a2d28837dd56ae4d95c7bd573ee33a6d",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 1
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -6
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -2
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 6,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    {
+      "behavior_hash": "914521cdd1d6d524f5cf5fdae50abeb6589245c95b6ff8ebf8a3e396edb1810e",
+      "event_hash": "bd69af55a069c3d6130bb6ddb97cf0352c23e0eaf663e96aac9cc512f33d75c2",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 0
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 0
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 13
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 7,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "behavior_hash": "9ebb1a0102772071cad03c9ce2dcdc7cad666891dffb196716835860c0ae3acb",
+      "event_hash": "e893f24473585cc66995f174d3dde55451d706db5eb68342edf69e544c28abf2",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -48
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -48
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 0
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 8,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "behavior_hash": "9d2b3c23903c69f88bfa79533e0c9bb637667335fdbf914f46bc97dd06bd457f",
+      "event_hash": "297b40e289002ff51c728359c1f447e87d61943fe7fccc4962d18a2e1aa56c02",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 7
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -10
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 7
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 9,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7
+      ]
+    },
+    {
+      "behavior_hash": "2f392fc4600edba1be2017f735e4a6f8ad1118039dbf572d43022ad8dd6fb004",
+      "event_hash": "b447a9f5ef128199a5c7c3e22dd79378a88fc474d5fb94d454b59a42d19550d3",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -2
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -2
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -4
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 10,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "behavior_hash": "04f953f27585cb3dd9221ee2ad18432aef07056f2f9ed83ac2a983cc052c19ab",
+      "event_hash": "eb7003d33c1f65bb83149c72f6191ebb1ab758638565875d5c3506b10ed1b6f1",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -1
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 3
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 11,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "behavior_hash": "23cd5ac22b6f106a1147ed2e099d137875f882400c923bb0779950c68dd437f7",
+      "event_hash": "a0c13056def9e2d5eb8445823cecc179680d414994930fbd9d5bb9192ce5578a",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -5
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 2
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 12,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ]
+    },
+    {
+      "behavior_hash": "e18b12f976e2e92938c966872f7ef06b8827abdc50b0c8e006ae48b16bec4ec5",
+      "event_hash": "9290f3e46b8356e0d2df5910823e2178accc578d3bd10083b83edc92b85e2018",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 15
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 1
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 13,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11
+      ]
+    },
+    {
+      "behavior_hash": "c956e0ba4a5af4e54148a28d799009d5ae2b7e03a5129e7544e5d785c6904c3d",
+      "event_hash": "0fb3ae0a56fc596df10d3989f762e2e9d0eacc5a165c54325a210d0769843396",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 98
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -1
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 14,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    },
+    {
+      "behavior_hash": "07bd7a05c4440605e5918c23d7f0468f77cfc6ebd9955bde23a91053d9bd7301",
+      "event_hash": "4b59ae421db95e41ec2e764d620dc76f38faecb164e0015ef1a96024a2e84331",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 27
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -5
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -6
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 15,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    },
+    {
+      "behavior_hash": "497ce00845c154ee5cf732dd17aba1a4873348a05f30b7b3253134e433339080",
+      "event_hash": "333fd3882c0fefd122c0854c724362d05d9bfc66836df9fa817f7de04c2d6428",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 0
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -1
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 16,
+      "w": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    }
+  ],
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  },
+  "unit": "0957",
+  "verdict": "D4_可逆成立_格级"
+}

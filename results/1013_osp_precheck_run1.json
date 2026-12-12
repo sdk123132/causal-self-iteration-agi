@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "families": true,
+    "frozen_sha": true,
+    "generator_deterministic": true,
+    "generator_isolated_signature": true,
+    "generator_pool_outside": true,
+    "grammar_size": true,
+    "nc_changes_output": true,
+    "no_stop": true,
+    "pool_best_sse": true,
+    "pool_fittable_25": true,
+    "pool_size": true,
+    "probe4": true,
+    "rejection_overflow_branch": true,
+    "resource_gate": true,
+    "src_unchanged": true
+  },
+  "eval_loops": 0,
+  "implementation": {
+    "driver_sha256": "b2f2c6a2a530c5ae8cd47b088ec7d240893ee47a4c71317c874efaba393e4015",
+    "frozen_inputs_sha256": "67c92aefc7b3f05963c6d514bad6cff9a468821b2729db0e5db66c65be8062e3",
+    "gate_script_sha256": "f467c824f0a048a7c6b92df8a185b1120944041f4fc1e93a3a1f128dc2521ab5"
+  },
+  "resource_gate": {
+    "cmd": [
+      "C:\\Users\\MR\\anaconda3\\python.exe",
+      "C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\scripts\\pc_resource_gate.py",
+      "--no-gpu"
+    ],
+    "returncode": 0,
+    "skipped": false,
+    "stderr": "",
+    "stdout": "{\n  \"now\": \"2026-12-10T21:47:45+08:00\",\n  \"thresholds\": {\n    \"min_mem_gib\": 3.0,\n    \"max_cpu_pct\": 70.0,\n    \"max_gpu_pct\": 80.0,\n    \"min_gpu_free_mib\": 2048\n  },\n  \"memory\": {\n    \"total_gib\": 31.22,\n    \"avail_gib\": 14.35,\n    \"load_pct\": 54,\n    \"commit_avail_gib\": 36.53\n  },\n  \"cpu_busy_pct\": 10.3,\n  \"gpus\": [],\n  \"checks\": {\n    \"mem_ok\": true,\n    \"cpu_ok\": true,\n    \"gpu_ok\": true,\n    \"gpu_skipped\": true\n  },\n  \"pass\": true\n}\n"
+  },
+  "schema": "a_1013_osp_precheck_v1",
+  "status": "OSP_P0_PRECHECK_PASS",
+  "unit": "1013 A-OSP P0 判别力探针重设计（C-37）",
+  "verdict": "OSP_P0_PRECHECK_PASS"
+}

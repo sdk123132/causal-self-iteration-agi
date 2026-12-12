@@ -1,0 +1,10 @@
+{
+ "arms": [],
+ "error": {
+  "message": "执行前 preflight 与当前 stage 重算不一致",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_73_formal_adaptive_committee.py\", line 964, in run_command\n    raise ValueError(\"执行前 preflight 与当前 stage 重算不一致\")\nValueError: 执行前 preflight 与当前 stage 重算不一致\n",
+  "type": "ValueError"
+ },
+ "schema": "causal-rsi-0454-formal-run-v1",
+ "verdict": "APPARATUS_FAIL"
+}

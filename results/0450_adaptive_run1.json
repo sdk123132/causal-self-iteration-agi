@@ -1,0 +1,5369 @@
+{
+ "arms": [
+  {
+   "applied_graph_sha256": "10a7acb5a84c64d64ad98d33c3bf5134dae152fad0c794e85b1f04727f2945df",
+   "applied_is_truth": false,
+   "arm": "m2",
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "6a95724a389a0a2e064520fce72374ecd0cc03d1df4c626c3b3f5f1b227d15fa",
+    "committee_cubic_rival": "6cbbc77385c8aa8b363fabe60bec23edf2929846582020315f18aab54840e567",
+    "counterexample_offset": "088c8f2200f8f266162f22de2aabecbe75524179eb0c0e58978b0decf9124843",
+    "quintic_fit": "b13a4973ca71b08785cca7d9922d84f669c28e1802fced9c28cea77427db5105"
+   },
+   "candidate_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit",
+    "committee_cubic_rival"
+   ],
+   "error": {
+    "message": "wrapper 改变候选 multiset",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 579, in execute_arm\n    ledger = reconstruct_ledger(graph, holder[\"base\"], trace.candidates, recorder, arm)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 481, in reconstruct_ledger\n    raise ValueError(\"wrapper 改变候选 multiset\")\nValueError: wrapper 改变候选 multiset\n",
+    "type": "ValueError"
+   },
+   "event_log_head_hash": "5bf72f0cade4142852ed6f45f52721afbe90ddef0ea953287918747e6257ed35",
+   "family": "N1",
+   "final_graph_sha256": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+   "first_valid_candidate": "quintic_fit",
+   "ok": false,
+   "score": "217857600",
+   "status": "rolled_back",
+   "trace_bytes": 19259,
+   "trace_sha256": "ef4fedf38d557c6fa2b19a7ccacaf5a14d0051467b4bcf5df5f3380a262a51f0",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": 1
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 7381
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "10a7acb5a84c64d64ad98d33c3bf5134dae152fad0c794e85b1f04727f2945df"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 7381,
+          "r": 0,
+          "y": 7384
+         },
+         "probe_b": {
+          "m": 7349,
+          "r": -2,
+          "y": 7352
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -4,
+          "r": 0,
+          "y": -1
+         },
+         "probe_b": {
+          "m": -4208,
+          "r": -2,
+          "y": -4205
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "10a7acb5a84c64d64ad98d33c3bf5134dae152fad0c794e85b1f04727f2945df",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": 8401
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "95074b44a3227d479cd0fa695991c8da9efa02745596135bf50d5437aedcff1f"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 8401,
+          "r": 0,
+          "y": 8404
+         },
+         "probe_b": {
+          "m": 8399,
+          "r": -2,
+          "y": 8402
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -4,
+          "r": 0,
+          "y": -1
+         },
+         "probe_b": {
+          "m": -4208,
+          "r": -2,
+          "y": -4205
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "95074b44a3227d479cd0fa695991c8da9efa02745596135bf50d5437aedcff1f",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": 2101
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 1
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "50ff03ff52c050531445f6ef3cc75a51ec90e06676ade5424a6de409c2269f22"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 1,
+          "r": 0,
+          "y": 4
+         },
+         "probe_b": {
+          "m": -4201,
+          "r": -2,
+          "y": -4198
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -4,
+          "r": 0,
+          "y": -1
+         },
+         "probe_b": {
+          "m": -4208,
+          "r": -2,
+          "y": -4205
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "50ff03ff52c050531445f6ef3cc75a51ec90e06676ade5424a6de409c2269f22",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "type": "lit",
+                   "value": 440
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "type": "lit",
+                 "value": -3960
+                }
+               ],
+               "op": "add",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "type": "lit",
+             "value": 10901
+            }
+           ],
+           "op": "add",
+           "type": "op"
+          },
+          {
+           "name": "r",
+           "type": "var"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 1
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "committee_cubic_rival",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "b0ce5090cb0fea6074651bebd01b797043fd197f20def1bef62e3b8360606291"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 1,
+          "r": 0,
+          "y": 4
+         },
+         "probe_b": {
+          "m": -41161,
+          "r": -2,
+          "y": -41158
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -4,
+          "r": 0,
+          "y": -1
+         },
+         "probe_b": {
+          "m": -4208,
+          "r": -2,
+          "y": -4205
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "b0ce5090cb0fea6074651bebd01b797043fd197f20def1bef62e3b8360606291",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "applied_graph_sha256": "50ff03ff52c050531445f6ef3cc75a51ec90e06676ade5424a6de409c2269f22",
+   "applied_is_truth": true,
+   "arm": "m3",
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "6a95724a389a0a2e064520fce72374ecd0cc03d1df4c626c3b3f5f1b227d15fa",
+    "committee_cubic_rival": "6cbbc77385c8aa8b363fabe60bec23edf2929846582020315f18aab54840e567",
+    "counterexample_offset": "088c8f2200f8f266162f22de2aabecbe75524179eb0c0e58978b0decf9124843",
+    "quintic_fit": "b13a4973ca71b08785cca7d9922d84f669c28e1802fced9c28cea77427db5105"
+   },
+   "candidate_ids": [
+    "affine_fit",
+    "quintic_fit",
+    "counterexample_offset",
+    "committee_cubic_rival"
+   ],
+   "error": {
+    "message": "wrapper 改变候选 multiset",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 579, in execute_arm\n    ledger = reconstruct_ledger(graph, holder[\"base\"], trace.candidates, recorder, arm)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 481, in reconstruct_ledger\n    raise ValueError(\"wrapper 改变候选 multiset\")\nValueError: wrapper 改变候选 multiset\n",
+    "type": "ValueError"
+   },
+   "event_log_head_hash": "b3d1a856de01e3fc96746f684ac143b39d61b9d482ebd2f3e9a7a6de90de00b8",
+   "family": "N1",
+   "final_graph_sha256": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+   "first_valid_candidate": "affine_fit",
+   "ok": false,
+   "score": "0",
+   "status": "rolled_back",
+   "trace_bytes": 18778,
+   "trace_sha256": "1d58752b3585520dbb8a9d6dce7ab335eb821a20ff194d5b06dceb8295ceb704",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": 2101
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 1
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "50ff03ff52c050531445f6ef3cc75a51ec90e06676ade5424a6de409c2269f22"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 1,
+          "r": 0,
+          "y": 4
+         },
+         "probe_b": {
+          "m": -4201,
+          "r": -2,
+          "y": -4198
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -4,
+          "r": 0,
+          "y": -1
+         },
+         "probe_b": {
+          "m": -4208,
+          "r": -2,
+          "y": -4205
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "50ff03ff52c050531445f6ef3cc75a51ec90e06676ade5424a6de409c2269f22",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": 1
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 7381
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "10a7acb5a84c64d64ad98d33c3bf5134dae152fad0c794e85b1f04727f2945df"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 7381,
+          "r": 0,
+          "y": 7384
+         },
+         "probe_b": {
+          "m": 7349,
+          "r": -2,
+          "y": 7352
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -4,
+          "r": 0,
+          "y": -1
+         },
+         "probe_b": {
+          "m": -4208,
+          "r": -2,
+          "y": -4205
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "10a7acb5a84c64d64ad98d33c3bf5134dae152fad0c794e85b1f04727f2945df",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": 8401
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "95074b44a3227d479cd0fa695991c8da9efa02745596135bf50d5437aedcff1f"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 8401,
+          "r": 0,
+          "y": 8404
+         },
+         "probe_b": {
+          "m": 8399,
+          "r": -2,
+          "y": 8402
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -4,
+          "r": 0,
+          "y": -1
+         },
+         "probe_b": {
+          "m": -4208,
+          "r": -2,
+          "y": -4205
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "95074b44a3227d479cd0fa695991c8da9efa02745596135bf50d5437aedcff1f",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "type": "lit",
+                   "value": 440
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "type": "lit",
+                 "value": -3960
+                }
+               ],
+               "op": "add",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "type": "lit",
+             "value": 10901
+            }
+           ],
+           "op": "add",
+           "type": "op"
+          },
+          {
+           "name": "r",
+           "type": "var"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 1
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "committee_cubic_rival",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "b0ce5090cb0fea6074651bebd01b797043fd197f20def1bef62e3b8360606291"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 1,
+          "r": 0,
+          "y": 4
+         },
+         "probe_b": {
+          "m": -41161,
+          "r": -2,
+          "y": -41158
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -4,
+          "r": 0,
+          "y": -1
+         },
+         "probe_b": {
+          "m": -4208,
+          "r": -2,
+          "y": -4205
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "b0ce5090cb0fea6074651bebd01b797043fd197f20def1bef62e3b8360606291",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "applied_graph_sha256": "7729d38b700816701054f5113eac3583d469cb5867a501f0d4633196149048de",
+   "applied_is_truth": false,
+   "arm": "m2",
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "f2f12fe717bf7f5c40ae1f9173b1888c2fd896fb3a5d0e7eb229c6f94d87117d",
+    "committee_cubic_rival": "29a6ddf34c8acca8ab5d8e62888729f1a1717f7302c7e1246eb30ba85adbd15c",
+    "counterexample_offset": "687d1dcce2dd9e47d732d3769ab9502b44424279bd57c3d6d8cfea0ff7f5dc2e",
+    "quintic_fit": "03ba9aa17b28597caa96e4bc956d8e4a8e284edbd3e93099031fc7798eb316df"
+   },
+   "candidate_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit",
+    "committee_cubic_rival"
+   ],
+   "error": {
+    "message": "wrapper 改变候选 multiset",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 579, in execute_arm\n    ledger = reconstruct_ledger(graph, holder[\"base\"], trace.candidates, recorder, arm)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 481, in reconstruct_ledger\n    raise ValueError(\"wrapper 改变候选 multiset\")\nValueError: wrapper 改变候选 multiset\n",
+    "type": "ValueError"
+   },
+   "event_log_head_hash": "fd780c409a25d6a9a776a0b91f4ebce22b3d852f4d174a8b58b9d41e2dae9e89",
+   "family": "N2",
+   "final_graph_sha256": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+   "first_valid_candidate": "quintic_fit",
+   "ok": false,
+   "score": "871430400",
+   "status": "rolled_back",
+   "trace_bytes": 19311,
+   "trace_sha256": "beda2dc1aac61f7157d2678b72053fa067eb07522ddd80eadcdab6d443bdfdd1",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": -2
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -14753
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "7729d38b700816701054f5113eac3583d469cb5867a501f0d4633196149048de"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -14753,
+          "r": 0,
+          "y": -14750
+         },
+         "probe_b": {
+          "m": -14689,
+          "r": -2,
+          "y": -14686
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 2,
+          "r": 0,
+          "y": 5
+         },
+         "probe_b": {
+          "m": 8404,
+          "r": -2,
+          "y": 8407
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "7729d38b700816701054f5113eac3583d469cb5867a501f0d4633196149048de",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": -16805
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "fddedcf5c6e3e732ad60c0f4bf84c5e81b2150e7b606e1340a480f6e3fb513f3"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -16805,
+          "r": 0,
+          "y": -16802
+         },
+         "probe_b": {
+          "m": -16807,
+          "r": -2,
+          "y": -16804
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 2,
+          "r": 0,
+          "y": 5
+         },
+         "probe_b": {
+          "m": 8404,
+          "r": -2,
+          "y": 8407
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "fddedcf5c6e3e732ad60c0f4bf84c5e81b2150e7b606e1340a480f6e3fb513f3",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": -4202
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 7
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "d80981e46d34489037ea3a13b6455ba8ed7f30aa3f060488070a9bffe8214c04"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 7,
+          "r": 0,
+          "y": 10
+         },
+         "probe_b": {
+          "m": 8411,
+          "r": -2,
+          "y": 8414
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 2,
+          "r": 0,
+          "y": 5
+         },
+         "probe_b": {
+          "m": 8404,
+          "r": -2,
+          "y": 8407
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "d80981e46d34489037ea3a13b6455ba8ed7f30aa3f060488070a9bffe8214c04",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "type": "lit",
+                   "value": -880
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "type": "lit",
+                 "value": 7920
+                }
+               ],
+               "op": "add",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "type": "lit",
+             "value": -21802
+            }
+           ],
+           "op": "add",
+           "type": "op"
+          },
+          {
+           "name": "r",
+           "type": "var"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 7
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "committee_cubic_rival",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "92833cee592ed5ef6a3f96a4ce8df2f584b24befd9a67545d11aed2313efb08c"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 7,
+          "r": 0,
+          "y": 10
+         },
+         "probe_b": {
+          "m": 82331,
+          "r": -2,
+          "y": 82334
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 2,
+          "r": 0,
+          "y": 5
+         },
+         "probe_b": {
+          "m": 8404,
+          "r": -2,
+          "y": 8407
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "92833cee592ed5ef6a3f96a4ce8df2f584b24befd9a67545d11aed2313efb08c",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "applied_graph_sha256": "d80981e46d34489037ea3a13b6455ba8ed7f30aa3f060488070a9bffe8214c04",
+   "applied_is_truth": true,
+   "arm": "m3",
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "f2f12fe717bf7f5c40ae1f9173b1888c2fd896fb3a5d0e7eb229c6f94d87117d",
+    "committee_cubic_rival": "29a6ddf34c8acca8ab5d8e62888729f1a1717f7302c7e1246eb30ba85adbd15c",
+    "counterexample_offset": "687d1dcce2dd9e47d732d3769ab9502b44424279bd57c3d6d8cfea0ff7f5dc2e",
+    "quintic_fit": "03ba9aa17b28597caa96e4bc956d8e4a8e284edbd3e93099031fc7798eb316df"
+   },
+   "candidate_ids": [
+    "affine_fit",
+    "quintic_fit",
+    "counterexample_offset",
+    "committee_cubic_rival"
+   ],
+   "error": {
+    "message": "wrapper 改变候选 multiset",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 579, in execute_arm\n    ledger = reconstruct_ledger(graph, holder[\"base\"], trace.candidates, recorder, arm)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 481, in reconstruct_ledger\n    raise ValueError(\"wrapper 改变候选 multiset\")\nValueError: wrapper 改变候选 multiset\n",
+    "type": "ValueError"
+   },
+   "event_log_head_hash": "ded7b0ee8002fc13d6665dfadcd1c6c99335dc498014b28055a11ac87af74b73",
+   "family": "N2",
+   "final_graph_sha256": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+   "first_valid_candidate": "affine_fit",
+   "ok": false,
+   "score": "0",
+   "status": "rolled_back",
+   "trace_bytes": 18826,
+   "trace_sha256": "b79044494b24358ec24f2925dcdedecbcf8b71e58dba031f9d21adf87606953b",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": -4202
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 7
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "d80981e46d34489037ea3a13b6455ba8ed7f30aa3f060488070a9bffe8214c04"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 7,
+          "r": 0,
+          "y": 10
+         },
+         "probe_b": {
+          "m": 8411,
+          "r": -2,
+          "y": 8414
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 2,
+          "r": 0,
+          "y": 5
+         },
+         "probe_b": {
+          "m": 8404,
+          "r": -2,
+          "y": 8407
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "d80981e46d34489037ea3a13b6455ba8ed7f30aa3f060488070a9bffe8214c04",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": -2
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -14753
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "7729d38b700816701054f5113eac3583d469cb5867a501f0d4633196149048de"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -14753,
+          "r": 0,
+          "y": -14750
+         },
+         "probe_b": {
+          "m": -14689,
+          "r": -2,
+          "y": -14686
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 2,
+          "r": 0,
+          "y": 5
+         },
+         "probe_b": {
+          "m": 8404,
+          "r": -2,
+          "y": 8407
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "7729d38b700816701054f5113eac3583d469cb5867a501f0d4633196149048de",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": -16805
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "fddedcf5c6e3e732ad60c0f4bf84c5e81b2150e7b606e1340a480f6e3fb513f3"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -16805,
+          "r": 0,
+          "y": -16802
+         },
+         "probe_b": {
+          "m": -16807,
+          "r": -2,
+          "y": -16804
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 2,
+          "r": 0,
+          "y": 5
+         },
+         "probe_b": {
+          "m": 8404,
+          "r": -2,
+          "y": 8407
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "fddedcf5c6e3e732ad60c0f4bf84c5e81b2150e7b606e1340a480f6e3fb513f3",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "type": "lit",
+                   "value": -880
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "type": "lit",
+                 "value": 7920
+                }
+               ],
+               "op": "add",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "type": "lit",
+             "value": -21802
+            }
+           ],
+           "op": "add",
+           "type": "op"
+          },
+          {
+           "name": "r",
+           "type": "var"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 7
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "committee_cubic_rival",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "92833cee592ed5ef6a3f96a4ce8df2f584b24befd9a67545d11aed2313efb08c"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 7,
+          "r": 0,
+          "y": 10
+         },
+         "probe_b": {
+          "m": 82331,
+          "r": -2,
+          "y": 82334
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 2,
+          "r": 0,
+          "y": 5
+         },
+         "probe_b": {
+          "m": 8404,
+          "r": -2,
+          "y": 8407
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "92833cee592ed5ef6a3f96a4ce8df2f584b24befd9a67545d11aed2313efb08c",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "applied_graph_sha256": "f2f957b63bff52a9abcc8947e0eb5efc1f6417a8be725a025abff4174a076b53",
+   "applied_is_truth": false,
+   "arm": "m2",
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "0183ca3d602847afd42a65cf3a6dcf6d32986e4781f7db87d451f4c265b4c360",
+    "committee_cubic_rival": "6ff86878bd8db12f59218170a6e1a27b8edb212c00c29d8957d2f747aa9fff9d",
+    "counterexample_offset": "d87a74d9053da9c8baca4b0f81d2b1d2a411d4cb2ae79d6c1b41de516df6fac2",
+    "quintic_fit": "b690f214163438c9d061aa958588d2d5d205b6eae3902541a2c0cb27d30b6b06"
+   },
+   "candidate_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit",
+    "committee_cubic_rival"
+   ],
+   "error": {
+    "message": "wrapper 改变候选 multiset",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 579, in execute_arm\n    ledger = reconstruct_ledger(graph, holder[\"base\"], trace.candidates, recorder, arm)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 481, in reconstruct_ledger\n    raise ValueError(\"wrapper 改变候选 multiset\")\nValueError: wrapper 改变候选 multiset\n",
+    "type": "ValueError"
+   },
+   "event_log_head_hash": "d61215501078e0e7fa5ef0a65fb6aeeca8e2c7bf2a67e616d3b9897b4ad2c251",
+   "family": "N3",
+   "final_graph_sha256": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+   "first_valid_candidate": "quintic_fit",
+   "ok": false,
+   "score": "3485721600",
+   "status": "rolled_back",
+   "trace_bytes": 19353,
+   "trace_sha256": "b0612d3f26b438a7c1086d0d386d9d8ddac801aa2a6a2fef4cdd65119138e453",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": 4
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 29515
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "f2f957b63bff52a9abcc8947e0eb5efc1f6417a8be725a025abff4174a076b53"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 29515,
+          "r": 0,
+          "y": 29518
+         },
+         "probe_b": {
+          "m": 29387,
+          "r": -2,
+          "y": 29390
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -10,
+          "r": 0,
+          "y": -7
+         },
+         "probe_b": {
+          "m": -16820,
+          "r": -2,
+          "y": -16817
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "f2f957b63bff52a9abcc8947e0eb5efc1f6417a8be725a025abff4174a076b53",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": 33607
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "099f20993fd7495ba62515c6161add732d4f6dab1a3e7dac8f3e4f106e7bdf8b"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 33607,
+          "r": 0,
+          "y": 33610
+         },
+         "probe_b": {
+          "m": 33605,
+          "r": -2,
+          "y": 33608
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -10,
+          "r": 0,
+          "y": -7
+         },
+         "probe_b": {
+          "m": -16820,
+          "r": -2,
+          "y": -16817
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "099f20993fd7495ba62515c6161add732d4f6dab1a3e7dac8f3e4f106e7bdf8b",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": 8404
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -5
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "00fe00d1238420a20fc9c6fa6a31ee756e7dbd981f71c070c836998aa828c9f4"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -5,
+          "r": 0,
+          "y": -2
+         },
+         "probe_b": {
+          "m": -16813,
+          "r": -2,
+          "y": -16810
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -10,
+          "r": 0,
+          "y": -7
+         },
+         "probe_b": {
+          "m": -16820,
+          "r": -2,
+          "y": -16817
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "00fe00d1238420a20fc9c6fa6a31ee756e7dbd981f71c070c836998aa828c9f4",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "type": "lit",
+                   "value": 1760
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "type": "lit",
+                 "value": -15840
+                }
+               ],
+               "op": "add",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "type": "lit",
+             "value": 43604
+            }
+           ],
+           "op": "add",
+           "type": "op"
+          },
+          {
+           "name": "r",
+           "type": "var"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -5
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "committee_cubic_rival",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "8ccbccdc78c34dbdb7db280b200084be145be5c2f3664bec156d63288e34adf3"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -5,
+          "r": 0,
+          "y": -2
+         },
+         "probe_b": {
+          "m": -164653,
+          "r": -2,
+          "y": -164650
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -10,
+          "r": 0,
+          "y": -7
+         },
+         "probe_b": {
+          "m": -16820,
+          "r": -2,
+          "y": -16817
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "8ccbccdc78c34dbdb7db280b200084be145be5c2f3664bec156d63288e34adf3",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "applied_graph_sha256": "00fe00d1238420a20fc9c6fa6a31ee756e7dbd981f71c070c836998aa828c9f4",
+   "applied_is_truth": true,
+   "arm": "m3",
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "0183ca3d602847afd42a65cf3a6dcf6d32986e4781f7db87d451f4c265b4c360",
+    "committee_cubic_rival": "6ff86878bd8db12f59218170a6e1a27b8edb212c00c29d8957d2f747aa9fff9d",
+    "counterexample_offset": "d87a74d9053da9c8baca4b0f81d2b1d2a411d4cb2ae79d6c1b41de516df6fac2",
+    "quintic_fit": "b690f214163438c9d061aa958588d2d5d205b6eae3902541a2c0cb27d30b6b06"
+   },
+   "candidate_ids": [
+    "affine_fit",
+    "quintic_fit",
+    "counterexample_offset",
+    "committee_cubic_rival"
+   ],
+   "error": {
+    "message": "wrapper 改变候选 multiset",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 579, in execute_arm\n    ledger = reconstruct_ledger(graph, holder[\"base\"], trace.candidates, recorder, arm)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 481, in reconstruct_ledger\n    raise ValueError(\"wrapper 改变候选 multiset\")\nValueError: wrapper 改变候选 multiset\n",
+    "type": "ValueError"
+   },
+   "event_log_head_hash": "878bed9eb04862bad38b2a45cdbf560d435a5d349dd6767e1b1543994b1d4357",
+   "family": "N3",
+   "final_graph_sha256": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+   "first_valid_candidate": "affine_fit",
+   "ok": false,
+   "score": "0",
+   "status": "rolled_back",
+   "trace_bytes": 18872,
+   "trace_sha256": "5e83bc9f93112d45200f83f39481cf724f214e2a891ae6f1724ff800f793edac",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": 8404
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -5
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "00fe00d1238420a20fc9c6fa6a31ee756e7dbd981f71c070c836998aa828c9f4"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -5,
+          "r": 0,
+          "y": -2
+         },
+         "probe_b": {
+          "m": -16813,
+          "r": -2,
+          "y": -16810
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -10,
+          "r": 0,
+          "y": -7
+         },
+         "probe_b": {
+          "m": -16820,
+          "r": -2,
+          "y": -16817
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "00fe00d1238420a20fc9c6fa6a31ee756e7dbd981f71c070c836998aa828c9f4",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": 4
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 29515
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "f2f957b63bff52a9abcc8947e0eb5efc1f6417a8be725a025abff4174a076b53"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 29515,
+          "r": 0,
+          "y": 29518
+         },
+         "probe_b": {
+          "m": 29387,
+          "r": -2,
+          "y": 29390
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -10,
+          "r": 0,
+          "y": -7
+         },
+         "probe_b": {
+          "m": -16820,
+          "r": -2,
+          "y": -16817
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "f2f957b63bff52a9abcc8947e0eb5efc1f6417a8be725a025abff4174a076b53",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": 33607
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "099f20993fd7495ba62515c6161add732d4f6dab1a3e7dac8f3e4f106e7bdf8b"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 33607,
+          "r": 0,
+          "y": 33610
+         },
+         "probe_b": {
+          "m": 33605,
+          "r": -2,
+          "y": 33608
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -10,
+          "r": 0,
+          "y": -7
+         },
+         "probe_b": {
+          "m": -16820,
+          "r": -2,
+          "y": -16817
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "099f20993fd7495ba62515c6161add732d4f6dab1a3e7dac8f3e4f106e7bdf8b",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "type": "lit",
+                   "value": 1760
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "type": "lit",
+                 "value": -15840
+                }
+               ],
+               "op": "add",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "type": "lit",
+             "value": 43604
+            }
+           ],
+           "op": "add",
+           "type": "op"
+          },
+          {
+           "name": "r",
+           "type": "var"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -5
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "committee_cubic_rival",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "8ccbccdc78c34dbdb7db280b200084be145be5c2f3664bec156d63288e34adf3"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -5,
+          "r": 0,
+          "y": -2
+         },
+         "probe_b": {
+          "m": -164653,
+          "r": -2,
+          "y": -164650
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -10,
+          "r": 0,
+          "y": -7
+         },
+         "probe_b": {
+          "m": -16820,
+          "r": -2,
+          "y": -16817
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "8ccbccdc78c34dbdb7db280b200084be145be5c2f3664bec156d63288e34adf3",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "applied_graph_sha256": "80830e84510ffebcf14f8104a76bfcf8d37970bc68b9e808870e64ee5a0d4cb4",
+   "applied_is_truth": false,
+   "arm": "m2",
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "29ec4b5e089dd622c5c47376c0fa1525593d16b356fc2017e000c1b34d308c45",
+    "committee_cubic_rival": "5cc5afea8b68c30ffb6eb81b92ae0be5421c4e528871d886a6b5c1bedae71021",
+    "counterexample_offset": "a19072f4ecbbf64f08ae1b0abd99501797681b9b09845782f200d1ed34b7b3c2",
+    "quintic_fit": "d5944b5ddea0180fe9acbf95c03aca8bc5e481a2ea1fa1092fba5120f073d224"
+   },
+   "candidate_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit",
+    "committee_cubic_rival"
+   ],
+   "error": {
+    "message": "wrapper 改变候选 multiset",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 579, in execute_arm\n    ledger = reconstruct_ledger(graph, holder[\"base\"], trace.candidates, recorder, arm)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 481, in reconstruct_ledger\n    raise ValueError(\"wrapper 改变候选 multiset\")\nValueError: wrapper 改变候选 multiset\n",
+    "type": "ValueError"
+   },
+   "event_log_head_hash": "d7fe23da409707c353e5a77d89d8d82d53884579e4903738e7f4b25ed3f76e98",
+   "family": "N4",
+   "final_graph_sha256": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+   "first_valid_candidate": "quintic_fit",
+   "ok": false,
+   "score": "217857600",
+   "status": "rolled_back",
+   "trace_bytes": 19305,
+   "trace_sha256": "76a51c343a2c792c6155f4393e56429599b5bac25c9d1893e8915c38aac5d96f",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": -1
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -7360
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "80830e84510ffebcf14f8104a76bfcf8d37970bc68b9e808870e64ee5a0d4cb4"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -7360,
+          "r": 0,
+          "y": -7357
+         },
+         "probe_b": {
+          "m": -7328,
+          "r": -2,
+          "y": -7325
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 15,
+          "r": 0,
+          "y": 18
+         },
+         "probe_b": {
+          "m": 4215,
+          "r": -2,
+          "y": 4218
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "80830e84510ffebcf14f8104a76bfcf8d37970bc68b9e808870e64ee5a0d4cb4",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": -8388
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "54689dbf15267970e2c77192c908c9ca0fcd9b390dca60f7d7b58d06842d46a7"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -8388,
+          "r": 0,
+          "y": -8385
+         },
+         "probe_b": {
+          "m": -8390,
+          "r": -2,
+          "y": -8387
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 15,
+          "r": 0,
+          "y": 18
+         },
+         "probe_b": {
+          "m": 4215,
+          "r": -2,
+          "y": 4218
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "54689dbf15267970e2c77192c908c9ca0fcd9b390dca60f7d7b58d06842d46a7",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": -2101
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 20
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "e91606dff663b6d57f91a213d8b6edcd63f7d6214ae78a35ad334077b34bb799"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 20,
+          "r": 0,
+          "y": 23
+         },
+         "probe_b": {
+          "m": 4222,
+          "r": -2,
+          "y": 4225
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 15,
+          "r": 0,
+          "y": 18
+         },
+         "probe_b": {
+          "m": 4215,
+          "r": -2,
+          "y": 4218
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "e91606dff663b6d57f91a213d8b6edcd63f7d6214ae78a35ad334077b34bb799",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "type": "lit",
+                   "value": -440
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "type": "lit",
+                 "value": 3960
+                }
+               ],
+               "op": "add",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "type": "lit",
+             "value": -10901
+            }
+           ],
+           "op": "add",
+           "type": "op"
+          },
+          {
+           "name": "r",
+           "type": "var"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 20
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "committee_cubic_rival",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "85b3f6f753653b941a86bca230591315f640638d40120e484b1c947708decae0"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 20,
+          "r": 0,
+          "y": 23
+         },
+         "probe_b": {
+          "m": 41182,
+          "r": -2,
+          "y": 41185
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 15,
+          "r": 0,
+          "y": 18
+         },
+         "probe_b": {
+          "m": 4215,
+          "r": -2,
+          "y": 4218
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "85b3f6f753653b941a86bca230591315f640638d40120e484b1c947708decae0",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "applied_graph_sha256": "e91606dff663b6d57f91a213d8b6edcd63f7d6214ae78a35ad334077b34bb799",
+   "applied_is_truth": true,
+   "arm": "m3",
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "29ec4b5e089dd622c5c47376c0fa1525593d16b356fc2017e000c1b34d308c45",
+    "committee_cubic_rival": "5cc5afea8b68c30ffb6eb81b92ae0be5421c4e528871d886a6b5c1bedae71021",
+    "counterexample_offset": "a19072f4ecbbf64f08ae1b0abd99501797681b9b09845782f200d1ed34b7b3c2",
+    "quintic_fit": "d5944b5ddea0180fe9acbf95c03aca8bc5e481a2ea1fa1092fba5120f073d224"
+   },
+   "candidate_ids": [
+    "affine_fit",
+    "quintic_fit",
+    "counterexample_offset",
+    "committee_cubic_rival"
+   ],
+   "error": {
+    "message": "wrapper 改变候选 multiset",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 579, in execute_arm\n    ledger = reconstruct_ledger(graph, holder[\"base\"], trace.candidates, recorder, arm)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_69_adaptive_committee.py\", line 481, in reconstruct_ledger\n    raise ValueError(\"wrapper 改变候选 multiset\")\nValueError: wrapper 改变候选 multiset\n",
+    "type": "ValueError"
+   },
+   "event_log_head_hash": "b43c5d4c9b30d700414204e4808c6fe04657c3af68097a72dcdb99e91861073d",
+   "family": "N4",
+   "final_graph_sha256": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+   "first_valid_candidate": "affine_fit",
+   "ok": false,
+   "score": "0",
+   "status": "rolled_back",
+   "trace_bytes": 18824,
+   "trace_sha256": "590f8baac9a9232c1d731cf948baf434bcdb4a427c343733d07b9b4232a2a495",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": -2101
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 20
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "e91606dff663b6d57f91a213d8b6edcd63f7d6214ae78a35ad334077b34bb799"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 20,
+          "r": 0,
+          "y": 23
+         },
+         "probe_b": {
+          "m": 4222,
+          "r": -2,
+          "y": 4225
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 15,
+          "r": 0,
+          "y": 18
+         },
+         "probe_b": {
+          "m": 4215,
+          "r": -2,
+          "y": 4218
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "e91606dff663b6d57f91a213d8b6edcd63f7d6214ae78a35ad334077b34bb799",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": -1
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -7360
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "80830e84510ffebcf14f8104a76bfcf8d37970bc68b9e808870e64ee5a0d4cb4"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -7360,
+          "r": 0,
+          "y": -7357
+         },
+         "probe_b": {
+          "m": -7328,
+          "r": -2,
+          "y": -7325
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 15,
+          "r": 0,
+          "y": 18
+         },
+         "probe_b": {
+          "m": 4215,
+          "r": -2,
+          "y": 4218
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "80830e84510ffebcf14f8104a76bfcf8d37970bc68b9e808870e64ee5a0d4cb4",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": -8388
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "54689dbf15267970e2c77192c908c9ca0fcd9b390dca60f7d7b58d06842d46a7"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -8388,
+          "r": 0,
+          "y": -8385
+         },
+         "probe_b": {
+          "m": -8390,
+          "r": -2,
+          "y": -8387
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 15,
+          "r": 0,
+          "y": 18
+         },
+         "probe_b": {
+          "m": 4215,
+          "r": -2,
+          "y": 4218
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "54689dbf15267970e2c77192c908c9ca0fcd9b390dca60f7d7b58d06842d46a7",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "type": "lit",
+                   "value": -440
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "type": "lit",
+                 "value": 3960
+                }
+               ],
+               "op": "add",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "type": "lit",
+             "value": -10901
+            }
+           ],
+           "op": "add",
+           "type": "op"
+          },
+          {
+           "name": "r",
+           "type": "var"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": 20
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "committee_cubic_rival",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "85b3f6f753653b941a86bca230591315f640638d40120e484b1c947708decae0"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": 20,
+          "r": 0,
+          "y": 23
+         },
+         "probe_b": {
+          "m": 41182,
+          "r": -2,
+          "y": 41185
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": 15,
+          "r": 0,
+          "y": 18
+         },
+         "probe_b": {
+          "m": 4215,
+          "r": -2,
+          "y": 4218
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "85b3f6f753653b941a86bca230591315f640638d40120e484b1c947708decae0",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "integrity_ok": false,
+ "preflight": {
+  "checks": {
+   "N1_all_typed_int": true,
+   "N1_coefficients": true,
+   "N1_corrected_score": true,
+   "N1_correction_ledger": true,
+   "N1_four_gates_static": true,
+   "N1_query": true,
+   "N1_single_gap": true,
+   "N2_all_typed_int": true,
+   "N2_coefficients": true,
+   "N2_corrected_score": true,
+   "N2_correction_ledger": true,
+   "N2_four_gates_static": true,
+   "N2_query": true,
+   "N2_single_gap": true,
+   "N3_all_typed_int": true,
+   "N3_coefficients": true,
+   "N3_corrected_score": true,
+   "N3_correction_ledger": true,
+   "N3_four_gates_static": true,
+   "N3_query": true,
+   "N3_single_gap": true,
+   "N4_all_typed_int": true,
+   "N4_coefficients": true,
+   "N4_corrected_score": true,
+   "N4_correction_ledger": true,
+   "N4_four_gates_static": true,
+   "N4_query": true,
+   "N4_single_gap": true,
+   "all": true,
+   "config": true,
+   "correction_doc_hash": true,
+   "correction_ledger_contract": true,
+   "correction_ledger_hash": true,
+   "current_prereg_hash": true,
+   "default_binding": true,
+   "frozen_0447_artifacts": true,
+   "manifest_hash": true,
+   "manifest_src_inventory": true,
+   "prereg_hash": true,
+   "query_grid": true,
+   "source_hashes": true,
+   "stop_absent": true,
+   "trust_roots": true
+  },
+  "correction_doc_sha256": "32d364ffc1a083d61f6b435908b570a89d6c3cc8f7d456ff2c3b46cdf6680bea",
+  "correction_ledger_sha256": "557d3925c49f832c3d2d746ad49f4c76cf359ba81fb0458aefdef8fa75b5a1d3",
+  "current_prereg_sha256": "1e4e856c2f055ffae50982b938feb079fca1c156602c3385bd446514e112bcd6",
+  "driver_sha256": "9335dbf3585fcad9913498e42f64ac94c171910be410165ff528a6dac6acba41",
+  "dynamic_formal_calls": 0,
+  "expected_scores": {
+   "N1": "217857600",
+   "N2": "871430400",
+   "N3": "3485721600",
+   "N4": "217857600"
+  },
+  "fixtures": {
+   "N1": {
+    "base_multiset_sha256": "699a58cc945042092639deb750bba08462031e0c5df88e2e9fbce1e1efc10c4b",
+    "candidate_multiset_sha256": "fa32ce03a405d276c767fd54e90e46351c1bc9edd6d6f115fab52060610384d2",
+    "corrected_m2_score": "217857600",
+    "evidence_sha256": "8d6159e8dbc206533b13f4c6158f3c13059610529590fca44f3822a832fe6f2f",
+    "recomputed_m2_score": "217857600",
+    "rival_body_sha256": "6cbbc77385c8aa8b363fabe60bec23edf2929846582020315f18aab54840e567",
+    "rival_coefficients": [
+     1,
+     10901,
+     -3960,
+     440
+    ],
+    "static_gate_passed": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "truth_sha256": "9fb7bfe00612476503cb2f20c4822c420d272e0b2700e2e4e212fa54672728e2",
+    "wrong_graph_sha256": "055648c053ab8769245ad12880dd01df4258993a5f9e170faa83da2d0a3730c2"
+   },
+   "N2": {
+    "base_multiset_sha256": "c991232e45e89d96ba91532a88301a07a295b6e830e8389f26b0447507ffcc02",
+    "candidate_multiset_sha256": "59bca1e960104825934d241d91c02c050f7808019e720d6eebd5842eb9b8d590",
+    "corrected_m2_score": "871430400",
+    "evidence_sha256": "0e3df008010ee3e59e27b39eb5e221da91c857f5ee2bb41e6aacdaec8076db6e",
+    "recomputed_m2_score": "871430400",
+    "rival_body_sha256": "29a6ddf34c8acca8ab5d8e62888729f1a1717f7302c7e1246eb30ba85adbd15c",
+    "rival_coefficients": [
+     7,
+     -21802,
+     7920,
+     -880
+    ],
+    "static_gate_passed": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "truth_sha256": "91ce6a2fa8d433ccd1f7c75d1abacbe12c4715abce8637d61d9bc2ea86f72c20",
+    "wrong_graph_sha256": "a439620898d45540c836f6d59134e4ed3ea58f577bbcff1b459372cd331a9314"
+   },
+   "N3": {
+    "base_multiset_sha256": "59be88ef07d6f098680a0d74274acddda3d981e97e408cc25473a6ef39b8a5e4",
+    "candidate_multiset_sha256": "3da4728027e9ced458c4504c84bb038fb4285e45b881866a4a8089fc59f9c9d9",
+    "corrected_m2_score": "3485721600",
+    "evidence_sha256": "3449697961888847a3a7f6e6ab8700fa290c9fc738c03c9186e0a48e423c3607",
+    "recomputed_m2_score": "3485721600",
+    "rival_body_sha256": "6ff86878bd8db12f59218170a6e1a27b8edb212c00c29d8957d2f747aa9fff9d",
+    "rival_coefficients": [
+     -5,
+     43604,
+     -15840,
+     1760
+    ],
+    "static_gate_passed": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "truth_sha256": "7a3d5657b26bf15f01cbc242ec91d6a72d270a48582ed2244ed1fc9a95f25587",
+    "wrong_graph_sha256": "4c62c1803aecc061768209d053d5c3749bfb354a80c1c3dcc9359a19c4c9e32b"
+   },
+   "N4": {
+    "base_multiset_sha256": "4c706b6cc6360df72bd8105e31c14d1ddfe55d41987be87cc4332a7079fae183",
+    "candidate_multiset_sha256": "8a5bcaa75c56d2324107e1325c5cac266ae7476b5b5acbb577df524b5e588876",
+    "corrected_m2_score": "217857600",
+    "evidence_sha256": "6694de4578cee9e431bb1bb42ba2157c26aa5d8fbf78828447e6f52023456a9e",
+    "recomputed_m2_score": "217857600",
+    "rival_body_sha256": "5cc5afea8b68c30ffb6eb81b92ae0be5421c4e528871d886a6b5c1bedae71021",
+    "rival_coefficients": [
+     20,
+     -10901,
+     3960,
+     -440
+    ],
+    "static_gate_passed": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "truth_sha256": "731477d138783a5e75362759808956b52d0d7abe4845c37713a3edc752d06dc8",
+    "wrong_graph_sha256": "60faa370ecb64880c21e6f443547e9d626200406766b974d604e43eda67aa481"
+   }
+  },
+  "manifest_sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873",
+  "prereg_sha256": "2e000fd50460c3bf73ff17edc2a54170cb9af208dd00744ef02fc22f387fe651",
+  "schema": "causal-rsi-0449-preflight-v1",
+  "self_modify_once_calls": 0,
+  "source_sha256": {
+   "src/causal_rsi/modify/deepen.py": "16a7831699e17072e15c6236e20b9f8fc7ce9ed61338a006301a792812da8e75",
+   "src/causal_rsi/modify/discriminate.py": "ef207a93da4a6bcb4928bd53152b58481d813a80029ef001f7e67a7841b366ba",
+   "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+   "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+   "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71"
+  }
+ },
+ "run_index": 1,
+ "schema": "causal-rsi-0450-run-v1",
+ "summary": [
+  {
+   "delta": "217857600",
+   "family": "N1",
+   "m2_count": null,
+   "m2_final_is_original": null,
+   "m2_first": "quintic_fit",
+   "m2_ok": false,
+   "m2_score": "217857600",
+   "m2_status": "rolled_back",
+   "m3_applied_is_truth": true,
+   "m3_count": null,
+   "m3_final_is_original": null,
+   "m3_first": "affine_fit",
+   "m3_ok": false,
+   "m3_score": "0",
+   "m3_sequence": null,
+   "m3_status": "rolled_back"
+  },
+  {
+   "delta": "871430400",
+   "family": "N2",
+   "m2_count": null,
+   "m2_final_is_original": null,
+   "m2_first": "quintic_fit",
+   "m2_ok": false,
+   "m2_score": "871430400",
+   "m2_status": "rolled_back",
+   "m3_applied_is_truth": true,
+   "m3_count": null,
+   "m3_final_is_original": null,
+   "m3_first": "affine_fit",
+   "m3_ok": false,
+   "m3_score": "0",
+   "m3_sequence": null,
+   "m3_status": "rolled_back"
+  },
+  {
+   "delta": "3485721600",
+   "family": "N3",
+   "m2_count": null,
+   "m2_final_is_original": null,
+   "m2_first": "quintic_fit",
+   "m2_ok": false,
+   "m2_score": "3485721600",
+   "m2_status": "rolled_back",
+   "m3_applied_is_truth": true,
+   "m3_count": null,
+   "m3_final_is_original": null,
+   "m3_first": "affine_fit",
+   "m3_ok": false,
+   "m3_score": "0",
+   "m3_sequence": null,
+   "m3_status": "rolled_back"
+  },
+  {
+   "delta": "217857600",
+   "family": "N4",
+   "m2_count": null,
+   "m2_final_is_original": null,
+   "m2_first": "quintic_fit",
+   "m2_ok": false,
+   "m2_score": "217857600",
+   "m2_status": "rolled_back",
+   "m3_applied_is_truth": true,
+   "m3_count": null,
+   "m3_final_is_original": null,
+   "m3_first": "affine_fit",
+   "m3_ok": false,
+   "m3_score": "0",
+   "m3_sequence": null,
+   "m3_status": "rolled_back"
+  }
+ ],
+ "verdict": "APPARATUS_FAIL"
+}

@@ -1,0 +1,67 @@
+{
+ "arms": {
+  "G0_frozen": {
+   "interventions_per_family": 0,
+   "sse": 5399268963
+  },
+  "G1": {
+   "interventions_per_family": 0,
+   "sse": 5392384899
+  },
+  "G2": {
+   "interventions_per_family": 0,
+   "sse": 257603649
+  },
+  "equal_budget_no_update": {
+   "interventions_per_family": 0,
+   "sse": 5399268963
+  },
+  "random_point": {
+   "interventions_per_family": 0,
+   "sse": 5353294947
+  },
+  "shuffled_experience": {
+   "interventions_per_family": 0,
+   "sse": 5392384899
+  }
+ },
+ "budget": {
+  "env_calls": 104,
+  "from_json_calls": 0,
+  "modify_calls": 48,
+  "replay_calls": 48
+ },
+ "driver_sha256": "6d3d4f5e16a648c0c202c91089007813f7bfe82492f45c5d422eea02e683b564",
+ "manifest_sha256": "eac0260e82733e26461ff01b502a2d2cb3da62af2b8d16073d081c01d454b786",
+ "schema": "0501_g5a_second_formal_run",
+ "static_check": {
+  "ablation": {
+   "g2_gain_vanishes_on_fallback": true
+  },
+  "hits_strict_increasing": true,
+  "informative_hits": {
+   "G0_frozen": 2,
+   "G1": 4,
+   "G2": 6
+  },
+  "intervention_counts": {
+   "G0_frozen": 1,
+   "G1": 1,
+   "G2": 1,
+   "equal_budget_no_update": 0,
+   "random_point": 1,
+   "shuffled_experience": 1
+  },
+  "status": "STATIC_CHECK_PASS",
+  "total_sse": {
+   "G0_frozen": "5399268963",
+   "G1": "5392384899",
+   "G2": "257603649"
+  },
+  "trees_bound": true,
+  "two_generation_strict": true
+ },
+ "tree_g1_sha256": "b49dd97a3314407f4d186bee3c2f9f58f07d56866fb85d3504c26d0dcd3a798e",
+ "tree_g2_sha256": "6b74be4df5b828bc779bbe1343caae24cde61ca5542f3e020188c4a848552ec4",
+ "unit": "M7-5a.G5A-MIN-03"
+}

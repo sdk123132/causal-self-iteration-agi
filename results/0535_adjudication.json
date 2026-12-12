@@ -1,0 +1,33 @@
+{
+  "doc": "0535",
+  "passed": true,
+  "witnesses": {
+    "W1_run1_run2_byte_identical": true,
+    "W2_verdict_preregistered": true,
+    "W3_orig_totals_match_external": true,
+    "W4_bing_totals_match_external": true,
+    "W5_orig_G3_byte_reproduces_0534": true,
+    "W6_orig_strict_three_generation": true,
+    "W7_bing_two_generation_strict": true,
+    "W8_bing_third_increment_vanished": true,
+    "W9_orig_per_family_match_external": true,
+    "W10_bing_per_family_match_external": true,
+    "W11_bing_keeps_combined_scale": true,
+    "W12_bing_keeps_residual_block": true
+  },
+  "sha_run1": "a7b0ab598b4a40b5",
+  "sha_run2": "a7b0ab598b4a40b5",
+  "external_orig_totals": {
+    "G0": "75146551788508/529",
+    "G1": "75080557743516/529",
+    "G2": "5968301462266/529",
+    "G3": "5200735733818/529"
+  },
+  "external_bing_totals": {
+    "G0": "75146551788508/529",
+    "G1": "74312992015068/529",
+    "G2": "5200735733818/529",
+    "G3": "5200735733818/529"
+  },
+  "n_families": 22
+}

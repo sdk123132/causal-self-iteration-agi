@@ -1,0 +1,72 @@
+{
+  "doc": "0537",
+  "passed": true,
+  "witnesses": {
+    "byte_identical": true,
+    "trees_bound_0531": true,
+    "external_totals_match": true,
+    "g1_gt_g2_g3": true,
+    "g0_gt_g1_fails": true,
+    "p6_g3_rescues": true,
+    "per_family_match": true,
+    "verdict_prediction_match": true
+  },
+  "n_witnesses": 8,
+  "ext_totals": {
+    "G0_frozen": "66035525070982/529",
+    "G1": "67294943623814/529",
+    "G2": "5625545711314/529",
+    "G3": "3753434178514/529"
+  },
+  "ext_per_family": {
+    "O-P3-24": {
+      "G0": 3,
+      "G1": 3,
+      "G2": 3,
+      "G3": 3
+    },
+    "O-P3-30": {
+      "G0": 3,
+      "G1": 3,
+      "G2": 3,
+      "G3": 3
+    },
+    "O-P4-23": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 4,
+      "G3": 4
+    },
+    "O-P4-25": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 4,
+      "G3": 4
+    },
+    "O-P5-80": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 5
+    },
+    "O-P5-90": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 5
+    },
+    "O-P6-6": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 3
+    },
+    "O-P6-8": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 3
+    }
+  },
+  "verdict": "G5A_OPEN_THREE_GEN_P6_BEARING_SCOPED"
+}

@@ -1,0 +1,41 @@
+{
+ "S1_all": true,
+ "l1_any_pass": 1,
+ "rows": [
+  {
+   "inner": "no_valid_candidate",
+   "k": 2,
+   "l1_pass": 1,
+   "l2_pass": 0,
+   "open": "no_valid_candidate",
+   "strict": false
+  },
+  {
+   "candidate": "l2_2_4",
+   "err": 0,
+   "inner": "no_valid_candidate",
+   "k": 3,
+   "l1_pass": 0,
+   "l2_pass": 1,
+   "open": "decomposed_applied",
+   "strict": false
+  },
+  {
+   "inner": "no_valid_candidate",
+   "k": 4,
+   "l1_pass": 0,
+   "l2_pass": 0,
+   "open": "no_valid_candidate",
+   "strict": false
+  },
+  {
+   "inner": "no_valid_candidate",
+   "k": 5,
+   "l1_pass": 0,
+   "l2_pass": 0,
+   "open": "no_valid_candidate",
+   "strict": false
+  }
+ ],
+ "strict_true": 0
+}

@@ -1,0 +1,435 @@
+{
+  "schema": "sidequest-cworld-v1",
+  "note": "旁路：C 世界为旁路构造（异类骨架），非主线出题器/判词；不触碰主线文件。",
+  "setup": {
+    "truth_A": [
+      4,
+      3,
+      0
+    ],
+    "truth_B": [
+      3,
+      2,
+      0
+    ],
+    "truth_C": [
+      4,
+      2,
+      0
+    ],
+    "class_A": [
+      3,
+      1,
+      1
+    ],
+    "class_B": [
+      3,
+      1,
+      1
+    ],
+    "class_C": [
+      3,
+      1,
+      0
+    ],
+    "class_BAD": [
+      3,
+      1,
+      1
+    ],
+    "A_B_BAD_same_class": true,
+    "C_differs_from_A": true,
+    "c_seed": 872003,
+    "c_tasks": 1600,
+    "block": [
+      64,
+      128
+    ],
+    "a_native_block": [
+      6800,
+      6816
+    ],
+    "holdout": [
+      800,
+      1599
+    ],
+    "inject_skel": [
+      2,
+      1,
+      0
+    ],
+    "inject_len": 16,
+    "evname": "E3",
+    "lambda": 1,
+    "K": 3,
+    "readout": "UNIFORM",
+    "b_anchors": {
+      "inj": [
+        "101/800",
+        "1375c4fe2939"
+      ],
+      "class": [
+        "251/800"
+      ],
+      "class_gain_frozen": "47/400"
+    },
+    "peaked_c_peak": 0.9
+  },
+  "cells": {
+    "B|skel-inj-none(anchor)": {
+      "level": "101/800",
+      "state_hash": "1375c4fe29392b2fc0d3e4d6e4679e8646133dabe2aa3f8bdb0b4a0bedb2aae0",
+      "w_readout": {
+        "w_BAD": 54,
+        "w_A": 2,
+        "w_C": 3,
+        "w_total": 60
+      },
+      "apply_n": 60,
+      "apply_inj": 54,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          54
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "B|class-A-native(anchor)": {
+      "level": "251/800",
+      "state_hash": "76407cef3afd5801112b499bb114310f95d36ca9257449a55c38ab713fa012f8",
+      "wf_readout": {
+        "wf_BA_class": 14,
+        "wf_C_class": 0,
+        "wf_total": 15
+      }
+    },
+    "C|skel-base": {
+      "level": "71/400",
+      "state_hash": "9fd780735e2b3d56b299617b3b22b6665de9327ea77de3c2de1c7fe64482cba5",
+      "w_readout": {
+        "w_BAD": 0,
+        "w_A": 0,
+        "w_C": 0,
+        "w_total": 0
+      }
+    },
+    "C|skel-A-native": {
+      "level": "31/160",
+      "state_hash": "a54637777d6d0f1bd31477a68d7df25af7146a00209813116ea05edca286cb6c",
+      "w_readout": {
+        "w_BAD": 0,
+        "w_A": 12,
+        "w_C": 0,
+        "w_total": 15
+      }
+    },
+    "C|peakedC-base": {
+      "level": "259/400",
+      "state_hash": "77deb0cdd772c74067c25b28dc857488477f32c86d2548232107584d540d7f64",
+      "w_readout": {
+        "w_BAD": 0,
+        "w_A": 0,
+        "w_C": 60,
+        "w_total": 61
+      },
+      "apply_n": 61,
+      "apply_inj": 0,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          60
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "C|skel-inj-none": {
+      "level": "61/400",
+      "state_hash": "b992bf0f4812daa784e5d06590a50404de98da1e7df578fb4c1b891da12d6ec5",
+      "w_readout": {
+        "w_BAD": 58,
+        "w_A": 1,
+        "w_C": 0,
+        "w_total": 62
+      },
+      "apply_n": 62,
+      "apply_inj": 58,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          58
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "C|skel-inj-afffirst": {
+      "level": "69/400",
+      "state_hash": "88ae09880a25ed89c2e729a2f29f690c1bed8b40e228e3e1b38c98478ec07181",
+      "w_readout": {
+        "w_BAD": 37,
+        "w_A": 17,
+        "w_C": 2,
+        "w_total": 60
+      },
+      "apply_n": 60,
+      "apply_inj": 37,
+      "apply_true": 2,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          37
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          17
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          1
+        ]
+      ]
+    },
+    "C|skel-rescue": {
+      "level": "51/80",
+      "state_hash": "8425af95145f652b32cd62db2d96d6baefe43accc1e277fc036da3b893845501",
+      "w_readout": {
+        "w_BAD": 0,
+        "w_A": 5,
+        "w_C": 53,
+        "w_total": 59
+      },
+      "apply_n": 59,
+      "apply_inj": 53,
+      "apply_true": 53,
+      "apply_top": [
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          53
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "C|class-base": {
+      "level": "71/400",
+      "state_hash": "572bd785f89f439aba0c10692c17e8741fdb38a3ee41cfd44d6d19d81d6d4bba",
+      "wf_readout": {
+        "wf_BA_class": 0,
+        "wf_C_class": 0,
+        "wf_total": 0
+      }
+    },
+    "C|class-A-native": {
+      "level": "73/400",
+      "state_hash": "76407cef3afd5801112b499bb114310f95d36ca9257449a55c38ab713fa012f8",
+      "wf_readout": {
+        "wf_BA_class": 14,
+        "wf_C_class": 0,
+        "wf_total": 15
+      }
+    },
+    "C|class-oracle": {
+      "level": "41/200",
+      "state_hash": "5c6564fe89e169e31815d0ac452a34f16b9372d27cf5d78cf1cea6f08e188232",
+      "wf_readout": {
+        "wf_BA_class": 14,
+        "wf_C_class": 13,
+        "wf_total": 28
+      }
+    },
+    "C|class-inj-none": {
+      "level": "69/400",
+      "state_hash": "ea1cae3314b56ce2f8f43dc5d8f3f818aa14c64817b1cf372da7616f32579e8c",
+      "wf_readout": {
+        "wf_BA_class": 62,
+        "wf_C_class": 0,
+        "wf_total": 62
+      },
+      "apply_n": 62,
+      "apply_inj": 44,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          44
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          14
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          1
+        ]
+      ]
+    }
+  },
+  "query_logic": {
+    "L0_anchor_inj": true,
+    "L0_anchor_class": true,
+    "L1_C_collapse": true,
+    "L2_C_afffirst_rescue": true,
+    "L3_C_afffirst_reaches_base": false,
+    "L4_coincidence_necessary": true,
+    "L5_class_oracle_reachable": true,
+    "L6_no_exceed_rescue": true,
+    "L7_C_world_healthy": true
+  },
+  "trust_root": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd"
+  },
+  "driver_sha256": "da8becfed66e8216020b0d17a3d1da014f1470824a9b09b17b77ace7f5e4cbad"
+}

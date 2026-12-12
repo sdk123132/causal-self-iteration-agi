@@ -1,0 +1,59 @@
+{
+  "schema": "causal-rsi-0598-adjudication-v1",
+  "checks": [
+    {
+      "name": "A1_run1_eq_run2",
+      "pass": true,
+      "detail": "run1=2531B run2=2531B"
+    },
+    {
+      "name": "A2_MANY1_pt3_Q5",
+      "pass": true,
+      "detail": "pt3=['Q5']"
+    },
+    {
+      "name": "A3_MANY1_pt4_none",
+      "pass": true,
+      "detail": "pt4=[]"
+    },
+    {
+      "name": "A4_SSE3_lt_SSE4",
+      "pass": true,
+      "detail": "SSE@3=1882384/81 @4=3687721"
+    },
+    {
+      "name": "A5_MANY1_picked_3",
+      "pass": true,
+      "detail": "picked=3, true=5"
+    },
+    {
+      "name": "A6_G3_eq_G2",
+      "pass": true,
+      "detail": "G2=228416180176514/42849 G3=228416180176514/42849"
+    },
+    {
+      "name": "A7_MANY_with_P3",
+      "pass": true,
+      "detail": "G2 leaves={\"('L', 'L')\": ['O-P3-24', 'O-P3-30', 'MANY-1', 'MANY-2'], \"('L', 'R')\": ['O-P4-23', 'O-P4-25'], \"('R',)\": ['O-P5-80', 'O-P5-90']}"
+    },
+    {
+      "name": "A8_MANY_with_P5",
+      "pass": false,
+      "detail": "MANY with P5"
+    },
+    {
+      "name": "A9_final_hits_6_8",
+      "pass": true,
+      "detail": "hits=6"
+    },
+    {
+      "name": "A10_byte_identical",
+      "pass": true,
+      "detail": "byte_identical"
+    }
+  ],
+  "blocking": 1,
+  "verdict": "ESCAPE_NOT_FEASIBLE_MISPLACED_SCOPED",
+  "run1_sha256": "b33ac5ffa6070440",
+  "run_size": 2531
+}

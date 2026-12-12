@@ -1,0 +1,63 @@
+{
+  "schema": "causal-rsi-B-1c-3-d10-discriminability-prereg-review-v2",
+  "unit": "B-1c-3",
+  "version": 2,
+  "date": "2026-11-30",
+  "verdict": "PREREG_REVIEW_BLOCKED",
+  "approved": false,
+  "implementation_approved": false,
+  "reviewers": 2,
+  "reviewer_axes": ["specification", "implementation"],
+  "blocking": 2,
+  "non_blocking": 1,
+  "doc": {
+    "path": "docs/B-1c-3_预注册更正_v2_判词优先级聚合fixture与局部失效映射_2026-11-30.md",
+    "bytes": 6434,
+    "sha256": "61162ecc3c6833fa384cfe7dfd563591c75eb60b9a510c8f7a5179c73a76af59"
+  },
+  "manifest": {
+    "path": "results/B_1c3_d10_discriminability_preregistration_manifest_v2.json",
+    "bytes": 14612,
+    "sha256": "1a47f5bed32309739145abc18cfbbe6337d84c05217b3d90d4aa6bae0daac03b"
+  },
+  "builder": {
+    "path": "logs/automation/b_1c3_build_preregistration_manifest.py",
+    "bytes": 23226,
+    "sha256": "89bc254148e825167a52a40d7e624b45fd170c4d323e23ed42888d2575a417e3"
+  },
+  "specification_findings": {
+    "blocking": 1,
+    "non_blocking": 1,
+    "items": [
+      "A3 negative-control detection failure appeared under both APPARATUS_FAIL and global-L1 MAGNITUDE_LEMMA_FALSIFIED; actual global-L1 failure must be separated from failed A3 detection"
+    ],
+    "non_blocking_items": [
+      "the phrase atomic write overstated the existing xb exclusive-create guarantee"
+    ]
+  },
+  "implementation_findings": {
+    "blocking": 1,
+    "non_blocking": 0,
+    "items": [
+      "independent aggregation over an empty family dictionary returned STRATEGY_NOT_IDENTIFIABLE_IN_THIS_APPARATUS instead of explicitly withholding a local verdict"
+    ]
+  },
+  "verified": [
+    "17 anchors matched and six future paths remained absent",
+    "exact score_arm whole-function AST and SCORE_PROBES=(5,6) rejected scaling/probe/post-processing mutations",
+    "12/12 arm residuals and scores reconstructed exactly",
+    "3/3 atomic fixtures, 3/3 aggregate fixtures, and 4/4 family readbacks matched",
+    "all three nonempty local re-evaluations matched",
+    "zero budget/counters and byte-reproducible --verify",
+    "xb exclusive creation prevented overwrite"
+  ],
+  "counters": {
+    "implementation_artifacts_created": 0,
+    "pytest_runs": 0,
+    "dry_runs": 0,
+    "dynamic_calls": 0,
+    "formal_runs": 0,
+    "g5_started": false
+  },
+  "disposition": "v2 retained; no implementation or execution approved; split A3 failure domain and guard empty aggregation in v3"
+}

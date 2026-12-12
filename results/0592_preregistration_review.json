@@ -1,0 +1,94 @@
+{
+  "schema": "causal-rsi-0592-prereg-review-v1",
+  "doc": "0592",
+  "doc_bytes": 8321,
+  "doc_sha256": "45ed5a1d4fecfddf2e42f0f8bd78f60fc5aa31de71b22ac46387b298c7185c38",
+  "spec_pass": 12,
+  "spec_total": 12,
+  "impl_pass": 4,
+  "impl_total": 4,
+  "checks": [
+    {
+      "name": "S1_doc_exists",
+      "pass": true,
+      "detail": "8321 B / sha 45ed5a1d4fecfddf"
+    },
+    {
+      "name": "S2_unit_coord",
+      "pass": true,
+      "detail": "unit + charter coord present"
+    },
+    {
+      "name": "S3_H_structural",
+      "pass": true,
+      "detail": "H: structural zero-gain identity"
+    },
+    {
+      "name": "S4_fail_criteria",
+      "pass": true,
+      "detail": "F1-F4 freeze"
+    },
+    {
+      "name": "S5_verdict_tree",
+      "pass": true,
+      "detail": "L1-L4 + L1 verdict string"
+    },
+    {
+      "name": "S6_prediction_L1",
+      "pass": true,
+      "detail": "prediction=L1"
+    },
+    {
+      "name": "S7_isolation",
+      "pass": true,
+      "detail": "O1/O2 isolation + no-backfill family-set mention"
+    },
+    {
+      "name": "S8_no_backfill",
+      "pass": true,
+      "detail": "no-backfill clause"
+    },
+    {
+      "name": "S9_relation_0568",
+      "pass": true,
+      "detail": "0568 relation section"
+    },
+    {
+      "name": "S10_next_plan",
+      "pass": true,
+      "detail": "execution plan staged"
+    },
+    {
+      "name": "S11_no_formal_G5",
+      "pass": true,
+      "detail": "boundary: not formal G5"
+    },
+    {
+      "name": "S12_readonly_probe_registered",
+      "pass": true,
+      "detail": "readonly probes A-E registered"
+    },
+    {
+      "name": "I1_zero_src_changes",
+      "pass": true,
+      "detail": "src/ changed this session=[]"
+    },
+    {
+      "name": "I2_zero_tests_changes",
+      "pass": true,
+      "detail": "tests/ changed this session=[]"
+    },
+    {
+      "name": "I3_no_driver_yet",
+      "pass": true,
+      "detail": "driver files=[]"
+    },
+    {
+      "name": "I4_no_STOP",
+      "pass": true,
+      "detail": "STOP absent"
+    }
+  ],
+  "blocking": [],
+  "approved": true
+}

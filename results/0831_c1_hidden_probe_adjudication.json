@@ -1,0 +1,68 @@
+{
+ "confusion_equal": true,
+ "diff_vs_gate": {
+  "brier_mean": 0.0,
+  "entropy_mean": 0.0,
+  "joint_acc": 0.0,
+  "max_confusion_offdiag": 0.0,
+  "min_recall": 0.0,
+  "per_var_acc": 0.0
+ },
+ "recomputed": {
+  "brier_mean": 1.2779715893932246,
+  "confusion": [
+   [
+    16,
+    1,
+    0,
+    6,
+    15
+   ],
+   [
+    1,
+    14,
+    12,
+    16,
+    2
+   ],
+   [
+    1,
+    14,
+    16,
+    16,
+    4
+   ],
+   [
+    6,
+    16,
+    8,
+    19,
+    9
+   ],
+   [
+    16,
+    2,
+    2,
+    8,
+    12
+   ]
+  ],
+  "entropy_mean": 0.10586434075193166,
+  "joint_acc": 0.08620689655172414,
+  "max_confusion_offdiag": 0.4,
+  "min_recall": 0.3,
+  "n_samples": 232,
+  "n_tasks": 116,
+  "per_var_acc": 0.33189655172413796,
+  "recall": {
+   "bump": 0.3,
+   "constant": 0.42105263157894735,
+   "cubic": 0.3275862068965517,
+   "linear": 0.3111111111111111,
+   "tanh": 0.3137254901960784
+  }
+ },
+ "schema": "causal-rsi-0831-recompute-v1",
+ "status": "PASS",
+ "verdict_equal": true
+}

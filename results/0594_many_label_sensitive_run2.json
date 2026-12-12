@@ -1,0 +1,92 @@
+{
+  "schema": "causal-rsi-0594-many-label-sensitive-v1",
+  "unit": "M7-5a.G5A-SCOPED-TO-FORMAL-04",
+  "doc": "0594",
+  "eval_set": "O1_six_base_plus_MANY_two",
+  "n_eval": 8,
+  "many_witness": {
+    "MANY-1": {
+      "pt3": [
+        "q"
+      ],
+      "pt4": [
+        "a"
+      ],
+      "pt5": [],
+      "sse3": "888545088",
+      "sse4": "681682752",
+      "sse5": "726532416"
+    },
+    "MANY-2": {
+      "pt3": [
+        "q"
+      ],
+      "pt4": [
+        "a"
+      ],
+      "pt5": [],
+      "sse3": "1999226448",
+      "sse4": "1533786192",
+      "sse5": "1634697936"
+    }
+  },
+  "g0_frozen_sse": "66629613408726/529",
+  "g0_reopt_sse": "5224065393314/529",
+  "g1_sse": "4534264628514/529",
+  "g2_sse": "3991874445090/529",
+  "g3_sse": "3991874445090/529",
+  "g2_tree": "{\"feature\": 2, \"left\": {\"leaf\": 5}, \"right\": {\"feature\": 0, \"left\": {\"leaf\": 3}, \"right\": {\"leaf\": 4}, \"threshold\": \"-17437769/8437760002\"}, \"threshold\": \"-3646312615/156255375046\"}",
+  "g3_tree": "{\"feature\": 2, \"left\": {\"leaf\": 5}, \"right\": {\"feature\": 0, \"left\": {\"leaf\": 3}, \"right\": {\"leaf\": 4}, \"threshold\": \"-17437769/8437760002\"}, \"threshold\": \"-3646312615/156255375046\"}",
+  "g2_leaf_members": {
+    "('R', 'L')": [
+      "O-P3-24",
+      "O-P3-30"
+    ],
+    "('R', 'R')": [
+      "O-P4-23",
+      "O-P4-25",
+      "MANY-1",
+      "MANY-2"
+    ],
+    "('L',)": [
+      "O-P5-80",
+      "O-P5-90"
+    ]
+  },
+  "equal_budget_sse": "5224065393314/529",
+  "final_hits": 8,
+  "picks": {
+    "O-P3-24": 3,
+    "O-P3-30": 3,
+    "O-P4-23": 4,
+    "O-P4-25": 4,
+    "O-P5-80": 5,
+    "O-P5-90": 5,
+    "MANY-1": 4,
+    "MANY-2": 4
+  },
+  "split_history": [
+    {
+      "fi": 2,
+      "thr": "-3646312615/156255375046",
+      "Lm": 5,
+      "Rm": 4,
+      "gain": "1303971200",
+      "path": []
+    },
+    {
+      "fi": 0,
+      "thr": "-17437769/8437760002",
+      "Lm": 3,
+      "Rm": 4,
+      "gain": "1025312256",
+      "path": [
+        "R"
+      ]
+    }
+  ],
+  "env_calls": 104,
+  "modify_calls": 48,
+  "replay_calls": 48,
+  "byte_identical": true
+}

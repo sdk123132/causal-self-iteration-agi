@@ -1,0 +1,191 @@
+{
+  "schema": "causal-rsi-0520-g5a-third-freeze-implementation-review-v1",
+  "manifest_sha256": "47fa3c20bd20f5ddb9a5eedc03ccf8acf4ae5f8a543bde5efcaffc85b43ca71f",
+  "reviewer": "independent_reviewer_no_builder_import",
+  "checks": [
+    {
+      "check": "I1_schema",
+      "ok": true,
+      "detail": "schema=causal-rsi-0520-g5a-third-freeze-manifest-v1"
+    },
+    {
+      "check": "I2_counts",
+      "ok": true,
+      "detail": "T2=3 H3=3"
+    },
+    {
+      "check": "I9_T2-P4-11_feature0",
+      "ok": true,
+      "detail": "recomputed f0=-55/2674 g2=3 vs manifest f0=-55/2674 g2=3"
+    },
+    {
+      "check": "I3I4_T2-P4-11_discrimination",
+      "ok": true,
+      "detail": "T2-P4-11 class=P4 t=11 informative=4 g2=3 disc=True"
+    },
+    {
+      "check": "I10_T2-P4-11_F3",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I10_T2-P4-11_F4",
+      "ok": true,
+      "detail": "recomputed cons=['a'] sse=43360713 vs manifest 43360713"
+    },
+    {
+      "check": "I10_T2-P4-11_F5",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I9_T2-P4-13_feature0",
+      "ok": true,
+      "detail": "recomputed f0=-13/632 g2=3 vs manifest f0=-13/632 g2=3"
+    },
+    {
+      "check": "I3I4_T2-P4-13_discrimination",
+      "ok": true,
+      "detail": "T2-P4-13 class=P4 t=13 informative=4 g2=3 disc=True"
+    },
+    {
+      "check": "I10_T2-P4-13_F3",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I10_T2-P4-13_F4",
+      "ok": true,
+      "detail": "recomputed cons=['a'] sse=60561657 vs manifest 60561657"
+    },
+    {
+      "check": "I10_T2-P4-13_F5",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I9_T2-P4-15_feature0",
+      "ok": true,
+      "detail": "recomputed f0=-75/3646 g2=3 vs manifest f0=-75/3646 g2=3"
+    },
+    {
+      "check": "I3I4_T2-P4-15_discrimination",
+      "ok": true,
+      "detail": "T2-P4-15 class=P4 t=15 informative=4 g2=3 disc=True"
+    },
+    {
+      "check": "I10_T2-P4-15_F3",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I10_T2-P4-15_F4",
+      "ok": true,
+      "detail": "recomputed cons=['a'] sse=80629425 vs manifest 80629425"
+    },
+    {
+      "check": "I10_T2-P4-15_F5",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I9_H3-P5-30_feature0",
+      "ok": true,
+      "detail": "recomputed f0=102/1057 g2=NONE vs manifest f0=102/1057 g2=NONE"
+    },
+    {
+      "check": "I3I4_H3-P5-30_discrimination",
+      "ok": true,
+      "detail": "H3-P5-30 class=P5 t=30 informative=5 g2=NONE disc=True"
+    },
+    {
+      "check": "I10_H3-P5-30_F3",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I10_H3-P5-30_F4",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I10_H3-P5-30_F5",
+      "ok": true,
+      "detail": "recomputed cons=['S'] sse=225811600 vs manifest 225811600"
+    },
+    {
+      "check": "I9_H3-P5-40_feature0",
+      "ok": true,
+      "detail": "recomputed f0=62/2647 g2=NONE vs manifest f0=62/2647 g2=NONE"
+    },
+    {
+      "check": "I3I4_H3-P5-40_discrimination",
+      "ok": true,
+      "detail": "H3-P5-40 class=P5 t=40 informative=5 g2=NONE disc=True"
+    },
+    {
+      "check": "I10_H3-P5-40_F3",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I10_H3-P5-40_F4",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I10_H3-P5-40_F5",
+      "ok": true,
+      "detail": "recomputed cons=['S'] sse=493565760 vs manifest 493565760"
+    },
+    {
+      "check": "I9_H3-P5-50_feature0",
+      "ok": true,
+      "detail": "recomputed f0=2/437 g2=NONE vs manifest f0=2/437 g2=NONE"
+    },
+    {
+      "check": "I3I4_H3-P5-50_discrimination",
+      "ok": true,
+      "detail": "H3-P5-50 class=P5 t=50 informative=5 g2=NONE disc=True"
+    },
+    {
+      "check": "I10_H3-P5-50_F3",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I10_H3-P5-50_F4",
+      "ok": true,
+      "detail": "recomputed cons=[] sse=None vs manifest None"
+    },
+    {
+      "check": "I10_H3-P5-50_F5",
+      "ok": true,
+      "detail": "recomputed cons=['S'] sse=864770320 vs manifest 864770320"
+    },
+    {
+      "check": "I5_h3_sse_diff",
+      "ok": true,
+      "detail": "H3 F5 non-None, F3/F4 None"
+    },
+    {
+      "check": "I6_disjoint_b3",
+      "ok": true,
+      "detail": "overlap: set()"
+    },
+    {
+      "check": "I7_disjoint_n",
+      "ok": true,
+      "detail": "overlap: set()"
+    },
+    {
+      "check": "I8_pairwise",
+      "ok": true,
+      "detail": "T2_t={'P4': 15} H3_t={'P5': 50}"
+    }
+  ],
+  "blocking": 0,
+  "non_blocking": 0,
+  "approved": true,
+  "reviewers": 1
+}

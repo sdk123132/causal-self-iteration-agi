@@ -1,0 +1,21 @@
+{
+  "F_independent": [
+    "Q3-F1-T1",
+    "Q3-F4-T1",
+    "Q3-F6-T1"
+  ],
+  "artifact_sha256": "b47895a20e13fd1b162c80e94740e8e15ce89032bcbd8992b5688235c7481c3d",
+  "diff_count": 0,
+  "diffs": [],
+  "predictions_independent": {
+    "P1": true,
+    "P2": false,
+    "P3": false,
+    "P4": true,
+    "P5": true
+  },
+  "schema": "causal-rsi-0892-verify-result-v1",
+  "status": "CONFIRM",
+  "verdict_independent": "NN_GAIN_SAMPLING_ONLY",
+  "verdict_saved": "NN_GAIN_SAMPLING_ONLY"
+}

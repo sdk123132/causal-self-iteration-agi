@@ -1,0 +1,38 @@
+{
+ "manifest_sha256": "b3ea8768796030e3a8e7f9c4abaf0b2726e186746fcadb257348953fa44ed886",
+ "passed": true,
+ "run1_sha256": "6fe55910f0a3a4e5963da6c84e50003a5868ebf46c9ff4f0726da6c9bef1c76c",
+ "run2_sha256": "7841d807b3c1dc1ffcc333c0e6a0d97f39d8311f3db1ac6d07c4a2c297e662ba",
+ "verdict": "EXTRAPOLATION_NEGF0_CLASS_FAIL_SCOPED",
+ "witnesses": {
+  "content_identical": true,
+  "external_recompute_ok": true,
+  "family_details": {
+   "C-P5-pos-1": {
+    "g2_hit": true,
+    "g2_pred": 5,
+    "label_match": true
+   },
+   "C-P5-pos-2": {
+    "g2_hit": true,
+    "g2_pred": 5,
+    "label_match": true
+   },
+   "N-P5X-1": {
+    "g2_hit": false,
+    "g2_pred": 4,
+    "label_match": true
+   },
+   "N-P5X-2": {
+    "g2_hit": false,
+    "g2_pred": 4,
+    "label_match": true
+   }
+  },
+  "negf0_class_all_miss": true,
+  "pos_control_all_hit": true,
+  "prediction_match": true,
+  "tree_walk_f0_sign_drives_branch": true,
+  "trees_bound": true
+ }
+}

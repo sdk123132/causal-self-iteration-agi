@@ -1,0 +1,26 @@
+{
+ "boundary": "仅限二变量查询点选择、目标聚集查询、三次机制族；不判三变量主动实验、图发现、修改器增益或RSI。",
+ "checks": {
+  "P1_equal_budget_batch": true,
+  "P2_active_selection_witness": true,
+  "P3_active_better": true,
+  "P4_reload_and_identical": true,
+  "P5_mutations_and_restore": true
+ },
+ "mse": {
+  "active": 2.287868851519735e-05,
+  "fixed": 0.00046829661366206777,
+  "random": 0.005519529690504717
+ },
+ "mutation_sha256": "34c1ed3d9c1ab27826524808d20b605edbccbc67bdcf3214c6e4c93aba481cb6",
+ "ratios": {
+  "active_over_fixed": 0.04885512268877321,
+  "active_over_random": 0.004145043110204789
+ },
+ "run_sha256": [
+  "7290fba0fb43516675fff482fc94945547893c93781f27de575a97ad9203bb35",
+  "5f90e6305ab3c30c64e284d9a6d5a6b33e8d98127965005a1419c96c244beb96"
+ ],
+ "schema": "causal-rsi-0622-c2a-independent-adjudication-v1",
+ "verdict": "ACTIVE_CAUSAL_QUERY_PASS_SCOPED"
+}

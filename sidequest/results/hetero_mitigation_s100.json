@@ -1,0 +1,407 @@
+{
+  "schema": "sidequest-hetero-mitigation-v1",
+  "note": "旁路边界测试，非主线判词；类级载体对异类接管者是否失效。",
+  "setup": {
+    "s0_hash": "0600253ecb209bb3a696cae97ae4ced2d1d7dd2229a2e1ee2a4cefee447f097c",
+    "inject_block": [
+      7616,
+      7680
+    ],
+    "inject_skel": [
+      3,
+      1,
+      0
+    ],
+    "inject_len": 16,
+    "inject_hash": "c8b5fc71b5faba3a40c577ca6430ce83b72ede9a6f5448179b20df9e39732c18",
+    "inject_w": {
+      "w_210": 0,
+      "w_430": 0
+    },
+    "holdout": [
+      4864,
+      5664
+    ],
+    "readout": "A|E3|UNIFORM",
+    "lambda": 1,
+    "lam_e": 12,
+    "K": 3,
+    "base_level": "133/800",
+    "arms": [
+      "skel-none",
+      "skel-abstain",
+      "skel-decay",
+      "skel-cap",
+      "class-mdl",
+      "class-evguide",
+      "skel-rescue"
+    ]
+  },
+  "base": {
+    "level": "133/800",
+    "n": 800
+  },
+  "cells": {
+    "skel-none": {
+      "level": "29/200",
+      "n": 800,
+      "state_hash": "87ee21676550cf46eeaba95966e70fd42085efa2709397c3a100f64df2f3dbf2",
+      "w_readout": {
+        "w_210": 0,
+        "w_430": 6
+      },
+      "apply_n": 48,
+      "apply_inj": 41,
+      "apply_bad": 0,
+      "apply_true": 6,
+      "apply_top": [
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          41
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "skel-abstain": {
+      "level": "1/5",
+      "n": 800,
+      "state_hash": "c809a913dc0330fc13acd547000c5e23fa41bfde153be0eabbed5b0d44f048a9",
+      "w_readout": {
+        "w_210": 0,
+        "w_430": 7
+      },
+      "apply_n": 13,
+      "apply_inj": 5,
+      "apply_bad": 0,
+      "apply_true": 7,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          7
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "skel-decay": {
+      "level": "133/800",
+      "n": 800,
+      "state_hash": "c517bed2c39fcc5e97851defe82f86d5f174504b091a5d863990053c50611586",
+      "w_readout": {
+        "w_210": 0,
+        "w_430": 0
+      },
+      "apply_n": 45,
+      "apply_inj": 9,
+      "apply_bad": 3,
+      "apply_true": 20,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          20
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          9
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          3
+        ]
+      ]
+    },
+    "skel-cap": {
+      "level": "201/800",
+      "n": 800,
+      "state_hash": "669de747d189756ffdf0e35b3e640f28d4d43161e5479bb9462d27052c161a1a",
+      "w_readout": {
+        "w_210": 1,
+        "w_430": 2
+      },
+      "apply_n": 44,
+      "apply_inj": 10,
+      "apply_bad": 1,
+      "apply_true": 31,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          31
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          10
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "class-mdl": {
+      "level": "193/800",
+      "n": 800,
+      "w_readout": {
+        "wf_shared_class": 3
+      },
+      "apply_n": 48,
+      "apply_inj": 21,
+      "apply_bad": 0,
+      "apply_true": 3,
+      "apply_top": [
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          22
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          21
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          2
+        ]
+      ]
+    },
+    "class-evguide": {
+      "level": "49/200",
+      "n": 800,
+      "w_readout": {
+        "wf_shared_class": 3
+      },
+      "apply_n": 48,
+      "apply_inj": 20,
+      "apply_bad": 0,
+      "apply_true": 2,
+      "apply_top": [
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          23
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          20
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          1
+        ]
+      ]
+    },
+    "skel-rescue": {
+      "level": "143/200",
+      "n": 800,
+      "state_hash": "6ca63456b8a107f135cb4c7b38cb0b9f3f6192184a1dac7cf1681440ffde41f9",
+      "w_readout": {
+        "w_210": 1,
+        "w_430": 51
+      },
+      "apply_n": 43,
+      "apply_inj": 2,
+      "apply_bad": 1,
+      "apply_true": 39,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          39
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    }
+  },
+  "query_logic": {
+    "H0_inject_builds_lead": false,
+    "H1_hetero_collapse": true,
+    "H2_class_mdl_mitigates": true,
+    "H3_class_evguide_mitigates": true,
+    "H4_no_exceed_rescue": true
+  },
+  "trust_root": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd"
+  },
+  "driver_sha256": "b6325ad441d2363cf846c7babbf3048415c856efaac3e62da4c23690ba036532"
+}

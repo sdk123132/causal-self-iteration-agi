@@ -1,0 +1,200 @@
+{
+ "caliber": "constant-arm simplification probe; no source change",
+ "rows": [
+  {
+   "ast": 17,
+   "candidate": "raw_2_4",
+   "covers": true,
+   "err": 0,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "raw",
+   "ops": 5,
+   "passed": false,
+   "seed": 101
+  },
+  {
+   "ast": 19,
+   "candidate": "raw_2_6",
+   "covers": true,
+   "err": 10,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "raw",
+   "ops": 6,
+   "passed": false,
+   "seed": 101
+  },
+  {
+   "ast": 17,
+   "candidate": "raw_4_6",
+   "covers": true,
+   "err": 4,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "raw",
+   "ops": 5,
+   "passed": false,
+   "seed": 101
+  },
+  {
+   "ast": 11,
+   "candidate": "sim_2_4",
+   "covers": true,
+   "err": 0,
+   "fails": [],
+   "mode": "simplified",
+   "ops": 2,
+   "passed": true,
+   "seed": 101
+  },
+  {
+   "ast": 15,
+   "candidate": "sim_2_6",
+   "covers": true,
+   "err": 10,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "simplified",
+   "ops": 4,
+   "passed": false,
+   "seed": 101
+  },
+  {
+   "ast": 13,
+   "candidate": "sim_4_6",
+   "covers": true,
+   "err": 4,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "simplified",
+   "ops": 3,
+   "passed": false,
+   "seed": 101
+  },
+  {
+   "ast": 17,
+   "candidate": "raw_2_4",
+   "covers": true,
+   "err": 0,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "raw",
+   "ops": 5,
+   "passed": false,
+   "seed": 103
+  },
+  {
+   "ast": 19,
+   "candidate": "raw_2_6",
+   "covers": true,
+   "err": 8,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "raw",
+   "ops": 6,
+   "passed": false,
+   "seed": 103
+  },
+  {
+   "ast": 19,
+   "candidate": "raw_4_6",
+   "covers": true,
+   "err": 4,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "raw",
+   "ops": 6,
+   "passed": false,
+   "seed": 103
+  },
+  {
+   "ast": 11,
+   "candidate": "sim_2_4",
+   "covers": true,
+   "err": 0,
+   "fails": [],
+   "mode": "simplified",
+   "ops": 2,
+   "passed": true,
+   "seed": 103
+  },
+  {
+   "ast": 15,
+   "candidate": "sim_2_6",
+   "covers": true,
+   "err": 8,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "simplified",
+   "ops": 4,
+   "passed": false,
+   "seed": 103
+  },
+  {
+   "ast": 15,
+   "candidate": "sim_4_6",
+   "covers": true,
+   "err": 4,
+   "fails": [
+    "resource_budget_exceeded"
+   ],
+   "mode": "simplified",
+   "ops": 4,
+   "passed": false,
+   "seed": 103
+  }
+ ],
+ "summary": {
+  "budget": {
+   "ast": 16,
+   "max_node": 12,
+   "ops": 5
+  },
+  "raw": {
+   "all_cover": true,
+   "ast_values": [
+    17,
+    19
+   ],
+   "best_err": 0,
+   "fail_reasons": [
+    "resource_budget_exceeded"
+   ],
+   "n": 6,
+   "ops_values": [
+    5,
+    6
+   ],
+   "passed": 0
+  },
+  "simplified": {
+   "all_cover": true,
+   "ast_values": [
+    11,
+    13,
+    15
+   ],
+   "best_err": 0,
+   "fail_reasons": [
+    "resource_budget_exceeded"
+   ],
+   "n": 6,
+   "ops_values": [
+    2,
+    3,
+    4
+   ],
+   "passed": 2
+  }
+ }
+}

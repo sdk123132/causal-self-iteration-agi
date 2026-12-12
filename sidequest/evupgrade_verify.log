@@ -1,0 +1,14 @@
+OK   K0 level= 579/800 e3= 543/800
+OK   K2 level= 117/160 e3= 543/800
+OK   K4 level= 291/400 e3= 531/800
+OK   K8 level= 291/400 e3= 27/40
+OK   K16 level= 583/800 e3= 27/40
+OK   K24 level= 291/400 e3= 539/800
+OK   K32 level= 569/800 e3= 83/400
+OK   K40 level= 539/800 e3= 37/200
+OK   K48 level= 473/800 e3= 13/80
+OK   K56 level= 217/400 e3= 61/400
+OK   K64 level= 73/160 e3= 7/50
+VERIFY DONE: 88 fields, 0 mismatch
+{"abort_reason": null, "elapsed_seconds": 2305.097, "event": "end", "fan_pwm": 255, "fan_rpm": 9660, "max_temp_c": 34.612, "pid": 283111, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 33.317, "pvt_cmn_pvtc1_t1": 34.427, "pvt_cmn_pvtc1_t2": 34.612, "pvt_mcu_pvtc1_t1": 32.036, "pvt_mcu_pvtc1_t2": 32.401}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_203413_e20cad1b.log", "remote_trace": "logs/automation/remote_thermal/20261209_203413_e20cad1b.jsonl", "returncode": 0, "run_id": "20261209_203413_e20cad1b"}

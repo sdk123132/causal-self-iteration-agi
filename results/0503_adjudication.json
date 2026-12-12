@@ -1,0 +1,58 @@
+{
+ "all_passed": true,
+ "informative_hits": {
+  "G0_frozen": 2,
+  "G1": 4,
+  "G2": 7
+ },
+ "predicted_verdict": "TRANSFER_PARTIAL_SCOPED",
+ "schema": "0503_adjudication",
+ "total_sse": {
+  "G0_frozen": "13131561261",
+  "G1": "13075476861",
+  "G2": "5137177386"
+ },
+ "verdict": "TRANSFER_PARTIAL_SCOPED",
+ "witnesses": [
+  {
+   "detail": "run1==run2 ignoring run_index",
+   "ok": true,
+   "witness": "content_identical"
+  },
+  {
+   "detail": "",
+   "ok": true,
+   "witness": "trees_bound"
+  },
+  {
+   "detail": "",
+   "ok": true,
+   "witness": "external_recompute_totals"
+  },
+  {
+   "detail": "",
+   "ok": true,
+   "witness": "external_recompute_hits"
+  },
+  {
+   "detail": "",
+   "ok": true,
+   "witness": "two_generation_strict"
+  },
+  {
+   "detail": "",
+   "ok": true,
+   "witness": "hits_strict_increasing"
+  },
+  {
+   "detail": "O-P5X-2: G2 predicted 4, label 5",
+   "ok": true,
+   "witness": "extrapolation_boundary_miss"
+  },
+  {
+   "detail": "computed=TRANSFER_PARTIAL_SCOPED predicted=TRANSFER_PARTIAL_SCOPED",
+   "ok": true,
+   "witness": "prediction_match"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+  "doc": "0511",
+  "doc_sha256_16": "932b08e495672943",
+  "doc_bytes": 8928,
+  "n_checks": 16,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "8928 B"
+    },
+    {
+      "check": "freezes_apparatus",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_controls",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "prediction_pre_registered",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_rejudge_0510",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "control_misses_all_16",
+      "pass": true,
+      "note": "ctrl_misses=16/16"
+    },
+    {
+      "check": "treatment_hits_window",
+      "pass": true,
+      "note": "treat_hits=8/16"
+    },
+    {
+      "check": "b50_all_hit",
+      "pass": true,
+      "note": "b50_hits=5/5"
+    },
+    {
+      "check": "b25_tail_misses_dominant",
+      "pass": true,
+      "note": "b25_tail_misses=8/8"
+    },
+    {
+      "check": "saturation_16of16",
+      "pass": true,
+      "note": "sat_hits=16/16"
+    },
+    {
+      "check": "pos_controls_unaffected",
+      "pass": true,
+      "note": ""
+    }
+  ],
+  "external_recompute": {
+    "ctrl_misses": 16,
+    "treat_hits": 8,
+    "b50_hits": 5,
+    "b25_tail_misses": 8,
+    "sat_hits": 16,
+    "pos_controls_unaffected": true
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "unit": "0841",
+  "reviewer_id": "25247e01-27e3-4897-a701-c61b91e251c9",
+  "review_mode": "same-reviewer initial adversarial result review followed by final closure verification",
+  "read_only": true,
+  "verdict": "CONFIRM",
+  "blocking_count": 0,
+  "blocking": [],
+  "nonblocking_count": 0,
+  "nonblocking": [],
+  "initial_nonblocking": [
+    {
+      "id": "N1",
+      "severity": "medium",
+      "finding": "Full regression and progress closure were still pending during the initial review.",
+      "resolved": true,
+      "resolution": "Final regression completed with exit 0 and was inserted into result document section 6; the same reviewer independently verified the final text, log tail, and hashes."
+    }
+  ],
+  "scientific_verdict_confirmed": "C1_CAPACITY_ANCHOR_DIAGNOSTIC_FAIL",
+  "technical_status_confirmed": "PASS",
+  "candidates_confirmed": [],
+  "selected_arm_confirmed": null,
+  "final_evaluated_confirmed": false,
+  "independent_row_recompute": {
+    "performed_by_reviewer_with_inline_readonly_python": true,
+    "rows_per_arm": 1600,
+    "tasks_per_arm": 800,
+    "all_reported_metrics_and_frozen_contrasts_match": true,
+    "standalone_forward_recomputed": false
+  },
+  "full_regression": {
+    "passed": 1154,
+    "skipped": 2,
+    "failed": 0,
+    "warnings": 1,
+    "duration_seconds": 682.08,
+    "exit_code": 0,
+    "log": "logs/automation/m8_0841_full_regression.log",
+    "log_sha256": "5170d9b365ecaffb00c3f56dc09c0b17a727bbf0f2b493b5c1f13aa39beefc8d"
+  },
+  "result_document": "docs/0841_结果_C1容量响应锚点新种子四臂诊断_2026-12-04.md",
+  "result_document_sha256": "f189c30b3739712aaa4b707a4deefa2453c2764f5b20c29c4223de31261c1008",
+  "adjudication_sha256": "dbed0bf9fa649afc22226b5c1064cbe1c1340a14d8e269ac9006002bfd69362e",
+  "sentinel_sha256": "7b47639f9273a27717ae0c460736ea07214052d51b0ca8a28001273c69119199",
+  "scope_limit": "Confirms only the clean 0841 four-arm diagnostic negative result and closure. It does not establish complete C1, C2, autonomous causal discovery, self-modification, effective RSI, G3/G4/G5, open-domain capability, or an impossibility theorem."
+}

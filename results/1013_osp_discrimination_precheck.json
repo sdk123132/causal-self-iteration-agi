@@ -1,0 +1,574 @@
+{
+  "bootstrap_d2": {
+    "B": 2000,
+    "delta_mean": 2.1133,
+    "p_d2_holds": 0.2,
+    "seeds": 150
+  },
+  "frozen_inputs": {
+    "path": "results/1013_osp_frozen_inputs.json",
+    "sha256": "79c5157299b6e9669934e5b425d3694d163f653e1bdaf19736e921ff892daf36"
+  },
+  "hard_gate": {
+    "n_pass_union": 17,
+    "p_abs_ge_V": 0.5667,
+    "p_d2_holds": 0.2,
+    "rule": "n_pass>=1 且判词通过概率既非 0 也非 1（不由装置单独决定）",
+    "verdict": "DISCRIMINATION_GATE_PASS"
+  },
+  "mc": {
+    "c2": {
+      "max": 10,
+      "mean": 5.5867,
+      "min": 2,
+      "p_ge_V": 0.07
+    },
+    "delta_osp_minus_c2": {
+      "max": 8,
+      "mean": 2.1067,
+      "min": -3,
+      "p_gt_0": 0.8067
+    },
+    "n_templates": 400,
+    "osp": {
+      "max": 12,
+      "mean": 7.6933,
+      "min": 4,
+      "p_ge_V": 0.5667
+    },
+    "rejection_attempts_mean": {
+      "c2": 400.0,
+      "osp": 743.697
+    },
+    "rejection_overflow_templates": {
+      "c2": 0,
+      "osp": 0
+    },
+    "seeds": 300,
+    "v_threshold": 8
+  },
+  "per_family": {
+    "N13-T-0": {
+      "pool_best_sse": 150,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 24,
+      "reachable_count": 9,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          5,
+          3,
+          2
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ],
+        [
+          8,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-1": {
+      "pool_best_sse": 542,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 24,
+      "reachable_count": 4,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3,
+          0
+        ],
+        [
+          7,
+          4,
+          3,
+          0
+        ],
+        [
+          8,
+          7,
+          4,
+          3
+        ]
+      ]
+    },
+    "N13-T-2": {
+      "pool_best_sse": 1260,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 24,
+      "reachable_count": 8,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          1,
+          0
+        ],
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          4,
+          3,
+          2
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ],
+        [
+          8,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-3": {
+      "pool_best_sse": 543,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 24,
+      "reachable_count": 2,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    "N13-T-4": {
+      "pool_best_sse": 751,
+      "pool_best_structure": [
+        4,
+        3
+      ],
+      "pool_fittable": 24,
+      "reachable_count": 7,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          6,
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          5,
+          3,
+          1
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ],
+        [
+          8,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-5": {
+      "pool_best_sse": 1542,
+      "pool_best_structure": [
+        4,
+        3
+      ],
+      "pool_fittable": 24,
+      "reachable_count": 5,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    "N13-T-6": {
+      "pool_best_sse": 1110,
+      "pool_best_structure": [
+        4,
+        3
+      ],
+      "pool_fittable": 24,
+      "reachable_count": 7,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3,
+          0
+        ],
+        [
+          6,
+          5,
+          4,
+          3
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-7": {
+      "pool_best_sse": 958,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 24,
+      "reachable_count": 7,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          6,
+          5,
+          4,
+          3
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-8": {
+      "pool_best_sse": 776,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 24,
+      "reachable_count": 5,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          5,
+          4,
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "schema": "a_1013_osp_discrimination_precheck_v1",
+  "union_reachable_count": 17,
+  "union_reachable_structures": [
+    [
+      4,
+      3,
+      1
+    ],
+    [
+      4,
+      3,
+      1,
+      0
+    ],
+    [
+      4,
+      3,
+      2
+    ],
+    [
+      4,
+      3,
+      2,
+      0
+    ],
+    [
+      4,
+      3,
+      2,
+      1
+    ],
+    [
+      5,
+      2,
+      1,
+      0
+    ],
+    [
+      5,
+      4,
+      3
+    ],
+    [
+      5,
+      4,
+      3,
+      0
+    ],
+    [
+      5,
+      4,
+      3,
+      2
+    ],
+    [
+      6,
+      4,
+      3,
+      2
+    ],
+    [
+      6,
+      5,
+      3,
+      1
+    ],
+    [
+      6,
+      5,
+      3,
+      2
+    ],
+    [
+      6,
+      5,
+      4,
+      3
+    ],
+    [
+      7,
+      4,
+      3,
+      0
+    ],
+    [
+      7,
+      4,
+      3,
+      2
+    ],
+    [
+      8,
+      4,
+      3,
+      2
+    ],
+    [
+      8,
+      7,
+      4,
+      3
+    ]
+  ],
+  "unit": "1013 A-OSP P0 判别力探针重设计（C-37）"
+}

@@ -1,0 +1,65 @@
+{
+ "blind": {
+  "abstain_mixed": {
+   "abstention_accuracy": 0.978,
+   "false_abstention": null,
+   "mae": null
+  },
+  "holdout_tanh_x2y": {
+   "abstention_accuracy": 0.999,
+   "false_abstention": 0.001,
+   "mae": 0.6483317574989323
+  },
+  "holdout_tanh_y2x": {
+   "abstention_accuracy": 0.015,
+   "false_abstention": 0.985,
+   "mae": 0.0
+  },
+  "id_poly_x2y": {
+   "abstention_accuracy": 0.993,
+   "false_abstention": 0.007,
+   "mae": 0.5917671354235247
+  }
+ },
+ "boundary": "仅限C1a-2二变量、已知角色、给定支持记录、零历史评价；local_cubic是开发集选定的机制头，不证明发现图结构、反事实、主动实验或RSI。",
+ "checks": {
+  "I1_id_mae_le_0_10": true,
+  "I2_structure_mae_le_0_15": true,
+  "I3_abstention": true,
+  "I4_reload_and_identical": true,
+  "I5_intervention_blind_attribution": true,
+  "I6_mutations_and_restore": true,
+  "dev_selection_is_minimum": true
+ },
+ "full": {
+  "abstain_mixed": {
+   "abstention_accuracy": 1.0,
+   "false_abstention": null,
+   "mae": null
+  },
+  "holdout_tanh_x2y": {
+   "abstention_accuracy": 1.0,
+   "false_abstention": 0.0,
+   "mae": 0.020417449156692982
+  },
+  "holdout_tanh_y2x": {
+   "abstention_accuracy": 1.0,
+   "false_abstention": 0.0,
+   "mae": 0.0
+  },
+  "id_poly_x2y": {
+   "abstention_accuracy": 1.0,
+   "false_abstention": 0.0,
+   "mae": 0.009896412435368375
+  }
+ },
+ "mutation_sha256": "4bc48891a4e63e0ba6f94e42076f58eb8600b3ae4dbe0f7f74341aa29c6cf234",
+ "run_sha256": [
+  "365dbde2a6b0f5c73fa88362cad3a9ed4f1082b4ce4d6f57e617e02586955b9e",
+  "beb854a5ff7308f9e20e8a728e24dde5cbcf089d77b70d15aa4865b7c20f3ce7"
+ ],
+ "schema": "causal-rsi-0614-c1a2-independent-adjudication-v1",
+ "selected_mode": "local_cubic",
+ "selection_sha256": "47a0030aadd05259022f800cae134248ccfe156064d7eade7eba9a1e2e9fa5bf",
+ "verdict": "CAUSAL_INTERNALIZATION_PASS_SCOPED"
+}

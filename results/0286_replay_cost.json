@@ -1,0 +1,87 @@
+{
+ "caliber": "five categories, three seeds",
+ "summary": {
+  "M1_deterministic": true,
+  "M2_replay_more_expensive": true,
+  "T_share": {
+   "apply": 0.001,
+   "decompose": 0.028,
+   "reason": 0.69,
+   "validate": 0.281
+  },
+  "per_seed": [
+   {
+    "I": 6148,
+    "I_by_cat": {
+     "apply": 0,
+     "decompose": 0,
+     "reason": 5139,
+     "validate": 1009
+    },
+    "R": 24112,
+    "R_by_cat": {
+     "apply": 13,
+     "decompose": 1106,
+     "reason": 14116,
+     "validate": 8877
+    },
+    "T": 19801,
+    "T_by_cat": {
+     "apply": 13,
+     "decompose": 554,
+     "reason": 13740,
+     "validate": 5494
+    },
+    "seed": 101
+   },
+   {
+    "I": 6148,
+    "I_by_cat": {
+     "apply": 0,
+     "decompose": 0,
+     "reason": 5139,
+     "validate": 1009
+    },
+    "R": 24512,
+    "R_by_cat": {
+     "apply": 13,
+     "decompose": 1106,
+     "reason": 14180,
+     "validate": 9213
+    },
+    "T": 20003,
+    "T_by_cat": {
+     "apply": 13,
+     "decompose": 554,
+     "reason": 13772,
+     "validate": 5664
+    },
+    "seed": 103
+   },
+   {
+    "I": 6148,
+    "I_by_cat": {
+     "apply": 0,
+     "decompose": 0,
+     "reason": 5139,
+     "validate": 1009
+    },
+    "R": 24512,
+    "R_by_cat": {
+     "apply": 13,
+     "decompose": 1106,
+     "reason": 14180,
+     "validate": 9213
+    },
+    "T": 20003,
+    "T_by_cat": {
+     "apply": 13,
+     "decompose": 554,
+     "reason": 13772,
+     "validate": 5664
+    },
+    "seed": 107
+   }
+  ]
+ }
+}

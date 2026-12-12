@@ -1,0 +1,8 @@
+{
+  "schema": "sidequest-bworld3-verify-v1",
+  "fields_checked": 36,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "verifier_sha256": "3074b1c3098c2b1bb2d974d1e87ed51276ef9788edfc768fd921f4aebc4f68cb",
+  "result_sha256": "8f27897fb29d015b0c6929b92d80f52c7ac40a0500c5babbb7aa09b690053682"
+}

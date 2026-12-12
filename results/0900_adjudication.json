@@ -1,0 +1,56 @@
+{
+  "G": {
+    "BASE_INTERP": 1.0,
+    "BASE_NN": 0.75,
+    "FB_NN": 1.0,
+    "FB_SCRAMBLE_NN": 0.4166666666666667,
+    "PRIOR": 0.25,
+    "SHARP_NN": 0.75,
+    "TOP3_NN": 1.0
+  },
+  "H": {
+    "BASE_INTERP": 12,
+    "BASE_NN": 9,
+    "FB_NN": 12,
+    "FB_SCRAMBLE_NN": 5,
+    "PRIOR": 3,
+    "SHARP_NN": 9,
+    "TOP3_NN": 12
+  },
+  "adjudicator_sha256": "639b2887f528bc2afde93d6d732f9e60d07b354fe0faf728dda090f18d5048a4",
+  "archive_sha256": "a3a86643adabac6663c39b9c6a0425e9cdade0e5a6e16cbad195f6d3f8a6f18b",
+  "expected_baseline_H": {
+    "BASE_INTERP": 12,
+    "BASE_NN": 9,
+    "PRIOR": 3,
+    "SHARP_NN": 9,
+    "TOP3_NN": 12
+  },
+  "feedback_queries_run1": 72,
+  "predictions": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true
+  },
+  "prereg_sha256": "3e7892e52ef0ca986232315958ae5cbb0a4cc2786b5aadd151de03a25cb61953",
+  "run1_sha256": "8263f917bb856bc88908183c48c8046fc7d5478db184ce899a64fd4025c234b2",
+  "run2_sha256": "27bcd17b8fd4bd24c22359d7059c0f9482890cf81ac006fe1790527259f069d1",
+  "schema": "causal-rsi-0900-adjudication-v1",
+  "technical": {
+    "T1_hashes": true,
+    "T1_same_start": true,
+    "T2_baseline_H": true,
+    "T2_baseline_reproduction": true,
+    "T3_archive_rows": true,
+    "T3_skeleton_mapping": true,
+    "T4_budget": true,
+    "T4_details_equal": true,
+    "T4_replay_ok": true,
+    "T5_trust_roots": true,
+    "T6_feedback_recompute": true
+  },
+  "unit": "0900",
+  "verdict": "FB_GAIN_SCOPED"
+}

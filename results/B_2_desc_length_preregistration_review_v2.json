@@ -1,0 +1,37 @@
+{
+  "approved": true,
+  "axes": {
+    "implementation": {
+      "blocking": 0,
+      "issues": [],
+      "non_blocking": 0,
+      "verdict": "PREREG_REVIEW_PASS"
+    },
+    "specification": {
+      "blocking": 0,
+      "issues": [],
+      "non_blocking": 0,
+      "verdict": "PREREG_REVIEW_PASS"
+    }
+  },
+  "blocking": 0,
+  "date": "2026-12-01",
+  "doc": "docs/B-2_预注册草案_假设空间描述长度行为测量_2026-12-01.md",
+  "implementation_approved": true,
+  "manifest": {
+    "path": "results/B_2_desc_length_preregistration_manifest_v2.json",
+    "sha256": "0b269d546f948b67beaaf5f1760e22640bce92a3b8358db1459280fe86a1fd9a",
+    "version": 2
+  },
+  "non_blocking": 0,
+  "predicted_verdict": "ENUMERATION_CONFIRMED_SCOPED",
+  "reviewer": {
+    "path": "logs/automation/b_2_prereg_review_v2.py",
+    "sha256": "53a5ffe18ce107df01c7f155b5969c7bcea10ef2d53f0c55541cdedb654a2220"
+  },
+  "reviewers": 2,
+  "schema": "causal-rsi-B-2-desc-length-preregistration-review-v1",
+  "scope": "v2 更正清单：授权阶段A测量＋阶段B（F4-F6）人工最小接入与重测，PC 执行；v1 产物保留为证据；不启动 G5a；G5b 最终判词须完整曲线＋独立复审；不回填 A 线。",
+  "unit": "B-2",
+  "verdict": "PREREG_REVIEW_PASS"
+}

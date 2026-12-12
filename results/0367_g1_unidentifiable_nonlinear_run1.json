@@ -1,0 +1,113 @@
+{
+  "checks": {
+    "D1": true,
+    "D2": true,
+    "D3": true,
+    "D4": true,
+    "D5": true,
+    "D6": true,
+    "D7": true,
+    "D8": true,
+    "M1": true,
+    "M2": true,
+    "M3": true,
+    "M4": true
+  },
+  "details": {
+    "active_edge_control": {
+      "candidate_id": "A",
+      "initial_distinct_outcomes": [
+        3,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "post_x_candidates": [
+        "A"
+      ],
+      "status": "adopted"
+    },
+    "adaptive": {
+      "action_history": [
+        {
+          "x": 3
+        }
+      ],
+      "actions_used": 1,
+      "final_candidates": [
+        "A",
+        "B"
+      ],
+      "real_cost": 1,
+      "status": "abstain"
+    },
+    "decision": {
+      "candidate_id": null,
+      "candidate_ids": [
+        "A",
+        "B"
+      ],
+      "reason": "observationally_or_interventionally_nonidentifiable",
+      "status": "abstain",
+      "trusted_graph_preserved": true
+    },
+    "environment_after_x": {
+      "u": 9,
+      "v": 10,
+      "w": 100,
+      "x": 3
+    },
+    "initial_choice": {
+      "x": 3
+    },
+    "initial_distinct_outcomes": [
+      2,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "mutations": {
+      "M1_active_control_detected": true,
+      "M2_actual_candidate_id": null,
+      "M2_forced_tie_break_would_choose": "A",
+      "M3_starved_actions_used": 0,
+      "M3_starved_final_candidates": [
+        "A",
+        "B",
+        "C"
+      ],
+      "M4_insertion_order_invariant": true
+    },
+    "post_observation_candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "post_x_candidates": [
+      "A",
+      "B"
+    ],
+    "residual_choice": null,
+    "residual_distinct_outcomes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "u_ast": {
+      "A": "{\"args\":[{\"name\":\"x\",\"type\":\"var\"},{\"name\":\"x\",\"type\":\"var\"}],\"op\":\"mul\",\"type\":\"op\"}",
+      "B": "{\"args\":[{\"args\":[{\"args\":[{\"name\":\"x\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},{\"args\":[{\"name\":\"x\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"sub\",\"type\":\"op\"}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"}"
+    },
+    "zero_budget_actions_used": 0
+  },
+  "schema": "causal-rsi-g1-unidentifiable-nonlinear-v1",
+  "scope": "人工四节点非线性装置；只证全冻结单/同时干预等价时弃权与正对照判别力",
+  "unit": "M7-5-G1-unidentifiable-nonlinear",
+  "verdict": "G1_UNIDENTIFIABLE_ABSTENTION_REPLICATED_SCOPED"
+}

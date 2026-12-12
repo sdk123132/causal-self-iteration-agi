@@ -1,0 +1,76 @@
+{
+  "schema": "causal-rsi-s100-execution-node-validation-v1",
+  "date": "2026-11-29",
+  "owner_instruction": "实验直接用S100推进，本地PC不跑实验；自己整温控，别玩坏",
+  "execution_policy": {
+    "mode": "remote_s100_only",
+    "source_of_truth": "windows",
+    "remote_host": "192.168.214.9",
+    "remote_user": "sunrise",
+    "remote_workspace": "/home/sunrise/13_因果自迭代AGI",
+    "memory_budget_gib": 6,
+    "fan_pwm_high": 255,
+    "warn_c": 44.0,
+    "abort_c": 46.0,
+    "critical_c": 47.0,
+    "fan_min_rpm": 1000,
+    "poll_seconds": 2,
+    "cooldown_seconds": 90,
+    "local_fallback": false
+  },
+  "doctor_final": {
+    "ok": true,
+    "max_temp_c": 33.141,
+    "fan_rpm": 9544,
+    "disk_free_bytes": 33651589120,
+    "disk_total_bytes": 47904657408
+  },
+  "tests": {
+    "targeted": {
+      "command": "python3 -m pytest -p no:cacheprovider -q tests/test_s100_exec.py tests/test_s100_thermal_guard.py",
+      "result": "10 passed",
+      "returncode": 0
+    },
+    "full_regression": {
+      "command": "python3 -m pytest -p no:cacheprovider -q",
+      "returncode": 1,
+      "elapsed_seconds": 917.749,
+      "thermal_abort": false,
+      "first_failure": {
+        "test": "logs/automation/test_m7_4i_73_formal_adaptive_committee.py::PreflightContract::test_algorithm_and_wiring_ast_mutations_are_rejected",
+        "failed_check": "formal_prefix_exclusive",
+        "reason": "仓库已存在0454_adaptive_formal_run1/run2正式工件，静态preflight要求该前缀在static阶段不存在；这是既有工件与旧测试契约冲突，不是S100平台失败",
+        "scope": "未修改该研究判据或历史工件"
+      },
+      "orchestration_note": "首次本地SSH在900秒超时，但S100温控trace记录实验实际完成917.749秒并返回1；此后包装器把超时传给S100守护器，由远端终止整个进程组"
+    }
+  },
+  "fan_benchmark": {
+    "file": "results/s100_fan_benchmark_2026-11-29.json",
+    "sha256": "bf012e348d4d94f1ac59d31854a615b9a93fe8fc70bf9a81416acf34c1d01281",
+    "pwm102_idle_max_c": 43.435,
+    "pwm102_load_peak_max_c": 45.456,
+    "pwm255_idle_max_c": 41.78,
+    "pwm255_load_peak_max_c": 43.25,
+    "pwm255_fan_rpm_range": [9566, 9614],
+    "recommendation": "每次运行固定PWM 255"
+  },
+  "file_hashes": {
+    "scripts/s100_exec.py": "93fcac2feb10e36e726d19787c5de26b93b788c0f58707f14b80ef92772f7284",
+    "scripts/s100_thermal_guard.py": "6af96d18f494c411e96eaddec2b128af5cd698eefccdb281fd636a6f663fc63b",
+    "tests/test_s100_exec.py": "2811461bdde9e142b5bf6fb6360bd7287a2924db1afabcc4df6c2c741ed50b86",
+    "tests/test_s100_thermal_guard.py": "cf98853acc16e2246a32efee0dd0f37db120a85ebc12f1009f1f98f12d5686bd",
+    "automation.json": "1ee445b1225eedd8b96e1628831831eec1ecb9ddae5dee03d1c9149b8e2b5e64",
+    "AUTOMATION.md": "511dcbe476567b98e6f82994a18b096377918090a43ecfb84afb24fa5a90a544",
+    "AGENTS.md": "78b1cb208d81965b712962c8b57d6399f42b4141582a3e4c1aab4ba79156bcd2",
+    "README.md": "a8d0d840c6a2f29044e5540df1553645ae0ef51c66196001dbe1259364f6e5ab",
+    "scripts/auto_workflow_research_loop.ts": "30dc1db579030307c5b813921a24107d2c5893f994428bd665aa89a49a90c739"
+  },
+  "boundary": {
+    "windows_source_of_truth": true,
+    "s100_disposable_workspace": true,
+    "remote_auto_research_forbidden": true,
+    "0481_10GiB_gate_unchanged": true,
+    "g5_started": false
+  }
+}

@@ -1,0 +1,1447 @@
+{
+ "counterexamples": [],
+ "rows": [
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -3,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -2,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -2,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    -2,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -2,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    -2,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    -2,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    -2,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -2,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -2,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -2,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    -1,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    0,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    1,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "quadratic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    2,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    3,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "slope_anchored_cubic_fit",
+   "m1_truth": false,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "partial",
+   "pair": [
+    4,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    5,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    6,
+    7
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    -3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    -2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    -1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    0
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    1
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    2
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    3
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    4
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    5
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  },
+  {
+   "m1_first": "reduced_quartic_fit",
+   "m1_truth": true,
+   "m2_first": "reduced_quartic_fit",
+   "m2_truth": true,
+   "oracle": "separating",
+   "pair": [
+    7,
+    6
+   ],
+   "t1_ok": true,
+   "t2_ok": true
+  }
+ ],
+ "schema": "causal-rsi-boundary-grid-v1",
+ "summary": {
+  "all_agree_pairs": 0,
+  "grid_size": 110,
+  "m1_truth_count": 66,
+  "m2_truth_count": 110,
+  "partial_pairs": 44,
+  "separating_pairs": 66,
+  "t1_violations": 0,
+  "t2_violations": 0,
+  "verdict": "BOUNDARY_THEOREM_VERIFIED_GRID110"
+ }
+}

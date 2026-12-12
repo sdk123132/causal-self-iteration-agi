@@ -1,0 +1,286 @@
+{
+ "defaults": {
+  "max_node_ast_nodes": 5,
+  "max_total_ast_nodes": 11,
+  "max_total_ops": 3
+ },
+ "scoped": {
+  "max_node_ast_nodes": 12,
+  "max_total_ast_nodes": 16,
+  "max_total_ops": 6
+ },
+ "shapes": {
+  "flat_flat": {
+   "candidate_ids": [
+    "decompose_at_2",
+    "decompose_at_4"
+   ],
+   "rows": [
+    {
+     "applied_fits_evidence": true,
+     "candidate": "decompose_at_2",
+     "default": {
+      "gates": [
+       {
+        "name": "consistency",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "explanatory_power",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "falsifiability",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "invariants",
+        "passed": false,
+        "reason": "resource_budget_exceeded"
+       }
+      ],
+      "metrics": {
+       "ast_after": 14,
+       "max_node_after": 10,
+       "ops_after": 4
+      },
+      "passed": false
+     },
+     "scoped": {
+      "gates": [
+       {
+        "name": "consistency",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "explanatory_power",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "falsifiability",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "invariants",
+        "passed": true,
+        "reason": "ok"
+       }
+      ],
+      "metrics": {
+       "ast_after": 14,
+       "max_node_after": 10,
+       "ops_after": 4
+      },
+      "passed": true
+     }
+    },
+    {
+     "applied_fits_evidence": true,
+     "candidate": "decompose_at_4",
+     "default": {
+      "gates": [
+       {
+        "name": "consistency",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "explanatory_power",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "falsifiability",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "invariants",
+        "passed": false,
+        "reason": "resource_budget_exceeded"
+       }
+      ],
+      "metrics": {
+       "ast_after": 16,
+       "max_node_after": 12,
+       "ops_after": 5
+      },
+      "passed": false
+     },
+     "scoped": {
+      "gates": [
+       {
+        "name": "consistency",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "explanatory_power",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "falsifiability",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "invariants",
+        "passed": true,
+        "reason": "ok"
+       }
+      ],
+      "metrics": {
+       "ast_after": 16,
+       "max_node_after": 12,
+       "ops_after": 5
+      },
+      "passed": true
+     }
+    }
+   ]
+  },
+  "sloped_right": {
+   "candidate_ids": [
+    "decompose_at_2",
+    "decompose_at_4"
+   ],
+   "rows": [
+    {
+     "applied_fits_evidence": true,
+     "candidate": "decompose_at_2",
+     "default": {
+      "gates": [
+       {
+        "name": "consistency",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "explanatory_power",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "falsifiability",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "invariants",
+        "passed": false,
+        "reason": "resource_budget_exceeded"
+       }
+      ],
+      "metrics": {
+       "ast_after": 14,
+       "max_node_after": 10,
+       "ops_after": 4
+      },
+      "passed": false
+     },
+     "scoped": {
+      "gates": [
+       {
+        "name": "consistency",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "explanatory_power",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "falsifiability",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "invariants",
+        "passed": true,
+        "reason": "ok"
+       }
+      ],
+      "metrics": {
+       "ast_after": 14,
+       "max_node_after": 10,
+       "ops_after": 4
+      },
+      "passed": true
+     }
+    },
+    {
+     "applied_fits_evidence": true,
+     "candidate": "decompose_at_4",
+     "default": {
+      "gates": [
+       {
+        "name": "consistency",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "explanatory_power",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "falsifiability",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "invariants",
+        "passed": false,
+        "reason": "resource_budget_exceeded"
+       }
+      ],
+      "metrics": {
+       "ast_after": 14,
+       "max_node_after": 10,
+       "ops_after": 4
+      },
+      "passed": false
+     },
+     "scoped": {
+      "gates": [
+       {
+        "name": "consistency",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "explanatory_power",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "falsifiability",
+        "passed": true,
+        "reason": "ok"
+       },
+       {
+        "name": "invariants",
+        "passed": true,
+        "reason": "ok"
+       }
+      ],
+      "metrics": {
+       "ast_after": 14,
+       "max_node_after": 10,
+       "ops_after": 4
+      },
+      "passed": true
+     }
+    }
+   ]
+  }
+ }
+}

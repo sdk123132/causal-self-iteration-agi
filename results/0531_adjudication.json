@@ -1,0 +1,127 @@
+{
+  "doc": "0531",
+  "run_sha256_16": "da8018bebd0e2fbe",
+  "passed": true,
+  "n_witnesses": 10,
+  "witnesses": [
+    {
+      "check": "run_verdict_matches",
+      "pass": true,
+      "note": "driver=G5A_THREE_GENERATION_GAIN_SCOPED"
+    },
+    {
+      "check": "totals_G0_frozen_match",
+      "pass": true,
+      "note": "driver=75146551788508/529 adjud=75146551788508/529"
+    },
+    {
+      "check": "totals_G1_match",
+      "pass": true,
+      "note": "driver=75080557743516/529 adjud=75080557743516/529"
+    },
+    {
+      "check": "totals_G2_match",
+      "pass": true,
+      "note": "driver=5968301462266/529 adjud=5968301462266/529"
+    },
+    {
+      "check": "totals_G3_match",
+      "pass": true,
+      "note": "driver=5200735733818/529 adjud=5200735733818/529"
+    },
+    {
+      "check": "strict_decreasing",
+      "pass": true,
+      "note": "75146551788508/529>75080557743516/529>5968301462266/529>5200735733818/529"
+    },
+    {
+      "check": "g3_h_p6_correct",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "g2_h_p6_wrong",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "g2_h_p5_correct",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "g1_h_p5_wrong",
+      "pass": true,
+      "note": ""
+    }
+  ],
+  "adjudicator_totals": {
+    "G0_frozen": "75146551788508/529",
+    "G1": "75080557743516/529",
+    "G2": "5968301462266/529",
+    "G3": "5200735733818/529"
+  },
+  "per_family": {
+    "H-P3-26": {
+      "G0": 3,
+      "G1": 3,
+      "G2": 3,
+      "G3": 3
+    },
+    "H-P3-28": {
+      "G0": 3,
+      "G1": 3,
+      "G2": 3,
+      "G3": 3
+    },
+    "H-P4-27": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 4,
+      "G3": 4
+    },
+    "H-P4-29": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 4,
+      "G3": 4
+    },
+    "H-P5-85": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 5
+    },
+    "H-P5-95": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 5
+    },
+    "H-PN-11": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 3
+    },
+    "H-PN-13": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 3
+    },
+    "H-P6-1": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 3
+    },
+    "H-P6-2": {
+      "G0": 3,
+      "G1": 4,
+      "G2": 5,
+      "G3": 3
+    }
+  },
+  "verdict": "G5A_THREE_GENERATION_GAIN_SCOPED"
+}

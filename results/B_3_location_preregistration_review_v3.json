@@ -1,0 +1,56 @@
+{
+  "schema": "causal-rsi-B-3-location-prereg-review-v3",
+  "unit": "B-3",
+  "version": 3,
+  "date": "2026-11-30",
+  "verdict": "PREREG_REVIEW_BLOCKED",
+  "approved": false,
+  "implementation_approved": false,
+  "reviewers": 2,
+  "reviewer_axes": ["specification", "implementation"],
+  "blocking": 2,
+  "non_blocking": 0,
+  "doc": {
+    "path": "docs/B-3_预注册更正_v3_评分点6_7与方向断言_2026-11-30.md",
+    "bytes": 1145,
+    "sha256": "1a04a099ebde4f772f79ffc53666f2c4438ce3153cc5701c3ddb29b7fdfd32ea"
+  },
+  "manifest": {
+    "path": "results/B_3_location_preregistration_manifest_v3.json",
+    "bytes": 83512,
+    "sha256": "ffbed71acda173a8e6a2a3a965faa87bd0d5029679746b9a84ec326d0b8da5e8"
+  },
+  "builder": {
+    "path": "logs/automation/b_3_build_preregistration_manifest.py",
+    "bytes": 21706,
+    "sha256": "805514eb21e477ea3dd6b234fbe7d7e802c4345580d27625d652428601b8b5c3"
+  },
+  "specification_findings": {
+    "blocking": 1,
+    "items": [
+      "negative verdict and G5b exit overclaimed that failure on P4/P5 implies every family needs external positions or representation-wide unlearnability"
+    ]
+  },
+  "implementation_findings": {
+    "blocking": 1,
+    "items": [
+      "CART did not freeze pure/no-split/non-positive-decrease stopping rules, Fraction Gini arithmetic, or canonical tree serialization/hash"
+    ]
+  },
+  "verified": [
+    "20 families and 21 anchors",
+    "score probes (6,7), positive scores and P4/P5 direction",
+    "50 features and 40 training-only disjoint dimensions",
+    "budget 208/40/40/0",
+    "five-candidate point uniqueness and source/target isolation"
+  ],
+  "counters": {
+    "implementation_artifacts_created": 0,
+    "pytest_runs": 0,
+    "dry_runs": 0,
+    "dynamic_calls": 0,
+    "formal_runs": 0,
+    "g5_started": false
+  },
+  "disposition": "v3 retained; no implementation or execution approved; corrected in v4"
+}

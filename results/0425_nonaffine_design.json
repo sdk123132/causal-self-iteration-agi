@@ -1,0 +1,73 @@
+{
+ "all_grid_points_separate": true,
+ "applied_is_truth": true,
+ "m1_first": "x1sq_x2lin_fit",
+ "m1_score": "0",
+ "per_point": {
+  "{'x1': -3, 'x2': -2}": {
+   "exactly_one": true,
+   "matching": [
+    "x1sq_x2lin_fit"
+   ],
+   "truth_m": 13
+  },
+  "{'x1': -3, 'x2': 0}": {
+   "exactly_one": true,
+   "matching": [
+    "x1sq_x2lin_fit"
+   ],
+   "truth_m": 9
+  },
+  "{'x1': -3, 'x2': 4}": {
+   "exactly_one": true,
+   "matching": [
+    "x1sq_x2lin_fit"
+   ],
+   "truth_m": 1
+  },
+  "{'x1': 2, 'x2': -2}": {
+   "exactly_one": true,
+   "matching": [
+    "x1sq_x2lin_fit"
+   ],
+   "truth_m": 8
+  },
+  "{'x1': 2, 'x2': 0}": {
+   "exactly_one": true,
+   "matching": [
+    "x1sq_x2lin_fit"
+   ],
+   "truth_m": 4
+  },
+  "{'x1': 2, 'x2': 4}": {
+   "exactly_one": true,
+   "matching": [
+    "x1sq_x2lin_fit"
+   ],
+   "truth_m": -4
+  },
+  "{'x1': 5, 'x2': -2}": {
+   "exactly_one": true,
+   "matching": [
+    "x1sq_x2lin_fit"
+   ],
+   "truth_m": 29
+  },
+  "{'x1': 5, 'x2': 0}": {
+   "exactly_one": true,
+   "matching": [
+    "x1sq_x2lin_fit"
+   ],
+   "truth_m": 25
+  },
+  "{'x1': 5, 'x2': 4}": {
+   "exactly_one": true,
+   "matching": [
+    "x1sq_x2lin_fit"
+   ],
+   "truth_m": 17
+  }
+ },
+ "schema": "causal-rsi-nonaffine-design-v1",
+ "verdict": "NONAFFINE_MULTIVAR_DESIGN_PROOF_TRUE"
+}

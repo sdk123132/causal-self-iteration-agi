@@ -1,0 +1,3243 @@
+{
+ "controls": {
+  "A_anchor_mismatch": [],
+  "A_anchor_rows": 36,
+  "A_selfderived_mismatch": [],
+  "B_shape_applied_and_sem": 8,
+  "B_shape_fail_detail": [],
+  "B_shape_total": 8,
+  "C_v6_sem_true": [],
+  "C_v6_total": 18,
+  "D0_theta_match_sem_false": [],
+  "D0_theta_match_total": 10,
+  "E_domain_witness_disagree": []
+ },
+ "manual_controls": {
+  "D1_wrong_param_sem_equal": false,
+  "D2_sem_equal": true,
+  "D2_struct_equal": false
+ },
+ "prereg": "docs/0138",
+ "rows": [
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L1",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L2",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L3",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M1",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 0
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": -1
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M3",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "n",
+          "type": "var"
+         },
+         {
+          "name": "n",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "n",
+          "type": "var"
+         },
+         {
+          "name": "n",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H1",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "type": "lit",
+      "value": 0
+     },
+     {
+      "args": [
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       },
+       {
+        "type": "lit",
+        "value": 3
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 4
+       },
+       {
+        "args": [
+         {
+          "name": "m",
+          "type": "var"
+         },
+         {
+          "name": "m",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 4
+       },
+       {
+        "args": [
+         {
+          "name": "m",
+          "type": "var"
+         },
+         {
+          "name": "m",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "-1",
+    "0",
+    "4"
+   ],
+   "poly_final": [
+    "-1",
+    "0",
+    "4"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H3",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 4
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "-1",
+    "4",
+    "0"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "L1",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 8
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -5
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "-5",
+    "8",
+    "0"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "L2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 12
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -9
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "-9",
+    "12",
+    "0"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "L3",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 4
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "-1",
+    "4",
+    "0"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "M1",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 0
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 8
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -5
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "-5",
+    "8",
+    "0"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "M2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": -1
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 12
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -9
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "-9",
+    "12",
+    "0"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "M3",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "n",
+          "type": "var"
+         },
+         {
+          "name": "n",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "n",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 8
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -5
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "-5",
+    "8",
+    "0"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "H1",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "type": "lit",
+      "value": 0
+     },
+     {
+      "args": [
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       },
+       {
+        "type": "lit",
+        "value": 3
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 12
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -9
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "-9",
+    "12",
+    "0"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "H2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 4
+       },
+       {
+        "args": [
+         {
+          "name": "m",
+          "type": "var"
+         },
+         {
+          "name": "m",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "m",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 16
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -13
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "-1",
+    "0",
+    "4"
+   ],
+   "poly_final": [
+    "-13",
+    "16",
+    "0"
+   ],
+   "seed": 167,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "H3",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L1",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L2",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L3",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 0
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M1",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": -1
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M3",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "t",
+          "type": "var"
+         },
+         {
+          "name": "t",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "t",
+          "type": "var"
+         },
+         {
+          "name": "t",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H1",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "type": "lit",
+      "value": 2
+     },
+     {
+      "args": [
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_match",
+   "domain_equal_x_-20_20": true,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 4
+       },
+       {
+        "args": [
+         {
+          "name": "r",
+          "type": "var"
+         },
+         {
+          "name": "r",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 4
+       },
+       {
+        "args": [
+         {
+          "name": "r",
+          "type": "var"
+         },
+         {
+          "name": "r",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "-1",
+    "0",
+    "4"
+   ],
+   "poly_final": [
+    "-1",
+    "0",
+    "4"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H3",
+   "theta": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 8
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -5
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "-5",
+    "8",
+    "0"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "L1",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 12
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -9
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "-9",
+    "12",
+    "0"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "L2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 4
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "L",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "-1",
+    "4",
+    "0"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "L3",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 0
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 8
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -5
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "1",
+    "0",
+    "2"
+   ],
+   "poly_final": [
+    "-5",
+    "8",
+    "0"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "M1",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": -1
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 12
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -9
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "-9",
+    "12",
+    "0"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "M2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "add",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 4
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "M",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "-1",
+    "4",
+    "0"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "M3",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "t",
+          "type": "var"
+         },
+         {
+          "name": "t",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "t",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 12
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -9
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "0",
+    "0",
+    "3"
+   ],
+   "poly_final": [
+    "-9",
+    "12",
+    "0"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "H1",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "type": "lit",
+      "value": 2
+     },
+     {
+      "args": [
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       },
+       {
+        "type": "lit",
+        "value": 1
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 4
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "2",
+    "0",
+    "1"
+   ],
+   "poly_final": [
+    "-1",
+    "4",
+    "0"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "H2",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  },
+  {
+   "derived_reason": "applied_solution_mismatch",
+   "domain_equal_x_-20_20": false,
+   "error": "",
+   "expected_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 4
+       },
+       {
+        "args": [
+         {
+          "name": "r",
+          "type": "var"
+         },
+         {
+          "name": "r",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "r",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 16
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -13
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "layer": "H",
+   "poly_expected": [
+    "-1",
+    "0",
+    "4"
+   ],
+   "poly_final": [
+    "-13",
+    "16",
+    "0"
+   ],
+   "seed": 173,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "H3",
+   "theta": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false
+  }
+ ],
+ "schema": "causal-rsi-theta-sem-attribution-v1",
+ "theta_unchanged": true,
+ "unit": "M5-67",
+ "verdict": "SHAPE_AXIS_ZERO_IS_THETA_ARTIFACT"
+}

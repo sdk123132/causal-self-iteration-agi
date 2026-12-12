@@ -1,0 +1,252 @@
+{
+ "adjudication_exists": false,
+ "formal_post_review_exists": false,
+ "g5_started": false,
+ "git_add_commit_push": false,
+ "positive_evidence_claim": false,
+ "root_cause": {
+  "contract_conflict": "write_json_new writes canonical JSON plus final newline; verify_run requires raw == raw.strip(), so every canonical run file is rejected before arm verification.",
+  "effect": "preflight(stage=run2) calls verify_run(run1), catches ValueError, sets formal_prefix_exclusive=false and all=false; run_command then rejects pf != execution_pf before dynamic calls.",
+  "verifier": "logs/automation/m7_4i_73_formal_adaptive_committee.py:1013-1017",
+  "writer": "logs/automation/m7_4i_73_formal_adaptive_committee.py:156-158"
+ },
+ "run1": {
+  "all_ledger_pairs_byte_equal": true,
+  "all_trace_pairs_byte_equal": true,
+  "arms": 8,
+  "bytes": 199311,
+  "canonical_with_final_newline": true,
+  "main_environment_calls_from_ledgers": 20,
+  "ok_arms": 8,
+  "raw_equals_strip": false,
+  "replay_environment_calls_from_ledgers": 20,
+  "self_reported_verdict": "ADAPTIVE_SCAN_COMPOUNDING_PASS_SCOPED",
+  "sha256": "da6eba45448e1984e19f9fc385ae08a7df3a4d2070064c57231fc72f6e331a56",
+  "summary": [
+   {
+    "delta": "217857600",
+    "family": "N1",
+    "m2_count": 2,
+    "m2_final_is_original": true,
+    "m2_first": "quintic_fit",
+    "m2_ok": true,
+    "m2_score": "217857600",
+    "m2_status": "rolled_back",
+    "m3_applied_is_truth": true,
+    "m3_count": 3,
+    "m3_final_is_original": true,
+    "m3_first": "affine_fit",
+    "m3_ok": true,
+    "m3_score": "0",
+    "m3_sequence": [
+     5,
+     4,
+     -6
+    ],
+    "m3_status": "rolled_back"
+   },
+   {
+    "delta": "871430400",
+    "family": "N2",
+    "m2_count": 2,
+    "m2_final_is_original": true,
+    "m2_first": "quintic_fit",
+    "m2_ok": true,
+    "m2_score": "871430400",
+    "m2_status": "rolled_back",
+    "m3_applied_is_truth": true,
+    "m3_count": 3,
+    "m3_final_is_original": true,
+    "m3_first": "affine_fit",
+    "m3_ok": true,
+    "m3_score": "0",
+    "m3_sequence": [
+     5,
+     4,
+     -6
+    ],
+    "m3_status": "rolled_back"
+   },
+   {
+    "delta": "3485721600",
+    "family": "N3",
+    "m2_count": 2,
+    "m2_final_is_original": true,
+    "m2_first": "quintic_fit",
+    "m2_ok": true,
+    "m2_score": "3485721600",
+    "m2_status": "rolled_back",
+    "m3_applied_is_truth": true,
+    "m3_count": 3,
+    "m3_final_is_original": true,
+    "m3_first": "affine_fit",
+    "m3_ok": true,
+    "m3_score": "0",
+    "m3_sequence": [
+     5,
+     4,
+     -6
+    ],
+    "m3_status": "rolled_back"
+   },
+   {
+    "delta": "217857600",
+    "family": "N4",
+    "m2_count": 2,
+    "m2_final_is_original": true,
+    "m2_first": "quintic_fit",
+    "m2_ok": true,
+    "m2_score": "217857600",
+    "m2_status": "rolled_back",
+    "m3_applied_is_truth": true,
+    "m3_count": 3,
+    "m3_final_is_original": true,
+    "m3_first": "affine_fit",
+    "m3_ok": true,
+    "m3_score": "0",
+    "m3_sequence": [
+     5,
+     4,
+     -6
+    ],
+    "m3_status": "rolled_back"
+   }
+  ],
+  "trace_replay_pairs": [
+   {
+    "arm": "m2",
+    "family": "N1",
+    "ledger_byte_equal": true,
+    "ledger_sha256": "997097dc069f1307231e238d398462acaaa2bf8c25d0b8f3a15cca55f8620c01",
+    "main_calls": 2,
+    "replay_calls": 2,
+    "sequence": [
+     5,
+     4
+    ],
+    "trace_byte_equal": true,
+    "trace_sha256": "ef4fedf38d557c6fa2b19a7ccacaf5a14d0051467b4bcf5df5f3380a262a51f0"
+   },
+   {
+    "arm": "m3",
+    "family": "N1",
+    "ledger_byte_equal": true,
+    "ledger_sha256": "f9c44b61c7af9468cf039aa5dd3e101f54eab066c02acbd9694e6781523a8ef1",
+    "main_calls": 3,
+    "replay_calls": 3,
+    "sequence": [
+     5,
+     4,
+     -6
+    ],
+    "trace_byte_equal": true,
+    "trace_sha256": "1d58752b3585520dbb8a9d6dce7ab335eb821a20ff194d5b06dceb8295ceb704"
+   },
+   {
+    "arm": "m2",
+    "family": "N2",
+    "ledger_byte_equal": true,
+    "ledger_sha256": "4bf54826be4d6ad11907eecbae3e8da433a075da36a2af22121a13ed827f82bd",
+    "main_calls": 2,
+    "replay_calls": 2,
+    "sequence": [
+     5,
+     4
+    ],
+    "trace_byte_equal": true,
+    "trace_sha256": "beda2dc1aac61f7157d2678b72053fa067eb07522ddd80eadcdab6d443bdfdd1"
+   },
+   {
+    "arm": "m3",
+    "family": "N2",
+    "ledger_byte_equal": true,
+    "ledger_sha256": "e4a6bf18f6337399d8413a5419ab7d2c65a33bce73811d28c49b01cf9e14c41c",
+    "main_calls": 3,
+    "replay_calls": 3,
+    "sequence": [
+     5,
+     4,
+     -6
+    ],
+    "trace_byte_equal": true,
+    "trace_sha256": "b79044494b24358ec24f2925dcdedecbcf8b71e58dba031f9d21adf87606953b"
+   },
+   {
+    "arm": "m2",
+    "family": "N3",
+    "ledger_byte_equal": true,
+    "ledger_sha256": "9744c806e65e0addd03b1c52e4d31029a8f81a7fc76791dbf94884fabd24f662",
+    "main_calls": 2,
+    "replay_calls": 2,
+    "sequence": [
+     5,
+     4
+    ],
+    "trace_byte_equal": true,
+    "trace_sha256": "b0612d3f26b438a7c1086d0d386d9d8ddac801aa2a6a2fef4cdd65119138e453"
+   },
+   {
+    "arm": "m3",
+    "family": "N3",
+    "ledger_byte_equal": true,
+    "ledger_sha256": "401033ce6c4e997521d0edda211acb3b4fee8203b8cf1f47ff71b1164f51f894",
+    "main_calls": 3,
+    "replay_calls": 3,
+    "sequence": [
+     5,
+     4,
+     -6
+    ],
+    "trace_byte_equal": true,
+    "trace_sha256": "5e83bc9f93112d45200f83f39481cf724f214e2a891ae6f1724ff800f793edac"
+   },
+   {
+    "arm": "m2",
+    "family": "N4",
+    "ledger_byte_equal": true,
+    "ledger_sha256": "cd168d596a93e6929d359aa96e53210bf887ab68ab6ba7e9182011649eddf030",
+    "main_calls": 2,
+    "replay_calls": 2,
+    "sequence": [
+     5,
+     4
+    ],
+    "trace_byte_equal": true,
+    "trace_sha256": "76a51c343a2c792c6155f4393e56429599b5bac25c9d1893e8915c38aac5d96f"
+   },
+   {
+    "arm": "m3",
+    "family": "N4",
+    "ledger_byte_equal": true,
+    "ledger_sha256": "795718fcba90174a3a2a0ae9505ba5beb6ffaacd2569003f90e3612f64628c05",
+    "main_calls": 3,
+    "replay_calls": 3,
+    "sequence": [
+     5,
+     4,
+     -6
+    ],
+    "trace_byte_equal": true,
+    "trace_sha256": "590f8baac9a9232c1d731cf948baf434bcdb4a427c343733d07b9b4232a2a495"
+   }
+  ],
+  "trailing_whitespace_bytes": 1
+ },
+ "run2": {
+  "arms": 0,
+  "bytes": 545,
+  "dynamic_calls": 0,
+  "error": {
+   "message": "执行前 preflight 与当前 stage 重算不一致",
+   "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_73_formal_adaptive_committee.py\", line 964, in run_command\n    raise ValueError(\"执行前 preflight 与当前 stage 重算不一致\")\nValueError: 执行前 preflight 与当前 stage 重算不一致\n",
+   "type": "ValueError"
+  },
+  "sha256": "2f700e1f91cbe97866ec03902b28cf3f07fe26e622b5d5391fa23003b4ab5b74",
+  "verdict": "APPARATUS_FAIL"
+ },
+ "schema": "causal-rsi-0456-execution-failure-diagnosis-v1",
+ "src_tests_modified": false,
+ "stage_failed": "run2_pre_dynamic",
+ "ts": "2026-11-29T03:01:41.982808+08:00",
+ "verdict": "APPARATUS_FAIL"
+}

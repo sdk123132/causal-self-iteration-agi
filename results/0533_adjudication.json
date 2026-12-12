@@ -1,0 +1,65 @@
+{
+  "doc": "0533",
+  "run_sha256_16": "4332dabfebee5f76",
+  "passed": true,
+  "n_witnesses": 10,
+  "witnesses": [
+    {
+      "check": "run_verdict_matches",
+      "pass": true,
+      "note": "G5A_CROSSAPP_LOSS_ROBUST_SCOPED"
+    },
+    {
+      "check": "totals_G0_match",
+      "pass": true,
+      "note": "driver=75146551788508/529 adj=75146551788508/529"
+    },
+    {
+      "check": "totals_G1_match",
+      "pass": true,
+      "note": "driver=75080557743516/529 adj=75080557743516/529"
+    },
+    {
+      "check": "totals_G2_match",
+      "pass": true,
+      "note": "driver=5968301462266/529 adj=5968301462266/529"
+    },
+    {
+      "check": "totals_G3_match",
+      "pass": true,
+      "note": "driver=5200735733818/529 adj=5200735733818/529"
+    },
+    {
+      "check": "strict_decreasing",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "g3_h_p6_correct",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "g2_h_p6_wrong",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "g2_h_p5_correct",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "g1_h_p5_wrong",
+      "pass": true,
+      "note": ""
+    }
+  ],
+  "adjudicator_totals": {
+    "G0": "75146551788508/529",
+    "G1": "75080557743516/529",
+    "G2": "5968301462266/529",
+    "G3": "5200735733818/529"
+  },
+  "verdict": "G5A_CROSSAPP_LOSS_ROBUST_SCOPED"
+}

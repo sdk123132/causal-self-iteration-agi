@@ -1,0 +1,179 @@
+{
+  "schema": "causal-rsi-0571-adjudication-v1",
+  "doc": "0571",
+  "n_witnesses": 26,
+  "n_pass": 26,
+  "all_pass": true,
+  "sha_run1": "d397e4422045e8d98d054f76918d89ac08360eaf2eba266c324ce4fa2c89d1a1",
+  "sha_run2": "d397e4422045e8d98d054f76918d89ac08360eaf2eba266c324ce4fa2c89d1a1",
+  "external_derivation": {
+    "g0_frozen_sse": "255398829061816/529",
+    "g0_reopt_leaf": 5,
+    "g0_reopt_sse": "47045790539972/529",
+    "n_splits": 2,
+    "split_history": [
+      {
+        "fi": 0,
+        "thr": "536779375/358599511273",
+        "Lm": 5,
+        "Rm": 3,
+        "gain": "44307819264",
+        "path": []
+      },
+      {
+        "fi": 0,
+        "thr": "-14850126/13922111251",
+        "Lm": 4,
+        "Rm": 5,
+        "gain": "2749995520",
+        "path": [
+          "L"
+        ]
+      }
+    ],
+    "final_sse": "22152206519236/529",
+    "hit_count": 6,
+    "picks": {
+      "O4-P3-20": 5,
+      "O4-P3-22": 4,
+      "O4-P4-36": 4,
+      "O4-P4-38": 4,
+      "O4-P5-160": 5,
+      "O4-P5-170": 5,
+      "O4-P6-24": 3,
+      "O4-P6-26": 3
+    }
+  },
+  "witnesses": [
+    {
+      "name": "byte_identical",
+      "pass": true,
+      "detail": "sha1=d397e4422045e8d9… sha2=d397e4422045e8d9…"
+    },
+    {
+      "name": "g0_frozen_match_driver",
+      "pass": true,
+      "detail": "ext=255398829061816/529 driver=255398829061816/529"
+    },
+    {
+      "name": "g0_frozen_match_doc_baseline",
+      "pass": true,
+      "detail": "ext=255398829061816/529 baseline=255398829061816/529"
+    },
+    {
+      "name": "g0_reopt_leaf_5",
+      "pass": true,
+      "detail": "ext=5 driver=5"
+    },
+    {
+      "name": "g0_reopt_sse_match",
+      "pass": true,
+      "detail": "ext=47045790539972/529 driver=47045790539972/529"
+    },
+    {
+      "name": "n_splits_2",
+      "pass": true,
+      "detail": "ext=2 driver=2"
+    },
+    {
+      "name": "split_fi_path_match",
+      "pass": true,
+      "detail": "ext=[0, 0] driver=[0, 0]"
+    },
+    {
+      "name": "split0_fi_0",
+      "pass": true,
+      "detail": "G1 fi=0 (pred=0)"
+    },
+    {
+      "name": "split1_fi_0_path_L",
+      "pass": true,
+      "detail": "G2 fi=0 path=['L'] (pred=fi=0 path=L)"
+    },
+    {
+      "name": "final_sse_match",
+      "pass": true,
+      "detail": "ext=22152206519236/529 driver=22152206519236/529"
+    },
+    {
+      "name": "final_matches_doc_baseline",
+      "pass": true,
+      "detail": "ext=22152206519236/529 baseline=22152206519236/529"
+    },
+    {
+      "name": "hit_count_6",
+      "pass": true,
+      "detail": "ext=6 driver=6"
+    },
+    {
+      "name": "picks_match",
+      "pass": true,
+      "detail": "ext={'O4-P3-20': 5, 'O4-P3-22': 4, 'O4-P4-36': 4, 'O4-P4-38': 4, 'O4-P5-160': 5, 'O4-P5-170': 5, 'O4-P6-24': 3, 'O4-P6-26': 3}"
+    },
+    {
+      "name": "picks_p3_20_to_5",
+      "pass": true,
+      "detail": "P3-20 pick=5 (pred=5)"
+    },
+    {
+      "name": "picks_p3_22_to_4",
+      "pass": true,
+      "detail": "P3-22 pick=4 (pred=4)"
+    },
+    {
+      "name": "picks_p4_ok",
+      "pass": true,
+      "detail": "P4 4/4"
+    },
+    {
+      "name": "picks_p5_ok",
+      "pass": true,
+      "detail": "P5 5/5"
+    },
+    {
+      "name": "picks_p6_ok",
+      "pass": true,
+      "detail": "P6 3/3"
+    },
+    {
+      "name": "verdict_match",
+      "pass": true,
+      "detail": "driver_verdict=MODIFIER_NONGREEDY_O4_GAIN_PARTIAL_P3_CONFLATED_SCOPED"
+    },
+    {
+      "name": "g1_sse_lt_g0_frozen",
+      "pass": true,
+      "detail": "G1=23606954149316/529 G0frozen=255398829061816/529"
+    },
+    {
+      "name": "g2_sse_lt_g1_sse",
+      "pass": true,
+      "detail": "G2=22152206519236/529 G1=23606954149316/529"
+    },
+    {
+      "name": "g3_sse_eq_g2_sse_frozen",
+      "pass": true,
+      "detail": "G3=22152206519236/529 G2=22152206519236/529"
+    },
+    {
+      "name": "g3_tree_eq_g2_tree",
+      "pass": true,
+      "detail": "equals=True"
+    },
+    {
+      "name": "n_eval_8",
+      "pass": true,
+      "detail": "n_eval=8"
+    },
+    {
+      "name": "r1_r2_payload_equal",
+      "pass": true,
+      "detail": "r1==r2 payload"
+    },
+    {
+      "name": "split_history_ext_vs_drv",
+      "pass": true,
+      "detail": "split_history match"
+    }
+  ]
+}

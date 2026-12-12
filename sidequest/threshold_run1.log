@@ -1,0 +1,12 @@
+N1-bad N= 1 skel= (2, 1, 0) level= 71/100 w= {'w_210': 3, 'w_430': 51, 'w_310': 1, 'w_total': 59} apply_inj= 3
+N2-bad N= 2 skel= (2, 1, 0) level= 81/400 w= {'w_210': 36, 'w_430': 20, 'w_310': 2, 'w_total': 63} apply_inj= 36
+N4-bad N= 4 skel= (2, 1, 0) level= 147/800 w= {'w_210': 42, 'w_430': 17, 'w_310': 0, 'w_total': 63} apply_inj= 42
+N8-bad N= 8 skel= (2, 1, 0) level= 3/20 w= {'w_210': 45, 'w_430': 8, 'w_310': 9, 'w_total': 64} apply_inj= 45
+N16-bad N= 16 skel= (2, 1, 0) level= 7/50 w= {'w_210': 57, 'w_430': 6, 'w_310': 0, 'w_total': 64} apply_inj= 57
+N16-pass1-310 N= 16 skel= (3, 1, 0) level= 29/200 w= {'w_210': 0, 'w_430': 6, 'w_310': 57, 'w_total': 64} apply_inj= 57
+N16-mid-320 N= 16 skel= (3, 2, 0) level= 117/800 w= {'w_210': 0, 'w_430': 6, 'w_310': 0, 'w_total': 59} apply_inj= 52
+N16-mid-420 N= 16 skel= (4, 2, 0) level= 67/400 w= {'w_210': 0, 'w_430': 6, 'w_310': 0, 'w_total': 59} apply_inj= 52
+N16-truth-430 N= 16 skel= (4, 3, 0) level= 143/200 w= {'w_210': 1, 'w_430': 51, 'w_310': 2, 'w_total': 55} apply_inj= 51
+WRITTEN sidequest/results/threshold_s100_run1.json logic= {"T0_s0_hash_ok": true, "T0_base_reproduce": true, "T0_d13r2_hash_match": true, "T0_d13r2_level_match": true, "T1_threshold_monotone": true, "T2_pass1_310_collapse": true, "T3_mid_between": true, "T4_truth_rescue": true}
+{"abort_reason": null, "elapsed_seconds": 977.332, "event": "end", "fan_pwm": 255, "fan_rpm": 9708, "max_temp_c": 32.406, "pid": 96873, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 31.111, "pvt_cmn_pvtc1_t1": 32.221, "pvt_cmn_pvtc1_t2": 32.406, "pvt_mcu_pvtc1_t1": 29.83, "pvt_mcu_pvtc1_t2": 30.195}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_000158_f9cc5311.log", "remote_trace": "logs/automation/remote_thermal/20261209_000158_f9cc5311.jsonl", "returncode": 0, "run_id": "20261209_000158_f9cc5311"}

@@ -1,0 +1,58 @@
+{
+ "caliber": "replication arm; multi-gap tolerance ON; not comparable to default state",
+ "rows": [
+  {
+   "baseline_err": 18,
+   "cost": 722242,
+   "covers": true,
+   "err6": 0,
+   "seed": 307,
+   "selected": "l2_2_4",
+   "status": "no_valid_candidate",
+   "world": [
+    10,
+    13,
+    22
+   ]
+  },
+  {
+   "baseline_err": 28,
+   "cost": 722242,
+   "covers": true,
+   "err6": 0,
+   "seed": 311,
+   "selected": "l2_2_4",
+   "status": "no_valid_candidate",
+   "world": [
+    7,
+    12,
+    23
+   ]
+  }
+ ],
+ "summary": {
+  "baseline_err_total": 46,
+  "breakeven": 31401.8,
+  "cost_total": 1444484,
+  "covers_all": 2,
+  "err_total": 0,
+  "flag_restored": true,
+  "prior_0234": {
+   "breakeven": 26398.0,
+   "err_total": 0,
+   "seeds": [
+    101,
+    103,
+    107
+   ]
+  },
+  "reached_no_valid_candidate": 2,
+  "seeds": [
+   307,
+   311
+  ],
+  "selected_l2": 2,
+  "tasks": 2,
+  "zero_error": 2
+ }
+}

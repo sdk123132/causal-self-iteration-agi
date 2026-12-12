@@ -1,0 +1,30 @@
+{
+  "schema": "causal-rsi-B-4-g4-swap-preregistration-review-v3",
+  "unit": "B-4",
+  "date": "2026-11-30",
+  "verdict": "PREREG_REVIEW_PASS",
+  "approved": true,
+  "implementation_approved": true,
+  "reviewers": 2,
+  "blocking": 0,
+  "non_blocking": 0,
+  "axes": {
+    "specification": {"blocking": 0, "non_blocking": 0, "verdict": "PREREG_REVIEW_PASS"},
+    "implementation": {"blocking": 0, "non_blocking": 0, "verdict": "PREREG_REVIEW_PASS"}
+  },
+  "manifest": {
+    "path": "results/B_4_g4_swap_preregistration_manifest_v3.json",
+    "sha256": "a13ec6ee08323ffab5032bf2f14692d73cf8b6a5081d2b824bfb787c0af9a5c0",
+    "version": 3
+  },
+  "doc": "docs/B-4_预注册_v3_G4同起点交换_经验位置策略修改器_2026-11-30.md",
+  "predicted_verdict": "MODIFIER_GAIN_PASS_SCOPED",
+  "history": {
+    "v1": {"blocking_spec": 1, "blocking_impl": 1, "status": "superseded",
+           "issues": ["adverse family impossible under SCORE=(6,7)", "budget decomposition structure"]},
+    "v2": {"blocking_spec": 1, "blocking_impl": 1, "status": "superseded",
+           "issues": ["env budget 6-family multiplier with 5 families (60 vs 50)"]},
+    "v3": {"blocking_spec": 0, "blocking_impl": 0, "status": "approved"}
+  },
+  "scope": "只授权静态实现与 S100 先红后绿、双跑执行；不启动 G5a/G5b；不重判历史判词。"
+}

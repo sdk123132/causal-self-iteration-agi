@@ -1,0 +1,34 @@
+{
+ "schema": "causal-rsi-0480-trusted-gate-correction-prereg-review-v1",
+ "unit": "M7-4i.95",
+ "pipeline_shift": 72,
+ "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "verdict": "PREREG_REVIEW_PASS",
+ "approved": true,
+ "blocking": 0,
+ "non_blocking": 0,
+ "reviewers": 2,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "doc": {
+  "path": "docs/0480_更正预注册_外置受信门阻断闭合与静态复验协议_2026-11-29_v3.md",
+  "bytes": 23607,
+  "sha256": "b2d49d8c23dae8be028d638ec1c06ac8d3ad5e50d3ef69c4ec9997f3d7be3a27"
+ },
+ "manifest": {
+  "path": "results/0480_adaptive_trusted_gate_correction_manifest_v3.json",
+  "bytes": 47480,
+  "sha256": "e5118442eca70b6027edfdb3814e8cf766817e3f52515b91a273ff1ca29c7ecf"
+ },
+ "base_anchor_count": 93,
+ "base_anchor_aggregate_sha256": "733f13651d776e4c8a6a945436479e772b2e4b38eeb91f94f9db52f06228f421",
+ "future_paths_absent": true,
+ "dynamic_formal_calls": 0,
+ "self_modify_once_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "g5_started": false,
+ "findings": []
+}

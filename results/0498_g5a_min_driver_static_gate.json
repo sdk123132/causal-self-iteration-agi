@@ -1,0 +1,28 @@
+{
+  "schema": "causal-rsi-0498-static-gate-v1",
+  "status": "TRUSTED_GATE_STATIC_PASS",
+  "keys_all_true": true,
+  "checks": {
+    "M1_driver_exists_importable": true,
+    "M2_tree_G1_bound": true,
+    "M3_tree_G2_bound": true,
+    "M4_two_generation_strict": true,
+    "M5_intervention_counts": true,
+    "M6_no_answer_features": true,
+    "M7_three_way_disjoint": true,
+    "M8_ablation_witness": true,
+    "M9_budget": true,
+    "M10_manifest0496_frozen": true,
+    "M11_b3_run1_frozen": true,
+    "M12_verdict": true
+  },
+  "total_sse": {
+    "G0_frozen": "124658096283",
+    "G1": "124636268763",
+    "G2": "7271713638"
+  },
+  "implementation": {
+    "driver_sha256": "3879b3a3bea64ac804aba91be5a49c5a750348aac86f504064aab13c03e4c0bb",
+    "contract_sha256": "65f44bccb9c78ad8bc57bfdd9c6bd10c403350875dfc29da4fd4406fe1f81bc4"
+  }
+}

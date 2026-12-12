@@ -1,0 +1,49 @@
+{
+ "approved": false,
+ "axis_results": {
+  "implementation": {
+   "approved": false,
+   "blocking": 1,
+   "non_blocking": 0
+  },
+  "specification": {
+   "approved": true,
+   "blocking": 0,
+   "non_blocking": 0
+  }
+ },
+ "blocking": 1,
+ "decision": "v3 preserved; v4 only expands check path to sealed main() with fixed argv and exclusive write, leaving run/adjudicate on existing functions.",
+ "doc": {
+  "bytes": 20894,
+  "path": "docs/0477_更正预注册_外置受信执行门与终态后复审协议_2026-11-29_v3.md",
+  "sha256": "5f606964e3698cf2c842f5ba65ed6b21dff4f113f2060c1398c887117b495b27"
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "findings": [
+  {
+   "axis": "implementation",
+   "id": "I1",
+   "issue": "Allowed calls omit sealed main(), but check must use main() to create execution preflight; preflight() only returns a dict.",
+   "severity": "blocking"
+  }
+ ],
+ "formal_runs": 0,
+ "g5_started": false,
+ "manifest": {
+  "bytes": 16987,
+  "path": "results/0477_adaptive_trusted_gate_preregistration_manifest_v3.json",
+  "sha256": "66a1f4043924dd2de465e1ef2e3f1f487eefa9153e00cf0fad47875587ad5e31"
+ },
+ "non_blocking": 0,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "revision": "v3",
+ "schema": "causal-rsi-0477-trusted-gate-preregistration-review-v1",
+ "self_modify_once_calls": 0,
+ "verdict": "PREREG_REVIEW_BLOCKED"
+}

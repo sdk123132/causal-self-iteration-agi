@@ -1,0 +1,21 @@
+{
+  "schema": "causal-rsi-0858-result-review-v1",
+  "reviewed_on": "2026-12-04",
+  "document": "docs/0858_结果_C1合法记录仿射校准新种子双跑确认_2026-12-04.md",
+  "verdict": "RESULT_PASS",
+  "blocking": 0,
+  "nonblocking": 1,
+  "reviewer": "independent-subagent",
+  "findings": [
+    {
+      "severity": "NON_BLOCKER",
+      "issue": "The report initially displayed the joint-accuracy gate as [0.35, 0.95] instead of the frozen [0.35, 0.95).",
+      "required_fix": "Documentation-only correction; no scientific artifact may change.",
+      "resolution": "Changed the report to [0.35, 0.95). The observed value 0.62375, four failed checks, and final FAIL verdict are unaffected."
+    }
+  ],
+  "notes": "Read-only audit recomputed stored-row affine calibration and metrics with AUDIT_MISMATCHES=[]. Verified all reported hashes and sizes, byte-identical dual JSON and weights, zero-byte formal stderr logs, 55-passed contract log, 46 bound manifest inputs, dual-axis authorization, exactly four false scientific checks, ten complete negative controls with mean 0.2046875 and max 0.271875, parameter count 5687, and final_evaluated=false throughout. No files were modified, no scientific driver was rerun, and final was not accessed.",
+  "formal_verdict": "C1_LEGAL_RECORD_AFFINE_SUBGATE_FAIL",
+  "technical_status": "PASS",
+  "final_evaluated": false
+}

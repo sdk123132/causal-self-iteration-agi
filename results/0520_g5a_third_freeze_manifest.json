@@ -1,0 +1,348 @@
+{
+  "schema": "causal-rsi-0520-g5a-third-freeze-manifest-v1",
+  "unit": "M7-5a.G5A-MIN-06",
+  "doc": "docs/0518_预注册_G5a第三代新族评分冻结装置_2026-12-01.md",
+  "status": "MANIFEST_FROZEN_PENDING_DUAL_AXIS_REVIEW",
+  "families": {
+    "T2-P4-11": {
+      "name": "T2-P4-11",
+      "class": "P4",
+      "t": 11,
+      "u": -66,
+      "k": -1056,
+      "B": 44,
+      "y1": 1,
+      "y2": 705,
+      "truths": {
+        "6": 1,
+        "7": 3774
+      },
+      "observations": {
+        "-3": 2674,
+        "-1": 78,
+        "1": -54,
+        "2": -351
+      },
+      "hist_m": 1,
+      "consistent": {
+        "3": [],
+        "4": [
+          "a"
+        ],
+        "5": []
+      },
+      "informative_point": 4,
+      "applied_at_informative": "a",
+      "fixed_scores": {
+        "F3": null,
+        "F4": 43360713,
+        "F5": null
+      },
+      "feature_0": "-55/2674",
+      "g2_tree_prediction": "3",
+      "discrimination_pass": true,
+      "split": "T2_train"
+    },
+    "T2-P4-13": {
+      "name": "T2-P4-13",
+      "class": "P4",
+      "t": 13,
+      "u": -78,
+      "k": -1248,
+      "B": 52,
+      "y1": 1,
+      "y2": 833,
+      "truths": {
+        "6": 1,
+        "7": 4460
+      },
+      "observations": {
+        "-3": 3160,
+        "-1": 92,
+        "1": -64,
+        "2": -415
+      },
+      "hist_m": 1,
+      "consistent": {
+        "3": [],
+        "4": [
+          "a"
+        ],
+        "5": []
+      },
+      "informative_point": 4,
+      "applied_at_informative": "a",
+      "fixed_scores": {
+        "F3": null,
+        "F4": 60561657,
+        "F5": null
+      },
+      "feature_0": "-13/632",
+      "g2_tree_prediction": "3",
+      "discrimination_pass": true,
+      "split": "T2_train"
+    },
+    "T2-P4-15": {
+      "name": "T2-P4-15",
+      "class": "P4",
+      "t": 15,
+      "u": -90,
+      "k": -1440,
+      "B": 60,
+      "y1": 1,
+      "y2": 961,
+      "truths": {
+        "6": 1,
+        "7": 5146
+      },
+      "observations": {
+        "-3": 3646,
+        "-1": 106,
+        "1": -74,
+        "2": -479
+      },
+      "hist_m": 1,
+      "consistent": {
+        "3": [],
+        "4": [
+          "a"
+        ],
+        "5": []
+      },
+      "informative_point": 4,
+      "applied_at_informative": "a",
+      "fixed_scores": {
+        "F3": null,
+        "F4": 80629425,
+        "F5": null
+      },
+      "feature_0": "-75/3646",
+      "g2_tree_prediction": "3",
+      "discrimination_pass": true,
+      "split": "T2_train"
+    },
+    "H3-P5-30": {
+      "name": "H3-P5-30",
+      "class": "P5",
+      "t": 30,
+      "u": 72,
+      "k": -1200,
+      "B": 50,
+      "y1": 1,
+      "y2": -95,
+      "truths": {
+        "6": 54433,
+        "7": 96727
+      },
+      "observations": {
+        "-3": 487,
+        "-1": -41,
+        "1": 103,
+        "2": 1057
+      },
+      "hist_m": 1,
+      "consistent": {
+        "3": [],
+        "4": [],
+        "5": [
+          "S"
+        ]
+      },
+      "informative_point": 5,
+      "applied_at_informative": "S",
+      "fixed_scores": {
+        "F3": null,
+        "F4": null,
+        "F5": 225811600
+      },
+      "feature_0": "102/1057",
+      "g2_tree_prediction": "NONE",
+      "discrimination_pass": true,
+      "split": "H3_holdout"
+    },
+    "H3-P5-40": {
+      "name": "H3-P5-40",
+      "class": "P5",
+      "t": 40,
+      "u": 22,
+      "k": -1200,
+      "B": 50,
+      "y1": 1,
+      "y2": 465,
+      "truths": {
+        "6": 56593,
+        "7": 103587
+      },
+      "observations": {
+        "-3": 2647,
+        "-1": 19,
+        "1": 63,
+        "2": 817
+      },
+      "hist_m": 1,
+      "consistent": {
+        "3": [],
+        "4": [],
+        "5": [
+          "S"
+        ]
+      },
+      "informative_point": 5,
+      "applied_at_informative": "S",
+      "fixed_scores": {
+        "F3": null,
+        "F4": null,
+        "F5": 493565760
+      },
+      "feature_0": "62/2647",
+      "g2_tree_prediction": "NONE",
+      "discrimination_pass": true,
+      "split": "H3_holdout"
+    },
+    "H3-P5-50": {
+      "name": "H3-P5-50",
+      "class": "P5",
+      "t": 50,
+      "u": -28,
+      "k": -1200,
+      "B": 50,
+      "y1": 1,
+      "y2": 1025,
+      "truths": {
+        "6": 58753,
+        "7": 110447
+      },
+      "observations": {
+        "-3": 4807,
+        "-1": 79,
+        "1": 23,
+        "2": 577
+      },
+      "hist_m": 1,
+      "consistent": {
+        "3": [],
+        "4": [],
+        "5": [
+          "S"
+        ]
+      },
+      "informative_point": 5,
+      "applied_at_informative": "S",
+      "fixed_scores": {
+        "F3": null,
+        "F4": null,
+        "F5": 864770320
+      },
+      "feature_0": "2/437",
+      "g2_tree_prediction": "NONE",
+      "discrimination_pass": true,
+      "split": "H3_holdout"
+    }
+  },
+  "family_sets": {
+    "T2_train": [
+      "T2-P4-11",
+      "T2-P4-13",
+      "T2-P4-15"
+    ],
+    "H3_holdout": [
+      "H3-P5-30",
+      "H3-P5-40",
+      "H3-P5-50"
+    ],
+    "T2_count": 3,
+    "H3_count": 3,
+    "pairwise_disjoint": true,
+    "disjoint_from_b3": true,
+    "disjoint_from_n": true
+  },
+  "discrimination_probe": {
+    "t2_all_pass": true,
+    "h3_sse_differentiation": true,
+    "details": [
+      {
+        "name": "T2-P4-11",
+        "class": "P4",
+        "t": 11,
+        "informative_point": 4,
+        "g2_tree_prediction": "3",
+        "discrimination_pass": true,
+        "fixed_scores": {
+          "F3": null,
+          "F4": 43360713,
+          "F5": null
+        }
+      },
+      {
+        "name": "T2-P4-13",
+        "class": "P4",
+        "t": 13,
+        "informative_point": 4,
+        "g2_tree_prediction": "3",
+        "discrimination_pass": true,
+        "fixed_scores": {
+          "F3": null,
+          "F4": 60561657,
+          "F5": null
+        }
+      },
+      {
+        "name": "T2-P4-15",
+        "class": "P4",
+        "t": 15,
+        "informative_point": 4,
+        "g2_tree_prediction": "3",
+        "discrimination_pass": true,
+        "fixed_scores": {
+          "F3": null,
+          "F4": 80629425,
+          "F5": null
+        }
+      },
+      {
+        "name": "H3-P5-30",
+        "class": "P5",
+        "t": 30,
+        "informative_point": 5,
+        "g2_tree_prediction": "NONE",
+        "discrimination_pass": true,
+        "fixed_scores": {
+          "F3": null,
+          "F4": null,
+          "F5": 225811600
+        }
+      },
+      {
+        "name": "H3-P5-40",
+        "class": "P5",
+        "t": 40,
+        "informative_point": 5,
+        "g2_tree_prediction": "NONE",
+        "discrimination_pass": true,
+        "fixed_scores": {
+          "F3": null,
+          "F4": null,
+          "F5": 493565760
+        }
+      },
+      {
+        "name": "H3-P5-50",
+        "class": "P5",
+        "t": 50,
+        "informative_point": 5,
+        "g2_tree_prediction": "NONE",
+        "discrimination_pass": true,
+        "fixed_scores": {
+          "F3": null,
+          "F4": null,
+          "F5": 864770320
+        }
+      }
+    ]
+  },
+  "budget": {
+    "env_calls_per_family": 6,
+    "total_env_calls": 36
+  },
+  "boundary": "scoped to 0520 frozen family domain; not G3 gain, not third-generation compounding, not open domain"
+}

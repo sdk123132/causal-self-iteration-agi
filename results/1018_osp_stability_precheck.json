@@ -1,0 +1,41 @@
+{
+  "config": {
+    "arms": [
+      "osp",
+      "c2"
+    ],
+    "boot_B": 10000,
+    "imports_driver": false,
+    "k_seeds": 3,
+    "m_seeds": 300,
+    "mc_base_seed": 932001,
+    "n_templates": 400,
+    "r_replicates": 100,
+    "s1_threshold": 2
+  },
+  "frozen_inputs": {
+    "path": "results/1013_osp_frozen_inputs_v4.json",
+    "sha256": "67c92aefc7b3f05963c6d514bad6cff9a468821b2729db0e5db66c65be8062e3"
+  },
+  "hard_gate": {
+    "rule": "判词通过概率 P(S1)、P(S2)、P(S1∧S2) 均既非 0 也非 1",
+    "verdict": "DISCRIMINATION_GATE_PASS"
+  },
+  "p_s1": 0.85,
+  "p_s1_and_s2": 0.3,
+  "p_s2": 0.31,
+  "per_seed_delta": {
+    "max": 7,
+    "mean": 1.9533,
+    "min": -4,
+    "p_gt_0": 0.7467
+  },
+  "pooled_delta": {
+    "max": 8,
+    "mean": 2.51,
+    "min": -3,
+    "p_gt_0": 0.81
+  },
+  "schema": "a_1018_osp_stability_precheck_v1",
+  "unit": "1018 A-OSP D2 稳定性预注册（C-38）"
+}

@@ -1,0 +1,144 @@
+{
+ "anchors": {
+  "b3_run1_sha256": "8bc91547cfa8dca010145b1e142bab9a41c2f078d1b355e7b1238f2e5db74869",
+  "manifest0496_sha256": "1620b045801c5c90bbf548c691a338f5aea9919916b1d6f4e8af28dc8e0a7e44",
+  "static_gate_sha256": "4d529a3711dc415503af5c2c9409306ff7b16d287b7da68051cb324c17c5dda5"
+ },
+ "approved": true,
+ "blocking": 0,
+ "blocks": [],
+ "checks": [
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S1_no_answer_feature_literals",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S2_no_sse_recompute",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S3_trees_bound_as_constants",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S4_equal_budget_counts",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S5_verdict_tree_frozen",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S6_doc0497_forbids_answer_features",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S7_doc0497_evaluator_protection",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S8_contract_red_state_raises",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S9_driver_no_writes",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "detail": "",
+   "name": "S10_family_sets_pairwise_disjoint",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "",
+   "name": "I1_tree_sha256_independent",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "{\"H-P3-10\": \"ok\", \"H-P3-8\": \"ok\", \"H-P4-7\": \"ok\", \"H-P4-9\": \"ok\", \"H-P5-115\": \"ok\", \"H-P5-92\": \"ok\"}",
+   "name": "I2_per_family_independent_recompute",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "G0=124658096283 G1=124636268763 G2=7271713638",
+   "name": "I3_total_sse_strict_decreasing",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "",
+   "name": "I4_totals_match_frozen_manifest",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "budget={'env_calls': 104, 'from_json_calls': 0, 'modify_calls': 48, 'replay_calls': 48} gate.M9=True",
+   "name": "I5_budget_frozen",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "",
+   "name": "I6_ablation_gain_vanishes",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "status=TRUSTED_GATE_STATIC_PASS",
+   "name": "I7_static_gate_consumed",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "sha=3879b3a3bea6…",
+   "name": "I8_driver_sha256_matches_0498_disclosure",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "sha=65f44bccb9c7…",
+   "name": "I9_contract_sha256_matches_0498_disclosure",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "detail": "",
+   "name": "I10_no_src_or_existing_tests_modified",
+   "ok": true
+  }
+ ],
+ "date": "2026-12-01",
+ "non_blocking": 0,
+ "non_blocks": [],
+ "reviewers": 2,
+ "schema": "causal-rsi-0499-g5a-driver-static-review-v2",
+ "subject": {
+  "contract_sha256": "65f44bccb9c78ad8bc57bfdd9c6bd10c403350875dfc29da4fd4406fe1f81bc4",
+  "driver_sha256": "3879b3a3bea64ac804aba91be5a49c5a750348aac86f504064aab13c03e4c0bb"
+ },
+ "supersedes_v1": "results/0499_g5a_driver_static_review.json (v1 preserved; v1 had 2 predicate-path bugs on I5/I7)",
+ "unit": "M7-5a.G5A-MIN-02",
+ "verdict": "PREREG_REVIEW_PASS"
+}

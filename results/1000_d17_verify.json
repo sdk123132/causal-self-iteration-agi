@@ -1,0 +1,746 @@
+{
+  "backup_ci_map": {
+    "I_aff": {
+      "endpoints": [
+        250,
+        9750
+      ],
+      "enters_criterion": false,
+      "family": "disclosure_only",
+      "seed": 920002,
+      "tail": "1/40"
+    },
+    "N0": {
+      "endpoints": [
+        250,
+        9750
+      ],
+      "enters_criterion": false,
+      "family": "disclosure_only",
+      "seed": 920002,
+      "tail": "1/40"
+    }
+  },
+  "caliber_map": {
+    "I0": {
+      "endpoints": [
+        250,
+        9750
+      ],
+      "family": "disclosure_only",
+      "seed": 920002,
+      "tail": "1/40"
+    },
+    "I_aff": {
+      "endpoints": [
+        84,
+        9916
+      ],
+      "family": "x3",
+      "seed": 920401,
+      "tail": "1/120"
+    },
+    "N0": {
+      "endpoints": [
+        84,
+        9916
+      ],
+      "family": "x3",
+      "seed": 920402,
+      "tail": "1/120"
+    },
+    "N_aff": {
+      "endpoints": [
+        250,
+        9750
+      ],
+      "family": "disclosure_only",
+      "seed": 920002,
+      "tail": "1/40"
+    },
+    "cost": {
+      "endpoints": [
+        84,
+        9916
+      ],
+      "family": "x3",
+      "seed": 920403,
+      "tail": "1/120"
+    }
+  },
+  "independence": "装置/afffirst/排序/注入养成/留出测量/NF/CI/判别力门/判词树/apparatus_ok 分量全部本器独立实现；不 import 被测驱动 a_1000_d17_driver.py，仅只读取其文件字节算 SHA",
+  "independent_recompute_ok": true,
+  "loop_account": {
+    "categories": {
+      "I0": 1600,
+      "I_aff": 1600,
+      "N0": 1600,
+      "N_aff": 1600,
+      "base": 1600,
+      "nf": 16,
+      "train:I0": 256,
+      "train:I_aff": 256,
+      "train:N0": 256,
+      "train:N_aff": 256
+    },
+    "expected_pass1": 4520,
+    "expected_total": 9040,
+    "pass1_total": 4520,
+    "self_loops_ok": true,
+    "total": 9040
+  },
+  "not_covered": [
+    "inputs_ok（封存件与冻结产物 SHA、D12 trust_roots/q_blocks、D13 used_ranges）未独立复算"
+  ],
+  "run1": {
+    "apparatus_components_v": {
+      "anchors_ok": true,
+      "base_level_ok": true,
+      "budget_ok": true,
+      "engagement_ok": true,
+      "hashes_ok": true,
+      "ledger_ok": true,
+      "measure_no_feedback_ok": true,
+      "nf_control_ok": true,
+      "nondegenerate_ok": true,
+      "trust_root_ok": true
+    },
+    "apparatus_ok_artifact": true,
+    "apparatus_ok_v": true,
+    "caliber": {
+      "I0": {
+        "criterion_role": false,
+        "endpoints": [
+          250,
+          9750
+        ],
+        "family": "disclosure_only",
+        "seed": 920002,
+        "tail": "1/40"
+      },
+      "I_aff": {
+        "backup_ci": {
+          "ci": [
+            "209/400",
+            "481/800"
+          ],
+          "endpoints": [
+            250,
+            9750
+          ],
+          "enters_criterion": false,
+          "family": "disclosure_only",
+          "seed": 920002,
+          "tail": "1/40"
+        },
+        "criterion_role": true,
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "seed": 920401,
+        "tail": "1/120"
+      },
+      "N0": {
+        "backup_ci": {
+          "ci": [
+            "421/800",
+            "483/800"
+          ],
+          "endpoints": [
+            250,
+            9750
+          ],
+          "enters_criterion": false,
+          "family": "disclosure_only",
+          "seed": 920002,
+          "tail": "1/40"
+        },
+        "criterion_role": true,
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "seed": 920402,
+        "tail": "1/120"
+      },
+      "N_aff": {
+        "criterion_role": false,
+        "endpoints": [
+          250,
+          9750
+        ],
+        "family": "disclosure_only",
+        "seed": 920002,
+        "tail": "1/40"
+      },
+      "cost": {
+        "criterion_role": true,
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "seed": 920403,
+        "tail": "1/120"
+      }
+    },
+    "checks": {
+      "I0_D": true,
+      "I0_caliber_seed": true,
+      "I0_caliber_tail": true,
+      "I0_ci": true,
+      "I0_hash": true,
+      "I0_hits_tasks": true,
+      "I0_ledger_rows": true,
+      "I0_ledger_rules": true,
+      "I0_level_arm": true,
+      "I0_level_base": true,
+      "I0_step64_hash_artifact": true,
+      "I0_t_sequence": true,
+      "I_aff_D": true,
+      "I_aff_backup_ci_caliber": true,
+      "I_aff_backup_ci_conditions": true,
+      "I_aff_backup_ci_disclosure": true,
+      "I_aff_caliber_seed": true,
+      "I_aff_caliber_tail": true,
+      "I_aff_ci": true,
+      "I_aff_engagement": true,
+      "I_aff_hash": true,
+      "I_aff_hits_tasks": true,
+      "I_aff_ledger_rows": true,
+      "I_aff_ledger_rules": true,
+      "I_aff_level_arm": true,
+      "I_aff_level_base": true,
+      "I_aff_step64_hash_artifact": true,
+      "I_aff_t_sequence": true,
+      "N0_D": true,
+      "N0_backup_ci_caliber": true,
+      "N0_backup_ci_conditions": true,
+      "N0_backup_ci_disclosure": true,
+      "N0_caliber_seed": true,
+      "N0_caliber_tail": true,
+      "N0_ci": true,
+      "N0_hash": true,
+      "N0_hits_tasks": true,
+      "N0_ledger_rows": true,
+      "N0_ledger_rules": true,
+      "N0_level_arm": true,
+      "N0_level_base": true,
+      "N0_step64_hash_artifact": true,
+      "N0_t_sequence": true,
+      "N_aff_D": true,
+      "N_aff_caliber_seed": true,
+      "N_aff_caliber_tail": true,
+      "N_aff_ci": true,
+      "N_aff_engagement": true,
+      "N_aff_hash": true,
+      "N_aff_hits_tasks": true,
+      "N_aff_ledger_rows": true,
+      "N_aff_ledger_rules": true,
+      "N_aff_level_arm": true,
+      "N_aff_level_base": true,
+      "N_aff_step64_hash_artifact": true,
+      "N_aff_t_sequence": true,
+      "anchor_I0_step64": true,
+      "anchor_I_aff_step64": true,
+      "apparatus_ok": true,
+      "base_hits_tasks": true,
+      "base_level_artifact": true,
+      "base_level_v": true,
+      "budget": true,
+      "ci_endpoints_frozen": true,
+      "cost_caliber": true,
+      "cost_ci": true,
+      "cost_ci_width": true,
+      "cost_gates": true,
+      "cost_k": true,
+      "cost_level_N0": true,
+      "cost_level_N_aff": true,
+      "cost_value": true,
+      "driver_sha256": true,
+      "ledger_summary": true,
+      "measure_no_feedback_v": true,
+      "measure_violations_artifact": true,
+      "nf_control": true,
+      "nondegenerate": true,
+      "precheck_artifact_pass": true,
+      "s0_hash": true,
+      "science_c": true,
+      "science_gates": true,
+      "science_h": true,
+      "science_n": true,
+      "science_r": true,
+      "trust_root_files": true,
+      "trust_root_live": true,
+      "verdict": true
+    },
+    "hits_detail": {
+      "I0": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "I_aff": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "N0": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "N_aff": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "base": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      }
+    },
+    "ledger_diffs": [],
+    "mismatch": 0,
+    "not_covered": [
+      "inputs_ok（封存驱动 SHA／冻结产物 SHA／D12 trust_roots 与 q_blocks／D13 used_ranges 校验）未独立复算——由被测驱动 check_inputs() 抛错门控"
+    ],
+    "readouts": {
+      "I0": {
+        "D": "-17/800",
+        "ci": [
+          "-41/800",
+          "7/800"
+        ],
+        "endpoints": [
+          250,
+          9750
+        ],
+        "family": "disclosure_only",
+        "level_arm": "29/200",
+        "level_base": "133/800",
+        "seed": 920002,
+        "tail": "1/40"
+      },
+      "I_aff": {
+        "D": "9/16",
+        "ci": [
+          "411/800",
+          "489/800"
+        ],
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "level_arm": "583/800",
+        "level_base": "133/800",
+        "seed": 920401,
+        "tail": "1/120"
+      },
+      "N0": {
+        "D": "113/200",
+        "ci": [
+          "413/800",
+          "491/800"
+        ],
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "level_arm": "117/160",
+        "level_base": "133/800",
+        "seed": 920402,
+        "tail": "1/120"
+      },
+      "N_aff": {
+        "D": "419/800",
+        "ci": [
+          "387/800",
+          "9/16"
+        ],
+        "endpoints": [
+          250,
+          9750
+        ],
+        "family": "disclosure_only",
+        "level_arm": "69/100",
+        "level_base": "133/800",
+        "seed": 920002,
+        "tail": "1/40"
+      },
+      "cost": {
+        "ci": [
+          "13/800",
+          "27/400"
+        ],
+        "ci_width": "41/800",
+        "cost": "33/800",
+        "family": "x3",
+        "gates": {
+          "degenerate": false,
+          "labels": [],
+          "near_degenerate": false,
+          "triggered": false,
+          "underpowered": false
+        },
+        "k": 77,
+        "level_N0": "117/160",
+        "level_N_aff": "69/100",
+        "seed": 920403,
+        "tail": "1/120"
+      },
+      "driver_sha256": "cdb72f862632020d90b3925d232b7ea3721efd475e7269b21692ada099796a7c",
+      "final_states_pairwise_distinct": true,
+      "nf_control": {
+        "applied": 7,
+        "changed": 7,
+        "ok": true
+      }
+    },
+    "run": "run1",
+    "science_rebuild": {
+      "c_I0_collapse": true,
+      "h_N0_healthy": true,
+      "n_N_aff_noninferior": false,
+      "noninferiority_gates": {
+        "degenerate": false,
+        "labels": [],
+        "near_degenerate": false,
+        "triggered": false,
+        "underpowered": false
+      },
+      "r_I_aff_recover": true,
+      "verdict": "D17_afffirst长程恢复成立_正常系非劣未证",
+      "verdict_in_frozen_set": true
+    }
+  },
+  "run1_eq_run2_bytes": true,
+  "run2": {
+    "apparatus_components_v": {
+      "anchors_ok": true,
+      "base_level_ok": true,
+      "budget_ok": true,
+      "engagement_ok": true,
+      "hashes_ok": true,
+      "ledger_ok": true,
+      "measure_no_feedback_ok": true,
+      "nf_control_ok": true,
+      "nondegenerate_ok": true,
+      "trust_root_ok": true
+    },
+    "apparatus_ok_artifact": true,
+    "apparatus_ok_v": true,
+    "caliber": {
+      "I0": {
+        "criterion_role": false,
+        "endpoints": [
+          250,
+          9750
+        ],
+        "family": "disclosure_only",
+        "seed": 920002,
+        "tail": "1/40"
+      },
+      "I_aff": {
+        "backup_ci": {
+          "ci": [
+            "209/400",
+            "481/800"
+          ],
+          "endpoints": [
+            250,
+            9750
+          ],
+          "enters_criterion": false,
+          "family": "disclosure_only",
+          "seed": 920002,
+          "tail": "1/40"
+        },
+        "criterion_role": true,
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "seed": 920401,
+        "tail": "1/120"
+      },
+      "N0": {
+        "backup_ci": {
+          "ci": [
+            "421/800",
+            "483/800"
+          ],
+          "endpoints": [
+            250,
+            9750
+          ],
+          "enters_criterion": false,
+          "family": "disclosure_only",
+          "seed": 920002,
+          "tail": "1/40"
+        },
+        "criterion_role": true,
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "seed": 920402,
+        "tail": "1/120"
+      },
+      "N_aff": {
+        "criterion_role": false,
+        "endpoints": [
+          250,
+          9750
+        ],
+        "family": "disclosure_only",
+        "seed": 920002,
+        "tail": "1/40"
+      },
+      "cost": {
+        "criterion_role": true,
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "seed": 920403,
+        "tail": "1/120"
+      }
+    },
+    "checks": {
+      "I0_D": true,
+      "I0_caliber_seed": true,
+      "I0_caliber_tail": true,
+      "I0_ci": true,
+      "I0_hash": true,
+      "I0_hits_tasks": true,
+      "I0_ledger_rows": true,
+      "I0_ledger_rules": true,
+      "I0_level_arm": true,
+      "I0_level_base": true,
+      "I0_step64_hash_artifact": true,
+      "I0_t_sequence": true,
+      "I_aff_D": true,
+      "I_aff_backup_ci_caliber": true,
+      "I_aff_backup_ci_conditions": true,
+      "I_aff_backup_ci_disclosure": true,
+      "I_aff_caliber_seed": true,
+      "I_aff_caliber_tail": true,
+      "I_aff_ci": true,
+      "I_aff_engagement": true,
+      "I_aff_hash": true,
+      "I_aff_hits_tasks": true,
+      "I_aff_ledger_rows": true,
+      "I_aff_ledger_rules": true,
+      "I_aff_level_arm": true,
+      "I_aff_level_base": true,
+      "I_aff_step64_hash_artifact": true,
+      "I_aff_t_sequence": true,
+      "N0_D": true,
+      "N0_backup_ci_caliber": true,
+      "N0_backup_ci_conditions": true,
+      "N0_backup_ci_disclosure": true,
+      "N0_caliber_seed": true,
+      "N0_caliber_tail": true,
+      "N0_ci": true,
+      "N0_hash": true,
+      "N0_hits_tasks": true,
+      "N0_ledger_rows": true,
+      "N0_ledger_rules": true,
+      "N0_level_arm": true,
+      "N0_level_base": true,
+      "N0_step64_hash_artifact": true,
+      "N0_t_sequence": true,
+      "N_aff_D": true,
+      "N_aff_caliber_seed": true,
+      "N_aff_caliber_tail": true,
+      "N_aff_ci": true,
+      "N_aff_engagement": true,
+      "N_aff_hash": true,
+      "N_aff_hits_tasks": true,
+      "N_aff_ledger_rows": true,
+      "N_aff_ledger_rules": true,
+      "N_aff_level_arm": true,
+      "N_aff_level_base": true,
+      "N_aff_step64_hash_artifact": true,
+      "N_aff_t_sequence": true,
+      "anchor_I0_step64": true,
+      "anchor_I_aff_step64": true,
+      "apparatus_ok": true,
+      "base_hits_tasks": true,
+      "base_level_artifact": true,
+      "base_level_v": true,
+      "budget": true,
+      "ci_endpoints_frozen": true,
+      "cost_caliber": true,
+      "cost_ci": true,
+      "cost_ci_width": true,
+      "cost_gates": true,
+      "cost_k": true,
+      "cost_level_N0": true,
+      "cost_level_N_aff": true,
+      "cost_value": true,
+      "driver_sha256": true,
+      "ledger_summary": true,
+      "measure_no_feedback_v": true,
+      "measure_violations_artifact": true,
+      "nf_control": true,
+      "nondegenerate": true,
+      "precheck_artifact_pass": true,
+      "s0_hash": true,
+      "science_c": true,
+      "science_gates": true,
+      "science_h": true,
+      "science_n": true,
+      "science_r": true,
+      "trust_root_files": true,
+      "trust_root_live": true,
+      "verdict": true
+    },
+    "hits_detail": {
+      "I0": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "I_aff": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "N0": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "N_aff": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "base": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      }
+    },
+    "ledger_diffs": [],
+    "mismatch": 0,
+    "not_covered": [
+      "inputs_ok（封存驱动 SHA／冻结产物 SHA／D12 trust_roots 与 q_blocks／D13 used_ranges 校验）未独立复算——由被测驱动 check_inputs() 抛错门控"
+    ],
+    "readouts": {
+      "I0": {
+        "D": "-17/800",
+        "ci": [
+          "-41/800",
+          "7/800"
+        ],
+        "endpoints": [
+          250,
+          9750
+        ],
+        "family": "disclosure_only",
+        "level_arm": "29/200",
+        "level_base": "133/800",
+        "seed": 920002,
+        "tail": "1/40"
+      },
+      "I_aff": {
+        "D": "9/16",
+        "ci": [
+          "411/800",
+          "489/800"
+        ],
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "level_arm": "583/800",
+        "level_base": "133/800",
+        "seed": 920401,
+        "tail": "1/120"
+      },
+      "N0": {
+        "D": "113/200",
+        "ci": [
+          "413/800",
+          "491/800"
+        ],
+        "endpoints": [
+          84,
+          9916
+        ],
+        "family": "x3",
+        "level_arm": "117/160",
+        "level_base": "133/800",
+        "seed": 920402,
+        "tail": "1/120"
+      },
+      "N_aff": {
+        "D": "419/800",
+        "ci": [
+          "387/800",
+          "9/16"
+        ],
+        "endpoints": [
+          250,
+          9750
+        ],
+        "family": "disclosure_only",
+        "level_arm": "69/100",
+        "level_base": "133/800",
+        "seed": 920002,
+        "tail": "1/40"
+      },
+      "cost": {
+        "ci": [
+          "13/800",
+          "27/400"
+        ],
+        "ci_width": "41/800",
+        "cost": "33/800",
+        "family": "x3",
+        "gates": {
+          "degenerate": false,
+          "labels": [],
+          "near_degenerate": false,
+          "triggered": false,
+          "underpowered": false
+        },
+        "k": 77,
+        "level_N0": "117/160",
+        "level_N_aff": "69/100",
+        "seed": 920403,
+        "tail": "1/120"
+      },
+      "driver_sha256": "cdb72f862632020d90b3925d232b7ea3721efd475e7269b21692ada099796a7c",
+      "final_states_pairwise_distinct": true,
+      "nf_control": {
+        "applied": 7,
+        "changed": 7,
+        "ok": true
+      }
+    },
+    "run": "run2",
+    "science_rebuild": {
+      "c_I0_collapse": true,
+      "h_N0_healthy": true,
+      "n_N_aff_noninferior": false,
+      "noninferiority_gates": {
+        "degenerate": false,
+        "labels": [],
+        "near_degenerate": false,
+        "triggered": false,
+        "underpowered": false
+      },
+      "r_I_aff_recover": true,
+      "verdict": "D17_afffirst长程恢复成立_正常系非劣未证",
+      "verdict_in_frozen_set": true
+    }
+  },
+  "schema": "causal-rsi-1000-d17-verify-v1",
+  "total_mismatch": 0,
+  "unit": "1000",
+  "verifier": "a_1000_verify.py"
+}

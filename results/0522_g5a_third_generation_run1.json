@@ -1,0 +1,110 @@
+{
+  "schema": "causal-rsi-0522-g5a-third-generation-run-v1",
+  "unit": "M7-5a.G5A-MIN-07",
+  "prereg_doc": "docs/0522_预注册_G5a第三代复合G3树生长与正式双跑_2026-12-01.md",
+  "g3_tree": {
+    "leaf": "4"
+  },
+  "g3_tree_sha256": "890e6b51f247800af5b63e46cfe44709bd1bfaa879a7e34fd4378b213134faa1",
+  "arm_scores": {
+    "G0_frozen": {
+      "H3-P5-30": {
+        "point": 3,
+        "score": "0",
+        "label": "3"
+      },
+      "H3-P5-40": {
+        "point": 3,
+        "score": "0",
+        "label": "3"
+      },
+      "H3-P5-50": {
+        "point": 3,
+        "score": "0",
+        "label": "3"
+      }
+    },
+    "G1": {
+      "H3-P5-30": {
+        "point": 3,
+        "score": "0",
+        "label": "NONE"
+      },
+      "H3-P5-40": {
+        "point": 3,
+        "score": "0",
+        "label": "NONE"
+      },
+      "H3-P5-50": {
+        "point": 3,
+        "score": "0",
+        "label": "NONE"
+      }
+    },
+    "G2": {
+      "H3-P5-30": {
+        "point": 3,
+        "score": "0",
+        "label": "NONE"
+      },
+      "H3-P5-40": {
+        "point": 3,
+        "score": "0",
+        "label": "NONE"
+      },
+      "H3-P5-50": {
+        "point": 3,
+        "score": "0",
+        "label": "NONE"
+      }
+    },
+    "G3": {
+      "H3-P5-30": {
+        "point": 4,
+        "score": "0",
+        "label": "4"
+      },
+      "H3-P5-40": {
+        "point": 4,
+        "score": "0",
+        "label": "4"
+      },
+      "H3-P5-50": {
+        "point": 4,
+        "score": "0",
+        "label": "4"
+      }
+    },
+    "g3_fallback_ablation": {
+      "H3-P5-30": {
+        "point": 3,
+        "score": "0",
+        "label": "NONE"
+      },
+      "H3-P5-40": {
+        "point": 3,
+        "score": "0",
+        "label": "NONE"
+      },
+      "H3-P5-50": {
+        "point": 3,
+        "score": "0",
+        "label": "NONE"
+      }
+    }
+  },
+  "totals": {
+    "G0_frozen": "0",
+    "G1": "0",
+    "G2": "0",
+    "G3": "0",
+    "g3_fallback_ablation": "0"
+  },
+  "checks": {
+    "two_generation_strict": false,
+    "three_generation_gain": false,
+    "g3_tree_grown": true
+  },
+  "verdict": "APPARATUS_FAIL",
+  "predicted_verdict": "APPARATUS_FAIL"
+}

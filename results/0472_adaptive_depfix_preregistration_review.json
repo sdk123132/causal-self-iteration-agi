@@ -1,0 +1,130 @@
+{
+ "approved": false,
+ "axis_reviews": {
+  "implementation": {
+   "approved": false,
+   "blocking": 1,
+   "final_result": "1/0",
+   "non_blocking": 0,
+   "summary": "v3 closes short-lock mapping, complete glob collection and fail-closed absence classification, R4 derived-driver dependency, direct-helper filtering, wide trace/ledger absence, P5 ast_diff 39/36 to 38/35 correction, and compile ordering. Blocking: the 0472 document binds the v3 manifest while still requiring a no-_v3 v2 path and rejecting any 0472 _v3 path; the builder's legacy-check alias does not resolve the frozen-spec contradiction."
+  },
+  "specification": {
+   "approved": false,
+   "blocking": 1,
+   "final_result": "1/0",
+   "non_blocking": 0,
+   "summary": "v1/v2 drafts are preserved, P5 remains within five patch IDs, 38 mappings are unchanged, wide trace/ledger absence is frozen, and preregistration-only scope plus algorithm/budget/trust/history/G5 boundaries pass. Blocking: document lines 100-101 and 192 prohibit the exact v3 manifest bound at lines 42 and 63-64; this must be corrected in a new numbered preregistration, not by editing 0472."
+  }
+ },
+ "artifacts": {
+  "builders": [
+   {
+    "bytes": 34167,
+    "path": "logs/automation/m7_4i_89_depfix_manifest_builder.py",
+    "sha256": "79f8c0f2c66512109e73bc3d9e4384827309a3ee8255c9ccaf76d903dad3d71f"
+   },
+   {
+    "bytes": 37981,
+    "path": "logs/automation/m7_4i_89_depfix_manifest_builder_v2.py",
+    "sha256": "4d8b3d0fdbe424d5a8340d3977ff9b5cb50253f83d190c07bdfcab5d9412903e"
+   },
+   {
+    "bytes": 39301,
+    "path": "logs/automation/m7_4i_89_depfix_manifest_builder_v3.py",
+    "sha256": "53e6ef07f39345cd6441e416d65d51f3fd9ab990a4f3500b6656a795cde4ee15"
+   }
+  ],
+  "manifests": [
+   {
+    "bytes": 322632,
+    "path": "results/0472_adaptive_depfix_preregistration_manifest.json",
+    "sha256": "3f3e6ccefcefa0fb14034b0feb063cf292a3ee02bdf0953d5aa1e9e463071fa5"
+   },
+   {
+    "bytes": 379486,
+    "path": "results/0472_adaptive_depfix_preregistration_manifest_v2.json",
+    "sha256": "846afeda99c5b238114cb5df8babc62c06b238a59adb94198342c1457d47e742"
+   },
+   {
+    "bytes": 379560,
+    "path": "results/0472_adaptive_depfix_preregistration_manifest_v3.json",
+    "sha256": "5da5031a6a1262340cfbf19ee3a977d1913442ea3432b8eb7f3595610ad1ec9e"
+   }
+  ]
+ },
+ "blocking": 2,
+ "final_blocker": "0472 binds results/0472_adaptive_depfix_preregistration_manifest_v3.json but also freezes failure for any 0472 _v3 manifest path and describes the prereg manifest as a no-_v3 v2 path. Both independent axes require a new numbered correction; 0472 is not approved.",
+ "git": {
+  "committed": false,
+  "pushed": false,
+  "staged_files": 0,
+  "status_entries": 432
+ },
+ "mechanical_checks": {
+  "absence_glob_nonempty_matches": 0,
+  "active_literal_replacements": 35,
+  "added_contract_tests_sha256": "f79cb00d2609ca252557233feb17350a9dfd9f7150b1ff64c5089a7eefb3b152",
+  "contract_seal_fields": 19,
+  "direct_helper_filter_exact": true,
+  "expected_boolean_keys": 65,
+  "failure_artifacts": 18,
+  "full_expected_passed_cases": 47,
+  "function_dependency_rows": 14,
+  "inactive_literal_replacements": 3,
+  "literal_replacement_rows": 38,
+  "path_classes": [
+   "existing_anchor",
+   "prereg_manifest",
+   "future_output",
+   "temp_output_name",
+   "directory",
+   "glob_pattern",
+   "absence_glob",
+   "sentinel_absent",
+   "source_guard_literal"
+  ],
+  "path_dependency_rows": 236,
+  "preseal_expected_passed_cases": 35,
+  "preseal_node_ids": 14,
+  "preserved_artifacts": 33,
+  "r4_derived_driver_dependency": true,
+  "src_inventory_files": 47,
+  "trace_partial_inputs": 16,
+  "trace_partial_subset_of_failure_artifacts": true,
+  "unresolved_path_fragments": 0,
+  "wide_trace_ledger_absence_frozen": true
+ },
+ "non_blocking": 0,
+ "prereg_doc": {
+  "bytes": 21723,
+  "path": "docs/0472_更正预注册_函数级依赖预演与顺序封存协议_2026-11-29.md",
+  "sha256": "cdcebf5499b5e66e478b2ac8a65a4b8471cb4aa528a9bd45f39d35176ac9b91b"
+ },
+ "process_deviations": [
+  "Task prompt remained at 0446/0447; repository breakpoint 0471/0472 took precedence and the drift was reported.",
+  "Heartbeat intervals exceeded five minutes during drafting/review (notably 06:37-06:53 and 06:54-07:05); the lock token was not taken over.",
+  "v1 failed before manifest write on constant-evaluation order, fixture closure, O1 minimum dependency and f-string domain issues; each failure was distinct and zero-write.",
+  "v1 independent review blocked short-lock mapping, glob coverage/absence classification and R4 dependency; v1 artifacts were preserved.",
+  "v2 independent review blocked direct-helper semantics, wide trace/ledger absence and inherited ast_diff text; v2 artifacts were preserved.",
+  "v3 independent review found the final document/manifest version contradiction; 0472 is not approved and 0473 did not create a driver or contract."
+ ],
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0472-depfix-preregistration-review-v1",
+ "scope": "PREREGISTRATION_ONLY",
+ "verdict": "PREREG_REVIEW_BLOCKED",
+ "zero_execution": {
+  "environment_calls": 0,
+  "formal_review_created": false,
+  "formal_runs": 0,
+  "full_pytest_run": 0,
+  "g5_started": false,
+  "new_contract_created": false,
+  "new_driver_created": false,
+  "self_modify_once_calls": 0,
+  "tests_run": 0
+ }
+}

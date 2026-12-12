@@ -1,0 +1,102 @@
+{
+ "approved": true,
+ "axis_reviews": {
+  "implementation": {
+   "approved": true,
+   "blocking": 0,
+   "final_result": "0/0",
+   "non_blocking": 0
+  },
+  "specification": {
+   "approved": true,
+   "blocking": 0,
+   "final_result": "0/0",
+   "non_blocking": 0
+  }
+ },
+ "baseline_contract": {
+  "bytes": 35195,
+  "path": "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "b8c2b3fecf1d140f219bc335e4fb83a3a00c379fd48e883c44e63ad70eaf0466"
+ },
+ "baseline_driver": {
+  "bytes": 72073,
+  "path": "logs/automation/m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "d4434d90af4ae3e72d92010a4e8d4a5502c3813d0f193d846ffff8db61bd346b"
+ },
+ "blocking": 0,
+ "draft_manifests": [
+  {
+   "bytes": 20646,
+   "path": "results/0466_adaptive_redfirst_preregistration_manifest.json",
+   "sha256": "335a16c2f17611a6bd838a37d1f2e97ba3c9a35372e650e1cebff46fd06c17ce"
+  },
+  {
+   "bytes": 20893,
+   "path": "results/0466_adaptive_redfirst_preregistration_manifest_v2.json",
+   "sha256": "ec60ab6c88b61587fa69861b81764e9d55e2a3fb4303cfd902c8495759e0338d"
+  }
+ ],
+ "git": {
+  "committed": false,
+  "pushed": false,
+  "staged_files": 0,
+  "status_entries_before_review": 408
+ },
+ "manifest_builder": {
+  "bytes": 14706,
+  "path": "logs/automation/m7_4i_83_redfirst_manifest_builder.py",
+  "sha256": "d431157c4cabd7b38dcff3ae6887f66ea86246e1b4089608354f0cfae953d8d9"
+ },
+ "mechanical_checks": {
+  "active_literal_replacements": 38,
+  "added_contract_tests_sha256": "f79cb00d2609ca252557233feb17350a9dfd9f7150b1ff64c5089a7eefb3b152",
+  "contract_seal_fields": 19,
+  "expected_boolean_keys": 65,
+  "failure_log_sha256": "f27b76b210779738a4921f7c1b1a27f1a75a11f1ba21be54b8a8c1ac1a1f8937",
+  "full_expected_passed_cases": 47,
+  "implementation_paths_present": 0,
+  "inactive_literal_replacements": 3,
+  "literal_replacement_rows": 41,
+  "preseal_expected_passed_cases": 35,
+  "preseal_node_ids": 14,
+  "preserved_artifacts": 14,
+  "src_py_count": 47,
+  "tests_py_count": 80
+ },
+ "non_blocking": 0,
+ "prereg_doc": {
+  "bytes": 19220,
+  "path": "docs/0466_更正预注册_先契约后驱动红态顺序封存协议_2026-11-29.md",
+  "sha256": "bf266e94e6ca428621e0807fe8863bcb47c09f2759fc8835c3ed729390f936dc"
+ },
+ "prereg_manifest": {
+  "bytes": 21079,
+  "path": "results/0466_adaptive_redfirst_preregistration_manifest_v3.json",
+  "sha256": "6a4f24c7a4c8be47dcec87cbf0be666c3cba8ef2105d8b149774edc657ca5897"
+ },
+ "process_deviations": [
+  "Task prompt remained at 0446/0447; repository breakpoint 0465/0466 took precedence and the drift was reported.",
+  "The manifest builder failed before any manifest write on three validation checks: absent intermediate old literals, missing direct schema mapping, and duplicate target values caused by explicitly inactive audit rows. The protocol was corrected to 38 active plus 3 inactive rows with direct schema mapping; no experiment was run.",
+  "Independent review found a wrong _v4 manifest path in v1 and a three-character omission in the transcribed 0465 log SHA in v2. Both drafts were preserved and final binding moved to v3."
+ ],
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0466-redfirst-preregistration-review-v1",
+ "scope": "PREREGISTRATION_ONLY",
+ "verdict": "PREREGISTERED_NOT_EXECUTED",
+ "zero_execution": {
+  "environment_calls": 0,
+  "formal_review_created": false,
+  "formal_runs": 0,
+  "full_pytest_run": 0,
+  "g5_started": false,
+  "new_contract_created": false,
+  "new_driver_created": false,
+  "self_modify_once_calls": 0,
+  "tests_run": 0
+ }
+}

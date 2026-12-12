@@ -1,0 +1,72 @@
+{
+ "schema": "causal-rsi-0483-platform-conflict-preregistration-review-v1",
+ "unit": "M7-4i.99",
+ "pipeline_shift": 75,
+ "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "verdict": "PLATFORM_PREREG_BLOCKED",
+ "approved": false,
+ "implementation_approved": false,
+ "blocking": 10,
+ "non_blocking": 3,
+ "reviewers": 2,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "doc": {
+  "path": "docs/0483_更正预注册_平台执行面冲突与剩余阻断_2026-11-29.md",
+  "bytes": 10304,
+  "sha256": "0d5f4e1be99a369690662814dd2df37e2b5c964b813f9ab2618089dc510d01ab"
+ },
+ "manifest": {
+  "path": "results/0483_platform_conflict_preregistration_manifest.json",
+  "bytes": 29757,
+  "sha256": "6f1d528cea2db11c84385543d7bdf340be0a292a21d1e1593ced3b25fb4c3029"
+ },
+ "builder": {
+  "path": "logs/automation/m7_4i_99_build_platform_conflict_manifest.py",
+  "bytes": 8653,
+  "sha256": "072f903e789f8a92c0bebf090a8b6b3755762b38dc64ec62cf00dc0320a52420"
+ },
+ "axes": [
+  {
+   "axis": "implementation",
+   "blocking": 10,
+   "non_blocking": 1,
+   "approved": false,
+   "summary": "P0-P8成立；P9根因成立但真实入口顺序表述误报；门finally二次资源读取会吞掉结构化资源判词。未偷换授权，维持平台/授权阻断。",
+   "findings": [
+    "P0-P8成立。",
+    "P9成立：0482门validate_anchors从无trust_roots字段的0474清单取值，单独调用会抛KeyError。",
+    "P9“真实入口先抛”误报：S100先触发P1资源API冲突。",
+    "finally在resources_after为空时再次resource_snapshot，可能吞掉P1结构化判词，属漏报。",
+    "当前不实现源于前置平台/授权阻断，不是预注册自相矛盾。"
+   ],
+   "recommendation": "维持PLATFORM_PREREG_BLOCKED；owner选择A/B/C。若选A须另号补列资源、锁及只读冻结函数解冻授权，并冻结见证/适配契约后双轴复审。"
+  },
+  {
+   "axis": "specification",
+   "blocking": 0,
+   "non_blocking": 2,
+   "approved": false,
+   "summary": "阻断判词恰当，未跳越门序或降低6GiB/JOBS/STOP/封存/双轴/科学判据；A/B需owner新增授权。",
+   "findings": [
+    "PLATFORM_PREREG_BLOCKED恰当：授权面尚未闭合，未跳越G1→G5。",
+    "A/B须owner新增授权；C无需新增授权，但停止正式链仍应由owner决定。",
+    "§6为条件草案，未降低资源、JOBS/STOP、封存、双轴复审或科学判据，无越权或成功承诺。",
+    "A尚未冻结observed_at有效期、见证刷新/断链及STOP传播上限，不能据此验收全程新鲜。"
+   ],
+   "recommendation": "维持0483阻断，等待owner选择；A/B须另号预注册并双轴0阻断后实施。不得dry-run、签正式review、创建preflight或启动G5。"
+  }
+ ],
+ "dynamic_formal_calls": 0,
+ "self_modify_once_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "dry_runs": 0,
+ "pytest_runs": 0,
+ "full_pytest_runs": 0,
+ "g5_started": false,
+ "git_add_commit_push_allowed": false,
+ "next_unit": "等待owner对A/B/C直接决策；若选A，另号冻结新鲜见证/断链/STOP传播上限、require_lock派生授权与P9/P10修复，双轴0阻断后才可实现。"
+}

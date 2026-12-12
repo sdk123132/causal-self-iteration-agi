@@ -1,0 +1,145 @@
+{
+  "doc": "0567",
+  "n_witnesses": 18,
+  "n_pass": 18,
+  "all_pass": true,
+  "witnesses": [
+    {
+      "witness": "w01_byte_identical_run1_run2",
+      "pass": true,
+      "note": "run1==run2 deep-equal: True"
+    },
+    {
+      "witness": "w02_sha256_match",
+      "pass": true,
+      "note": "run1 sha=5f02eb241708e324 run2 sha=5f02eb241708e324"
+    },
+    {
+      "witness": "w03_g0_frozen_sse_match",
+      "pass": true,
+      "note": "indep=73534728146108/529 driver=73534728146108/529"
+    },
+    {
+      "witness": "w04_g0_reopt_leaf_match",
+      "pass": true,
+      "note": "indep leaf=5 driver leaf=5"
+    },
+    {
+      "witness": "w05_g0_reopt_eval_sse_match",
+      "pass": true,
+      "note": "indep=5726548208346/529 driver=5726548208346/529"
+    },
+    {
+      "witness": "w06_g1_sse_match",
+      "pass": true,
+      "note": "indep=4892988434906/529 driver=4892988434906/529"
+    },
+    {
+      "witness": "w07_g2_sse_match",
+      "pass": true,
+      "note": "indep=4125422706458/529 driver=4125422706458/529"
+    },
+    {
+      "witness": "w08_g3_sse_match",
+      "pass": true,
+      "note": "indep=3588912091418/529 driver=3588912091418/529"
+    },
+    {
+      "witness": "w09_g3_lt_g2",
+      "pass": true,
+      "note": "G3=3588912091418/529 G2=4125422706458/529 Δ=-1014197760"
+    },
+    {
+      "witness": "w10_g3_tree_differs_g2",
+      "pass": true,
+      "note": "G3 split info exists: True"
+    },
+    {
+      "witness": "w11_final_sse_match",
+      "pass": true,
+      "note": "indep final=3588912091418/529 driver final=3588912091418/529"
+    },
+    {
+      "witness": "w12_hit_count_match",
+      "pass": true,
+      "note": "indep hits=8 driver hits=8"
+    },
+    {
+      "witness": "w13_picks_match",
+      "pass": true,
+      "note": "indep picks={'H-P3-26': 3, 'H-P3-28': 3, 'H-P4-27': 4, 'H-P4-29': 4, 'H-P5-85': 5, 'H-P5-95': 5, 'H-P6-4': 3, 'H-P6-5': 3}"
+    },
+    {
+      "witness": "w14_n_eval_match",
+      "pass": true,
+      "note": "indep n_eval=8 driver n_eval=8"
+    },
+    {
+      "witness": "w15_split_history_match",
+      "pass": true,
+      "note": "fi: indep G1=0 G2=0 G3=0"
+    },
+    {
+      "witness": "w16_verdict_match",
+      "pass": true,
+      "note": "driver verdict=MODIFIER_NONGREEDY_FULL_TRAIN_G3_GAINS_SCOPED"
+    },
+    {
+      "witness": "w17_g0_frozen_matches_baseline",
+      "pass": true,
+      "note": "driver baseline check=True"
+    },
+    {
+      "witness": "w18_final_matches_baseline",
+      "pass": true,
+      "note": "driver final baseline check=True"
+    }
+  ],
+  "independent_recompute": {
+    "G0_frozen_sse": "73534728146108/529",
+    "G0_reopt_leaf": 5,
+    "G0_reopt_eval_sse": "5726548208346/529",
+    "G1_eval_sse": "4892988434906/529",
+    "G1_split": {
+      "fi": 0,
+      "thr": "-9545095/24350182932",
+      "Lm": 4,
+      "Rm": 5,
+      "gain": "1094979968",
+      "path": []
+    },
+    "G2_eval_sse": "4125422706458/529",
+    "G2_split": {
+      "fi": 0,
+      "thr": "9868015/6593098148",
+      "Lm": 5,
+      "Rm": 3,
+      "gain": "495454848",
+      "path": [
+        "R"
+      ]
+    },
+    "G3_eval_sse": "3588912091418/529",
+    "G3_split": {
+      "fi": 0,
+      "thr": "-7323927/3543922502",
+      "Lm": 3,
+      "Rm": 4,
+      "gain": "414014976",
+      "path": [
+        "L"
+      ]
+    },
+    "hit_count": 8,
+    "picks": {
+      "H-P3-26": 3,
+      "H-P3-28": 3,
+      "H-P4-27": 4,
+      "H-P4-29": 4,
+      "H-P5-85": 5,
+      "H-P5-95": 5,
+      "H-P6-4": 3,
+      "H-P6-5": 3
+    }
+  }
+}

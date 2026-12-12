@@ -1,0 +1,50 @@
+{
+  "schema": "causal-rsi-0590-crossgen-o2-v1",
+  "unit": "M7-5a.G5A-SCOPED-TO-FORMAL-02",
+  "doc": "0590",
+  "eval_set": "O2_open_8_families",
+  "n_eval": 8,
+  "g0_frozen_sse": "101709675378742/529",
+  "g0_reopt_sse": "13086050168594/529",
+  "g1_sse": "7717006836242/529",
+  "g2_sse": "6628600762642/529",
+  "g3_sse": "6628600762642/529",
+  "g2_tree": "{\"feature\": 1, \"left\": {\"feature\": 2, \"left\": {\"leaf\": 4}, \"right\": {\"leaf\": 3}, \"threshold\": \"-8884561/390058454\"}, \"right\": {\"leaf\": 5}, \"threshold\": \"1801151614/105471865023\"}",
+  "g3_tree": "{\"feature\": 1, \"left\": {\"feature\": 2, \"left\": {\"leaf\": 4}, \"right\": {\"leaf\": 3}, \"threshold\": \"-8884561/390058454\"}, \"right\": {\"leaf\": 5}, \"threshold\": \"1801151614/105471865023\"}",
+  "equal_budget_sse": "13086050168594/529",
+  "final_hits": 8,
+  "picks": {
+    "O2-P3-32": 3,
+    "O2-P3-34": 3,
+    "O2-P4-31": 4,
+    "O2-P4-33": 4,
+    "O2-P5-100": 5,
+    "O2-P5-110": 5,
+    "O2-P6-10": 3,
+    "O2-P6-12": 3
+  },
+  "split_history": [
+    {
+      "fi": 1,
+      "thr": "1801151614/105471865023",
+      "Lm": 3,
+      "Rm": 5,
+      "gain": "10149420288",
+      "path": []
+    },
+    {
+      "fi": 2,
+      "thr": "-8884561/390058454",
+      "Lm": 4,
+      "Rm": 3,
+      "gain": "2057478400",
+      "path": [
+        "L"
+      ]
+    }
+  ],
+  "env_calls": 104,
+  "modify_calls": 48,
+  "replay_calls": 48,
+  "byte_identical": true
+}

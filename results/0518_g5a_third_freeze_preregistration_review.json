@@ -1,0 +1,79 @@
+{
+  "approved": true,
+  "axis": "specification_only",
+  "blocking": 0,
+  "checks": [
+    {
+      "check": "S1_schema",
+      "detail": "doc starts with '# 0518'",
+      "ok": true
+    },
+    {
+      "check": "S2_status",
+      "detail": "verdict declared",
+      "ok": true
+    },
+    {
+      "check": "S3_predicted_verdict",
+      "detail": "predicted verdict in verdict tree",
+      "ok": true
+    },
+    {
+      "check": "S4_verdict_APPARATUS_FAIL_DISCRIMINATION",
+      "detail": "verdict leaf APPARATUS_FAIL_DISCRIMINATION",
+      "ok": true
+    },
+    {
+      "check": "S4_verdict_APPARATUS_FAIL",
+      "detail": "verdict leaf APPARATUS_FAIL",
+      "ok": true
+    },
+    {
+      "check": "S4_verdict_THIRD_GRADE_FREEZE_PASS_SCOPED",
+      "detail": "verdict leaf THIRD_GRADE_FREEZE_PASS_SCOPED",
+      "ok": true
+    },
+    {
+      "check": "S4_verdict_UNCLASSIFIED_APPARATUS_FAILURE",
+      "detail": "verdict leaf UNCLASSIFIED_APPARATUS_FAILURE",
+      "ok": true
+    },
+    {
+      "check": "S5_doc_registered",
+      "detail": "unit + gate coordinate",
+      "ok": true
+    },
+    {
+      "check": "S6_no_answer_features",
+      "detail": "feature discipline present",
+      "ok": true
+    },
+    {
+      "check": "S7_budget_equal",
+      "detail": "budget declared",
+      "ok": true
+    },
+    {
+      "check": "S8_family_sets_disjoint",
+      "detail": "disjointness discipline",
+      "ok": true
+    },
+    {
+      "check": "S9_discrimination_first",
+      "detail": "discrimination probe condition",
+      "ok": true
+    },
+    {
+      "check": "S10_doc_boundary",
+      "detail": "boundary clauses present",
+      "ok": true
+    }
+  ],
+  "doc": "docs/0518_预注册_G5a第三代新族评分冻结装置_2026-12-01.md",
+  "doc_sha256": "e938e63381d2d5871e590f502912988277852673e90f2fb56c227fd3542c166c",
+  "non_blocking": 0,
+  "note": "implementation axis I_* deferred until manifest builder freezes new family params + discrimination probe",
+  "reviewer": "independent_reviewer_no_project_import",
+  "reviewers": 1,
+  "schema": "causal-rsi-0518-prereg-review-v1"
+}

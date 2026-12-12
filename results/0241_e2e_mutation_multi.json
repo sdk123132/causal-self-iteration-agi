@@ -1,0 +1,40 @@
+{
+ "baseline": {
+  "covers_all": 3,
+  "flag_restored": true,
+  "multi_candidate": 3,
+  "reached_no_valid_candidate": 3,
+  "worlds": 3,
+  "zero_error": 3
+ },
+ "driver": "m123_l2_end_to_end.py",
+ "mutants": [
+  {
+   "name": "M-A-pick-largest",
+   "red": true,
+   "restore_verified": true,
+   "summary": {
+    "covers_all": 3,
+    "flag_restored": true,
+    "multi_candidate": 3,
+    "reached_no_valid_candidate": 3,
+    "worlds": 3,
+    "zero_error": 0
+   }
+  },
+  {
+   "name": "M-B-fold-shifts-value",
+   "red": true,
+   "restore_verified": true,
+   "summary": {
+    "covers_all": 3,
+    "flag_restored": true,
+    "multi_candidate": 0,
+    "reached_no_valid_candidate": 3,
+    "worlds": 3,
+    "zero_error": 0
+   }
+  }
+ ],
+ "result_restored": true
+}

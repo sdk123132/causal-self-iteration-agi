@@ -1,0 +1,27 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "zero_variance",
+   "target_output": "1 failed in 0.39s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "unc_sort_inverted",
+   "target_output": "1 failed in 0.36s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "risk_kept_broken",
+   "target_output": "1 failed in 0.34s"
+  }
+ ],
+ "original_sha256": "5ebe318705be92d76c26fd97b9e6696e2075603f10de158791938ed081bcbea5",
+ "restored_sha256": "5ebe318705be92d76c26fd97b9e6696e2075603f10de158791938ed081bcbea5",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "4 passed in 0.30s",
+ "schema": "causal-rsi-0668-d0b-mutations-v1"
+}

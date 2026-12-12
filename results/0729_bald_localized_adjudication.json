@@ -1,0 +1,33 @@
+{
+ "schema": "causal-rsi-0729-bald-adjudication-v1",
+ "recomputed": {
+  "mean": {
+   "active": {
+    "acc": 0.968,
+    "brier": 0.08778028749676882
+   },
+   "fixed": {
+    "acc": 0.974,
+    "brier": 0.09167217844233652
+   },
+   "random": {
+    "acc": 0.96,
+    "brier": 0.09953742618657226
+   }
+  },
+  "N3": -0.006000000000000005,
+  "N5_threshold": 0.07792135167598604,
+  "N5": false,
+  "verdict": "C2_HYBRID_BALD_NOT_MET"
+ },
+ "witnesses": {
+  "byte_identical_run1_run2": true,
+  "mean_recompute_match": true,
+  "N3_recompute_match": true,
+  "verdict_recompute_match": true,
+  "mutation_all_red": true,
+  "N3_not_flipped_as_claimed": true,
+  "verdict_is_NOT_MET": true
+ },
+ "all_true": true
+}

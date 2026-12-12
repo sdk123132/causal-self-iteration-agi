@@ -1,0 +1,38 @@
+{
+ "boundary": "2变量加性、可识别族集、混杂观测、岭回归基展开；不判弃权/策略改进/端到端神经/开放域/RSI。",
+ "byte_identical": true,
+ "checks": {
+  "D1_equal_budget_runs": true,
+  "D2_transfer_better": true,
+  "D3_margin_075": true,
+  "D4_unseen_structural": true,
+  "D5_mutations_restore": true
+ },
+ "mutation_sha256": "79fbf1119184be24bc6a89fe1809ce76376ecce6e4a9e17964bf7cef720dd747",
+ "overall_mse": {
+  "active": 0.14189409007292222,
+  "obs": 1.7214432745931532,
+  "random": 18.384521332872193
+ },
+ "ratios": {
+  "active_over_min": 0.08242739808342366,
+  "active_over_obs": 0.08242739808342366,
+  "active_over_random": 0.007718128065657626
+ },
+ "run_sha256": [
+  "2c17063e68a5c90256fbcb03c6d8b62ab17b3c449a0f7b4fe5ec39cfde9e443a",
+  "2c17063e68a5c90256fbcb03c6d8b62ab17b3c449a0f7b4fe5ec39cfde9e443a"
+ ],
+ "schema": "causal-rsi-0646-d0a-adjudication-v1",
+ "seen_mse": {
+  "active": 0.19710262457142064,
+  "obs": 0.027917300941484157,
+  "random": 31.843054188809383
+ },
+ "unseen_mse": {
+  "active": 0.12309654615520293,
+  "obs": 2.2980593567748206,
+  "random": 13.802125427499474
+ },
+ "verdict": "D0A_INTERVENTION_TRANSFER_PASS_SCOPED"
+}

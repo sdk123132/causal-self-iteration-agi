@@ -1,0 +1,104 @@
+{
+ "approved": false,
+ "artifact_absence": {
+  "contract_path": true,
+  "contract_seal_path": true,
+  "driver_path": true,
+  "execution_preflight_path": true,
+  "implementation_manifest_path": true,
+  "review_path": true,
+  "static_preflight_path": true,
+  "static_review_path": true
+ },
+ "blocking_issues": 1,
+ "dynamic": {
+  "adjudication": 0,
+  "environment_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false,
+  "ledger": 0,
+  "replay": 0,
+  "self_modify_once": 0,
+  "trace": 0
+ },
+ "formal_review_created": false,
+ "git": {
+  "committed": false,
+  "modified": 11,
+  "pushed": false,
+  "staged": 0,
+  "untracked": 390
+ },
+ "non_blocking_issues": 0,
+ "prereg_doc": {
+  "bytes": 16261,
+  "path": "docs/0464_更正预注册_契约名称核对与顺序封存协议_2026-11-29.md",
+  "sha256": "dc6dfdf3db4ad352397d68de88ad5991bae4386e585bf5d82b53ce31e8c12048"
+ },
+ "prereg_manifest": {
+  "bytes": 18522,
+  "path": "results/0464_adaptive_namedseal_preregistration_manifest_v4.json",
+  "sha256": "1f1bb04ae0497d44b1de3d39e76a7d12d0e4c3dbe593379c0588b74cbb62dbae"
+ },
+ "preserved_artifacts_verified": 9,
+ "red_state": {
+  "actual_exit_code": 4,
+  "command": [
+   "C:/Users/MR/anaconda3/python.exe",
+   "-m",
+   "pytest",
+   "-p",
+   "no:cacheprovider",
+   "-q",
+   "logs/automation/test_m7_4i_82_namedseal_adaptive_committee.py"
+  ],
+  "expected_exit_code": 2,
+  "log": {
+   "bytes": 126,
+   "path": "logs/automation/m7_4i_82_namedseal_red_missing.log",
+   "sha256": "f27b76b210779738a4921f7c1b1a27f1a75a11f1ba21be54b8a8c1ac1a1f8937"
+  },
+  "tests_ran": 0
+ },
+ "result_doc": {
+  "bytes": 4985,
+  "path": "docs/0465_结果_契约名称核对与顺序封存静态链_2026-11-29.md",
+  "sha256": "9bb24061128ee8bed89dabc100d5f388704437cb3d9a8b30d7cac6ea33e1c443"
+ },
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": [
+  {
+   "axis": "implementation",
+   "blocking": 1,
+   "non_blocking": 0,
+   "summary": "APPARATUS_FAIL and immediate stop correct; no compliant in-place repair; all new implementation/seal/static/formal outputs absent; nine preserved artifacts match."
+  },
+  {
+   "axis": "specification",
+   "blocking": 1,
+   "non_blocking": 0,
+   "summary": "Exit 4 cannot be reclassified as exit 2; step 2/3 file-existence ordering is ambiguous; correction must use a new namespace and log path."
+  }
+ ],
+ "reviewers_count": 2,
+ "schema": "causal-rsi-0465-red-state-order-failure-review-v1",
+ "source_inventory": {
+  "src": {
+   "changed": 0,
+   "extra": 0,
+   "files": 47,
+   "missing": 0
+  },
+  "tests": {
+   "changed": 0,
+   "extra": 0,
+   "files": 80,
+   "missing": 0
+  }
+ },
+ "unit": "M7-4i.83",
+ "verdict": "APPARATUS_FAIL"
+}

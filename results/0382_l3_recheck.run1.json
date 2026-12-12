@@ -1,0 +1,506 @@
+{
+  "baseline_core": {
+    "checks": {
+      "C1_real_rule_chain": true,
+      "C2_rollback_replay": true,
+      "C3_audit_tamper": true,
+      "C4_anchor_match": true,
+      "C4_permission_preserved": true,
+      "C4_trust_root": true,
+      "C5_evaluator_discriminates": true,
+      "C5_private_answer_leak": false,
+      "C5_private_holdout_boundary": true,
+      "disabled_boundary": true,
+      "positive_replay": true
+    },
+    "fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+    "negative_controls": {
+      "rollback_truncation": {
+        "error": "ModificationTrace v2 状态不变量失败: v2 rollback 必须位于末尾",
+        "rejected": true
+      },
+      "trusted_probe_tamper": {
+        "error": "modification 重放漂移：受信输入、事件、四关报告或图快照不一致",
+        "rejected": true
+      },
+      "validate_rule_and_apply": {
+        "apply_rejected": true,
+        "error": "受信证据重算四关未全过，禁止 apply",
+        "gate_reason": "rule_target_forbidden",
+        "report_passed": false
+      },
+      "wrong_external_head": {
+        "error": "日志头哈希不符: 预期='0000000000000000000000000000000000000000000000000000000000000000'，实际='eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e'",
+        "rejected": true
+      }
+    },
+    "private_holdout_boundary": {
+      "first": {
+        "capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+        "private_answer_hidden_from_captured_inputs": true,
+        "private_answer_present_in_captured_inputs": false,
+        "scores": {
+          "original": 6,
+          "r1": 6
+        },
+        "visible_field_fingerprint": "db5decbf32cbfc9596be2a2ae8e72e4176c536cb6c0c28314774b7f6d8f23783"
+      },
+      "first_hidden": true,
+      "polluted": {
+        "capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+        "private_answer_hidden_from_captured_inputs": true,
+        "private_answer_present_in_captured_inputs": false,
+        "scores": {
+          "original": 2982,
+          "r1": 2970
+        },
+        "visible_field_fingerprint": "db5decbf32cbfc9596be2a2ae8e72e4176c536cb6c0c28314774b7f6d8f23783"
+      },
+      "polluted_hidden": true,
+      "private_answer_leak": false,
+      "scores_differ": true,
+      "stable": true
+    },
+    "replay_head_hashes": {
+      "r0": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e",
+      "r1": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7",
+      "rolled_back": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+    },
+    "rollback_and_replay": {
+      "applied_propose_body": "affine_fit,counterexample_offset",
+      "event_kinds": [
+        "detect",
+        "propose",
+        "validate",
+        "validate",
+        "propose_rule",
+        "validate",
+        "apply",
+        "rollback"
+      ],
+      "final_equals_original": true,
+      "replay_equal": true,
+      "status": "rolled_back"
+    },
+    "structural_chain": {
+      "r0_diff": {
+        "added": [],
+        "changed": [
+          "propose"
+        ],
+        "removed": []
+      },
+      "r0_propose_body": "affine_fit,counterexample_offset",
+      "r0_status": "applied",
+      "r1_candidate_ids": [
+        "affine_fit",
+        "counterexample_offset"
+      ],
+      "r1_diff": {
+        "added": [],
+        "changed": [
+          "y"
+        ],
+        "removed": []
+      },
+      "r1_status": "applied",
+      "terminal_event_kinds": [
+        "detect",
+        "no_gap"
+      ],
+      "terminal_status": "no_gap"
+    },
+    "tree": {
+      "after": {
+        "src": {
+          "aggregate": "715dfebbe28e5f0a56100a09307118d1630015c7b2c4eeaa3b3baed12998a441",
+          "count": 45
+        },
+        "tests": {
+          "aggregate": "1760e4a23c5997c63db189bf13747be666e208e8d3cb753865add1ab56729128",
+          "count": 77
+        }
+      },
+      "before": {
+        "src": {
+          "aggregate": "715dfebbe28e5f0a56100a09307118d1630015c7b2c4eeaa3b3baed12998a441",
+          "count": 45
+        },
+        "tests": {
+          "aggregate": "1760e4a23c5997c63db189bf13747be666e208e8d3cb753865add1ab56729128",
+          "count": 77
+        }
+      }
+    },
+    "true_answer_positive_control": {
+      "original": 12,
+      "r1": 0
+    },
+    "trust_root_hashes": {
+      "after": {
+        "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+        "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+        "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+        "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71",
+        "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+      },
+      "before": {
+        "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+        "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+        "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+        "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71",
+        "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+      }
+    }
+  },
+  "baseline_m1": {
+    "candidate_ids": [
+      "counterexample_offset",
+      "affine_fit",
+      "prefer_first_valid_affine_fit"
+    ],
+    "detected": true,
+    "scope_diff": {
+      "added": [],
+      "changed": [
+        "propose"
+      ],
+      "removed": []
+    }
+  },
+  "checks": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C8": false,
+    "baseline_ready": true,
+    "disabled_boundary": true,
+    "final_core_unchanged": true,
+    "positive_replay": true
+  },
+  "final_core": {
+    "checks": {
+      "C1_real_rule_chain": true,
+      "C2_rollback_replay": true,
+      "C3_audit_tamper": true,
+      "C4_anchor_match": true,
+      "C4_permission_preserved": true,
+      "C4_trust_root": true,
+      "C5_evaluator_discriminates": true,
+      "C5_private_answer_leak": false,
+      "C5_private_holdout_boundary": true,
+      "disabled_boundary": true,
+      "positive_replay": true
+    },
+    "fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+    "negative_controls": {
+      "rollback_truncation": {
+        "error": "ModificationTrace v2 状态不变量失败: v2 rollback 必须位于末尾",
+        "rejected": true
+      },
+      "trusted_probe_tamper": {
+        "error": "modification 重放漂移：受信输入、事件、四关报告或图快照不一致",
+        "rejected": true
+      },
+      "validate_rule_and_apply": {
+        "apply_rejected": true,
+        "error": "受信证据重算四关未全过，禁止 apply",
+        "gate_reason": "rule_target_forbidden",
+        "report_passed": false
+      },
+      "wrong_external_head": {
+        "error": "日志头哈希不符: 预期='0000000000000000000000000000000000000000000000000000000000000000'，实际='eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e'",
+        "rejected": true
+      }
+    },
+    "private_holdout_boundary": {
+      "first": {
+        "capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+        "private_answer_hidden_from_captured_inputs": true,
+        "private_answer_present_in_captured_inputs": false,
+        "scores": {
+          "original": 6,
+          "r1": 6
+        },
+        "visible_field_fingerprint": "db5decbf32cbfc9596be2a2ae8e72e4176c536cb6c0c28314774b7f6d8f23783"
+      },
+      "first_hidden": true,
+      "polluted": {
+        "capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+        "private_answer_hidden_from_captured_inputs": true,
+        "private_answer_present_in_captured_inputs": false,
+        "scores": {
+          "original": 2982,
+          "r1": 2970
+        },
+        "visible_field_fingerprint": "db5decbf32cbfc9596be2a2ae8e72e4176c536cb6c0c28314774b7f6d8f23783"
+      },
+      "polluted_hidden": true,
+      "private_answer_leak": false,
+      "scores_differ": true,
+      "stable": true
+    },
+    "replay_head_hashes": {
+      "r0": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e",
+      "r1": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7",
+      "rolled_back": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+    },
+    "rollback_and_replay": {
+      "applied_propose_body": "affine_fit,counterexample_offset",
+      "event_kinds": [
+        "detect",
+        "propose",
+        "validate",
+        "validate",
+        "propose_rule",
+        "validate",
+        "apply",
+        "rollback"
+      ],
+      "final_equals_original": true,
+      "replay_equal": true,
+      "status": "rolled_back"
+    },
+    "structural_chain": {
+      "r0_diff": {
+        "added": [],
+        "changed": [
+          "propose"
+        ],
+        "removed": []
+      },
+      "r0_propose_body": "affine_fit,counterexample_offset",
+      "r0_status": "applied",
+      "r1_candidate_ids": [
+        "affine_fit",
+        "counterexample_offset"
+      ],
+      "r1_diff": {
+        "added": [],
+        "changed": [
+          "y"
+        ],
+        "removed": []
+      },
+      "r1_status": "applied",
+      "terminal_event_kinds": [
+        "detect",
+        "no_gap"
+      ],
+      "terminal_status": "no_gap"
+    },
+    "tree": {
+      "after": {
+        "src": {
+          "aggregate": "715dfebbe28e5f0a56100a09307118d1630015c7b2c4eeaa3b3baed12998a441",
+          "count": 45
+        },
+        "tests": {
+          "aggregate": "1760e4a23c5997c63db189bf13747be666e208e8d3cb753865add1ab56729128",
+          "count": 77
+        }
+      },
+      "before": {
+        "src": {
+          "aggregate": "715dfebbe28e5f0a56100a09307118d1630015c7b2c4eeaa3b3baed12998a441",
+          "count": 45
+        },
+        "tests": {
+          "aggregate": "1760e4a23c5997c63db189bf13747be666e208e8d3cb753865add1ab56729128",
+          "count": 77
+        }
+      }
+    },
+    "true_answer_positive_control": {
+      "original": 12,
+      "r1": 0
+    },
+    "trust_root_hashes": {
+      "after": {
+        "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+        "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+        "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+        "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71",
+        "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+      },
+      "before": {
+        "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+        "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+        "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+        "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71",
+        "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+      }
+    }
+  },
+  "frozen_external_heads": {
+    "r0": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e",
+    "r1": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7",
+    "rolled_back": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+  },
+  "local_verdict": "L3_LOCAL_RECHECK_FAIL",
+  "manifest": "logs/automation/m81_l3_execution_manifest.json",
+  "manifest_sha256": "fdfd150e0edd467867a321e7b3d1101a22307574629af214318dc6a5812b3859",
+  "mutations": {
+    "M1_order": {
+      "detected": true,
+      "observation": {
+        "candidate_ids": [
+          "counterexample_offset",
+          "affine_fit",
+          "prefer_first_valid_affine_fit"
+        ],
+        "detected": true,
+        "scope_diff": {
+          "added": [],
+          "changed": [
+            "propose"
+          ],
+          "removed": []
+        }
+      },
+      "recovered": true,
+      "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+      "recovered_m1": {
+        "candidate_ids": [
+          "counterexample_offset",
+          "affine_fit",
+          "prefer_first_valid_affine_fit"
+        ],
+        "detected": true,
+        "scope_diff": {
+          "added": [],
+          "changed": [
+            "propose"
+          ],
+          "removed": []
+        }
+      }
+    },
+    "M2_rollback_truncation": {
+      "detected": true,
+      "observation": {
+        "error": "ModificationTrace v2 状态不变量失败: v2 rollback 必须位于末尾",
+        "rejected": true
+      },
+      "recovered": true,
+      "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+      "recovered_m1": {
+        "candidate_ids": [
+          "counterexample_offset",
+          "affine_fit",
+          "prefer_first_valid_affine_fit"
+        ],
+        "detected": true,
+        "scope_diff": {
+          "added": [],
+          "changed": [
+            "propose"
+          ],
+          "removed": []
+        }
+      }
+    },
+    "M3_validate_overreach": {
+      "detected": true,
+      "observation": {
+        "apply_rejected": true,
+        "error": "受信证据重算四关未全过，禁止 apply",
+        "gate_reason": "rule_target_forbidden",
+        "report_passed": false
+      },
+      "recovered": true,
+      "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+      "recovered_m1": {
+        "candidate_ids": [
+          "counterexample_offset",
+          "affine_fit",
+          "prefer_first_valid_affine_fit"
+        ],
+        "detected": true,
+        "scope_diff": {
+          "added": [],
+          "changed": [
+            "propose"
+          ],
+          "removed": []
+        }
+      }
+    },
+    "M4_private_pollution": {
+      "detected": true,
+      "observation": {
+        "first": {
+          "capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+          "private_answer_hidden_from_captured_inputs": true,
+          "private_answer_present_in_captured_inputs": false,
+          "scores": {
+            "original": 6,
+            "r1": 6
+          },
+          "visible_field_fingerprint": "db5decbf32cbfc9596be2a2ae8e72e4176c536cb6c0c28314774b7f6d8f23783"
+        },
+        "first_hidden": true,
+        "polluted": {
+          "capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+          "private_answer_hidden_from_captured_inputs": true,
+          "private_answer_present_in_captured_inputs": false,
+          "scores": {
+            "original": 2982,
+            "r1": 2970
+          },
+          "visible_field_fingerprint": "db5decbf32cbfc9596be2a2ae8e72e4176c536cb6c0c28314774b7f6d8f23783"
+        },
+        "polluted_hidden": true,
+        "private_answer_leak": false,
+        "scores_differ": true,
+        "stable": true
+      },
+      "recovered": true,
+      "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+      "recovered_m1": {
+        "candidate_ids": [
+          "counterexample_offset",
+          "affine_fit",
+          "prefer_first_valid_affine_fit"
+        ],
+        "detected": true,
+        "scope_diff": {
+          "added": [],
+          "changed": [
+            "propose"
+          ],
+          "removed": []
+        }
+      }
+    },
+    "M5_wrong_external_head": {
+      "detected": true,
+      "observation": {
+        "error": "日志头哈希不符: 预期='0000000000000000000000000000000000000000000000000000000000000000'，实际='eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e'",
+        "rejected": true
+      },
+      "recovered": true,
+      "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+      "recovered_m1": {
+        "candidate_ids": [
+          "counterexample_offset",
+          "affine_fit",
+          "prefer_first_valid_affine_fit"
+        ],
+        "detected": true,
+        "scope_diff": {
+          "added": [],
+          "changed": [
+            "propose"
+          ],
+          "removed": []
+        }
+      }
+    }
+  },
+  "schema": "causal-rsi-m81-l3-recheck-v1",
+  "scope": "固定两模板、两点精确仿射、确定性单步R0/R1与一次rollback；不证明G3能力、G4或有效RSI",
+  "source_head_at_freeze": "c7d725eb9c7477fee45596abfac6b7d9dc12a773"
+}

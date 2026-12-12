@@ -1,0 +1,263 @@
+{
+  "aggregate_verdicts": {
+    "A-BETTER": "STRATEGY_HAS_INDEPENDENT_GAIN",
+    "A-MIXED": "STRATEGY_SIGN_FAMILY_DEPENDENT",
+    "A-WORSE": "STRATEGY_DOMINATED_BY_FIXED_POINT"
+  },
+  "budget": {
+    "env_calls": 0,
+    "from_json_calls": 0,
+    "modify_calls": 0,
+    "replay_calls": 0
+  },
+  "checks": {
+    "aggregate_cases": true,
+    "empty_aggregate": true,
+    "family_readbacks": true,
+    "local_reevaluations": true,
+    "magnitude_lemma": true,
+    "mutations": true,
+    "setup": true,
+    "synthetic_cases": true
+  },
+  "empty_aggregate": {
+    "frozen_driver_empty_result": "STRATEGY_NOT_IDENTIFIABLE_IN_THIS_APPARATUS",
+    "guard_enforced": true,
+    "independent_result": null
+  },
+  "family_classes": {
+    "D10": "STRATEGY_WORSE",
+    "D11": "NOT_IDENTIFIABLE_IN_FAMILY",
+    "D12": "STRATEGY_BETTER",
+    "D9": "STRATEGY_BETTER"
+  },
+  "family_readbacks": {
+    "D10": {
+      "applied_same": false,
+      "class": "STRATEGY_WORSE",
+      "delta_info": "757691425",
+      "delta_strategy": "-757691425",
+      "match": true,
+      "scores": [
+        "771708961",
+        "771708961",
+        "14017536"
+      ]
+    },
+    "D11": {
+      "applied_same": true,
+      "class": "NOT_IDENTIFIABLE_IN_FAMILY",
+      "delta_info": "0",
+      "delta_strategy": "0",
+      "match": true,
+      "scores": [
+        "10254400",
+        "10254400",
+        "10254400"
+      ]
+    },
+    "D12": {
+      "applied_same": false,
+      "class": "STRATEGY_BETTER",
+      "delta_info": "0",
+      "delta_strategy": "4926384",
+      "match": true,
+      "scores": [
+        "4945984",
+        "19600",
+        "4945984"
+      ]
+    },
+    "D9": {
+      "applied_same": false,
+      "class": "STRATEGY_BETTER",
+      "delta_info": "0",
+      "delta_strategy": "4926384",
+      "match": true,
+      "scores": [
+        "4945984",
+        "19600",
+        "4945984"
+      ]
+    }
+  },
+  "implementation": {
+    "contract": "ec768c65aaca7be1c2fac4b5e2116d70a729c2d83a8248556fc60065dbfa5b04",
+    "driver": "2b726847db512168750b8555b40ab099613e215c9d28667590bc9f6c6b146254"
+  },
+  "local_reevaluations": {
+    "D10": "STRATEGY_HAS_INDEPENDENT_GAIN",
+    "D11": "STRATEGY_SIGN_FAMILY_DEPENDENT",
+    "D9+D12": "STRATEGY_DOMINATED_BY_FIXED_POINT"
+  },
+  "magnitude": {
+    "ratio": "771708961/4945984",
+    "rows": {
+      "D10": {
+        "class": "STRATEGY_WORSE",
+        "delta_info": "757691425",
+        "delta_strategy": "-757691425",
+        "m0": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-11375",
+            "-25344"
+          ],
+          "score": "771708961"
+        },
+        "m0plus": {
+          "applied_id": "slope_anchored_cubic_fit",
+          "residuals": [
+            "0",
+            "-3744"
+          ],
+          "score": "14017536"
+        },
+        "m1": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-11375",
+            "-25344"
+          ],
+          "score": "771708961"
+        },
+        "normalized_delta_info": "757691425/771708961",
+        "normalized_delta_strategy": "-757691425/771708961"
+      },
+      "D11": {
+        "class": "NOT_IDENTIFIABLE_IN_FAMILY",
+        "delta_info": "0",
+        "delta_strategy": "0",
+        "m0": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-2880"
+          ],
+          "score": "10254400"
+        },
+        "m0plus": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-2880"
+          ],
+          "score": "10254400"
+        },
+        "m1": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-2880"
+          ],
+          "score": "10254400"
+        },
+        "normalized_delta_info": "0",
+        "normalized_delta_strategy": "0"
+      },
+      "D12": {
+        "class": "STRATEGY_BETTER",
+        "delta_info": "0",
+        "delta_strategy": "4926384",
+        "m0": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-1728"
+          ],
+          "score": "4945984"
+        },
+        "m0plus": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-1728"
+          ],
+          "score": "4945984"
+        },
+        "m1": {
+          "applied_id": "affine_fit",
+          "residuals": [
+            "-140",
+            "0"
+          ],
+          "score": "19600"
+        },
+        "normalized_delta_info": "0",
+        "normalized_delta_strategy": "307899/309124"
+      },
+      "D9": {
+        "class": "STRATEGY_BETTER",
+        "delta_info": "0",
+        "delta_strategy": "4926384",
+        "m0": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "1400",
+            "1728"
+          ],
+          "score": "4945984"
+        },
+        "m0plus": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "1400",
+            "1728"
+          ],
+          "score": "4945984"
+        },
+        "m1": {
+          "applied_id": "affine_fit",
+          "residuals": [
+            "140",
+            "0"
+          ],
+          "score": "19600"
+        },
+        "normalized_delta_info": "0",
+        "normalized_delta_strategy": "307899/309124"
+      }
+    },
+    "score_arm_ast_verified": true
+  },
+  "mutation_witness": {
+    "A1": true,
+    "A2": true,
+    "A3": true
+  },
+  "predicted_verdict": "READOUT_SIGN_FAITHFUL",
+  "prediction_match": true,
+  "schema": "causal-rsi-B-1c-3-readout-audit-run-v1",
+  "synthetic_results": {
+    "C-BETTER": {
+      "class": "STRATEGY_BETTER",
+      "class_match": true,
+      "delta_info": "0",
+      "delta_strategy": "90",
+      "sign_match": true
+    },
+    "C-TIE": {
+      "class": "SCORE_TIE_DIFFERENT_APPLIED",
+      "class_match": true,
+      "delta_info": "90",
+      "delta_strategy": "0",
+      "sign_match": true
+    },
+    "C-WORSE": {
+      "class": "STRATEGY_WORSE",
+      "class_match": true,
+      "delta_info": "90",
+      "delta_strategy": "-90",
+      "sign_match": true
+    },
+    "C-ZERO": {
+      "class": "NOT_IDENTIFIABLE_IN_FAMILY",
+      "class_match": true,
+      "delta_info": "0",
+      "delta_strategy": "0",
+      "sign_match": true
+    }
+  },
+  "unit": "B-1c-3",
+  "verdict": "READOUT_SIGN_FAITHFUL"
+}

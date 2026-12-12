@@ -1,0 +1,11 @@
+{
+  "schema": "sidequest-bworld-verify-v1",
+  "note": "独立重算（不 import 两主探针）；part1 九格 + part2 六格 + 双 base。",
+  "result_files": [
+    "sidequest/results/b_world_s100_run1.json",
+    "sidequest/results/b_world_evguide_s100_run1.json"
+  ],
+  "fields_checked": 77,
+  "mismatch_count": 0,
+  "mismatches": []
+}

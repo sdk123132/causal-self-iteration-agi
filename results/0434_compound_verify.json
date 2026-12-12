@@ -1,0 +1,64 @@
+{
+ "agreement_roots": [
+  -2,
+  0,
+  3,
+  4,
+  5
+ ],
+ "families": 4,
+ "m2_scan": [
+  5,
+  4
+ ],
+ "m3_scan": [
+  5,
+  4,
+  6,
+  7
+ ],
+ "results": {
+  "E1": {
+   "delta": "2369088",
+   "delta_positive": true,
+   "m2_picks_wrong": true,
+   "m3_picks_truth": true,
+   "q5_err": "0",
+   "s_err": "2369088",
+   "scan_5_separates": false
+  },
+  "E2": {
+   "delta": "2369088",
+   "delta_positive": true,
+   "m2_picks_wrong": true,
+   "m3_picks_truth": true,
+   "q5_err": "0",
+   "s_err": "2369088",
+   "scan_5_separates": false
+  },
+  "E3": {
+   "delta": "2369088",
+   "delta_positive": true,
+   "m2_picks_wrong": true,
+   "m3_picks_truth": true,
+   "q5_err": "0",
+   "s_err": "2369088",
+   "scan_5_separates": false
+  },
+  "E4": {
+   "delta": "2369088",
+   "delta_positive": true,
+   "m2_picks_wrong": true,
+   "m3_picks_truth": true,
+   "q5_err": "0",
+   "s_err": "2369088",
+   "scan_5_separates": false
+  }
+ },
+ "schema": "causal-rsi-compound-verify-v1",
+ "score_probes": [
+  6,
+  7
+ ],
+ "verdict": "COMPOUNDING_HOLDOUT_PASS_SCOPED"
+}

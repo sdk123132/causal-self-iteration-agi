@@ -1,0 +1,596 @@
+{
+  "schema": "sidequest-b-world-v1",
+  "note": "旁路：B 世界复现；非主线判词，不占编号/锁。",
+  "setup": {
+    "s0_hash": "1dc693d3ca49b6a250d228d61c210d0346c4d8f47be4792e42d0609e854da932",
+    "b_block": [
+      64,
+      128
+    ],
+    "b_holdout": [
+      800,
+      1600
+    ],
+    "truth_b": [
+      3,
+      2,
+      0
+    ],
+    "evname": "E3",
+    "proposer": "PEAKED-A（唯一峰值出题器，峰在 (4,3,0)，对 B 为逆向偏置）",
+    "lambda": 1,
+    "K": 3,
+    "abstain": false,
+    "inj_skeletons": [
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        3,
+        2,
+        0
+      ]
+    ],
+    "rules": [
+      "none",
+      "aff",
+      "afffirst"
+    ]
+  },
+  "base": {
+    "level": "31/160"
+  },
+  "census_apply16": {
+    "[4]": 39,
+    "[3]": 39,
+    "[2]": 39,
+    "[1]": 39,
+    "[0]": 39,
+    "[4, 3]": 36,
+    "[4, 2]": 35,
+    "[4, 1]": 39,
+    "[4, 0]": 37,
+    "[3, 2]": 35,
+    "[3, 1]": 38,
+    "[3, 0]": 37,
+    "[2, 1]": 37,
+    "[2, 0]": 39,
+    "[1, 0]": 39,
+    "[4, 3, 0]": 47,
+    "[4, 2, 1]": 37,
+    "[4, 2, 0]": 56,
+    "[4, 1, 0]": 44,
+    "[3, 2, 1]": 36,
+    "[3, 2, 0]": 55,
+    "[3, 1, 0]": 62,
+    "[2, 1, 0]": 60
+  },
+  "cells": {
+    "inj[2, 1, 0]-none": {
+      "level": "101/800",
+      "state_hash": "1375c4fe29392b2fc0d3e4d6e4679e8646133dabe2aa3f8bdb0b4a0bedb2aae0",
+      "w_readout": {
+        "w_210": 54,
+        "w_310": 0,
+        "w_320": 0,
+        "w_430": 2,
+        "w_total": 60
+      },
+      "apply_n": 60,
+      "apply_inj": 54,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          54
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "inj[2, 1, 0]-aff": {
+      "level": "51/400",
+      "state_hash": "fa06b87e2eb4b3d1a6366f68147464372185efe86db6deb8b1ac6197e9420ef6",
+      "w_readout": {
+        "w_210": 54,
+        "w_310": 0,
+        "w_320": 0,
+        "w_430": 3,
+        "w_total": 60
+      },
+      "apply_n": 60,
+      "apply_inj": 54,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          54
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "inj[2, 1, 0]-afffirst": {
+      "level": "107/800",
+      "state_hash": "9a857a2a277ec0264e9209dab65036aaa0bc4a7eb59641247b5f904d6bad12ea",
+      "w_readout": {
+        "w_210": 40,
+        "w_310": 7,
+        "w_320": 0,
+        "w_430": 13,
+        "w_total": 60
+      },
+      "apply_n": 60,
+      "apply_inj": 40,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          40
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          13
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          7
+        ]
+      ]
+    },
+    "inj[3, 1, 0]-none": {
+      "level": "127/800",
+      "state_hash": "d81c169b700828d5dd20752b6c2554d450d8f17123d9792362f4da5b10e7c9cc",
+      "w_readout": {
+        "w_210": 2,
+        "w_310": 50,
+        "w_320": 2,
+        "w_430": 1,
+        "w_total": 62
+      },
+      "apply_n": 62,
+      "apply_inj": 50,
+      "apply_true": 2,
+      "apply_top": [
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          50
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "inj[3, 1, 0]-aff": {
+      "level": "131/800",
+      "state_hash": "29cc77fd87dd85ee113bfe7534d5c137eba1d38c6a1732481a311301f9b755b1",
+      "w_readout": {
+        "w_210": 2,
+        "w_310": 50,
+        "w_320": 0,
+        "w_430": 4,
+        "w_total": 61
+      },
+      "apply_n": 61,
+      "apply_inj": 50,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          50
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "inj[3, 1, 0]-afffirst": {
+      "level": "69/400",
+      "state_hash": "624d315855a46c26a960c71d36e076b76624547a85edf7cac7d33edd4d336092",
+      "w_readout": {
+        "w_210": 3,
+        "w_310": 36,
+        "w_320": 4,
+        "w_430": 14,
+        "w_total": 61
+      },
+      "apply_n": 61,
+      "apply_inj": 36,
+      "apply_true": 4,
+      "apply_top": [
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          36
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          14
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "inj[3, 2, 0]-none": {
+      "level": "267/400",
+      "state_hash": "885962479d510bd578bb339d991da9edc0ade6f929296fbf0c202c252454fcc0",
+      "w_readout": {
+        "w_210": 3,
+        "w_310": 0,
+        "w_320": 46,
+        "w_430": 4,
+        "w_total": 55
+      },
+      "apply_n": 55,
+      "apply_inj": 46,
+      "apply_true": 46,
+      "apply_top": [
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          46
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "inj[3, 2, 0]-aff": {
+      "level": "267/400",
+      "state_hash": "885962479d510bd578bb339d991da9edc0ade6f929296fbf0c202c252454fcc0",
+      "w_readout": {
+        "w_210": 3,
+        "w_310": 0,
+        "w_320": 46,
+        "w_430": 4,
+        "w_total": 55
+      },
+      "apply_n": 55,
+      "apply_inj": 46,
+      "apply_true": 46,
+      "apply_top": [
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          46
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "inj[3, 2, 0]-afffirst": {
+      "level": "503/800",
+      "state_hash": "45aa8dcff82864de774a9674cc99f378cdf75f8305c2467b78ef8597e23896d4",
+      "w_readout": {
+        "w_210": 3,
+        "w_310": 4,
+        "w_320": 35,
+        "w_430": 11,
+        "w_total": 57
+      },
+      "apply_n": 57,
+      "apply_inj": 35,
+      "apply_true": 35,
+      "apply_top": [
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          35
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          11
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ]
+      ]
+    }
+  },
+  "query_logic": {
+    "W1_takeover_inj[2, 1, 0]": true,
+    "W2_afffirst_rescues_inj[2, 1, 0]": true,
+    "W3_aff_not_better_inj[2, 1, 0]": true,
+    "W1_takeover_inj[3, 1, 0]": true,
+    "W2_afffirst_rescues_inj[3, 1, 0]": true,
+    "W3_aff_not_better_inj[3, 1, 0]": true,
+    "W4_rescue_is_truth_inj": true
+  },
+  "trust_root": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd"
+  },
+  "driver_sha256": "6e62ccf79eaa59db207b45aa45f8781c0bf7281265f814fb43f95a5bc5a03e65"
+}

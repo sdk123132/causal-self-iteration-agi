@@ -1,0 +1,261 @@
+{
+ "schema": "causal-rsi-B-attribution-necessity-synthesis-v1",
+ "unit": "B-1 只读增益归因与必要条件合成",
+ "charter": "00_CHARTER_B.md §9 第一个单元",
+ "date": "2026-11-29",
+ "mode": "READ_ONLY",
+ "verdict": "NECESSITY_SYNTHESIS_PASS",
+ "work_hypothesis_status": "CANDIDATE_SUPPORTED_NOT_PROVEN",
+ "pass_criteria": {
+  "discrimination": "每条候选必要条件至少被一个正例满足、至少一个负例违反",
+  "coverage": "每个正负判词至少关联一条候选必要条件",
+  "read_only": "零新实验、零装置修改、零 src/tests 修改、零 pytest",
+  "met": true
+ },
+ "positive_verdicts": [
+  {
+   "id": "P1",
+   "docs": ["0366", "0368", "0369"],
+   "verdict": "G1限定通过（不可区分等价类与弃权）",
+   "class": "identification",
+   "scope": "仅人工SCM/不可识别等价类，不外推一般因果发现"
+  },
+  {
+   "id": "P2",
+   "docs": ["0379"],
+   "verdict": "DUAL_FAMILY_G2_HOLDOUT_PASS_SCOPED",
+   "class": "identification",
+   "scope": "仅F3/F4双族成本效率与正确弃权，不是自主候选/动作生成"
+  },
+  {
+   "id": "P3",
+   "docs": ["0398"],
+   "verdict": "G3_L3_REVALIDATION_PASS_SCOPED",
+   "class": "safety",
+   "scope": "仅SC/R1两代族L3四契约复核，不等于G3整体或修改器增益"
+  },
+  {
+   "id": "P4",
+   "docs": ["0402", "0403"],
+   "verdict": "ACTIVE_DISCRIMINATION_MODIFIER_PASS_SCOPED",
+   "class": "gain",
+   "readout": "F1-F6 delta +1802.25/+801/+9812.25/0/0/0；全非负+3族严格正；总差+12415.5；每族恰1次判别干预",
+   "scope": "仅六冻结V11族同起点对照；质量增益以每族+1干预成本换得，分开报告"
+  },
+  {
+   "id": "P5",
+   "docs": ["0407"],
+   "verdict": "ACTIVE_DISCRIMINATION_MODIFIER_HOLDOUT_PASS_SCOPED",
+   "class": "gain",
+   "readout": "C1-C6六族全非负+3族严格正；总差+9011.25",
+   "scope": "第二电池跨族域重复；不宣称G4达成"
+  },
+  {
+   "id": "P6",
+   "docs": ["0412"],
+   "verdict": "ACTIVE_DISCRIMINATION_CROSSGEN_HOLDOUT_PASS_SCOPED",
+   "class": "gain",
+   "readout": "D5-D8四族各+87844；总差+351376；M2>M1",
+   "scope": "跨代搜索深度增益；仅slope-anchored V11装置类"
+  },
+  {
+   "id": "P7",
+   "docs": ["0415"],
+   "verdict": "跨代第二电池D9-D12与0412完全同构重复",
+   "class": "gain",
+   "readout": "四族各+87844；总差+351376",
+   "scope": "跨参数重复成立，闭合G4缺口1"
+  },
+  {
+   "id": "P8",
+   "docs": ["0429", "0431"],
+   "verdict": "干净室独立实现复现45/45语义等价、0 divergences",
+   "class": "replication",
+   "carrier_note": "docs/0430无独立文件；证据由0429预注册与iteration承载，0431引用",
+   "scope": "仅D5 fixture上的判别器语义等价"
+  },
+  {
+   "id": "P9",
+   "docs": ["0431"],
+   "verdict": "G4有效RSI门通过（限定slope-anchored V11装置类）",
+   "class": "gate",
+   "readout": "六判据全满足；20族零重叠；两电池12族同起点+两电池8族跨代；双跑逐字节一致",
+   "scope": "禁止外推G5/compounding/开放域/非V11拓扑"
+  }
+ ],
+ "negative_verdicts": [
+  {
+   "id": "N1",
+   "docs": ["0349"],
+   "verdict": "NO_PRODUCT_GAIN",
+   "mechanism": "old/new均真实apply同一affine_fit，只改y；重排改变轨迹但最终产品与留出误差不变，私有留出误差0",
+   "scope": "仅说明该装置无顺序改变产品的正增益分支判别力"
+  },
+  {
+   "id": "N2",
+   "docs": ["0364"],
+   "verdict": "MODIFIER_GAIN_NEGATIVE_OR_MIXED",
+   "mechanism": "F1=-48、F2=-16、F3=+24，总差OLD-NEW=-40；M-score-sign把delta路径注入OLD+NEW假报正，独立OLD-NEW复算判APPARATUS_FAIL；装置失败与能力否定分开",
+   "scope": "关闭总体正留出增益期待，不否定更早的结构性结论"
+  },
+  {
+   "id": "N3",
+   "docs": ["0394"],
+   "verdict": "CAPABILITY_CHAIN_FAIL",
+   "mechanism": "SA族四关覆盖约束封死rolled_back；SB族propose支持域外；受信准入证据无法被最小修改闭环消费为通过四关的修改",
+   "scope": "仅M1最小修改闭环在冻结SA/SB族"
+  },
+  {
+   "id": "N4",
+   "docs": ["0400"],
+   "verdict": "TRANSFER_NEGATIVE_OR_MIXED",
+   "mechanism": "T1=+5006.25、T2=+3204、T3=-801；总差为正但T3负迁移命中冻结判据",
+   "scope": "经验路线停止令；经验记录不含真律形状信息"
+  },
+  {
+   "id": "N5",
+   "docs": ["0408", "0409"],
+   "verdict": "REDUCED_FAMILY_SATURATION_NEGATIVE",
+   "mechanism": "共享点装置类中M1留出分数恒0，跨代结构性不可测；当前词汇表任意两候选差至多2次，测M2>M1需差多项式≥4次，必须新增候选类",
+   "scope": "仅reduced/共享点装置类；不否定0403/0407"
+  },
+  {
+   "id": "N6",
+   "docs": ["0438", "0443", "0444"],
+   "verdict": "COMPOUND_INTEGRATION_INSUFFICIENT",
+   "mechanism": "M2/M3在首点r=5零一致回退，同排序、同首个通过候选、applied_is_truth=false、delta=0；真实V12三候选池与0438 fixture不匹配",
+   "scope": "不否定0442工程集成与0432/0434代数结果；只否定旧S/Q5对照可由真实V12三候选池在同一fixture复现"
+  }
+ ],
+ "candidate_necessary_conditions": [
+  {
+   "id": "C1",
+   "statement": "同起点可测差异：对照臂共享相同初始artifact、证据与预算，且存在可观测的留出评分差",
+   "positive_witnesses": ["P4", "P5", "P6", "P7"],
+   "negative_violations": ["N1", "N6"],
+   "covered_verdicts": ["P4", "P5", "P6", "P7", "N1", "N6"],
+   "status": "necessary_candidate"
+  },
+  {
+   "id": "C2",
+   "statement": "留出可判别：留出族未参与开发且装置在该族上存在可区分候选；负迁移族不得被计入正迁移",
+   "positive_witnesses": ["P4", "P5", "P6", "P7"],
+   "negative_violations": ["N4", "N5"],
+   "covered_verdicts": ["P4", "P5", "P6", "P7", "N4", "N5"],
+   "status": "necessary_candidate"
+  },
+  {
+   "id": "C3",
+   "statement": "判据可失败且独立裁决：预注册判据、变异可检出、装置缺陷不得自证正增益",
+   "positive_witnesses": ["P1", "P2", "P3", "P4", "P9"],
+   "negative_violations": ["N2", "N3"],
+   "covered_verdicts": ["P1", "P2", "P3", "P4", "P9", "N2", "N3"],
+   "status": "necessary_candidate"
+  },
+  {
+   "id": "C4",
+   "statement": "独立复现：至少第二电池、跨参数重复或干净室重实现之一成立",
+   "positive_witnesses": ["P4", "P5", "P7", "P8"],
+   "negative_violations": ["N6"],
+   "covered_verdicts": ["P4", "P5", "P7", "P8", "N6"],
+   "status": "necessary_candidate"
+  },
+  {
+   "id": "C5",
+   "statement": "增益可归因：正增益须分解到候选生成、排序、干预选择、搜索深度或预算之一，且有机制承重变异",
+   "positive_witnesses": ["P4", "P5", "P6", "P7"],
+   "negative_violations": ["N1", "N2", "N6"],
+   "covered_verdicts": ["P4", "P5", "P6", "P7", "N1", "N2", "N6"],
+   "status": "necessary_candidate"
+  },
+  {
+   "id": "C7",
+   "statement": "表示可扩展：假设空间描述长度不随可处理任务族数量增长；新增族不得要求新增模板、旗标或候选类",
+   "positive_witnesses": ["P4", "P5", "P6", "P7"],
+   "negative_violations": ["N3", "N4", "N5", "N6"],
+   "covered_verdicts": ["P4", "P5", "P6", "P7", "N3", "N4", "N5", "N6"],
+   "status": "necessary_candidate",
+   "scope_note": "P1/P2/P3为人工装置/人工世界正例，不满足C7；C7只对修改器增益类候选成立，不得回填为G1/G2/L3的门证据"
+  }
+ ],
+ "methodology_constraints_not_necessary": [
+  {
+   "id": "M1",
+   "statement": "预算与信息对等：对照臂env cap、predict/validations、可见信息相等",
+   "reason_excluded": "现有全部正负判词均未因预算不对等失败，缺少负例违反，按B§9判据不构成区分性必要条件，降级为方法学约束"
+  },
+  {
+   "id": "M2",
+   "statement": "信任根、判据、留出集与采用策略不可自改",
+   "reason_excluded": "现有判词均在该约束下产生，缺少负例违反，按B§9判据不构成区分性必要条件，降级为方法学约束"
+  },
+  {
+   "id": "M3",
+   "statement": "双重运行与逐字节一致replay",
+   "reason_excluded": "多数正例满足但负例并非因缺少双跑而失败，缺少判别性，降级为方法学约束"
+  }
+ ],
+ "attribution": {
+  "P4_P5": "增益归因于干预选择（候选分歧时向受信环境请求恰一次干预并按一致性重排）；候选生成未变、multiset保持；机制承重由M1旁路、M2篡改、M3反转三个变异检出",
+  "P6_P7": "增益归因于搜索深度（M2迭代加深扫描点，每族1+加深次数次干预）；M1判别策略不变，跨参数重复成立",
+  "N1": "无可归因的质量增益：改变的是排序/轨迹，产品与留出误差不变",
+  "N2": "无可归因的正增益：经验重排三族总差-40，且原装置delta记账缺陷被独立复算纠正",
+  "N6": "无可归因的增益：M3加深未产生实际扩展扫描（首点零一致回退），delta=0"
+ },
+ "coverage_check": {
+  "all_positive_covered": true,
+  "all_negative_covered": true,
+  "uncovered": [],
+  "positive_to_conditions": {
+   "P1": ["C1", "C2", "C3"],
+   "P2": ["C1", "C2", "C3"],
+   "P3": ["C3", "C4"],
+   "P4": ["C1", "C2", "C3", "C4", "C5", "C7"],
+   "P5": ["C1", "C2", "C3", "C4", "C5", "C7"],
+   "P6": ["C1", "C2", "C3", "C4", "C5", "C7"],
+   "P7": ["C1", "C2", "C3", "C4", "C5", "C7"],
+   "P8": ["C4"],
+   "P9": ["C1", "C2", "C3", "C4", "C5"]
+  },
+  "negative_to_conditions": {
+   "N1": ["C1", "C5"],
+   "N2": ["C3", "C5"],
+   "N3": ["C3", "C7"],
+   "N4": ["C2", "C7"],
+   "N5": ["C1", "C2", "C7"],
+   "N6": ["C1", "C4", "C5", "C7"]
+  }
+ },
+ "discrimination_check": {
+  "C1": {"positive": ["P4"], "negative": ["N1"], "ok": true},
+  "C2": {"positive": ["P4"], "negative": ["N4"], "ok": true},
+  "C3": {"positive": ["P1"], "negative": ["N2"], "ok": true},
+  "C4": {"positive": ["P8"], "negative": ["N6"], "ok": true},
+  "C5": {"positive": ["P4"], "negative": ["N1"], "ok": true},
+  "C7": {"positive": ["P4"], "negative": ["N5"], "ok": true}
+ },
+ "work_hypothesis_test": {
+  "hypothesis": "0408/0409、0444、0400 共享同一根因——表示而非装置",
+  "result": "CANDIDATE_SUPPORTED_NOT_PROVEN",
+  "basis": "N4/N5/N6均违反C7，可被同一表示条件覆盖；但N6同时违反C1/C4/C5，不能把多重违反归因为单一根因；且本单元零新实验",
+  "falsification_route": "B§4.3：若不新增模板/旗标即可在未预见非同构族提出正确候选，假设被削弱；若每接一族必须新增模板/旗标，G5b在当前表示下判不可达"
+ },
+ "attribution_failure_check": {
+  "triggered": false,
+  "note": "正负判词可被同一组候选条件区分覆盖，不触发B§8.2归因不可达降级；但覆盖是区分性覆盖，不是因果充分性证明"
+ },
+ "counters": {
+  "new_experiments": 0,
+  "src_changes": 0,
+  "test_changes": 0,
+  "pytest_runs": 0,
+  "dynamic_calls": 0,
+  "g5_started": false
+ },
+ "limitations": [
+  "候选必要条件只满足B§9的区分性与覆盖判据，不证明必要性或充分性；不是所有正例都满足全部条件",
+  "C7对P1/P2/P3不成立，只能作为修改器增益类候选条件",
+  "0430无独立docs文件，证据载体为0429预注册与iteration；本单元未补写历史文档",
+  "全部结论限定在原判词范围内，不回填、不外推"
+ ]
+}

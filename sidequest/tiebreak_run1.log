@@ -1,0 +1,18 @@
+N2-bad-lex level= 81/400 w210= 36 apply_inj= 36
+N2-bad-aff level= 141/200 w210= 7 apply_inj= 7
+N2-bad-affr level= 553/800 w210= 11 apply_inj= 11
+N2-bad-afffirst level= 51/80 w210= 5 apply_inj= 5
+N2-bad-mdl level= 141/200 w210= 7 apply_inj= 7
+N8-bad-lex level= 3/20 w210= 45 apply_inj= 45
+N8-bad-aff level= 121/800 w210= 53 apply_inj= 53
+N8-bad-affr level= 57/400 w210= 47 apply_inj= 47
+N8-bad-afffirst level= 531/800 w210= 15 apply_inj= 15
+N8-bad-mdl level= 121/800 w210= 53 apply_inj= 53
+N16-bad-lex level= 7/50 w210= 57 apply_inj= 57
+N16-bad-aff level= 7/50 w210= 57 apply_inj= 57
+N16-bad-affr level= 7/50 w210= 57 apply_inj= 57
+N16-bad-afffirst level= 137/200 w210= 26 apply_inj= 26
+N16-bad-mdl level= 7/50 w210= 57 apply_inj= 57
+WRITTEN sidequest/results/tiebreak_s100_run1.json logic= {"T0_s0_hash_ok": true, "T0_base_reproduce": true, "T0_d13r2_hash_match": true, "T0_d13r2_level_match": true, "T1_lex_N2_collapse": false, "T2_aff_rescues_N2": true, "T3_afffirst_rescues_N2": true, "T4_mdl_rescues_N2": true, "T5_affr_no_better": true}
+{"abort_reason": null, "elapsed_seconds": 1522.872, "event": "end", "fan_pwm": 255, "fan_rpm": 9684, "max_temp_c": 31.671, "pid": 115369, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 30.375, "pvt_cmn_pvtc1_t1": 31.485, "pvt_cmn_pvtc1_t2": 31.671, "pvt_mcu_pvtc1_t1": 29.095, "pvt_mcu_pvtc1_t2": 28.725}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_020101_e663cd5b.log", "remote_trace": "logs/automation/remote_thermal/20261209_020101_e663cd5b.jsonl", "returncode": 0, "run_id": "20261209_020101_e663cd5b"}

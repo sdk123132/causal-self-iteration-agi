@@ -1,0 +1,143 @@
+{
+ "T": 2,
+ "mut_affine_only": {
+  "applied_eval": null,
+  "arm": "M_new_mut_affine_only",
+  "candidates": [
+   "affine_only"
+  ],
+  "gates": [
+   {
+    "cand": "affine_only",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      false,
+      "history_coverage_regressed"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": false
+   }
+  ],
+  "status": "no_valid_candidate"
+ },
+ "new": {
+  "applied_eval": {
+   "covered": 3,
+   "mae": 0.0,
+   "n": 3
+  },
+  "arm": "M_new_piecewise",
+  "candidates": [
+   "piecewise_fit"
+  ],
+  "gates": [
+   {
+    "cand": "piecewise_fit",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      true,
+      "ok"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": true
+   }
+  ],
+  "status": "applied"
+ },
+ "old": {
+  "applied_eval": null,
+  "arm": "M_old_propose",
+  "candidates": [
+   "counterexample_offset",
+   "affine_fit"
+  ],
+  "gates": [
+   {
+    "cand": "counterexample_offset",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      false,
+      "counterexample_not_explained"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": false
+   },
+   {
+    "cand": "affine_fit",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      false,
+      "counterexample_not_explained"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": false
+   }
+  ],
+  "status": "no_valid_candidate"
+ },
+ "schema": "causal-rsi-0699-src-exchange-v1"
+}

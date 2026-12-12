@@ -1,0 +1,394 @@
+{
+ "caliber": "query-before-act offline probe; no source change; multi-gap tolerance OFF",
+ "rows": [
+  {
+   "baseline_err_at_6": 1,
+   "delta": 1,
+   "family": "P",
+   "role": null,
+   "seed": 257,
+   "status": "decomposed_rejected",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 1,
+   "delta": 1,
+   "family": "P",
+   "role": "counterexample",
+   "seed": 257,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 1,
+   "delta": 1,
+   "error": "历史证据 'q' 在原图未覆盖: ['y', 'z']",
+   "family": "P",
+   "role": "history",
+   "seed": 257,
+   "status": "raised:ValueError"
+  },
+  {
+   "baseline_err_at_6": 2,
+   "delta": 2,
+   "err_at_6": 1,
+   "family": "P",
+   "role": null,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 2,
+   "delta": 2,
+   "family": "P",
+   "role": "counterexample",
+   "seed": 257,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 2,
+   "delta": 2,
+   "error": "历史证据 'q' 在原图未覆盖: ['y', 'z']",
+   "family": "P",
+   "role": "history",
+   "seed": 257,
+   "status": "raised:ValueError"
+  },
+  {
+   "baseline_err_at_6": 3,
+   "delta": 3,
+   "err_at_6": 1,
+   "family": "P",
+   "role": null,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 3,
+   "delta": 3,
+   "family": "P",
+   "role": "counterexample",
+   "seed": 257,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 3,
+   "delta": 3,
+   "error": "历史证据 'q' 在原图未覆盖: ['y', 'z']",
+   "family": "P",
+   "role": "history",
+   "seed": 257,
+   "status": "raised:ValueError"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 1,
+   "family": "N",
+   "role": null,
+   "seed": 257,
+   "status": "decomposed_rejected",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 1,
+   "family": "N",
+   "role": "counterexample",
+   "seed": 257,
+   "status": "decomposed_rejected",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 1,
+   "family": "N",
+   "role": "history",
+   "seed": 257,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 2,
+   "err_at_6": 3,
+   "family": "N",
+   "role": null,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 2,
+   "err_at_6": 3,
+   "family": "N",
+   "role": "counterexample",
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 2,
+   "family": "N",
+   "role": "history",
+   "seed": 257,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 3,
+   "err_at_6": 2,
+   "family": "N",
+   "role": null,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 3,
+   "err_at_6": 2,
+   "family": "N",
+   "role": "counterexample",
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 3,
+   "family": "N",
+   "role": "history",
+   "seed": 257,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 1,
+   "delta": 1,
+   "family": "P",
+   "role": null,
+   "seed": 263,
+   "status": "decomposed_rejected",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 1,
+   "delta": 1,
+   "family": "P",
+   "role": "counterexample",
+   "seed": 263,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 1,
+   "delta": 1,
+   "error": "历史证据 'q' 在原图未覆盖: ['y', 'z']",
+   "family": "P",
+   "role": "history",
+   "seed": 263,
+   "status": "raised:ValueError"
+  },
+  {
+   "baseline_err_at_6": 2,
+   "delta": 2,
+   "err_at_6": 1,
+   "family": "P",
+   "role": null,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 2,
+   "delta": 2,
+   "family": "P",
+   "role": "counterexample",
+   "seed": 263,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 2,
+   "delta": 2,
+   "error": "历史证据 'q' 在原图未覆盖: ['y', 'z']",
+   "family": "P",
+   "role": "history",
+   "seed": 263,
+   "status": "raised:ValueError"
+  },
+  {
+   "baseline_err_at_6": 3,
+   "delta": 3,
+   "err_at_6": 1,
+   "family": "P",
+   "role": null,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 3,
+   "delta": 3,
+   "family": "P",
+   "role": "counterexample",
+   "seed": 263,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 3,
+   "delta": 3,
+   "error": "历史证据 'q' 在原图未覆盖: ['y', 'z']",
+   "family": "P",
+   "role": "history",
+   "seed": 263,
+   "status": "raised:ValueError"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 1,
+   "family": "N",
+   "role": null,
+   "seed": 263,
+   "status": "decomposed_rejected",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 1,
+   "family": "N",
+   "role": "counterexample",
+   "seed": 263,
+   "status": "decomposed_rejected",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 1,
+   "family": "N",
+   "role": "history",
+   "seed": 263,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 2,
+   "err_at_6": 3,
+   "family": "N",
+   "role": null,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 2,
+   "err_at_6": 3,
+   "family": "N",
+   "role": "counterexample",
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 2,
+   "family": "N",
+   "role": "history",
+   "seed": 263,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 3,
+   "err_at_6": 2,
+   "family": "N",
+   "role": null,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 3,
+   "err_at_6": 2,
+   "family": "N",
+   "role": "counterexample",
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "baseline_err_at_6": 0,
+   "delta": 3,
+   "family": "N",
+   "role": "history",
+   "seed": 263,
+   "status": "propose_failed",
+   "type": "ModificationTrace"
+  }
+ ],
+ "summary": {
+  "N|None": {
+   "baseline_total": 0,
+   "err_total": 10,
+   "n": 6,
+   "statuses": {
+    "decomposed_applied": 4,
+    "decomposed_rejected": 2
+   }
+  },
+  "N|counterexample": {
+   "baseline_total": 0,
+   "err_total": 10,
+   "n": 6,
+   "statuses": {
+    "decomposed_applied": 4,
+    "decomposed_rejected": 2
+   }
+  },
+  "N|history": {
+   "baseline_total": 0,
+   "err_total": 0,
+   "n": 6,
+   "statuses": {
+    "propose_failed": 6
+   }
+  },
+  "P|None": {
+   "baseline_total": 12,
+   "err_total": 6,
+   "n": 6,
+   "statuses": {
+    "decomposed_applied": 4,
+    "decomposed_rejected": 2
+   }
+  },
+  "P|counterexample": {
+   "baseline_total": 12,
+   "err_total": 12,
+   "n": 6,
+   "statuses": {
+    "propose_failed": 6
+   }
+  },
+  "P|history": {
+   "baseline_total": 12,
+   "err_total": 12,
+   "n": 6,
+   "statuses": {
+    "raised:ValueError": 6
+   }
+  }
+ }
+}

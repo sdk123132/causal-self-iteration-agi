@@ -1,0 +1,139 @@
+{
+  "schema": "causal-rsi-0569-adjudication-v1",
+  "doc": "0569",
+  "n_witnesses": 18,
+  "n_pass": 18,
+  "all_pass": true,
+  "sha_run1": "4102e4715a20327b10c3f40d5e19c48214d9905eba59ffb22e0efd28432ce733",
+  "sha_run2": "4102e4715a20327b10c3f40d5e19c48214d9905eba59ffb22e0efd28432ce733",
+  "external_derivation": {
+    "g0_frozen_sse": "173617837756062/529",
+    "g0_reopt_leaf": 5,
+    "g0_reopt_sse": "36290193632314/529",
+    "n_splits": 2,
+    "split_history": [
+      {
+        "fi": 1,
+        "thr": "4292721589/251372065023",
+        "Lm": 3,
+        "Rm": 5,
+        "gain": "33854661888",
+        "path": []
+      },
+      {
+        "fi": 2,
+        "thr": "-192616301/8456400834",
+        "Lm": 4,
+        "Rm": 3,
+        "gain": "5505162080",
+        "path": [
+          "L"
+        ]
+      }
+    ],
+    "final_sse": "15468846753242/529",
+    "hit_count": 8,
+    "picks": {
+      "O3-P3-42": 3,
+      "O3-P3-44": 3,
+      "O3-P4-41": 4,
+      "O3-P4-43": 4,
+      "O3-P5-130": 5,
+      "O3-P5-140": 5,
+      "O3-P6-20": 3,
+      "O3-P6-22": 3
+    }
+  },
+  "witnesses": [
+    {
+      "name": "byte_identical",
+      "pass": true,
+      "detail": "sha1=4102e4715a20327b… sha2=4102e4715a20327b…"
+    },
+    {
+      "name": "g0_frozen_match_driver",
+      "pass": true,
+      "detail": "ext=173617837756062/529 driver=173617837756062/529"
+    },
+    {
+      "name": "g0_reopt_leaf_5",
+      "pass": true,
+      "detail": "ext=5 driver=5"
+    },
+    {
+      "name": "g0_reopt_sse_match",
+      "pass": true,
+      "detail": "ext=36290193632314/529 driver=36290193632314/529"
+    },
+    {
+      "name": "n_splits_2",
+      "pass": true,
+      "detail": "ext=2 driver=2"
+    },
+    {
+      "name": "split_fi_path_match",
+      "pass": true,
+      "detail": "ext=[1, 2] driver=[1, 2]"
+    },
+    {
+      "name": "final_sse_match",
+      "pass": true,
+      "detail": "ext=15468846753242/529 driver=15468846753242/529"
+    },
+    {
+      "name": "final_matches_doc_baseline",
+      "pass": true,
+      "detail": "ext=15468846753242/529 baseline=15468846753242/529"
+    },
+    {
+      "name": "hit_count_8",
+      "pass": true,
+      "detail": "ext=8 driver=8"
+    },
+    {
+      "name": "picks_match",
+      "pass": true,
+      "detail": "ext={'O3-P3-42': 3, 'O3-P3-44': 3, 'O3-P4-41': 4, 'O3-P4-43': 4, 'O3-P5-130': 5, 'O3-P5-140': 5, 'O3-P6-20': 3, 'O3-P6-22': 3}"
+    },
+    {
+      "name": "verdict_match",
+      "pass": true,
+      "detail": "driver_verdict=MODIFIER_NONGREEDY_O3_GAIN_FULL_SCOPED"
+    },
+    {
+      "name": "g1_sse_lt_g0_frozen",
+      "pass": true,
+      "detail": "G1=18381077493562/529 G0frozen=173617837756062/529"
+    },
+    {
+      "name": "g2_sse_lt_g1_sse",
+      "pass": true,
+      "detail": "G2=15468846753242/529 G1=18381077493562/529"
+    },
+    {
+      "name": "g3_sse_eq_g2_sse_frozen",
+      "pass": true,
+      "detail": "G3=15468846753242/529 G2=15468846753242/529"
+    },
+    {
+      "name": "g3_tree_eq_g2_tree",
+      "pass": true,
+      "detail": "equals=True"
+    },
+    {
+      "name": "n_eval_8",
+      "pass": true,
+      "detail": "n_eval=8"
+    },
+    {
+      "name": "r1_r2_payload_equal",
+      "pass": true,
+      "detail": "r1==r2 payload"
+    },
+    {
+      "name": "split_history_ext_vs_drv",
+      "pass": true,
+      "detail": "split_history match"
+    }
+  ]
+}

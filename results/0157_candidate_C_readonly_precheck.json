@@ -1,0 +1,663 @@
+{
+  "unit": "M5-77-candidate-C-readonly-precheck",
+  "doc": "docs/0157",
+  "family": "piecewise-linear with unknown integer threshold",
+  "grid": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "evidence_x": [
+    1,
+    3
+  ],
+  "query_points": [
+    0,
+    2,
+    4
+  ],
+  "taus": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "imports_src": false,
+  "boxes": [
+    {
+      "box_R": 1,
+      "space_size": 324,
+      "n_worlds": 8,
+      "rows": [
+        {
+          "truth": [
+            -1,
+            -1,
+            -1,
+            0,
+            4
+          ],
+          "y": [
+            -2,
+            -4
+          ],
+          "n_consistent": 20,
+          "n_distinct_predictions": 11,
+          "argmax_x": 4,
+          "spread": 10,
+          "n_true_piecewise": 16,
+          "n_nonquadratic": 14,
+          "n_consistent_after_third": 1,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -1,
+            -1,
+            1,
+            -1,
+            2
+          ],
+          "y": [
+            -2,
+            2
+          ],
+          "n_consistent": 2,
+          "n_distinct_predictions": 2,
+          "argmax_x": 2,
+          "spread": 4,
+          "n_true_piecewise": 2,
+          "n_nonquadratic": 2,
+          "n_consistent_after_third": 1,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -1,
+            0,
+            0,
+            0,
+            2
+          ],
+          "y": [
+            -1,
+            0
+          ],
+          "n_consistent": 4,
+          "n_distinct_predictions": 4,
+          "argmax_x": 2,
+          "spread": 2,
+          "n_true_piecewise": 4,
+          "n_nonquadratic": 4,
+          "n_consistent_after_third": 2,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -1,
+            1,
+            -1,
+            0,
+            2
+          ],
+          "y": [
+            0,
+            -3
+          ],
+          "n_consistent": 6,
+          "n_distinct_predictions": 6,
+          "argmax_x": 2,
+          "spread": 3,
+          "n_true_piecewise": 6,
+          "n_nonquadratic": 6,
+          "n_consistent_after_third": 3,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "y": [
+            0,
+            3
+          ],
+          "n_consistent": 6,
+          "n_distinct_predictions": 6,
+          "argmax_x": 2,
+          "spread": 3,
+          "n_true_piecewise": 6,
+          "n_nonquadratic": 6,
+          "n_consistent_after_third": 3,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          "y": [
+            1,
+            0
+          ],
+          "n_consistent": 4,
+          "n_distinct_predictions": 4,
+          "argmax_x": 2,
+          "spread": 2,
+          "n_true_piecewise": 4,
+          "n_nonquadratic": 4,
+          "n_consistent_after_third": 2,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            1,
+            1,
+            -1,
+            1,
+            2
+          ],
+          "y": [
+            2,
+            -2
+          ],
+          "n_consistent": 2,
+          "n_distinct_predictions": 2,
+          "argmax_x": 2,
+          "spread": 4,
+          "n_true_piecewise": 2,
+          "n_nonquadratic": 2,
+          "n_consistent_after_third": 1,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -1,
+            -1,
+            1,
+            1,
+            1
+          ],
+          "y": [
+            2,
+            4
+          ],
+          "n_consistent": 20,
+          "n_distinct_predictions": 11,
+          "argmax_x": 4,
+          "spread": 10,
+          "n_true_piecewise": 16,
+          "n_nonquadratic": 14,
+          "n_consistent_after_third": 12,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        }
+      ],
+      "distinct_argmax_values": [
+        2,
+        4
+      ],
+      "F1_all_pass": true,
+      "F2_pass": true,
+      "F3_all_pass": true,
+      "F5_all_pass": true,
+      "F4_all_pass": true
+    },
+    {
+      "box_R": 2,
+      "space_size": 2500,
+      "n_worlds": 8,
+      "rows": [
+        {
+          "truth": [
+            -2,
+            -2,
+            -2,
+            -1,
+            4
+          ],
+          "y": [
+            -4,
+            -8
+          ],
+          "n_consistent": 52,
+          "n_distinct_predictions": 25,
+          "argmax_x": 4,
+          "spread": 20,
+          "n_true_piecewise": 48,
+          "n_nonquadratic": 44,
+          "n_consistent_after_third": 1,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -2,
+            -1,
+            -1,
+            0,
+            2
+          ],
+          "y": [
+            -3,
+            -3
+          ],
+          "n_consistent": 4,
+          "n_distinct_predictions": 4,
+          "argmax_x": 2,
+          "spread": 3,
+          "n_true_piecewise": 4,
+          "n_nonquadratic": 4,
+          "n_consistent_after_third": 2,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "y": [
+            -2,
+            1
+          ],
+          "n_consistent": 12,
+          "n_distinct_predictions": 12,
+          "argmax_x": 2,
+          "spread": 5,
+          "n_true_piecewise": 12,
+          "n_nonquadratic": 12,
+          "n_consistent_after_third": 3,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "y": [
+            -1,
+            6
+          ],
+          "n_consistent": 8,
+          "n_distinct_predictions": 8,
+          "argmax_x": 2,
+          "spread": 7,
+          "n_true_piecewise": 8,
+          "n_nonquadratic": 8,
+          "n_consistent_after_third": 4,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -1,
+            2,
+            -2,
+            0,
+            2
+          ],
+          "y": [
+            1,
+            -6
+          ],
+          "n_consistent": 8,
+          "n_distinct_predictions": 8,
+          "argmax_x": 2,
+          "spread": 7,
+          "n_true_piecewise": 8,
+          "n_nonquadratic": 8,
+          "n_consistent_after_third": 4,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            0,
+            2,
+            -1,
+            2,
+            2
+          ],
+          "y": [
+            2,
+            -1
+          ],
+          "n_consistent": 12,
+          "n_distinct_predictions": 12,
+          "argmax_x": 2,
+          "spread": 5,
+          "n_true_piecewise": 12,
+          "n_nonquadratic": 12,
+          "n_consistent_after_third": 3,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "y": [
+            3,
+            3
+          ],
+          "n_consistent": 4,
+          "n_distinct_predictions": 4,
+          "argmax_x": 2,
+          "spread": 3,
+          "n_true_piecewise": 4,
+          "n_nonquadratic": 4,
+          "n_consistent_after_third": 2,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -2,
+            -2,
+            2,
+            2,
+            1
+          ],
+          "y": [
+            4,
+            8
+          ],
+          "n_consistent": 52,
+          "n_distinct_predictions": 25,
+          "argmax_x": 4,
+          "spread": 20,
+          "n_true_piecewise": 48,
+          "n_nonquadratic": 44,
+          "n_consistent_after_third": 28,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        }
+      ],
+      "distinct_argmax_values": [
+        2,
+        4
+      ],
+      "F1_all_pass": true,
+      "F2_pass": true,
+      "F3_all_pass": true,
+      "F5_all_pass": true,
+      "F4_all_pass": true
+    },
+    {
+      "box_R": 3,
+      "space_size": 9604,
+      "n_worlds": 8,
+      "rows": [
+        {
+          "truth": [
+            -3,
+            -3,
+            -3,
+            -2,
+            4
+          ],
+          "y": [
+            -6,
+            -12
+          ],
+          "n_consistent": 100,
+          "n_distinct_predictions": 37,
+          "argmax_x": 4,
+          "spread": 30,
+          "n_true_piecewise": 96,
+          "n_nonquadratic": 90,
+          "n_consistent_after_third": 1,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -3,
+            -2,
+            2,
+            3,
+            2
+          ],
+          "y": [
+            -5,
+            9
+          ],
+          "n_consistent": 8,
+          "n_distinct_predictions": 8,
+          "argmax_x": 2,
+          "spread": 15,
+          "n_true_piecewise": 8,
+          "n_nonquadratic": 8,
+          "n_consistent_after_third": 2,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -3,
+            0,
+            1,
+            3,
+            2
+          ],
+          "y": [
+            -3,
+            6
+          ],
+          "n_consistent": 24,
+          "n_distinct_predictions": 24,
+          "argmax_x": 2,
+          "spread": 11,
+          "n_true_piecewise": 24,
+          "n_nonquadratic": 24,
+          "n_consistent_after_third": 4,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -3,
+            2,
+            0,
+            2,
+            2
+          ],
+          "y": [
+            -1,
+            2
+          ],
+          "n_consistent": 24,
+          "n_distinct_predictions": 23,
+          "argmax_x": 2,
+          "spread": 6,
+          "n_true_piecewise": 24,
+          "n_nonquadratic": 24,
+          "n_consistent_after_third": 6,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -2,
+            3,
+            -1,
+            1,
+            2
+          ],
+          "y": [
+            1,
+            -2
+          ],
+          "n_consistent": 24,
+          "n_distinct_predictions": 23,
+          "argmax_x": 2,
+          "spread": 6,
+          "n_true_piecewise": 24,
+          "n_nonquadratic": 24,
+          "n_consistent_after_third": 8,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            0,
+            3,
+            -3,
+            3,
+            2
+          ],
+          "y": [
+            3,
+            -6
+          ],
+          "n_consistent": 24,
+          "n_distinct_predictions": 24,
+          "argmax_x": 2,
+          "spread": 11,
+          "n_true_piecewise": 24,
+          "n_nonquadratic": 24,
+          "n_consistent_after_third": 4,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            2,
+            3,
+            -3,
+            0,
+            2
+          ],
+          "y": [
+            5,
+            -9
+          ],
+          "n_consistent": 8,
+          "n_distinct_predictions": 8,
+          "argmax_x": 2,
+          "spread": 15,
+          "n_true_piecewise": 8,
+          "n_nonquadratic": 8,
+          "n_consistent_after_third": 2,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        },
+        {
+          "truth": [
+            -3,
+            -3,
+            3,
+            3,
+            1
+          ],
+          "y": [
+            6,
+            12
+          ],
+          "n_consistent": 100,
+          "n_distinct_predictions": 37,
+          "argmax_x": 4,
+          "spread": 30,
+          "n_true_piecewise": 96,
+          "n_nonquadratic": 90,
+          "n_consistent_after_third": 52,
+          "F1_pass": true,
+          "F3_pass": true,
+          "F5_pass": true,
+          "F4_pass": true
+        }
+      ],
+      "distinct_argmax_values": [
+        2,
+        4
+      ],
+      "F1_all_pass": true,
+      "F2_pass": true,
+      "F3_all_pass": true,
+      "F5_all_pass": true,
+      "F4_all_pass": true
+    }
+  ],
+  "verdict": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F5": true,
+    "F4_extra": true,
+    "robust_across_boxes": true
+  },
+  "overall": "PRECHECK_PASS"
+}

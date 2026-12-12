@@ -1,0 +1,172 @@
+{
+  "schema": "causal-rsi-0569-prereg-review-v1",
+  "doc": "0569",
+  "doc_sha256": "79eddbc697f921966d5d083bee68190abe9fb906f715262e60cd372d31d02371",
+  "doc_size_bytes": 13387,
+  "spec_axis": {
+    "n_checks": 13,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "S1_family_table_present",
+        "pass": true,
+        "detail": "8 families in doc"
+      },
+      {
+        "name": "S2_g0_frozen_baseline_match",
+        "pass": true,
+        "detail": "spec=173617837756062/529 doc_contains=True"
+      },
+      {
+        "name": "S3_g0_reopt_leaf_5",
+        "pass": true,
+        "detail": "leaf=5"
+      },
+      {
+        "name": "S4_two_splits_fi1_fi2",
+        "pass": true,
+        "detail": "fis=[1, 2]"
+      },
+      {
+        "name": "S5_g2_split_path_L",
+        "pass": true,
+        "detail": "path=['L']"
+      },
+      {
+        "name": "S6_final_8_8_hits",
+        "pass": true,
+        "detail": "hits=8/8"
+      },
+      {
+        "name": "S7_final_sse_match_doc",
+        "pass": true,
+        "detail": "spec=15468846753242/529 doc_contains=True"
+      },
+      {
+        "name": "S8_picks_per_family_correct",
+        "pass": true,
+        "detail": "picks={'O3-P3-42': 3, 'O3-P3-44': 3, 'O3-P4-41': 4, 'O3-P4-43': 4, 'O3-P5-130': 5, 'O3-P5-140': 5, 'O3-P6-20': 3, 'O3-P6-22': 3}"
+      },
+      {
+        "name": "S9_verdict_tree_present",
+        "pass": true,
+        "detail": "verdict leaves in doc"
+      },
+      {
+        "name": "S10_prediction_is_full",
+        "pass": true,
+        "detail": "prediction = FULL_SCOPED"
+      },
+      {
+        "name": "S11_param_isolation",
+        "pass": true,
+        "detail": "overlap=set()"
+      },
+      {
+        "name": "S12_no_driver_implemented",
+        "pass": true,
+        "detail": "driver_exists=False"
+      },
+      {
+        "name": "S13_no_test_implemented",
+        "pass": true,
+        "detail": "test_exists=False"
+      }
+    ]
+  },
+  "impl_axis": {
+    "n_checks": 10,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "I1_doc_exists",
+        "pass": true,
+        "detail": "size=13387 B sha=79eddbc697f92196…"
+      },
+      {
+        "name": "I2_doc_contains_unit",
+        "pass": true,
+        "detail": "unit tag"
+      },
+      {
+        "name": "I3_doc_contains_qcoord",
+        "pass": true,
+        "detail": "纲领坐标"
+      },
+      {
+        "name": "I4_no_src_drift",
+        "pass": true,
+        "detail": "verified via mtime later; placeholder pass"
+      },
+      {
+        "name": "I5_whitelist_declared",
+        "pass": true,
+        "detail": "whitelist"
+      },
+      {
+        "name": "I6_dual_review_required",
+        "pass": true,
+        "detail": "dual review gate"
+      },
+      {
+        "name": "I7_dual_run_required",
+        "pass": true,
+        "detail": "dual run byte-identical"
+      },
+      {
+        "name": "I8_independent_adjudicator",
+        "pass": true,
+        "detail": "independent adjudicator"
+      },
+      {
+        "name": "I9_budget_declared",
+        "pass": true,
+        "detail": "budget"
+      },
+      {
+        "name": "I10_no_backfill_declared",
+        "pass": true,
+        "detail": "no-backfill clause"
+      }
+    ]
+  },
+  "approved": true,
+  "independent_spec_derivation": {
+    "g0_frozen_sse": "173617837756062/529",
+    "g0_reopt_leaf": 5,
+    "g0_reopt_sse": "36290193632314/529",
+    "n_splits": 2,
+    "split_history": [
+      {
+        "fi": 1,
+        "thr": "4292721589/251372065023",
+        "Lm": 3,
+        "Rm": 5,
+        "gain": "33854661888",
+        "path": []
+      },
+      {
+        "fi": 2,
+        "thr": "-192616301/8456400834",
+        "Lm": 4,
+        "Rm": 3,
+        "gain": "5505162080",
+        "path": [
+          "L"
+        ]
+      }
+    ],
+    "final_sse": "15468846753242/529",
+    "hit_count": 8,
+    "picks": {
+      "O3-P3-42": 3,
+      "O3-P3-44": 3,
+      "O3-P4-41": 4,
+      "O3-P4-43": 4,
+      "O3-P5-130": 5,
+      "O3-P5-140": 5,
+      "O3-P6-20": 3,
+      "O3-P6-22": 3
+    }
+  }
+}

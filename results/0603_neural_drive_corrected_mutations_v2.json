@@ -1,0 +1,39 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "goal_policy_disconnected",
+   "target_output": "1 failed in 0.34s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "goal_world_disconnected",
+   "target_output": "1 failed in 0.31s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "value_disconnected",
+   "target_output": "1 failed in 0.37s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "intrinsic_zero",
+   "target_output": "1 failed in 0.33s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "intrinsic_external_offset_injected",
+   "target_output": "1 failed in 0.35s"
+  }
+ ],
+ "original_sha256": "786846e76c17c50b6d1e269965ea09fc17b3767008a4e5038f6d3b3956eec4b0",
+ "restored_sha256": "786846e76c17c50b6d1e269965ea09fc17b3767008a4e5038f6d3b3956eec4b0",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "10 passed in 0.36s",
+ "schema": "causal-rsi-0603-neural-drive-corrected-mutations-v1"
+}

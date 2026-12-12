@@ -1,0 +1,88 @@
+{
+ "schema": "causal-rsi-B-1c-2-d-equal-intervention-prereg-review-v1",
+ "unit": "B-1c-2",
+ "date": "2026-11-29",
+ "verdict": "PREREG_REVIEW_PASS",
+ "approved": true,
+ "implementation_approved": true,
+ "blocking": 0,
+ "non_blocking": 0,
+ "reviewers": 2,
+ "reviewer_axes": ["specification", "implementation"],
+ "doc": {
+  "path": "docs/B-1c-2_预注册_D系不饱和族等消耗对照_2026-11-29.md",
+  "bytes": 14334,
+  "sha256": "f3755b6d9f7e8a656df8aaaf1b845470858dbeb1443529cc9b7ca6a179665198"
+ },
+ "manifest": {
+  "path": "results/B_1c2_d_equal_intervention_preregistration_manifest_v2.json",
+  "bytes": 15109,
+  "sha256": "ddbfb0c4d7bfdf16ee3ce2a6e4ea207a25070f3ad51e64f050582df53dd7a177",
+  "supersedes": {
+   "path": "results/B_1c2_d_equal_intervention_preregistration_manifest.json",
+   "bytes": 14572,
+   "sha256": "84d597797baf82fa96274982265aa3ff5d73960ea3c6ec82d6ddf9d23ab910df",
+   "retained": true
+  }
+ },
+ "builder": {
+  "path": "logs/automation/b_1c2_build_preregistration_manifest.py",
+  "bytes": 28517,
+  "sha256": "f56fd769381738168326bd9c733f1a90aa7f4bd876dd023167d742e8b9da2db4"
+ },
+ "upstreams": {
+  "b_1c_1_result": "docs/B-1c-1_结果_FC不饱和族等消耗对照_2026-11-29.md c91a42b3c75fef29a82a13601c91e9a80bf0776cc129c5da223952d17eb7f774",
+  "b_1c_1_correction": "docs/B-1c-1_更正登记_0403_0407归因降级_2026-11-29.md d5e903ef5423f05fb8de676558b6ef2b5615eeed1e622aa8e918c2c6b899e4e5",
+  "b_1b_correction_v2": "docs/B-1b_更正登记v2_预算策略未分离与G4挂起_2026-11-29.md c528ea65d6dc248c0b4cad003b6558ce977bee4e599b09e7c5dff468628716b1",
+  "g4_status": "GATE_UNDER_REVIEW"
+ },
+ "mechanical_verification": {
+  "builder_verify_passed": true,
+  "anchor_count": 18,
+  "future_paths_absent": 10,
+  "src_count": 47,
+  "trust_root_count": 9,
+  "tests_drift_exactly_two_0482": true,
+  "budget_decomposition_12_4_4": true,
+  "arms_equal_actual_interventions": true,
+  "predicted_families_unsaturated": true,
+  "predicted_classes_match": true,
+  "total_strategy_matches": true,
+  "total_info_matches": true,
+  "abbreviated_hashes_match_full": true,
+  "verdict_tree_total_eight_branches": true,
+  "v1_superseded_and_retained": true,
+  "no_src_tests_modification": true,
+  "counters_zero": true
+ },
+ "specification_findings": {
+  "blocking": 0,
+  "non_blocking": 0,
+  "reviewed": [
+   "unsaturated definition uses score>0 on all three arms and static proof is embedded",
+   "family selection rule disclosed; D12 labelled conjugate repeat, not independent",
+   "index/family parameters and exact Fraction scores reproduce the frozen prediction table",
+   "verdict tree is total and pre-registered before execution",
+   "scope explicitly refuses to restore 0403/0407 or 0412/0415 and keeps G4 under review"
+  ]
+ },
+ "implementation_findings": {
+  "blocking": 0,
+  "non_blocking": 0,
+  "reviewed": [
+   "builder rejects anchor drift, future-path presence, hash collision with D5-D8, and any prediction mismatch",
+   "manifest rebuild is byte-equal under --verify",
+   "no driver/contract/remote-run artifact exists at review time",
+   "no pytest, no dry-run, no dynamic call, no src/tests write"
+  ]
+ },
+ "counters": {
+  "implementation_artifacts_created": 0,
+  "pytest_runs": 0,
+  "dry_runs": 0,
+  "dynamic_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false
+ },
+ "next_unit": "领取 B-1c-2b：先写完整契约并确认驱动不存在采 exit 2/0 tests 红态，再派生 D 系三臂驱动（M0/M1/M0+/M0+blind 变异 M4）、10 键检查与 §7 判词树，S100 双跑与裁决；不得改 0411 基线驱动，不得启动 G5a/G5b。"
+}

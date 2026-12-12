@@ -1,0 +1,12 @@
+{
+ "schema": "causal-rsi-0735-sample-efficiency-mutations-v1",
+ "cases": [
+  {
+   "name": "bald_reversed",
+   "base_auc": 6.7524999999999995,
+   "mut_auc": 5.22,
+   "red": true
+  }
+ ],
+ "all_red": true
+}

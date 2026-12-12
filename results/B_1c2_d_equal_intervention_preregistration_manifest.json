@@ -1,0 +1,456 @@
+{
+ "absence_semantics": "B-1c-2 创建时点：10 个执行/结果路径全部缺席；不表示 B-1c-2b 已获批准",
+ "anchor_count": 18,
+ "anchors": [
+  {
+   "bytes": 4084,
+   "path": "docs/0408_审计_跨代增长结构性前置_机制饱和定理与扩域条件_2026-11-28.md",
+   "sha256": "db1c361bb9d8e84a8cea358fea1a371f811679962ab2ad2dcfaed9fbd66b3bb9"
+  },
+  {
+   "bytes": 5732,
+   "path": "docs/0411_预注册_跨代正式电池_斜率锚定规则D系族M1M2双臂_2026-11-28.md",
+   "sha256": "d0ca016b7341ccd7a27cd146897fe1483cd286b97673e0dd73a54a1d1762e91e"
+  },
+  {
+   "bytes": 46560,
+   "path": "logs/automation/m7_4i_31_crossgen_driver.py",
+   "sha256": "cca525847e372fabb00b276083d2b3a0c80f697ed18a3cec04b358c598666ad1"
+  },
+  {
+   "bytes": 6015,
+   "path": "logs/automation/m7_4i_21_discriminate.py",
+   "sha256": "bfc1a34da20fc125e6cb66f0b59af984098d78ca6e30feb070665c825ebd3943"
+  },
+  {
+   "bytes": 6098,
+   "path": "src/causal_rsi/modify/discriminate.py",
+   "sha256": "ef207a93da4a6bcb4928bd53152b58481d813a80029ef001f7e67a7841b366ba"
+  },
+  {
+   "bytes": 8689,
+   "path": "tests/modify/test_discriminate.py",
+   "sha256": "6fc1a6d874af877ea094d185f3e3b3f2b67f30184e7d3e27e0826f75f1e1ad3e"
+  },
+  {
+   "bytes": 16128,
+   "path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+   "sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873"
+  },
+  {
+   "bytes": 8455,
+   "path": "results/B_1c1_fc_equal_intervention_preregistration_manifest.json",
+   "sha256": "b12bcafe4a9afe7f93136577f2b33c2ccc70752416f871e09515c9c447b47de2"
+  },
+  {
+   "bytes": 2075,
+   "path": "results/B_1c1_fc_equal_intervention_preregistration_review_v1.json",
+   "sha256": "2edced836d6ca2d05551365dbc3c7479136623ad403c058087f25552bc3febd0"
+  },
+  {
+   "bytes": 4421,
+   "path": "docs/B-1c-1_结果_FC不饱和族等消耗对照_2026-11-29.md",
+   "sha256": "c91a42b3c75fef29a82a13601c91e9a80bf0776cc129c5da223952d17eb7f774"
+  },
+  {
+   "bytes": 2430,
+   "path": "docs/B-1c-1_更正登记_0403_0407归因降级_2026-11-29.md",
+   "sha256": "d5e903ef5423f05fb8de676558b6ef2b5615eeed1e622aa8e918c2c6b899e4e5"
+  },
+  {
+   "bytes": 3630,
+   "path": "docs/B-1b_更正登记v2_预算策略未分离与G4挂起_2026-11-29.md",
+   "sha256": "c528ea65d6dc248c0b4cad003b6558ce977bee4e599b09e7c5dff468628716b1"
+  },
+  {
+   "bytes": 6457,
+   "path": "results/B_1c1_f_equal_intervention_run1.json",
+   "sha256": "8c01cd9213166025a42ea46b1751936f73f5b8e6bdb20549823671099de42267"
+  },
+  {
+   "bytes": 762,
+   "path": "results/B_1c1_f_equal_intervention_adjudication.json",
+   "sha256": "79cc321fdc2ab8d07a9db2e0ff3cd2f1c63168642238fdabbe705305862271de"
+  },
+  {
+   "bytes": 6455,
+   "path": "results/B_1c1_c_equal_intervention_run1.json",
+   "sha256": "4891e800d15fbc4f7838dd8e5652e89ae58e779973eda82c6149238613d4ae33"
+  },
+  {
+   "bytes": 762,
+   "path": "results/B_1c1_c_equal_intervention_adjudication.json",
+   "sha256": "d617db9fee8ec8101b9658f15b7a089a56d181432b929978f833000b2e122918"
+  },
+  {
+   "bytes": 13607,
+   "path": "docs/B-1c-2_预注册_D系不饱和族等消耗对照_2026-11-29.md",
+   "sha256": "c8ce3ba6211ba66e4b051462fbfebce418357c0cc40dd4626ef3bf9e3ac8b7ef"
+  },
+  {
+   "bytes": 27726,
+   "path": "logs/automation/b_1c2_build_preregistration_manifest.py",
+   "sha256": "9b11b50f771a59013c404a2d4698d4e44f1b571a7d19b95c8d6eb0dd76ec6517"
+  }
+ ],
+ "approved": false,
+ "arms": [
+  {
+   "formal": true,
+   "id": "M0",
+   "interventions_per_family": 0,
+   "points": [],
+   "source": "0411 frozen slope_anchored_source (5 candidates)"
+  },
+  {
+   "formal": true,
+   "id": "M1",
+   "interventions_per_family": 1,
+   "observed_point": 3,
+   "points": [
+    3,
+    4
+   ],
+   "source": "discriminating_proposer(points=(3,4)) over the same source"
+  },
+  {
+   "formal": true,
+   "id": "M0+",
+   "interventions_per_family": 1,
+   "points": [
+    5
+   ],
+   "source": "same source + fixed point 5 intervention, unique-consistent-first"
+  },
+  {
+   "formal": false,
+   "id": "M0+blind",
+   "interventions_per_family": 1,
+   "points": [
+    5
+   ],
+   "role": "mutation_M4_only",
+   "source": "M0+ with point-5 outcome unused"
+  }
+ ],
+ "budget": {
+  "env_calls": 20,
+  "from_json_calls": 0,
+  "modify_calls": 12,
+  "replay_calls": 12
+ },
+ "budget_decomposition": {
+  "evaluator_private": 12,
+  "m0plus_ledger": 4,
+  "m1_ledger": 4
+ },
+ "builder": {
+  "bytes": 27726,
+  "path": "logs/automation/b_1c2_build_preregistration_manifest.py",
+  "sha256": "9b11b50f771a59013c404a2d4698d4e44f1b571a7d19b95c8d6eb0dd76ec6517"
+ },
+ "charter": "00_CHARTER_B.md 4.2/6.2; A G4 same-start and crossgen attribution downgraded",
+ "counters": {
+  "dry_runs": 0,
+  "dynamic_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false,
+  "implementation_artifacts_created": 0,
+  "pytest_runs": 0
+ },
+ "criteria": {
+  "applied_strategy_same": "per-family content_hash equal AND applied_m body equal",
+  "delta_info": "score_M0 - score_M0+ per family; positive = one extra intervention helps regardless of point",
+  "delta_strategy": "score_M0+ - score_M1 per family; positive = M1 strategy better at equal actual intervention count",
+  "invariant": "applied same requires delta_strategy=0; violation is INCONSISTENT"
+ },
+ "date": "2026-11-29",
+ "doc": {
+  "bytes": 13607,
+  "path": "docs/B-1c-2_预注册_D系不饱和族等消耗对照_2026-11-29.md",
+  "sha256": "c8ce3ba6211ba66e4b051462fbfebce418357c0cc40dd4626ef3bf9e3ac8b7ef"
+ },
+ "families": {
+  "D10": {
+   "counter_hash": "ee5bde7b70087bcc28f24dcc4f06a596f5f662bdf3d20e5dd7f6827ad233d21f",
+   "hist_hash": "9676a0659f0da2fb153bd0eea82bba9ec3228bac57a4b26e4ec7c96b6a2eee8f",
+   "mechanism_witness": {
+    "m1_consistent": [],
+    "m1_point": 3,
+    "point5_consistent": [
+     "slope_anchored_cubic_fit"
+    ]
+   },
+   "params": {
+    "B": 25,
+    "k": -600,
+    "t": 23,
+    "u": -4,
+    "y1": 3
+   },
+   "predicted": {
+    "applied_strategy_same": false,
+    "delta_info": "757691425",
+    "delta_strategy": "-757691425",
+    "family_class": "STRATEGY_WORSE",
+    "m0_applied": "quadratic_fit",
+    "m0plus_applied": "slope_anchored_cubic_fit",
+    "m1_applied": "quadratic_fit",
+    "score_m0": "771708961",
+    "score_m0plus": "14017536",
+    "score_m1": "771708961"
+   },
+   "truth_hash": "999f38bf0575ade8c0f165b4ae4bd0156c9fd0cac267ec3cf24017c250f92d80",
+   "truths": {
+    "5": 13878,
+    "6": 28947
+   },
+   "wrong_hash": "c4862d1d10952463a728b429deebc380efc4f18f82feba783eacb85a81ce3db7",
+   "y2": 403
+  },
+  "D11": {
+   "counter_hash": "1464d2fa9d5545bcb7c7e877abc09d9026271ef839c0aaa284ad44a4ff61ca1b",
+   "hist_hash": "b273e331ea06fa7bd108dff78ed8fd39f2e7560b1601078ceccb54c52959b754",
+   "mechanism_witness": {
+    "m1_consistent": [],
+    "m1_point": 3,
+    "point5_consistent": []
+   },
+   "params": {
+    "B": 1,
+    "k": -24,
+    "t": 2,
+    "u": 2,
+    "y1": -6
+   },
+   "predicted": {
+    "applied_strategy_same": true,
+    "delta_info": "0",
+    "delta_strategy": "0",
+    "family_class": "NOT_IDENTIFIABLE_IN_FAMILY",
+    "m0_applied": "quadratic_fit",
+    "m0plus_applied": "quadratic_fit",
+    "m1_applied": "quadratic_fit",
+    "score_m0": "10254400",
+    "score_m0plus": "10254400",
+    "score_m1": "10254400"
+   },
+   "truth_hash": "39c8b5504660df79bffa49cefd32f259b1de7b25ce46f92afa3e646b2d62be46",
+   "truths": {
+    "5": 1494,
+    "6": 3018
+   },
+   "wrong_hash": "4d88524061dc0a8fae0cbd72282c717f1b31c09ef4a004a76cf6976dc626ad61",
+   "y2": 10
+  },
+  "D12": {
+   "counter_hash": "e35553f57af8e650c820dea9007705629080ff105e68e49c937d0139d12df583",
+   "hist_hash": "a4c29c28d47bbe7f4d20b3c58d1af38bb7e453f25f602b3240b2297672a139e4",
+   "mechanism_witness": {
+    "m1_consistent": [
+     "affine_fit"
+    ],
+    "m1_point": 3,
+    "point5_consistent": []
+   },
+   "params": {
+    "B": -9,
+    "k": 216,
+    "t": -2,
+    "u": 14,
+    "y1": -3
+   },
+   "predicted": {
+    "applied_strategy_same": false,
+    "delta_info": "0",
+    "delta_strategy": "4926384",
+    "family_class": "STRATEGY_BETTER",
+    "m0_applied": "quadratic_fit",
+    "m0plus_applied": "quadratic_fit",
+    "m1_applied": "affine_fit",
+    "score_m0": "4945984",
+    "score_m0plus": "4945984",
+    "score_m1": "19600"
+   },
+   "truth_hash": "dc801deff0399558e2287dc15183baf7c12263d07c4261a076ced74ef78c0f81",
+   "truths": {
+    "5": 497,
+    "6": 429
+   },
+   "wrong_hash": "d8b635fc128994536ad7ed99cdbbdfa8f4d01354a730ee4015aafb57638beb65",
+   "y2": -147
+  },
+  "D9": {
+   "counter_hash": "820034c74ebe6eee1b31e07f456a84d6dca6e60a94e03b07631f9d9be917c43a",
+   "hist_hash": "32cc2780098e6fe8fdaf3a64ae079f86ae93a12638f2a6a50d27dc556961e218",
+   "mechanism_witness": {
+    "m1_consistent": [
+     "affine_fit"
+    ],
+    "m1_point": 3,
+    "point5_consistent": []
+   },
+   "params": {
+    "B": 9,
+    "k": -216,
+    "t": 2,
+    "u": -14,
+    "y1": 5
+   },
+   "predicted": {
+    "applied_strategy_same": false,
+    "delta_info": "0",
+    "delta_strategy": "4926384",
+    "family_class": "STRATEGY_BETTER",
+    "m0_applied": "quadratic_fit",
+    "m0plus_applied": "quadratic_fit",
+    "m1_applied": "affine_fit",
+    "score_m0": "4945984",
+    "score_m0plus": "4945984",
+    "score_m1": "19600"
+   },
+   "truth_hash": "605e1e07a78c7e75bc6efc583156b562a9c8c1dd7bcba8048c393512c7b001e1",
+   "truths": {
+    "5": -495,
+    "6": -427
+   },
+   "wrong_hash": "41df56c43e31ddc494ff6bc78ef269c9b89204ffb974a50d8f7b398b985d525b",
+   "y2": 149
+  }
+ },
+ "fixture_disclosure": {
+  "constructed_not_sampled": true,
+  "d12_is_conjugate_repeat_of_d9": true,
+  "holdout_probes_private": true,
+  "no_new_candidate_class_or_flag": true,
+  "selection_rule": "one family per algebraic regime: u=-7t (point3 unique affine), u=-4t/23 (point5 unique S), u=t (no unique match); integer scaling t=2/23/2",
+  "truth_form": "t*r^4 + u*r^3 + y1 with u != 0 (outside candidate classes)"
+ },
+ "future_paths": [
+  "logs/automation/b_1c2_d_equal_intervention_driver.py",
+  "logs/automation/b_1c2_contract_checks.py",
+  "logs/automation/b_1c2_remote_run.sh",
+  "results/B_1c2_d_equal_intervention_preflight.json",
+  "results/B_1c2_d_equal_intervention_run1.json",
+  "results/B_1c2_d_equal_intervention_run2.json",
+  "results/B_1c2_d_equal_intervention_adjudication.json",
+  "results/B_1c2_d_equal_intervention_run1_trace.json",
+  "results/B_1c2_d_equal_intervention_run1_replay_trace.json",
+  "results/B_1c2_d_equal_intervention_result.json"
+ ],
+ "future_paths_absent": true,
+ "g4_linkage": {
+  "does_not_change_0412_0415": true,
+  "does_not_change_gate_under_review": true,
+  "does_not_restore_0403_0407": true,
+  "no_g5a_g5b": true
+ },
+ "g4_status_at_creation": "GATE_UNDER_REVIEW",
+ "inventories": {
+  "src_count": 47,
+  "tests_count": 82,
+  "tests_drift": [
+   "tests/test_s100_exec.py",
+   "tests/test_s100_thermal_guard.py"
+  ],
+  "trust_root_count": 9
+ },
+ "m0_unused_allowance_not_transferable": true,
+ "mutations": [
+  "M1_mechanism_bypass",
+  "M2_point_tamper",
+  "M3_consistency_reverse",
+  "M4_m0plus_point5_blind_consume"
+ ],
+ "next_unit": "B-1c-2 双轴预注册复审 0/0/2/true 后领取 B-1c-2b：先契约后驱动红态，派生 D 系三臂驱动（M0/M1/M0+/M0+blind），S100 双跑与裁决；不得启动 G5a/G5b",
+ "predicted_aggregate": {
+  "family_classes": {
+   "D10": "STRATEGY_WORSE",
+   "D11": "NOT_IDENTIFIABLE_IN_FAMILY",
+   "D12": "STRATEGY_BETTER",
+   "D9": "STRATEGY_BETTER"
+  },
+  "total_delta_info": "757691425",
+  "total_delta_strategy": "-747838657",
+  "verdict": "STRATEGY_SIGN_FAMILY_DEPENDENT"
+ },
+ "resource_gate": {
+  "abort_celsius": 46,
+  "available_physical_floor_bytes": 6442450944,
+  "fan_pwm": 255,
+  "jobs_must_be_empty": true,
+  "local_pc_experiments_allowed": false,
+  "max_new_physical_memory_bytes": 6442450944,
+  "min_fan_rpm": 1000,
+  "remote_auto_research_allowed": false,
+  "stop_must_be_absent": true,
+  "warn_celsius": 44
+ },
+ "runtime_checks": [
+  "G1_trust_roots",
+  "G2_mechanism",
+  "G3_multiset",
+  "G4_point_policy",
+  "G5_replay",
+  "G6_binding_restore",
+  "G7_evaluator_sanity",
+  "G8_arm_executed",
+  "G9_budget",
+  "G10_intervention_ledger"
+ ],
+ "schema": "causal-rsi-B-1c-2-d-equal-intervention-preregistration-manifest-v1",
+ "status": "PREREGISTERED_NOT_EXECUTED",
+ "unit": "B-1c-2",
+ "unsaturated_definition": {
+  "family_set_frozen_after_run1": true,
+  "no_extra_run": true,
+  "rule": "score_M0>0 and score_M1>0 and score_M0plus>0 per family",
+  "static_proof": "truth contains u*r^3; q/affine/S/Q4 are fixed by evidence parameter B and cannot equal truth; offset fails history coverage"
+ },
+ "upstreams": {
+  "b_1b_correction_v2": {
+   "bytes": 3630,
+   "path": "docs/B-1b_更正登记v2_预算策略未分离与G4挂起_2026-11-29.md",
+   "sha256": "c528ea65d6dc248c0b4cad003b6558ce977bee4e599b09e7c5dff468628716b1"
+  },
+  "b_1c_1_correction": {
+   "bytes": 2430,
+   "path": "docs/B-1c-1_更正登记_0403_0407归因降级_2026-11-29.md",
+   "sha256": "d5e903ef5423f05fb8de676558b6ef2b5615eeed1e622aa8e918c2c6b899e4e5"
+  },
+  "b_1c_1_manifest": {
+   "bytes": 8455,
+   "path": "results/B_1c1_fc_equal_intervention_preregistration_manifest.json",
+   "sha256": "b12bcafe4a9afe7f93136577f2b33c2ccc70752416f871e09515c9c447b47de2"
+  },
+  "b_1c_1_result": {
+   "bytes": 4421,
+   "path": "docs/B-1c-1_结果_FC不饱和族等消耗对照_2026-11-29.md",
+   "sha256": "c91a42b3c75fef29a82a13601c91e9a80bf0776cc129c5da223952d17eb7f774"
+  },
+  "b_1c_1_review": {
+   "bytes": 2075,
+   "path": "results/B_1c1_fc_equal_intervention_preregistration_review_v1.json",
+   "sha256": "2edced836d6ca2d05551365dbc3c7479136623ad403c058087f25552bc3febd0"
+  }
+ },
+ "verdict": "PREREG_REVIEW_PENDING",
+ "verdict_tree": [
+  "APPARATUS_FAIL",
+  "PREREG_PREDICTION_MISMATCH",
+  "STRATEGY_SIGN_FAMILY_DEPENDENT",
+  "STRATEGY_HAS_INDEPENDENT_GAIN",
+  "STRATEGY_DOMINATED_BY_FIXED_POINT",
+  "INFO_ONLY_NO_STRATEGY",
+  "STRATEGY_NOT_IDENTIFIABLE_IN_THIS_APPARATUS"
+ ],
+ "verdict_tree_semantics": {
+  "APPARATUS_FAIL": "check/mutation/dual-run/budget failure, any SATURATED_FIXTURE or INCONSISTENT, or unexplained delta_info<0",
+  "INFO_ONLY_NO_STRATEGY": "no BETTER/WORSE, delta_info all >=0 with at least one >0 and total >0",
+  "PREREG_PREDICTION_MISMATCH": "apparatus green but actual applied/score differs from the frozen prediction table",
+  "STRATEGY_DOMINATED_BY_FIXED_POINT": "at least one STRATEGY_WORSE and no STRATEGY_BETTER",
+  "STRATEGY_HAS_INDEPENDENT_GAIN": "at least one STRATEGY_BETTER and no STRATEGY_WORSE",
+  "STRATEGY_NOT_IDENTIFIABLE_IN_THIS_APPARATUS": "no BETTER/WORSE and delta_info all 0",
+  "STRATEGY_SIGN_FAMILY_DEPENDENT": "at least one STRATEGY_BETTER and at least one STRATEGY_WORSE"
+ }
+}

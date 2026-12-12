@@ -1,0 +1,414 @@
+{
+  "G": {
+    "NN": 0.75,
+    "NN-INTERP": 1.0,
+    "PRIOR": 0.25,
+    "RAND": 0.0,
+    "WL": 0.0
+  },
+  "H": {
+    "NN": 9,
+    "NN-INTERP": 12,
+    "PRIOR": 3,
+    "RAND": 0,
+    "WL": 0
+  },
+  "apparatus_gate_pass": true,
+  "checks": {
+    "A1_A2": {
+      "A1": true,
+      "A2": true,
+      "static_sha256": "be34a3a39474e3c5afe652a91fb5f1c3c15b3e504e48d110cc8197db7443fcdf",
+      "status": "PASS"
+    },
+    "F2": {
+      "E6_gap_counts_run1": {
+        "Q3-F1-T1": 5,
+        "Q3-F1-T2": 5,
+        "Q3-F2-T1": 5,
+        "Q3-F2-T2": 5,
+        "Q3-F3-T1": 5,
+        "Q3-F3-T2": 5,
+        "Q3-F4-T1": 5,
+        "Q3-F4-T2": 5,
+        "Q3-F5-T1": 5,
+        "Q3-F5-T2": 5,
+        "Q3-F6-T1": 5,
+        "Q3-F6-T2": 5
+      },
+      "frozen_expectation": 2,
+      "note": "E6 下 5 个反例产生 5 个 gap；默认 propose 要求恰好 1 个 gap，故候选为 0。按 0877 F-2 判 APPARATUS_FAIL，不改 E6 与预算上限。",
+      "status": "PASS",
+      "wl_candidates_per_task": {
+        "Q3-F1-T1": 2,
+        "Q3-F1-T2": 2,
+        "Q3-F2-T1": 2,
+        "Q3-F2-T2": 2,
+        "Q3-F3-T1": 2,
+        "Q3-F3-T2": 2,
+        "Q3-F4-T1": 2,
+        "Q3-F4-T2": 2,
+        "Q3-F5-T1": 2,
+        "Q3-F5-T2": 2,
+        "Q3-F6-T1": 2,
+        "Q3-F6-T2": 2
+      }
+    },
+    "T1": {
+      "config_count_ok": true,
+      "core_sha256": "5e2e3135da059bb9e1082bd3b301ea7b28f70e715f67c544cbb53d0f47f252c7",
+      "nll_final": 1.0089733619424928,
+      "nll_init": 3.2144951698490796,
+      "nll_rule": true,
+      "report_core_byte_equal": true,
+      "scope_note": "逐字节范围=训练报告核心，排除 tag/wall-clock timing（两者非科学量）",
+      "status": "PASS",
+      "weight_digest_recomputed": true
+    },
+    "T2": {
+      "body_within_budget": true,
+      "candidates_per_arm_le_3": true,
+      "per_arm_budget_ok": false,
+      "status": "FAIL"
+    },
+    "T3_T4_T4b_T7": {
+      "A3": "PASS",
+      "T3": "PASS",
+      "T4_T4b": "PASS",
+      "T7": "PASS",
+      "contract_v2_sha256": "676e2753a4d98d3be7ab955f2810813f09ae902568dfbd1513d71eec587f1f64",
+      "status": "PASS"
+    },
+    "T5_T6": {
+      "T6_ok": true,
+      "default_propose_output_digest": "06b04fbc7c79e573f970793ede385a7889f47fe5d9818daea5c3281656094c18",
+      "identical_fields": {
+        "F2_wl_candidate_counts": true,
+        "T6_default_propose_output_digest": true,
+        "archive_sha256": true,
+        "budget": true,
+        "implementation": true,
+        "models": true,
+        "training_t1a": true
+      },
+      "replay_all_ok": true,
+      "run1_run2_details_equal": true,
+      "status": "PASS"
+    },
+    "T8": {
+      "max_deviation_run1": 0.9391648181530633,
+      "max_deviation_run2": 0.9391648181530633,
+      "status": "PASS"
+    }
+  },
+  "independent_gain_recompute_match": true,
+  "inputs": {
+    "0870_contract_checks_v2.json": "676e2753a4d98d3be7ab955f2810813f09ae902568dfbd1513d71eec587f1f64",
+    "0870_five_arm_run1.json": "356e9e2a5428c0f440162dc3cc2f70243e541ac7ac71d119b1de87f4baf41ff5",
+    "0870_five_arm_run2.json": "ea68494a41708d9cd48c280cf810366f13a94f8aa0646143a81856ec7fdb0681",
+    "0870_sampling_archive.jsonl": "4f4783faab51227106fa6592eec0e0947ffc4998b62cbab2fad832bbb6f202d7",
+    "0870_static_check_v3.json": "be34a3a39474e3c5afe652a91fb5f1c3c15b3e504e48d110cc8197db7443fcdf",
+    "0870_training_t1a.json": "b4465741fc84f040a45355935f93f90cfa03e695469d76cc1f58f4218f718b41",
+    "0870_training_t1b.json": "7f768b81df27d0dac10325c2e50a7b25cc8404e4cfac4d5fd0af2d49af29b0ee"
+  },
+  "nn_applied_gain_nonnegative": true,
+  "nn_novel_gate_count": 9,
+  "nn_novel_gate_families": [
+    "Q3-F1",
+    "Q3-F2",
+    "Q3-F3",
+    "Q3-F4",
+    "Q3-F5",
+    "Q3-F6"
+  ],
+  "run1_run2_stats_equal": true,
+  "schema": "causal-rsi-0870-adjudication-v1",
+  "stats": {
+    "NN": {
+      "G": 0.75,
+      "H": 9,
+      "candidate_counts": {
+        "Q3-F1-T1": 3,
+        "Q3-F1-T2": 3,
+        "Q3-F2-T1": 3,
+        "Q3-F2-T2": 3,
+        "Q3-F3-T1": 3,
+        "Q3-F3-T2": 3,
+        "Q3-F4-T1": 3,
+        "Q3-F4-T2": 3,
+        "Q3-F5-T1": 3,
+        "Q3-F5-T2": 3,
+        "Q3-F6-T1": 3,
+        "Q3-F6-T2": 3
+      },
+      "families": [
+        "Q3-F1",
+        "Q3-F2",
+        "Q3-F3",
+        "Q3-F4",
+        "Q3-F5",
+        "Q3-F6"
+      ],
+      "gain_match": true,
+      "gains": {
+        "Q3-F1-T2": "1",
+        "Q3-F2-T1": "1",
+        "Q3-F2-T2": "1",
+        "Q3-F3-T1": "1",
+        "Q3-F3-T2": "1",
+        "Q3-F4-T2": "1",
+        "Q3-F5-T1": "1",
+        "Q3-F5-T2": "1",
+        "Q3-F6-T2": "1"
+      },
+      "novel_gate_count": 9,
+      "novel_gate_ids": [
+        {
+          "family": "Q3-F1",
+          "id": "nn_2",
+          "task": "Q3-F1-T2"
+        },
+        {
+          "family": "Q3-F2",
+          "id": "nn_1",
+          "task": "Q3-F2-T1"
+        },
+        {
+          "family": "Q3-F2",
+          "id": "nn_2",
+          "task": "Q3-F2-T2"
+        },
+        {
+          "family": "Q3-F3",
+          "id": "nn_2",
+          "task": "Q3-F3-T1"
+        },
+        {
+          "family": "Q3-F3",
+          "id": "nn_2",
+          "task": "Q3-F3-T2"
+        },
+        {
+          "family": "Q3-F4",
+          "id": "nn_0",
+          "task": "Q3-F4-T2"
+        },
+        {
+          "family": "Q3-F5",
+          "id": "nn_1",
+          "task": "Q3-F5-T1"
+        },
+        {
+          "family": "Q3-F5",
+          "id": "nn_2",
+          "task": "Q3-F5-T2"
+        },
+        {
+          "family": "Q3-F6",
+          "id": "nn_0",
+          "task": "Q3-F6-T2"
+        }
+      ]
+    },
+    "NN-INTERP": {
+      "G": 1.0,
+      "H": 12,
+      "candidate_counts": {
+        "Q3-F1-T1": 3,
+        "Q3-F1-T2": 3,
+        "Q3-F2-T1": 3,
+        "Q3-F2-T2": 3,
+        "Q3-F3-T1": 3,
+        "Q3-F3-T2": 3,
+        "Q3-F4-T1": 3,
+        "Q3-F4-T2": 3,
+        "Q3-F5-T1": 3,
+        "Q3-F5-T2": 3,
+        "Q3-F6-T1": 3,
+        "Q3-F6-T2": 3
+      },
+      "families": [
+        "Q3-F1",
+        "Q3-F2",
+        "Q3-F3",
+        "Q3-F4",
+        "Q3-F5",
+        "Q3-F6"
+      ],
+      "gain_match": true,
+      "gains": {
+        "Q3-F1-T1": "1",
+        "Q3-F1-T2": "1",
+        "Q3-F2-T1": "1",
+        "Q3-F2-T2": "1",
+        "Q3-F3-T1": "1",
+        "Q3-F3-T2": "1",
+        "Q3-F4-T1": "1",
+        "Q3-F4-T2": "1",
+        "Q3-F5-T1": "1",
+        "Q3-F5-T2": "1",
+        "Q3-F6-T1": "1",
+        "Q3-F6-T2": "1"
+      },
+      "novel_gate_count": 12,
+      "novel_gate_ids": [
+        {
+          "family": "Q3-F1",
+          "id": "nn-interp_1",
+          "task": "Q3-F1-T1"
+        },
+        {
+          "family": "Q3-F1",
+          "id": "nn-interp_0",
+          "task": "Q3-F1-T2"
+        },
+        {
+          "family": "Q3-F2",
+          "id": "nn-interp_0",
+          "task": "Q3-F2-T1"
+        },
+        {
+          "family": "Q3-F2",
+          "id": "nn-interp_0",
+          "task": "Q3-F2-T2"
+        },
+        {
+          "family": "Q3-F3",
+          "id": "nn-interp_0",
+          "task": "Q3-F3-T1"
+        },
+        {
+          "family": "Q3-F3",
+          "id": "nn-interp_0",
+          "task": "Q3-F3-T2"
+        },
+        {
+          "family": "Q3-F4",
+          "id": "nn-interp_0",
+          "task": "Q3-F4-T1"
+        },
+        {
+          "family": "Q3-F4",
+          "id": "nn-interp_0",
+          "task": "Q3-F4-T2"
+        },
+        {
+          "family": "Q3-F5",
+          "id": "nn-interp_0",
+          "task": "Q3-F5-T1"
+        },
+        {
+          "family": "Q3-F5",
+          "id": "nn-interp_0",
+          "task": "Q3-F5-T2"
+        },
+        {
+          "family": "Q3-F6",
+          "id": "nn-interp_0",
+          "task": "Q3-F6-T1"
+        },
+        {
+          "family": "Q3-F6",
+          "id": "nn-interp_0",
+          "task": "Q3-F6-T2"
+        }
+      ]
+    },
+    "PRIOR": {
+      "G": 0.25,
+      "H": 3,
+      "candidate_counts": {
+        "Q3-F1-T1": 3,
+        "Q3-F1-T2": 3,
+        "Q3-F2-T1": 3,
+        "Q3-F2-T2": 3,
+        "Q3-F3-T1": 3,
+        "Q3-F3-T2": 3,
+        "Q3-F4-T1": 3,
+        "Q3-F4-T2": 3,
+        "Q3-F5-T1": 3,
+        "Q3-F5-T2": 3,
+        "Q3-F6-T1": 3,
+        "Q3-F6-T2": 3
+      },
+      "families": [
+        "Q3-F3",
+        "Q3-F5",
+        "Q3-F6"
+      ],
+      "gain_match": true,
+      "gains": {
+        "Q3-F3-T2": "1",
+        "Q3-F5-T1": "1",
+        "Q3-F6-T2": "1"
+      },
+      "novel_gate_count": 3,
+      "novel_gate_ids": [
+        {
+          "family": "Q3-F3",
+          "id": "prior_2",
+          "task": "Q3-F3-T2"
+        },
+        {
+          "family": "Q3-F5",
+          "id": "prior_0",
+          "task": "Q3-F5-T1"
+        },
+        {
+          "family": "Q3-F6",
+          "id": "prior_1",
+          "task": "Q3-F6-T2"
+        }
+      ]
+    },
+    "RAND": {
+      "G": 0.0,
+      "H": 0,
+      "candidate_counts": {
+        "Q3-F1-T1": 3,
+        "Q3-F1-T2": 3,
+        "Q3-F2-T1": 3,
+        "Q3-F2-T2": 3,
+        "Q3-F3-T1": 3,
+        "Q3-F3-T2": 3,
+        "Q3-F4-T1": 3,
+        "Q3-F4-T2": 3,
+        "Q3-F5-T1": 3,
+        "Q3-F5-T2": 3,
+        "Q3-F6-T1": 3,
+        "Q3-F6-T2": 3
+      },
+      "families": [],
+      "gain_match": true,
+      "gains": {},
+      "novel_gate_count": 0,
+      "novel_gate_ids": []
+    },
+    "WL": {
+      "G": 0.0,
+      "H": 0,
+      "candidate_counts": {
+        "Q3-F1-T1": 2,
+        "Q3-F1-T2": 2,
+        "Q3-F2-T1": 2,
+        "Q3-F2-T2": 2,
+        "Q3-F3-T1": 2,
+        "Q3-F3-T2": 2,
+        "Q3-F4-T1": 2,
+        "Q3-F4-T2": 2,
+        "Q3-F5-T1": 2,
+        "Q3-F5-T2": 2,
+        "Q3-F6-T1": 2,
+        "Q3-F6-T2": 2
+      },
+      "families": [],
+      "gain_match": true,
+      "gains": {},
+      "novel_gate_count": 0,
+      "novel_gate_ids": []
+    }
+  },
+  "technical_gate_pass": false,
+  "unit": "0870",
+  "verdict": "NN_PROP_TECHNICAL_FAIL"
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "causal-rsi-0559-modifier-nongreedy-open-v1",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-OPEN-01",
+  "doc": "0559",
+  "eval_set": "O1_open_8_families",
+  "n_eval": 8,
+  "g0_frozen_leaf": 3,
+  "g0_frozen_sse": "66035525070982/529",
+  "g0_reoptimized_leaf": 5,
+  "g0_sse": "6780628874706/529",
+  "generations": [
+    {
+      "gen": 0,
+      "tree": {
+        "leaf": 5
+      },
+      "sse": "6780628874706/529",
+      "leaf": 5,
+      "frozen_sse": "66035525070982/529",
+      "split": null
+    },
+    {
+      "gen": 1,
+      "tree": {
+        "feature": 1,
+        "threshold": "960619856/56252285023",
+        "left": {
+          "leaf": 3
+        },
+        "right": {
+          "leaf": 5
+        }
+      },
+      "sse": "4366127158482/529",
+      "split": {
+        "fi": 1,
+        "thr": "960619856/56252285023",
+        "Lm": 3,
+        "Rm": 5,
+        "gain": "4564275456",
+        "path": []
+      },
+      "gain": "4564275456"
+    },
+    {
+      "gen": 2,
+      "tree": {
+        "feature": 1,
+        "threshold": "960619856/56252285023",
+        "left": {
+          "feature": 2,
+          "threshold": "-9209119/404308698",
+          "left": {
+            "leaf": 4
+          },
+          "right": {
+            "leaf": 3
+          }
+        },
+        "right": {
+          "leaf": 5
+        }
+      },
+      "sse": "3753434178514/529",
+      "split": {
+        "fi": 2,
+        "thr": "-9209119/404308698",
+        "Lm": 4,
+        "Rm": 3,
+        "gain": "1158209792",
+        "path": [
+          "L"
+        ]
+      },
+      "gain": "1158209792"
+    }
+  ],
+  "split_history": [
+    {
+      "fi": 1,
+      "thr": "960619856/56252285023",
+      "Lm": 3,
+      "Rm": 5,
+      "gain": "4564275456",
+      "path": []
+    },
+    {
+      "fi": 2,
+      "thr": "-9209119/404308698",
+      "Lm": 4,
+      "Rm": 3,
+      "gain": "1158209792",
+      "path": [
+        "L"
+      ]
+    }
+  ],
+  "final_tree": {
+    "feature": 1,
+    "threshold": "960619856/56252285023",
+    "left": {
+      "feature": 2,
+      "threshold": "-9209119/404308698",
+      "left": {
+        "leaf": 4
+      },
+      "right": {
+        "leaf": 3
+      }
+    },
+    "right": {
+      "leaf": 5
+    }
+  },
+  "final_sse": "3753434178514/529",
+  "hit_count": 8,
+  "picks": {
+    "O-P3-24": 3,
+    "O-P3-30": 3,
+    "O-P4-23": 4,
+    "O-P4-25": 4,
+    "O-P5-80": 5,
+    "O-P5-90": 5,
+    "O-P6-6": 3,
+    "O-P6-8": 3
+  },
+  "delta_g1_minus_g0_frozen": "4366127158482/529",
+  "delta_final_minus_g0_frozen": "-62282090892468/529",
+  "verdict": "MODIFIER_NONGREEDY_OPEN_GAIN_FULL_SCOPED",
+  "byte_identical": true
+}

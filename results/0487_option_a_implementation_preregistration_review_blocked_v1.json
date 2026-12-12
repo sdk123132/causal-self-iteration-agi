@@ -1,0 +1,128 @@
+{
+  "schema": "causal-rsi-0487-option-a-implementation-prereg-review-blocked-v1",
+  "unit": "M7-4i.103",
+  "pipeline_shift": 80,
+  "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+  "verdict": "PREREG_REVIEW_BLOCKED",
+  "approved": false,
+  "implementation_approved": false,
+  "blocking": 6,
+  "non_blocking": 3,
+  "reviewers": 2,
+  "reviewer_axes": [
+    "implementation",
+    "specification"
+  ],
+  "doc": {
+    "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29.md",
+    "bytes": 9201,
+    "sha256": "8ec3204947ab9c600ef07dbda832dbc3f988be0d8335cb847a2adde486549c98"
+  },
+  "manifest": {
+    "path": "results/0487_option_a_implementation_preregistration_manifest.json",
+    "bytes": 32840,
+    "sha256": "8c3a59f5f960dc5b54f23ebced3e266232dc9506c0472c4406c3ad7caf61ccd5"
+  },
+  "builder": {
+    "path": "logs/automation/m7_4i_103_build_option_a_numbering_manifest.py",
+    "bytes": 12851,
+    "sha256": "0467fa89ecf6ce961e296f8e39dff28bb384ffc44d1722bc20d8d64f0c3ea8f3"
+  },
+  "mechanical_verification": {
+    "verify_passed": true,
+    "anchor_count": 128,
+    "anchor_aggregate_sha256": "ff4cf1eb606eba28ecc24d54f77ad5300f2e47a11103f03f341648d3cdc81ef3",
+    "future_exact_paths_absent": 16,
+    "future_globs_absent": 6,
+    "src_count": 47,
+    "trust_root_count": 9,
+    "preserved_0486_artifact_count": 4
+  },
+  "axes": {
+    "implementation": {
+      "blocking": 4,
+      "non_blocking": 1,
+      "approved": false,
+      "findings": [
+        {
+          "id": "B1",
+          "severity": "blocking",
+          "path": "logs/automation/m7_4i_103_build_option_a_numbering_manifest.py",
+          "finding": "builder未核对0485 review v3的doc/manifest记录与实际0485 v4文件SHA，也未冻结预期0485 manifest/review SHA；可能复制未经该review批准的顶层科学字段。",
+          "action": "新版本强制review记录与实际record完全一致，并冻结0485 manifest v4/review v3 SHA。"
+        },
+        {
+          "id": "B2",
+          "severity": "blocking",
+          "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29.md",
+          "finding": "0487预注册review未冻结schema、精确字段集、unit、pipeline_shift、计数与绑定规则；manifest也未纳入0487 review schema。",
+          "action": "新版本补严格review schema/字段契约并纳入权威映射。"
+        },
+        {
+          "id": "B3",
+          "severity": "blocking",
+          "path": "results/0487_option_a_implementation_preregistration_manifest.json",
+          "finding": "候选清单、实现清单、静态review和正式链未明确消费0485科学批准与0487实施前置门的方式，formal_review_binding_mapping三项仍全指0485。",
+          "action": "新版本逐工件冻结0485 doc/manifest/review与0487 doc/manifest/review的绑定和验证顺序。"
+        },
+        {
+          "id": "B4",
+          "severity": "blocking",
+          "path": "auto-state.json",
+          "finding": "复审时current_unit仍为M7-4i.102、docs_cursor=486，next_unit直接要求实现，未要求0487双轴0/0/2/true。",
+          "action": "本轮iteration将机器断点改为0487复审阻断、等待更正；后续新版本再对齐。"
+        },
+        {
+          "id": "N1",
+          "severity": "non_blocking",
+          "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29.md",
+          "finding": "正文称15个精确未来路径，manifest/builder实际冻结16个；adjudication在段落外单列。",
+          "action": "后续更正统一为16个精确路径。"
+        }
+      ]
+    },
+    "specification": {
+      "blocking": 2,
+      "non_blocking": 2,
+      "approved": false,
+      "findings": [
+        {
+          "severity": "blocking",
+          "path": "auto-state.json",
+          "finding": "机器断点未切到0487 review-pending，可能绕过0487双轴批准直接实施。",
+          "action": "本轮iteration登记阻断；新版本要求0/0/2/true后才允许实现。"
+        },
+        {
+          "severity": "blocking",
+          "path": "PROGRESS.md",
+          "finding": "头部当前单元、下一单元与G5行仍保留0485阻断/领取0486旧状态，与已更新§7冲突。",
+          "action": "后续状态对账更新头部，保留历史判词并标明被新状态取代。"
+        },
+        {
+          "severity": "non_blocking",
+          "path": "automation.json",
+          "finding": "control_plane.environment仍缺M772_LOCK_TOKEN，与0485§4.1和0487 manifest不一致。",
+          "action": "后续更正补入并重新生成/重锚新manifest。"
+        },
+        {
+          "severity": "non_blocking",
+          "path": "AUTOMATION.md",
+          "finding": "§6现行能力优先校准仍写0397仅预注册、下一编号0398，落后于当前证据边界。",
+          "action": "后续状态对账同步到PROGRESS，不回填高层能力。"
+        }
+      ]
+    }
+  },
+  "implementation_artifacts_created": 0,
+  "pytest_runs": 0,
+  "full_pytest_runs": 0,
+  "dry_runs": 0,
+  "dynamic_formal_calls": 0,
+  "self_modify_once_calls": 0,
+  "environment_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false,
+  "git_add_commit_push_allowed": false,
+  "hard_boundaries_touched": false,
+  "next_unit": "另立0487 v2编号顺延更正文档/manifest：闭合B1-B3与PROGRESS头部，补M772_LOCK_TOKEN和review严格schema，保留0487 v1；双轴0/0/2/true后才实现。不得按v1实现。"
+}

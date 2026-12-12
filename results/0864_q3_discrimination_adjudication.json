@@ -1,0 +1,17 @@
+{
+  "blocked_detail": {
+    "appendix_B": "PENDING_CREDENTIAL（模型冻结表未就绪，不猜提供方/模型/端点）",
+    "archive_exists": false,
+    "key_env": "CAUSAL_RSI_LLM_KEY",
+    "key_env_present": false,
+    "model_calls_executed": 0,
+    "note": "预注册与实现/契约/回归/封存已完成；科学执行按 0864 §4.3 BLOCKED，不出网、不降级离线模拟。",
+    "run1_exists": false,
+    "run2_exists": false
+  },
+  "reason": "run1/run2/archive 未就绪（科学执行待凭据）",
+  "schema": "causal-rsi-0864-q3-discrimination-adjudication-v1",
+  "status": "BLOCKED",
+  "unit": "0864",
+  "verdict": null
+}

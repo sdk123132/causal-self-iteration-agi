@@ -1,0 +1,87 @@
+{
+  "schema": "causal-rsi-0549-adjudication-v1",
+  "doc": "0549",
+  "passed": true,
+  "n_witnesses": 12,
+  "n_fail": 0,
+  "witnesses": [
+    {
+      "check": "g0_sse_byte_match",
+      "pass": true,
+      "detail": "adjudicator=66035525070982/529 driver=66035525070982/529"
+    },
+    {
+      "check": "g1_sse_byte_match",
+      "pass": true,
+      "detail": "adjudicator=6167935894738/529 driver=6167935894738/529"
+    },
+    {
+      "check": "g2_sse_byte_match",
+      "pass": true,
+      "detail": "adjudicator=6238238691282/529 driver=6238238691282/529"
+    },
+    {
+      "check": "g3_sse_byte_match",
+      "pass": true,
+      "detail": "adjudicator=5837210173138/529 driver=5837210173138/529"
+    },
+    {
+      "check": "g1_lt_g0",
+      "pass": true,
+      "detail": "6167935894738/529 < 66035525070982/529"
+    },
+    {
+      "check": "g3_lt_g0",
+      "pass": true,
+      "detail": "5837210173138/529 < 66035525070982/529"
+    },
+    {
+      "check": "g3_picks_match",
+      "pass": true,
+      "detail": "adjudicator={'O-P3-24': 4, 'O-P3-30': 3, 'O-P4-23': 4, 'O-P4-25': 4, 'O-P5-80': 5, 'O-P5-90': 5, 'O-P6-6': 5, 'O-P6-8': 5} driver={'O-P3-24': 4, 'O-P3-30': 3, 'O-P4-23': 4, 'O-P4-25': 4, 'O-P5-80': 5, 'O-P5-90': 5, 'O-P6-6': 5, 'O-P6-8': 5}"
+    },
+    {
+      "check": "p6_misjudged_5",
+      "pass": true,
+      "detail": "P6 picks: 5,5"
+    },
+    {
+      "check": "no_f2_split_in_g3",
+      "pass": true,
+      "detail": "d2_split=False"
+    },
+    {
+      "check": "error_log_O1_only",
+      "pass": true,
+      "detail": "O1_only"
+    },
+    {
+      "check": "verdict_predicted",
+      "pass": true,
+      "detail": "MODIFIER_OPEN_GAIN_NO_P6_SCOPED"
+    },
+    {
+      "check": "byte_identical",
+      "pass": true,
+      "detail": "True"
+    }
+  ],
+  "adjudicator_totals": {
+    "G0": "66035525070982/529",
+    "G1": "6167935894738/529",
+    "G2": "6238238691282/529",
+    "G3": "5837210173138/529"
+  },
+  "adjudicator_g3_picks": {
+    "O-P3-24": 4,
+    "O-P3-30": 3,
+    "O-P4-23": 4,
+    "O-P4-25": 4,
+    "O-P5-80": 5,
+    "O-P5-90": 5,
+    "O-P6-6": 5,
+    "O-P6-8": 5
+  },
+  "adjudicator_g3_has_d2_split": false,
+  "driver_verdict": "MODIFIER_OPEN_GAIN_NO_P6_SCOPED"
+}

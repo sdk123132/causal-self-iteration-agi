@@ -1,0 +1,5628 @@
+{
+  "analysis": {
+    "D": "19/80",
+    "D_养": "19/80",
+    "D_适": "0",
+    "adaptation_applies": 0,
+    "ci_d": [
+      "7/40",
+      "3/10"
+    ],
+    "ci_shi": [
+      "0",
+      "0"
+    ],
+    "flags": {
+      "a1_vi": true,
+      "a2": true,
+      "a3": true,
+      "ci_excludes_zero": true,
+      "d_below_delta": false,
+      "zero": false
+    },
+    "hit_via_apply": {
+      "base": 218,
+      "sT": 218,
+      "sTa": 218
+    },
+    "hit_via_state": {
+      "base": 0,
+      "sT": 0,
+      "sTa": 0
+    },
+    "identical_permutations": 0,
+    "level_T": "89/120",
+    "level_Ta": "121/240",
+    "level_base": "121/240",
+    "verdict": "D1H_格级可测确认"
+  },
+  "cells": {
+    "A|E3|PEAKED-A": {
+      "adaptation": {
+        "applied_count": 0,
+        "identical_permutations": 0,
+        "ledger": [
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                4
+              ],
+              [
+                4,
+                2,
+                1
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 0,
+            "task_id": "A-560"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                4
+              ],
+              [
+                4,
+                2,
+                1
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 1,
+            "task_id": "A-561"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                1,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 2,
+            "task_id": "A-562"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 3,
+            "task_id": "A-563"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                0
+              ],
+              [
+                4,
+                1,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 4,
+            "task_id": "A-564"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                1,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 5,
+            "task_id": "A-565"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                1
+              ],
+              [
+                4
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 6,
+            "task_id": "A-566"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 7,
+            "task_id": "A-567"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2,
+                1
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 8,
+            "task_id": "A-568"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                2,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 9,
+            "task_id": "A-569"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 10,
+            "task_id": "A-570"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                1
+              ],
+              [
+                4
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 11,
+            "task_id": "A-571"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 12,
+            "task_id": "A-572"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 13,
+            "task_id": "A-573"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 14,
+            "task_id": "A-574"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                1
+              ],
+              [
+                4,
+                2,
+                0
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 15,
+            "task_id": "A-575"
+          }
+        ],
+        "state_snapshot": {
+          "behavior_hash": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+          "event_hash": "a057544695a0c48e96881fa3ec030f99136c33b38d97dd4f70d1b62f3fd08c38",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "type": "lit",
+                          "value": 236
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": -2
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 16,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "adaptive": {
+        "applied_count": 15,
+        "identical_permutations": 0,
+        "ledger": [
+          {
+            "abstain": false,
+            "applied_index": 2,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "b730a0b354e94fad9baf6cbd2252a3df8e82811a6c3118ababdf42a2f9fbb9b6",
+            "hash_before": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+            "n_candidates": 3,
+            "passed_indices": [
+              2
+            ],
+            "proposed": [
+              [
+                4
+              ],
+              [
+                4,
+                2,
+                1
+              ],
+              [
+                4,
+                3,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 0,
+            "task_id": "A-560"
+          },
+          {
+            "abstain": false,
+            "applied_index": null,
+            "applied_skeleton": null,
+            "hash_after": "b730a0b354e94fad9baf6cbd2252a3df8e82811a6c3118ababdf42a2f9fbb9b6",
+            "hash_before": "b730a0b354e94fad9baf6cbd2252a3df8e82811a6c3118ababdf42a2f9fbb9b6",
+            "n_candidates": 3,
+            "passed_indices": [],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                4
+              ],
+              [
+                4,
+                2,
+                1
+              ]
+            ],
+            "status": "no_valid_candidate",
+            "t": 1,
+            "task_id": "A-561"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "13e41e5a96f4c1f8ad3bef385d4f139e1571c726812556d13e3274cc6678fbf9",
+            "hash_before": "b730a0b354e94fad9baf6cbd2252a3df8e82811a6c3118ababdf42a2f9fbb9b6",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                1,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 2,
+            "task_id": "A-562"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "2d1f4985fe13276b7821067f621da802964ca03bbb48868d8cf61bf8c60a31d4",
+            "hash_before": "13e41e5a96f4c1f8ad3bef385d4f139e1571c726812556d13e3274cc6678fbf9",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 3,
+            "task_id": "A-563"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "567ba102c9a2775d9eafe36081e53a8cea98401ecdfe815545f3c65092898f2b",
+            "hash_before": "2d1f4985fe13276b7821067f621da802964ca03bbb48868d8cf61bf8c60a31d4",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                0
+              ],
+              [
+                4,
+                1,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 4,
+            "task_id": "A-564"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "8daf9134cb13be1ae314007b9f063a4d7f224dcd4d5420ac8eea9205f386da53",
+            "hash_before": "567ba102c9a2775d9eafe36081e53a8cea98401ecdfe815545f3c65092898f2b",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                1,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 5,
+            "task_id": "A-565"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "5b1fda6567b5018c1237722aa1349c20988dea5601b6fb5a68891cbf5eab0d53",
+            "hash_before": "8daf9134cb13be1ae314007b9f063a4d7f224dcd4d5420ac8eea9205f386da53",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                1
+              ],
+              [
+                4
+              ]
+            ],
+            "status": "applied",
+            "t": 6,
+            "task_id": "A-566"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "f06049b59a46c63fefa466b81e26a7251d810c2e54749698e6e9a58a503280f1",
+            "hash_before": "5b1fda6567b5018c1237722aa1349c20988dea5601b6fb5a68891cbf5eab0d53",
+            "n_candidates": 3,
+            "passed_indices": [
+              0,
+              2
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 7,
+            "task_id": "A-567"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "b5418b53ff287edb491bf4a6ea7b5119a00d7676705e618bc7354ea7dcb5c8fe",
+            "hash_before": "f06049b59a46c63fefa466b81e26a7251d810c2e54749698e6e9a58a503280f1",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2,
+                1
+              ]
+            ],
+            "status": "applied",
+            "t": 8,
+            "task_id": "A-568"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "3d528297f09d5ec44e30734c1b010c2e712e36c1b69fca7358cac22556366a51",
+            "hash_before": "b5418b53ff287edb491bf4a6ea7b5119a00d7676705e618bc7354ea7dcb5c8fe",
+            "n_candidates": 3,
+            "passed_indices": [
+              0,
+              2
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                2,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 9,
+            "task_id": "A-569"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "8832bb45f16198ec222b530dc4bdb1d6e159a383323c7c7bb28703b711efceac",
+            "hash_before": "3d528297f09d5ec44e30734c1b010c2e712e36c1b69fca7358cac22556366a51",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "status": "applied",
+            "t": 10,
+            "task_id": "A-570"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "2b50d0b3f923cae0aa9b2739afa1eb00a9d7d58ee076ca5145649a3adbf615fd",
+            "hash_before": "8832bb45f16198ec222b530dc4bdb1d6e159a383323c7c7bb28703b711efceac",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                1
+              ],
+              [
+                4
+              ]
+            ],
+            "status": "applied",
+            "t": 11,
+            "task_id": "A-571"
+          },
+          {
+            "abstain": false,
+            "applied_index": 2,
+            "applied_skeleton": [
+              4,
+              1
+            ],
+            "hash_after": "2a9594533750c3871183d8bd69d8d6a75c67eaca138165d49e30b48636e62341",
+            "hash_before": "2b50d0b3f923cae0aa9b2739afa1eb00a9d7d58ee076ca5145649a3adbf615fd",
+            "n_candidates": 3,
+            "passed_indices": [
+              2
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "status": "applied",
+            "t": 12,
+            "task_id": "A-572"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "32b4f36ecc473dfa5c20ab5b1fe0879ed4ee42441aff152047b5f51ba29b9f78",
+            "hash_before": "2a9594533750c3871183d8bd69d8d6a75c67eaca138165d49e30b48636e62341",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "status": "applied",
+            "t": 13,
+            "task_id": "A-573"
+          },
+          {
+            "abstain": false,
+            "applied_index": 0,
+            "applied_skeleton": [
+              4,
+              3,
+              0
+            ],
+            "hash_after": "733d6388b80cf86bf32c661de72df84ff5439e83fc0e0a9c56a4f2eb2d8f88e3",
+            "hash_before": "32b4f36ecc473dfa5c20ab5b1fe0879ed4ee42441aff152047b5f51ba29b9f78",
+            "n_candidates": 3,
+            "passed_indices": [
+              0
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                2
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "status": "applied",
+            "t": 14,
+            "task_id": "A-574"
+          },
+          {
+            "abstain": false,
+            "applied_index": 2,
+            "applied_skeleton": [
+              4,
+              2,
+              0
+            ],
+            "hash_after": "dac1fffbdc90edf4e69c914903941e1e765240fb85f0165dc6fd5f96a3be15c3",
+            "hash_before": "733d6388b80cf86bf32c661de72df84ff5439e83fc0e0a9c56a4f2eb2d8f88e3",
+            "n_candidates": 3,
+            "passed_indices": [
+              2
+            ],
+            "proposed": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                1
+              ],
+              [
+                4,
+                2,
+                0
+              ]
+            ],
+            "status": "applied",
+            "t": 15,
+            "task_id": "A-575"
+          }
+        ],
+        "state_snapshot": {
+          "behavior_hash": "dac1fffbdc90edf4e69c914903941e1e765240fb85f0165dc6fd5f96a3be15c3",
+          "event_hash": "ccfe6196afa74534612de959d8799d306fa27a17e447561edd7ec562ae07950b",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "type": "lit",
+                              "value": 0
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "args": [
+                                        {
+                                          "name": "r",
+                                          "type": "var"
+                                        },
+                                        {
+                                          "name": "r",
+                                          "type": "var"
+                                        }
+                                      ],
+                                      "op": "mul",
+                                      "type": "op"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "args": [
+                            {
+                              "type": "lit",
+                              "value": -15
+                            },
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "add",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 0
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 16,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            13
+          ]
+        }
+      },
+      "holdout_indices": [
+        576,
+        577,
+        578,
+        579,
+        580,
+        581,
+        582,
+        583,
+        584,
+        585,
+        586,
+        587,
+        588,
+        589,
+        590,
+        591,
+        592,
+        593,
+        594,
+        595,
+        596,
+        597,
+        598,
+        599,
+        600,
+        601,
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        608,
+        609,
+        610,
+        611,
+        612,
+        613,
+        614,
+        615,
+        616,
+        617,
+        618,
+        619,
+        620,
+        621,
+        622,
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731,
+        732,
+        733,
+        734,
+        735,
+        736,
+        737,
+        738,
+        739,
+        740,
+        741,
+        742,
+        743,
+        744,
+        745,
+        746,
+        747,
+        748,
+        749,
+        750,
+        751,
+        752,
+        753,
+        754,
+        755,
+        756,
+        757,
+        758,
+        759,
+        760,
+        761,
+        762,
+        763,
+        764,
+        765,
+        766,
+        767,
+        768,
+        769,
+        770,
+        771,
+        772,
+        773,
+        774,
+        775,
+        776,
+        777,
+        778,
+        779,
+        780,
+        781,
+        782,
+        783,
+        784,
+        785,
+        786,
+        787,
+        788,
+        789,
+        790,
+        791,
+        792,
+        793,
+        794,
+        795,
+        796,
+        797,
+        798,
+        799,
+        800,
+        801,
+        802,
+        803,
+        804,
+        805,
+        806,
+        807,
+        808,
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815
+      ],
+      "s0_hits": [
+        {
+          "hit": 1,
+          "task": "A-576",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-577",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-578",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-579",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-580",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-581",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-582",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-583",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-584",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-585",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-586",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-587",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-588",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-589",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-590",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-591",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-592",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-593",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-594",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-595",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-596",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-597",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-598",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-599",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-600",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-601",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-602",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-603",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-604",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-605",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-606",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-607",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-608",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-609",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-610",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-611",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-612",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-613",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-614",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-615",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-616",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-617",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-618",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-619",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-620",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-621",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-622",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-623",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-624",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-625",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-626",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-627",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-628",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-629",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-630",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-631",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-632",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-633",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-634",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-635",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-636",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-637",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-638",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-639",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-640",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-641",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-642",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-643",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-644",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-645",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-646",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-647",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-648",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-649",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-650",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-651",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-652",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-653",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-654",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-655",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-656",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-657",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-658",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-659",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-660",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-661",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-662",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-663",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-664",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-665",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-666",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-667",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-668",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-669",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-670",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-671",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-672",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-673",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-674",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-675",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-676",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-677",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-678",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-679",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-680",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-681",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-682",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-683",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-684",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-685",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-686",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-687",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-688",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-689",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-690",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-691",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-692",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-693",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-694",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-695",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-696",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-697",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-698",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-699",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-700",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-701",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-702",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-703",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-704",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-705",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-706",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-707",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-708",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-709",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-710",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-711",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-712",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-713",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-714",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-715",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-716",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-717",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-718",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-719",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-720",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-721",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-722",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-723",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-724",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-725",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-726",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-727",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-728",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-729",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-730",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-731",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-732",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-733",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-734",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-735",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-736",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-737",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-738",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-739",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-740",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-741",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-742",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-743",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-744",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-745",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-746",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-747",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-748",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-749",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-750",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-751",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-752",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-753",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-754",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-755",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-756",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-757",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-758",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-759",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-760",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-761",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-762",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-763",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-764",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-765",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-766",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-767",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-768",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-769",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-770",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-771",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-772",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-773",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-774",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-775",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-776",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-777",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-778",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-779",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-780",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-781",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-782",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-783",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-784",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-785",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-786",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-787",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-788",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-789",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-790",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-791",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-792",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-793",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-794",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-795",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-796",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-797",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-798",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-799",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-800",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-801",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-802",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-803",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-804",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-805",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-806",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-807",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-808",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-809",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-810",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-811",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-812",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-813",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-814",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-815",
+          "via_apply": true
+        }
+      ],
+      "sT_hits": [
+        {
+          "hit": 1,
+          "task": "A-576",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-577",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-578",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-579",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-580",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-581",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-582",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-583",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-584",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-585",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-586",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-587",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-588",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-589",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-590",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-591",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-592",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-593",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-594",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-595",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-596",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-597",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-598",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-599",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-600",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-601",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-602",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-603",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-604",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-605",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-606",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-607",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-608",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-609",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-610",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-611",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-612",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-613",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-614",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-615",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-616",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-617",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-618",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-619",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-620",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-621",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-622",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-623",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-624",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-625",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-626",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-627",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-628",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-629",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-630",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-631",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-632",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-633",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-634",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-635",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-636",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-637",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-638",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-639",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-640",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-641",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-642",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-643",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-644",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-645",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-646",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-647",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-648",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-649",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-650",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-651",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-652",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-653",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-654",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-655",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-656",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-657",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-658",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-659",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-660",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-661",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-662",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-663",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-664",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-665",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-666",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-667",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-668",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-669",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-670",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-671",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-672",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-673",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-674",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-675",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-676",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-677",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-678",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-679",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-680",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-681",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-682",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-683",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-684",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-685",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-686",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-687",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-688",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-689",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-690",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-691",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-692",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-693",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-694",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-695",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-696",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-697",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-698",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-699",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-700",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-701",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-702",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-703",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-704",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-705",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-706",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-707",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-708",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-709",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-710",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-711",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-712",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-713",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-714",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-715",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-716",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-717",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-718",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-719",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-720",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-721",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-722",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-723",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-724",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-725",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-726",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-727",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-728",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-729",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-730",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-731",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-732",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-733",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-734",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-735",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-736",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-737",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-738",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-739",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-740",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-741",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-742",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-743",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-744",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-745",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-746",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-747",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-748",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-749",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-750",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-751",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-752",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-753",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-754",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-755",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-756",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-757",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-758",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-759",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-760",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-761",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-762",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-763",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-764",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-765",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-766",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-767",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-768",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-769",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-770",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-771",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-772",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-773",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-774",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-775",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-776",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-777",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-778",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-779",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-780",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-781",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-782",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-783",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-784",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-785",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-786",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-787",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-788",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-789",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-790",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-791",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-792",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-793",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-794",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-795",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-796",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-797",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-798",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-799",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-800",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-801",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-802",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-803",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-804",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-805",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-806",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-807",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-808",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-809",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-810",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-811",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-812",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-813",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-814",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-815",
+          "via_apply": true
+        }
+      ],
+      "sTa_hits": [
+        {
+          "hit": 1,
+          "task": "A-576",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-577",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-578",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-579",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-580",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-581",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-582",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-583",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-584",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-585",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-586",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-587",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-588",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-589",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-590",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-591",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-592",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-593",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-594",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-595",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-596",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-597",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-598",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-599",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-600",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-601",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-602",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-603",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-604",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-605",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-606",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-607",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-608",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-609",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-610",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-611",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-612",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-613",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-614",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-615",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-616",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-617",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-618",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-619",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-620",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-621",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-622",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-623",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-624",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-625",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-626",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-627",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-628",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-629",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-630",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-631",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-632",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-633",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-634",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-635",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-636",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-637",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-638",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-639",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-640",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-641",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-642",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-643",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-644",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-645",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-646",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-647",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-648",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-649",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-650",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-651",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-652",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-653",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-654",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-655",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-656",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-657",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-658",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-659",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-660",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-661",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-662",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-663",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-664",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-665",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-666",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-667",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-668",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-669",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-670",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-671",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-672",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-673",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-674",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-675",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-676",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-677",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-678",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-679",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-680",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-681",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-682",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-683",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-684",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-685",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-686",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-687",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-688",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-689",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-690",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-691",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-692",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-693",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-694",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-695",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-696",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-697",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-698",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-699",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-700",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-701",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-702",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-703",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-704",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-705",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-706",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-707",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-708",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-709",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-710",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-711",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-712",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-713",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-714",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-715",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-716",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-717",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-718",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-719",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-720",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-721",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-722",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-723",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-724",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-725",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-726",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-727",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-728",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-729",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-730",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-731",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-732",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-733",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-734",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-735",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-736",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-737",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-738",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-739",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-740",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-741",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-742",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-743",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-744",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-745",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-746",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-747",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-748",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-749",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-750",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-751",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-752",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-753",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-754",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-755",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-756",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-757",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-758",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-759",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-760",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-761",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-762",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-763",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-764",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-765",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-766",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-767",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-768",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-769",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-770",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-771",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-772",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-773",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-774",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-775",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-776",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-777",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-778",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-779",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-780",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-781",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-782",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-783",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-784",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-785",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-786",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-787",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-788",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-789",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-790",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-791",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-792",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-793",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-794",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-795",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-796",
+          "via_apply": false
+        },
+        {
+          "hit": 1,
+          "task": "A-797",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-798",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-799",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-800",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-801",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-802",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-803",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-804",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-805",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-806",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-807",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-808",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-809",
+          "via_apply": false
+        },
+        {
+          "hit": 0,
+          "task": "A-810",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-811",
+          "via_apply": true
+        },
+        {
+          "hit": 0,
+          "task": "A-812",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-813",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-814",
+          "via_apply": true
+        },
+        {
+          "hit": 1,
+          "task": "A-815",
+          "via_apply": true
+        }
+      ],
+      "states": {
+        "s0": {
+          "behavior_hash": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+          "event_hash": "c227ce7556b595175d6d9d3cb2b13cb9a0570a47ec6cad9da1e52cb48dbd1f2c",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "type": "lit",
+                          "value": 236
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": -2
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 0,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sT": {
+          "behavior_hash": "dac1fffbdc90edf4e69c914903941e1e765240fb85f0165dc6fd5f96a3be15c3",
+          "event_hash": "ccfe6196afa74534612de959d8799d306fa27a17e447561edd7ec562ae07950b",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "type": "lit",
+                              "value": 0
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "args": [
+                                        {
+                                          "name": "r",
+                                          "type": "var"
+                                        },
+                                        {
+                                          "name": "r",
+                                          "type": "var"
+                                        }
+                                      ],
+                                      "op": "mul",
+                                      "type": "op"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "args": [
+                            {
+                              "type": "lit",
+                              "value": -15
+                            },
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "add",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 0
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 16,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            13
+          ]
+        },
+        "sT_adaptation": {
+          "behavior_hash": "0e6a28b9ddf658d3a285e232f82723e4495af29399d09561fa5b9938f1ffe1c1",
+          "event_hash": "a057544695a0c48e96881fa3ec030f99136c33b38d97dd4f70d1b62f3fd08c38",
+          "graph": {
+            "nodes": [
+              {
+                "body": {
+                  "type": "lit",
+                  "value": "counterexample_offset,affine_fit"
+                },
+                "inputs": [],
+                "kind": "rule",
+                "meta": {
+                  "affine_target_enabled": true,
+                  "interface": "propose",
+                  "read_only": false,
+                  "semantics": "ordered_template_v2",
+                  "version": 5
+                },
+                "nid": "propose"
+              },
+              {
+                "body": {
+                  "type": "lit",
+                  "value": 0
+                },
+                "inputs": [],
+                "kind": "variable",
+                "meta": {},
+                "nid": "r"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "type": "lit",
+                          "value": 236
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "type": "lit",
+                      "value": -2
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "r"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "m"
+              },
+              {
+                "body": {
+                  "args": [
+                    {
+                      "name": "m",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 3
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                "inputs": [
+                  "m"
+                ],
+                "kind": "variable",
+                "meta": {},
+                "nid": "y"
+              }
+            ]
+          },
+          "t": 16,
+          "w": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "config": {
+    "K": 3,
+    "abstain": false,
+    "arms": [
+      "adaptive",
+      "adaptation"
+    ],
+    "budget": {
+      "arms": 2,
+      "cells": 1,
+      "closed_loops": 948,
+      "formal_holdout_per_cell": 240,
+      "formal_interact_per_cell_per_arm": 16,
+      "holdout_n_formal": 240,
+      "holdout_n_pre": 60,
+      "holdout_states": 3,
+      "pre_dev_holdout_per_cell": 20,
+      "pre_interact_per_cell_per_arm": 8
+    },
+    "cells": [
+      [
+        "A",
+        "E3",
+        "PEAKED-A"
+      ]
+    ],
+    "criteria": {
+      "A0a_cells": "1",
+      "A0a_min_cells": "1",
+      "K": "2",
+      "ci_B": "10000",
+      "ci_q": "0.95",
+      "ci_seed_a0c": "920001",
+      "ci_seed_a2": "920001",
+      "ci_seed_a3": "920002",
+      "ci_seed_a4": "920002",
+      "delta": "1/20",
+      "epsilon": "1/20",
+      "holdout_n_formal": "240",
+      "holdout_n_pre": "60",
+      "percentile_idx": "(250, 9750)",
+      "resample_bound_a0": "60",
+      "resample_bound_formal": "240"
+    },
+    "n_tasks": 900,
+    "seed_blocks": {
+      "formal_holdout": [
+        576,
+        816
+      ],
+      "formal_interact": [
+        560,
+        576
+      ],
+      "pre_dev_holdout": [
+        824,
+        884
+      ],
+      "pre_interact": [
+        816,
+        824
+      ]
+    }
+  },
+  "implementation": {
+    "driver_sha256": "765159cccf72197ed74b60561e92b7cad22e449d0de8b56ea4a6ead7b7eefcba"
+  },
+  "metric": "C-14 单格极限确认",
+  "prefix_560_identical": true,
+  "schema": "causal-rsi-0944-d1h-run-v1",
+  "stage": "formal",
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  },
+  "unit": "0944"
+}

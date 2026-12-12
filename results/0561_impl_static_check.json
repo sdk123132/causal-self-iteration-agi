@@ -1,0 +1,55 @@
+{
+  "schema": "causal-rsi-0561-impl-static-check-v1",
+  "n_pass": 7,
+  "n_total": 7,
+  "blocking": 0,
+  "blocking_checks": [],
+  "checks": [
+    {
+      "check": "I1_no_src_tests_drift",
+      "pass": true,
+      "src_leaked": [],
+      "test_leaked": []
+    },
+    {
+      "check": "I2_whitelist_compliance",
+      "pass": true,
+      "artifacts": [
+        "0561_adjudication.json",
+        "0561_nongreedy_h_replicate.json",
+        "0561_nongreedy_h_replicate_run1.json",
+        "0561_nongreedy_h_replicate_run2.json",
+        "0561_preregistration_review.json"
+      ]
+    },
+    {
+      "check": "I3_dual_run_restable",
+      "pass": true,
+      "run1_sha": "1ebc7359e33f2591",
+      "run2_sha": "1ebc7359e33f2591"
+    },
+    {
+      "check": "I4_g0_frozen_leaf3",
+      "pass": true,
+      "g0_frozen_leaf": 3
+    },
+    {
+      "check": "I5_training_T0_only",
+      "pass": true,
+      "n_train": 6,
+      "training_set": "T0_only"
+    },
+    {
+      "check": "I6_eval_H_NO_P6",
+      "pass": true,
+      "eval_set": "H_NO_P6",
+      "n_eval": 6
+    },
+    {
+      "check": "I7_verdict_in_tree",
+      "pass": true,
+      "verdict": "MODIFIER_NONGREEDY_H_G3_EQUALS_G2_SCOPED"
+    }
+  ],
+  "status": "STATIC_PASS"
+}

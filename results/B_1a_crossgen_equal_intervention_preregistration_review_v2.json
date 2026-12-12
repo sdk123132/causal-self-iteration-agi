@@ -1,0 +1,77 @@
+{
+ "schema": "causal-rsi-B-1a-crossgen-equal-intervention-prereg-review-v2",
+ "unit": "B-1a",
+ "date": "2026-11-29",
+ "verdict": "PREREG_REVIEW_PASS",
+ "approved": true,
+ "implementation_approved": true,
+ "blocking": 0,
+ "non_blocking": 0,
+ "reviewers": 2,
+ "reviewer_axes": ["specification", "implementation"],
+ "doc": {
+  "path": "docs/B-1a_预注册_跨代等干预次数对照_2026-11-29_v2.md",
+  "bytes": 8271,
+  "sha256": "b52d7aca7305ea8448aae5c8c97bfe27f1f847668a54a2cec584940c1e6d938b"
+ },
+ "manifest": {
+  "path": "results/B_1a_crossgen_equal_intervention_preregistration_manifest_v2.json",
+  "bytes": 10212,
+  "sha256": "04d44f69543e4a9a00f5fd23925f289406cc7a8e1440e69e5da97b24c09213cc"
+ },
+ "builder": {
+  "path": "logs/automation/b_1a_build_preregistration_manifest_v2.py",
+  "bytes": 12812,
+  "sha256": "1b8ec5eabb1bec8cb480e49925f468dc3fe1d70a6817a788951b7a6ff118d3bf"
+ },
+ "upstream_b1_v2": {
+  "path": "results/B_attribution_necessity_synthesis_v2.json",
+  "bytes": 7754,
+  "sha256": "61239efb0339c9478b7d7e54e1ead72cae9eb1e37062beb58a8e87bc0b61645b"
+ },
+ "preserved_v1": {
+  "review": {
+   "path": "results/B_1a_crossgen_equal_intervention_preregistration_review_v1.json",
+   "blocking": 2,
+   "non_blocking": 2,
+   "approved": false
+  },
+  "doc_manifest_builder_preserved": true
+ },
+ "mechanical_verification": {
+  "verify_passed": true,
+  "anchor_count": 15,
+  "future_paths_absent": 8,
+  "driver_sha_matched": true,
+  "src_sha_matched": true,
+  "tests_sha_matched": true,
+  "src_count": 47,
+  "trust_root_count": 9,
+  "budget_decomposition_12_4_8_8": true,
+  "verdict_tree_corrected": true,
+  "m1plus_blind_mutation_only": true
+ },
+ "axes": {
+  "specification": {
+   "blocking": 0,
+   "non_blocking": 0,
+   "approved": true,
+   "findings": []
+  },
+  "implementation": {
+   "blocking": 0,
+   "non_blocking": 0,
+   "approved": true,
+   "findings": []
+  }
+ },
+ "counters": {
+  "implementation_artifacts_created": 0,
+  "pytest_runs": 0,
+  "dry_runs": 0,
+  "dynamic_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false
+ },
+ "next_unit": "领取 B-1b：派生三臂驱动（M1/M2/M1+），先契约后驱动采红态，S100 双跑与机械裁决；不得启动 G5a/G5b，不得改 0412 基线驱动。"
+}

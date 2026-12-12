@@ -1,0 +1,34 @@
+{
+ "schema": "causal-rsi-0731-bald-hetero-adjudication-v1",
+ "recomputed": {
+  "mean": {
+   "active": {
+    "acc": 0.882,
+    "brier": 0.18176022865256625
+   },
+   "fixed": {
+    "acc": 0.89,
+    "brier": 0.1896689891798386
+   },
+   "random": {
+    "acc": 0.9019999999999999,
+    "brier": 0.1892310849321762
+   }
+  },
+  "N3": -0.008000000000000007,
+  "N5_threshold": 0.16084642219234976,
+  "N5": false,
+  "verdict": "C2_HYBRID_BALD_HETERO_NOT_MET"
+ },
+ "witnesses": {
+  "byte_identical_run1_run2": true,
+  "mean_recompute_match": true,
+  "N3_recompute_match": true,
+  "verdict_recompute_match": true,
+  "mutation_all_red": true,
+  "N3_not_flipped": true,
+  "active_not_above_random": true,
+  "verdict_is_NOT_MET": true
+ },
+ "all_true": true
+}

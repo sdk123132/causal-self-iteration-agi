@@ -1,0 +1,44 @@
+{
+  "R3": 1.0,
+  "adjudication_sha256": "659d59e9617a484c7d027cbe22b94b15daf07f48933ea165e361e3ae1e9c52f5",
+  "checks": {
+    "V1_dual_run_byte_equal": true,
+    "V1b_train_two_pass_weights_equal": true,
+    "V2_oracle_unique_12of12": true,
+    "V3_run1_run2_agree": true,
+    "V3b_agree_with_adjudicator": true,
+    "V4_verdict_replay_equal": true,
+    "V5_budget_within_cap": true,
+    "V6_archive_rows": true
+  },
+  "readout_independent": {
+    "BASE_INTERP": {
+      "G": 1.0,
+      "H": 12
+    },
+    "BASE_NN": {
+      "G": 0.8333333333333334,
+      "H": 10
+    },
+    "FB_NN": {
+      "G": 1.0,
+      "H": 12
+    },
+    "FB_SCRAMBLE_NN": {
+      "G": 0.5,
+      "H": 6
+    },
+    "PRIOR": {
+      "G": 0.0,
+      "H": 0
+    },
+    "TOP3_NN": {
+      "G": 1.0,
+      "H": 12
+    }
+  },
+  "schema": "causal-rsi-0906-verify-v1",
+  "status": "CONFIRM",
+  "verdict_adjudicator": "EXPANDED_TOP3_COVERS_SAMPLING_LOSS",
+  "verdict_recomputed": "EXPANDED_TOP3_COVERS_SAMPLING_LOSS"
+}

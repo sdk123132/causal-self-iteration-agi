@@ -1,0 +1,378 @@
+{
+ "rows": [
+  {
+   "counterexamples": 0,
+   "evidence": "E0_history_only",
+   "graph": "G1_x_plus_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E1_one_ceq_y",
+   "graph": "G1_x_plus_1",
+   "outer_status": "no_valid_candidate",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "no_valid_candidate"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E2_two_ceq_y",
+   "graph": "G1_x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E3_two_ceq_z",
+   "graph": "G1_x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E4_one_ceq_z",
+   "graph": "G1_x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E5_one_ceq_same_y",
+   "graph": "G1_x_plus_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 0,
+   "evidence": "E0_history_only",
+   "graph": "G1_x_plus_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E1_one_ceq_y",
+   "graph": "G1_x_plus_1",
+   "outer_status": "no_valid_candidate",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "no_valid_candidate"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E2_two_ceq_y",
+   "graph": "G1_x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E3_two_ceq_z",
+   "graph": "G1_x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E4_one_ceq_z",
+   "graph": "G1_x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E5_one_ceq_same_y",
+   "graph": "G1_x_plus_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 0,
+   "evidence": "E0_history_only",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E1_one_ceq_y",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E2_two_ceq_y",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E3_two_ceq_z",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E4_one_ceq_z",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E5_one_ceq_same_y",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 0,
+   "evidence": "E0_history_only",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E1_one_ceq_y",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E2_two_ceq_y",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E3_two_ceq_z",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E4_one_ceq_z",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E5_one_ceq_same_y",
+   "graph": "G2_2x_plus_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 0,
+   "evidence": "E0_history_only",
+   "graph": "G3_const_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E1_one_ceq_y",
+   "graph": "G3_const_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E2_two_ceq_y",
+   "graph": "G3_const_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E3_two_ceq_z",
+   "graph": "G3_const_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E4_one_ceq_z",
+   "graph": "G3_const_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E5_one_ceq_same_y",
+   "graph": "G3_const_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "discriminating",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 0,
+   "evidence": "E0_history_only",
+   "graph": "G3_const_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "no_gap"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E1_one_ceq_y",
+   "graph": "G3_const_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E2_two_ceq_y",
+   "graph": "G3_const_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 2,
+   "evidence": "E3_two_ceq_z",
+   "graph": "G3_const_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": true,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E4_one_ceq_z",
+   "graph": "G3_const_1",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "propose_failed"
+  },
+  {
+   "counterexamples": 1,
+   "evidence": "E5_one_ceq_same_y",
+   "graph": "G3_const_1",
+   "outer_status": "no_gap",
+   "outer_type": "ModificationTrace",
+   "precondition_with_forced_reason": false,
+   "probes": "flat_single",
+   "status": "no_gap"
+  }
+ ],
+ "summary": {
+  "configs": 36,
+  "outer_status_counts": {
+   "no_gap": 12,
+   "no_valid_candidate": 2,
+   "propose_failed": 22
+  },
+  "status_counts": {
+   "no_gap": 12,
+   "no_valid_candidate": 2,
+   "propose_failed": 22
+  },
+  "trigger_reachable": 0
+ }
+}

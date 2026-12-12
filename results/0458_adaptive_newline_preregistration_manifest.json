@@ -1,0 +1,85 @@
+{
+ "allowed_constants": [
+  "FORMAL_PREREG_PATH",
+  "FORMAL_PREREG_SHA256",
+  "FORMAL_MANIFEST_PATH",
+  "FORMAL_MANIFEST_SHA256",
+  "FORMAL_CONTRACT_PATH",
+  "FORMAL_EXECUTION_PREFLIGHT_PATH",
+  "FORMAL_REVIEW_PATH",
+  "FORMAL_STATIC_PREFLIGHT_PATH",
+  "ARTIFACT_PREFIX"
+ ],
+ "baseline_driver": {
+  "bytes": 74789,
+  "path": "logs/automation/m7_4i_73_formal_adaptive_committee.py",
+  "sha256": "c4bcda92e72d19223e363c296bc21e9cf408fd4f3bfee55b27b326a634bf3f03"
+ },
+ "forbidden_dynamic_calls": 0,
+ "formal_outputs_allowed": false,
+ "formal_protocol": {
+  "artifact_prefix": "0458_adaptive_newline",
+  "contract_path": "logs/automation/test_m7_4i_76_newline_adaptive_committee.py",
+  "driver_path": "logs/automation/m7_4i_76_newline_adaptive_committee.py",
+  "lock_env": "M758_LOCK_TOKEN",
+  "preflight": {
+   "expected_boolean_keys": 65
+  }
+ },
+ "literal_replacements": [
+  {
+   "new": "0458_adaptive_newline",
+   "old": "0454_adaptive_formal"
+  },
+  {
+   "new": "0458_adaptive_newline_preregistration_manifest.json",
+   "old": "0454_adaptive_preregistration_manifest.json"
+  },
+  {
+   "new": "0458_adaptive_newline_preflight_execution.json",
+   "old": "0454_adaptive_preflight_execution.json"
+  },
+  {
+   "new": "0458_adaptive_newline_review.json",
+   "old": "0454_adaptive_formal_review.json"
+  },
+  {
+   "new": "0458_adaptive_newline_preflight_static.json",
+   "old": "0454_adaptive_preflight_static_v4.json"
+  },
+  {
+   "new": "logs/automation/m7_4i_76_newline_adaptive_committee.py",
+   "old": "logs/automation/m7_4i_73_formal_adaptive_committee.py"
+  },
+  {
+   "new": "logs/automation/test_m7_4i_76_newline_adaptive_committee.py",
+   "old": "logs/automation/test_m7_4i_73_formal_adaptive_committee.py"
+  },
+  {
+   "new": "M758_LOCK_TOKEN",
+   "old": "M754_LOCK_TOKEN"
+  },
+  {
+   "new": "causal-rsi-0458-newline-preregistration-manifest-v1",
+   "old": "causal-rsi-0454-preregistration-manifest-v1"
+  },
+  {
+   "new": "causal-rsi-0458-newline-preflight-v1",
+   "old": "causal-rsi-0454-formal-preflight-v1"
+  },
+  {
+   "new": "causal-rsi-0458-newline-run-v1",
+   "old": "causal-rsi-0454-formal-run-v1"
+  },
+  {
+   "new": "causal-rsi-0458-newline-review-v1",
+   "old": "causal-rsi-0454-formal-review-v1"
+  },
+  {
+   "new": "causal-rsi-0458-newline-adjudication-v1",
+   "old": "causal-rsi-0454-formal-adjudication-v1"
+  }
+ ],
+ "prereg_doc_sha256": "1fe8ef2a53b40bdbc720f46d0c76421f42714ec665b71dd70b0d2857ebc1387f",
+ "schema": "causal-rsi-0458-newline-preregistration-manifest-v1"
+}

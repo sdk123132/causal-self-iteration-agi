@@ -1,0 +1,204 @@
+{
+ "caliber": "b sweep 3..9, single-gap vs three-segment",
+ "rows": [
+  {
+   "b": 3,
+   "closed_err": 4,
+   "family": "single",
+   "inner": "no_valid_candidate",
+   "l1_pass": 2,
+   "l2_pass": 1,
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 3,
+   "candidate": "l2_2_4",
+   "closed_err": 32,
+   "family": "three",
+   "inner": "no_valid_candidate",
+   "l1_pass": 0,
+   "l2_pass": 1,
+   "open_err": 0,
+   "open_status": "decomposed_applied",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 4,
+   "closed_err": 4,
+   "family": "single",
+   "inner": "no_valid_candidate",
+   "l1_pass": 2,
+   "l2_pass": 1,
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 4,
+   "candidate": "decompose_at_4",
+   "closed_err": 29,
+   "family": "three",
+   "inner": "no_valid_candidate",
+   "l1_pass": 1,
+   "l2_pass": 1,
+   "open_err": 3,
+   "open_status": "decomposed_applied",
+   "reason": "counterexample_not_explained",
+   "strict": true
+  },
+  {
+   "b": 5,
+   "closed_err": 4,
+   "family": "single",
+   "inner": "no_valid_candidate",
+   "l1_pass": 2,
+   "l2_pass": 1,
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 5,
+   "candidate": "l2_2_4",
+   "closed_err": 26,
+   "family": "three",
+   "inner": "no_valid_candidate",
+   "l1_pass": 0,
+   "l2_pass": 1,
+   "open_err": 0,
+   "open_status": "decomposed_applied",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 6,
+   "closed_err": 4,
+   "family": "single",
+   "inner": "no_valid_candidate",
+   "l1_pass": 2,
+   "l2_pass": 1,
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 6,
+   "candidate": "decompose_at_4",
+   "closed_err": 23,
+   "family": "three",
+   "inner": "no_valid_candidate",
+   "l1_pass": 1,
+   "l2_pass": 1,
+   "open_err": 2,
+   "open_status": "decomposed_applied",
+   "reason": "counterexample_not_explained",
+   "strict": true
+  },
+  {
+   "b": 7,
+   "closed_err": 4,
+   "family": "single",
+   "inner": "no_valid_candidate",
+   "l1_pass": 2,
+   "l2_pass": 1,
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 7,
+   "candidate": "l2_2_4",
+   "closed_err": 20,
+   "family": "three",
+   "inner": "no_valid_candidate",
+   "l1_pass": 0,
+   "l2_pass": 1,
+   "open_err": 0,
+   "open_status": "decomposed_applied",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 8,
+   "closed_err": 4,
+   "family": "single",
+   "inner": "no_valid_candidate",
+   "l1_pass": 2,
+   "l2_pass": 1,
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 8,
+   "candidate": "decompose_at_4",
+   "closed_err": 17,
+   "family": "three",
+   "inner": "no_valid_candidate",
+   "l1_pass": 1,
+   "l2_pass": 1,
+   "open_err": 1,
+   "open_status": "decomposed_applied",
+   "reason": "counterexample_not_explained",
+   "strict": true
+  },
+  {
+   "b": 9,
+   "closed_err": 4,
+   "family": "single",
+   "inner": "no_valid_candidate",
+   "l1_pass": 2,
+   "l2_pass": 1,
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "b": 9,
+   "candidate": "l2_2_4",
+   "closed_err": 14,
+   "family": "three",
+   "inner": "no_valid_candidate",
+   "l1_pass": 0,
+   "l2_pass": 1,
+   "open_err": 0,
+   "open_status": "decomposed_applied",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  }
+ ],
+ "summary": {
+  "S1_deterministic": true,
+  "S2_complete": true,
+  "single_reason_by_b": {
+   "3": "history_coverage_regressed",
+   "4": "history_coverage_regressed",
+   "5": "history_coverage_regressed",
+   "6": "history_coverage_regressed",
+   "7": "history_coverage_regressed",
+   "8": "history_coverage_regressed",
+   "9": "history_coverage_regressed"
+  },
+  "single_taken_by_b": {
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false
+  },
+  "three_taken_by_b": {
+   "3": true,
+   "4": true,
+   "5": true,
+   "6": true,
+   "7": true,
+   "8": true,
+   "9": true
+  }
+ }
+}

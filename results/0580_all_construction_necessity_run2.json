@@ -1,0 +1,510 @@
+{
+  "schema": "causal-rsi-0580-all-construction-necessity-v1",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-ALL-CONSTRUCTION-NECESSITY-CAUSAL-TEST",
+  "doc": "0580",
+  "break_groups": {
+    "BRK-P4": {
+      "group": "BRK-P4",
+      "families": {
+        "BRK-P4-A": {
+          "class": "P4",
+          "t": 23,
+          "u": "-138",
+          "k": "-2208",
+          "B": "184",
+          "label": 4,
+          "signature_match": []
+        },
+        "BRK-P4-B": {
+          "class": "P4",
+          "t": 25,
+          "u": "-150",
+          "k": "-2400",
+          "B": "200",
+          "label": 4,
+          "signature_match": []
+        },
+        "O-P3-24": {
+          "class": "P3",
+          "t": 24,
+          "u": "-168",
+          "k": "-2592",
+          "B": "108",
+          "label": 3,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P3-30": {
+          "class": "P3",
+          "t": 30,
+          "u": "-210",
+          "k": "-3240",
+          "B": "135",
+          "label": 3,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P5-80": {
+          "class": "P5",
+          "t": 80,
+          "u": "-320/23",
+          "k": "-48000/23",
+          "B": "2000/23",
+          "label": 5,
+          "signature_match": [
+            "S"
+          ]
+        },
+        "O-P5-90": {
+          "class": "P5",
+          "t": 90,
+          "u": "-360/23",
+          "k": "-54000/23",
+          "B": "2250/23",
+          "label": 5,
+          "signature_match": [
+            "S"
+          ]
+        },
+        "O-P6-6": {
+          "class": "P6",
+          "t": 6,
+          "u": "54",
+          "k": "-600",
+          "B": "54",
+          "label": 3,
+          "signature_match": [
+            "q"
+          ]
+        },
+        "O-P6-8": {
+          "class": "P6",
+          "t": 8,
+          "u": "72",
+          "k": "-800",
+          "B": "72",
+          "label": 3,
+          "signature_match": [
+            "q"
+          ]
+        }
+      },
+      "n_eval": 8,
+      "g0_frozen_leaf": 3,
+      "g0_frozen_sse": "66035525070982/529",
+      "g0_reopt_sse": "6780628874706/529",
+      "split_history": [
+        {
+          "fi": 1,
+          "thr": "960619856/56252285023",
+          "Lm": 3,
+          "Rm": 5,
+          "gain": "4564275456",
+          "path": []
+        }
+      ],
+      "final_sse": "4366127158482/529",
+      "hit_count": 6,
+      "picks": {
+        "BRK-P4-A": 3,
+        "BRK-P4-B": 3,
+        "O-P3-24": 3,
+        "O-P3-30": 3,
+        "O-P5-80": 5,
+        "O-P5-90": 5,
+        "O-P6-6": 3,
+        "O-P6-8": 3
+      },
+      "g1_sse": "4366127158482/529",
+      "g2_sse": "4366127158482/529"
+    },
+    "BRK-P5": {
+      "group": "BRK-P5",
+      "families": {
+        "BRK-P5-A": {
+          "class": "P5",
+          "t": 80,
+          "u": "-320/23",
+          "k": "-48000/23",
+          "B": "4000/23",
+          "label": 5,
+          "signature_match": []
+        },
+        "BRK-P5-B": {
+          "class": "P5",
+          "t": 90,
+          "u": "-360/23",
+          "k": "-54000/23",
+          "B": "4500/23",
+          "label": 5,
+          "signature_match": []
+        },
+        "O-P3-24": {
+          "class": "P3",
+          "t": 24,
+          "u": "-168",
+          "k": "-2592",
+          "B": "108",
+          "label": 3,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P3-30": {
+          "class": "P3",
+          "t": 30,
+          "u": "-210",
+          "k": "-3240",
+          "B": "135",
+          "label": 3,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P4-23": {
+          "class": "P4",
+          "t": 23,
+          "u": "-138",
+          "k": "-2208",
+          "B": "92",
+          "label": 4,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P4-25": {
+          "class": "P4",
+          "t": 25,
+          "u": "-150",
+          "k": "-2400",
+          "B": "100",
+          "label": 4,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P6-6": {
+          "class": "P6",
+          "t": 6,
+          "u": "54",
+          "k": "-600",
+          "B": "54",
+          "label": 3,
+          "signature_match": [
+            "q"
+          ]
+        },
+        "O-P6-8": {
+          "class": "P6",
+          "t": 8,
+          "u": "72",
+          "k": "-800",
+          "B": "72",
+          "label": 3,
+          "signature_match": [
+            "q"
+          ]
+        }
+      },
+      "n_eval": 8,
+      "g0_frozen_leaf": 3,
+      "g0_frozen_sse": "66035525070982/529",
+      "g0_reopt_sse": "66035525070982/529",
+      "split_history": [
+        {
+          "fi": 2,
+          "thr": "-9209119/404308698",
+          "Lm": 4,
+          "Rm": 3,
+          "gain": "1158209792",
+          "path": []
+        }
+      ],
+      "final_sse": "65422832091014/529",
+      "hit_count": 6,
+      "picks": {
+        "BRK-P5-A": 3,
+        "BRK-P5-B": 3,
+        "O-P3-24": 3,
+        "O-P3-30": 3,
+        "O-P4-23": 4,
+        "O-P4-25": 4,
+        "O-P6-6": 3,
+        "O-P6-8": 3
+      },
+      "g1_sse": "65422832091014/529",
+      "g2_sse": "65422832091014/529"
+    },
+    "BRK-P6": {
+      "group": "BRK-P6",
+      "families": {
+        "BRK-P6-A": {
+          "class": "P6",
+          "t": 6,
+          "u": "54",
+          "k": "-600",
+          "B": "108",
+          "label": 3,
+          "signature_match": []
+        },
+        "BRK-P6-B": {
+          "class": "P6",
+          "t": 8,
+          "u": "72",
+          "k": "-800",
+          "B": "144",
+          "label": 3,
+          "signature_match": []
+        },
+        "O-P3-24": {
+          "class": "P3",
+          "t": 24,
+          "u": "-168",
+          "k": "-2592",
+          "B": "108",
+          "label": 3,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P3-30": {
+          "class": "P3",
+          "t": 30,
+          "u": "-210",
+          "k": "-3240",
+          "B": "135",
+          "label": 3,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P4-23": {
+          "class": "P4",
+          "t": 23,
+          "u": "-138",
+          "k": "-2208",
+          "B": "92",
+          "label": 4,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P4-25": {
+          "class": "P4",
+          "t": 25,
+          "u": "-150",
+          "k": "-2400",
+          "B": "100",
+          "label": 4,
+          "signature_match": [
+            "a"
+          ]
+        },
+        "O-P5-80": {
+          "class": "P5",
+          "t": 80,
+          "u": "-320/23",
+          "k": "-48000/23",
+          "B": "2000/23",
+          "label": 5,
+          "signature_match": [
+            "S"
+          ]
+        },
+        "O-P5-90": {
+          "class": "P5",
+          "t": 90,
+          "u": "-360/23",
+          "k": "-54000/23",
+          "B": "2250/23",
+          "label": 5,
+          "signature_match": [
+            "S"
+          ]
+        }
+      },
+      "n_eval": 8,
+      "g0_frozen_leaf": 3,
+      "g0_frozen_sse": "67907636603782/529",
+      "g0_reopt_sse": "6780628874706/529",
+      "split_history": [
+        {
+          "fi": 0,
+          "thr": "-4588555/8038754802",
+          "Lm": 4,
+          "Rm": 5,
+          "gain": "1158209792",
+          "path": []
+        },
+        {
+          "fi": 0,
+          "thr": "-17437769/8437760002",
+          "Lm": 3,
+          "Rm": 4,
+          "gain": "1025312256",
+          "path": [
+            "L"
+          ]
+        }
+      ],
+      "final_sse": "5625545711314/529",
+      "hit_count": 6,
+      "picks": {
+        "BRK-P6-A": 5,
+        "BRK-P6-B": 5,
+        "O-P3-24": 3,
+        "O-P3-30": 3,
+        "O-P4-23": 4,
+        "O-P4-25": 4,
+        "O-P5-80": 5,
+        "O-P5-90": 5
+      },
+      "g1_sse": "6167935894738/529",
+      "g2_sse": "5625545711314/529"
+    }
+  },
+  "reg_orig": {
+    "group": "REG-ORIG",
+    "families": {
+      "O-P3-24": {
+        "class": "P3",
+        "t": 24,
+        "u": "-168",
+        "k": "-2592",
+        "B": "108",
+        "label": 3,
+        "signature_match": [
+          "a"
+        ]
+      },
+      "O-P3-30": {
+        "class": "P3",
+        "t": 30,
+        "u": "-210",
+        "k": "-3240",
+        "B": "135",
+        "label": 3,
+        "signature_match": [
+          "a"
+        ]
+      },
+      "O-P4-23": {
+        "class": "P4",
+        "t": 23,
+        "u": "-138",
+        "k": "-2208",
+        "B": "92",
+        "label": 4,
+        "signature_match": [
+          "a"
+        ]
+      },
+      "O-P4-25": {
+        "class": "P4",
+        "t": 25,
+        "u": "-150",
+        "k": "-2400",
+        "B": "100",
+        "label": 4,
+        "signature_match": [
+          "a"
+        ]
+      },
+      "O-P5-80": {
+        "class": "P5",
+        "t": 80,
+        "u": "-320/23",
+        "k": "-48000/23",
+        "B": "2000/23",
+        "label": 5,
+        "signature_match": [
+          "S"
+        ]
+      },
+      "O-P5-90": {
+        "class": "P5",
+        "t": 90,
+        "u": "-360/23",
+        "k": "-54000/23",
+        "B": "2250/23",
+        "label": 5,
+        "signature_match": [
+          "S"
+        ]
+      },
+      "O-P6-6": {
+        "class": "P6",
+        "t": 6,
+        "u": "54",
+        "k": "-600",
+        "B": "54",
+        "label": 3,
+        "signature_match": [
+          "q"
+        ]
+      },
+      "O-P6-8": {
+        "class": "P6",
+        "t": 8,
+        "u": "72",
+        "k": "-800",
+        "B": "72",
+        "label": 3,
+        "signature_match": [
+          "q"
+        ]
+      }
+    },
+    "n_eval": 8,
+    "g0_frozen_leaf": 3,
+    "g0_frozen_sse": "66035525070982/529",
+    "g0_reopt_sse": "6780628874706/529",
+    "split_history": [
+      {
+        "fi": 1,
+        "thr": "960619856/56252285023",
+        "Lm": 3,
+        "Rm": 5,
+        "gain": "4564275456",
+        "path": []
+      },
+      {
+        "fi": 2,
+        "thr": "-9209119/404308698",
+        "Lm": 4,
+        "Rm": 3,
+        "gain": "1158209792",
+        "path": [
+          "L"
+        ]
+      }
+    ],
+    "final_sse": "3753434178514/529",
+    "hit_count": 8,
+    "picks": {
+      "O-P3-24": 3,
+      "O-P3-30": 3,
+      "O-P4-23": 4,
+      "O-P4-25": 4,
+      "O-P5-80": 5,
+      "O-P5-90": 5,
+      "O-P6-6": 3,
+      "O-P6-8": 3
+    },
+    "g1_sse": "4366127158482/529",
+    "g2_sse": "3753434178514/529"
+  },
+  "reg_orig_check": {
+    "expected": "0559 O1 original (B=construction-correct) hit_count=8",
+    "observed_hit_count": 8,
+    "ok": true
+  },
+  "break_hit_summary": {
+    "BRK-P4": 6,
+    "BRK-P5": 6,
+    "BRK-P6": 6
+  },
+  "verdict": "ALL_CONSTRUCTION_NECESSARY_UNIVERSAL_SCOPED"
+}

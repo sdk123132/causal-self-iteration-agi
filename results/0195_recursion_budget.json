@@ -1,0 +1,68 @@
+{
+ "budgets": {
+  "chosen_0186": {
+   "ast": 16,
+   "node": 12,
+   "ops": 6
+  },
+  "default": {
+   "ast": 11,
+   "node": 5,
+   "ops": 3
+  },
+  "minimal_sufficient": {
+   "ast": 16,
+   "node": 12,
+   "ops": 5
+  }
+ },
+ "fits": {
+  "S1_single_const": {
+   "chosen_0186": true,
+   "default": false,
+   "minimal_sufficient": true
+  },
+  "S2_single_one_slope": {
+   "chosen_0186": true,
+   "default": false,
+   "minimal_sufficient": true
+  },
+  "S3_double_const": {
+   "chosen_0186": true,
+   "default": false,
+   "minimal_sufficient": true
+  },
+  "S4_double_one_slope": {
+   "chosen_0186": false,
+   "default": false,
+   "minimal_sufficient": false
+  },
+  "S5_double_both_slope": {
+   "chosen_0186": false,
+   "default": false,
+   "minimal_sufficient": false
+  }
+ },
+ "shapes": {
+  "S1_single_const": {
+   "ast": 6,
+   "ops": 1
+  },
+  "S2_single_one_slope": {
+   "ast": 10,
+   "ops": 3
+  },
+  "S3_double_const": {
+   "ast": 11,
+   "ops": 2
+  },
+  "S4_double_one_slope": {
+   "ast": 15,
+   "ops": 4
+  },
+  "S5_double_both_slope": {
+   "ast": 23,
+   "ops": 8
+  }
+ }
+}

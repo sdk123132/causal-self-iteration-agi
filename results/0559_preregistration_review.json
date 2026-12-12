@@ -1,0 +1,170 @@
+{
+  "doc": "0559",
+  "doc_sha256_16": "8a3038cd31ea75cc",
+  "doc_bytes": 11862,
+  "n_checks": 24,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "verdict": "PREREG_REVIEW_PASS",
+  "axis": "specification+implementation_dual",
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "11862 B"
+    },
+    {
+      "check": "freezes_driver_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_adjudicator_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_open_families",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_g0_heuristic",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_non_greedy_mechanism",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_leaf_label_reopt",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_feature_layout",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_stop_conditions",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": "doc 冻结 §1 纪律行 不改 src//tests/"
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "spec_g0_reopt_label_is_5",
+      "pass": true,
+      "note": "G0 root SSE-optimal label = 5"
+    },
+    {
+      "check": "spec_g1_lt_g0",
+      "pass": true,
+      "note": "G0_frozen(leaf=3)=66035525070982/529 G1=4366127158482/529 Δ=-61669397912500/529"
+    },
+    {
+      "check": "spec_g3_lt_g0",
+      "pass": true,
+      "note": "G0_frozen(leaf=3)=66035525070982/529 G3=3753434178514/529 Δ=-62282090892468/529"
+    },
+    {
+      "check": "spec_g1_split_on_d1_or_d2",
+      "pass": true,
+      "note": "G1 split feature = 1 (expect 0..7 D1/D2 block)"
+    },
+    {
+      "check": "spec_g2_split_on_d1_or_d2",
+      "pass": true,
+      "note": "G2 split feature = 2 (expect 0..7 D1/D2 block)"
+    },
+    {
+      "check": "spec_final_8_of_8_hit",
+      "pass": true,
+      "note": "final hit rate = 8/8, picks = {'O-P3-24': 3, 'O-P3-30': 3, 'O-P4-23': 4, 'O-P4-25': 4, 'O-P5-80': 5, 'O-P5-90': 5, 'O-P6-6': 3, 'O-P6-8': 3}"
+    },
+    {
+      "check": "spec_p6_correct",
+      "pass": true,
+      "note": "O1-P6 picks = 3/3 (expect 3/3)"
+    },
+    {
+      "check": "spec_p5_correct",
+      "pass": true,
+      "note": "O1-P5 picks = 5/5 (expect 5/5)"
+    }
+  ],
+  "external_recompute": {
+    "G0_sse": "6780628874706/529",
+    "G0_leaf": 5,
+    "G1_sse": "4366127158482/529",
+    "G1_split": {
+      "fi": 1,
+      "thr": "960619856/56252285023",
+      "Lm": 3,
+      "Rm": 5,
+      "gain": "4564275456",
+      "path": []
+    },
+    "G2_sse": "3753434178514/529",
+    "G2_split": {
+      "fi": 2,
+      "thr": "-9209119/404308698",
+      "Lm": 4,
+      "Rm": 3,
+      "gain": "1158209792",
+      "path": [
+        "L"
+      ]
+    },
+    "G3_sse": "3753434178514/529",
+    "G3_split": null,
+    "hit_count": 8,
+    "picks": {
+      "O-P3-24": 3,
+      "O-P3-30": 3,
+      "O-P4-23": 4,
+      "O-P4-25": 4,
+      "O-P5-80": 5,
+      "O-P5-90": 5,
+      "O-P6-6": 3,
+      "O-P6-8": 3
+    }
+  }
+}

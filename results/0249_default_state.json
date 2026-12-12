@@ -1,0 +1,127 @@
+{
+ "caliber": "default state (no bind); compared with 0234 experimental arm",
+ "diffs": {
+  "L1_L2_S1_cost": [
+   2164638,
+   2164638
+  ],
+  "L1_first_cost": [
+   1158261,
+   1158261
+  ],
+  "breakeven": [
+   26398.0,
+   26398.0
+  ]
+ },
+ "inner": [
+  {
+   "baseline_err": 28,
+   "inner_status": "no_valid_candidate",
+   "seed": 101,
+   "world": [
+    7,
+    12,
+    23
+   ]
+  },
+  {
+   "baseline_err": 22,
+   "inner_status": "no_valid_candidate",
+   "seed": 103,
+   "world": [
+    9,
+    14,
+    22
+   ]
+  },
+  {
+   "baseline_err": 32,
+   "inner_status": "no_valid_candidate",
+   "seed": 107,
+   "world": [
+    6,
+    13,
+    23
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "arm": "L1_first",
+   "candidate": null,
+   "cost": 376003,
+   "err6": 28,
+   "seed": 101
+  },
+  {
+   "arm": "L1_L2_S1",
+   "candidate": "l2_2_4",
+   "cost": 700632,
+   "err6": 0,
+   "seed": 101
+  },
+  {
+   "arm": "L1_first",
+   "candidate": null,
+   "cost": 391129,
+   "err6": 22,
+   "seed": 103
+  },
+  {
+   "arm": "L1_L2_S1",
+   "candidate": "l2_2_4",
+   "cost": 732003,
+   "err6": 0,
+   "seed": 103
+  },
+  {
+   "arm": "L1_first",
+   "candidate": null,
+   "cost": 391129,
+   "err6": 32,
+   "seed": 107
+  },
+  {
+   "arm": "L1_L2_S1",
+   "candidate": "l2_2_4",
+   "cost": 732003,
+   "err6": 0,
+   "seed": 107
+  }
+ ],
+ "summary": {
+  "L1_L2_S1": {
+   "applied": 3,
+   "cost": 2164638,
+   "cost_per_task": 721546.0,
+   "err": 0,
+   "n": 3
+  },
+  "L1_first": {
+   "applied": 0,
+   "cost": 1158261,
+   "cost_per_task": 386087.0,
+   "err": 82,
+   "n": 3
+  },
+  "breakeven_lines_per_error_unit": 26398.0,
+  "no_change": {
+   "applied": 0,
+   "cost": 0,
+   "cost_per_task": 0.0,
+   "err": 82,
+   "n": 3
+  }
+ },
+ "verdict": {
+  "D1_default_true": true,
+  "D2_reached": 3,
+  "D3_selected_l2": 3,
+  "D3_zero_error": 3,
+  "D4_breakeven_equal": true,
+  "D4_cost_equal": true,
+  "D4_rows_equal": true,
+  "D5_bind_calls": 0
+ }
+}

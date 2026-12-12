@@ -1,0 +1,44 @@
+{
+  "mismatch_count": 0,
+  "mismatches": [],
+  "note": "独立重算，不 import 旁路驱动；复用主线 driver 对象。",
+  "recomputed": {
+    "PEAKED-A|A-native": {
+      "chosen": "9/50",
+      "level": "189/800",
+      "pool": "9/50"
+    },
+    "PEAKED-A|B-aligned": {
+      "chosen": "31/50",
+      "level": "393/800",
+      "pool": "31/50"
+    },
+    "PEAKED-A|base": {
+      "chosen": "53/800",
+      "level": "79/400",
+      "pool": "53/800"
+    },
+    "UNIFORM|A-native": {
+      "chosen": "137/800",
+      "level": "201/800",
+      "pool": "137/800"
+    },
+    "UNIFORM|B-aligned": {
+      "chosen": "151/200",
+      "level": "443/800",
+      "pool": "151/200"
+    },
+    "UNIFORM|base": {
+      "chosen": "23/200",
+      "level": "31/160",
+      "pool": "23/200"
+    }
+  },
+  "schema": "sidequest-cross-world-verify-v1",
+  "w_audit": {
+    "wa_TA": 12,
+    "wa_TB": 1,
+    "wl_TA": 0,
+    "wl_TB": 13
+  }
+}

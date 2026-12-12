@@ -1,0 +1,23 @@
+{
+  "available_physical_bytes": 10984091648,
+  "created_at": "2026-12-04T19:58:39.516809+08:00",
+  "final_evaluated": false,
+  "formal_logs_absent": true,
+  "manifest_sha256": "470e6b89605ae06177336f6e361920607af756b9746d22e10ceca39c411c6b16",
+  "memory_job_limit_bytes": 6442450944,
+  "minimum_physical_bytes": 6442450944,
+  "outputs_absent": true,
+  "python_executable": "C:\\Users\\MR\\anaconda3\\python.exe",
+  "reviews_sha256": "850c70146e9cff1c197b2492c7b968ed743d4419e422194698668f7158fb88cd",
+  "schema": "causal-rsi-0858-preflight-v1",
+  "spec_sha256": "fd25143fa5f1f09ce2cd8861cc9798f969d109d05d1b5558e19aadca5cb2166a",
+  "status": "PASS",
+  "stop_absent": true,
+  "thread_environment": {
+    "MKL_NUM_THREADS": null,
+    "NUMEXPR_NUM_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null
+  },
+  "total_cap_seconds": 3600
+}

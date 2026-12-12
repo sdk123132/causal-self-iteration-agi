@@ -1,0 +1,8 @@
+{
+  "schema": "sidequest-evdepth2-verify-v1",
+  "fields_checked": 108,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "verifier_sha256": "3518514821473044a29dda17fa0f8871d9ed3a3b6ca24cf60fb37265c64160e2",
+  "result_sha256": "00de543e5aeadd53ccb9b840582027116ecf93021f47df69e833e873220e2d0a"
+}

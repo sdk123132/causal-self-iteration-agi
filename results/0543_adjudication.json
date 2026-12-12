@@ -1,0 +1,18 @@
+{
+  "doc": "0543",
+  "passed": true,
+  "witnesses": {
+    "byte_identical": true,
+    "baseline_root_f0": true,
+    "crack_root_shifted": true,
+    "h_p6_correct": true,
+    "h_p4_no_regress": true,
+    "h_p3_ok": true,
+    "driver_baseline_match": true,
+    "driver_crack_match": true,
+    "verdict_match": true
+  },
+  "n_witnesses": 9,
+  "ext_baseline_root": 0,
+  "ext_crack_root": 2
+}

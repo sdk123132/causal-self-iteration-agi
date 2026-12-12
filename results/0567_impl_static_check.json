@@ -1,0 +1,68 @@
+{
+  "doc": "0567",
+  "n_checks": 12,
+  "n_blocking": 0,
+  "verdict": "STATIC_PASS",
+  "checks": [
+    {
+      "check": "I1_src_not_modified",
+      "pass": true,
+      "note": "newest src mtime = Tue Dec  1 15:55:59 2026 (session started ~03:50; now=Wed Dec  2 03:37:18 2026)"
+    },
+    {
+      "check": "I2_tests_not_modified_this_session",
+      "pass": true,
+      "note": "newest tests mtime = Wed Dec  2 03:26:07 2026 (test_a_0565_modifier_nongreedy_o2.py); 0567 session anchor (doc mtime) = Wed Dec  2 03:34:46 2026; any tests change before anchor belongs to 0565/0566 prior session"
+    },
+    {
+      "check": "I3_driver_exists",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "I3_adjudicator_exists",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "I3_probe_exists",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "I3_review_exists",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "I4_run1_exists",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "I4_run2_exists",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "I4_adjudication_exists",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "I4_review_json_exists",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "I5_byte_identical",
+      "pass": true,
+      "note": "run1 sha=5f02eb241708e324 run2 sha=5f02eb241708e324"
+    },
+    {
+      "check": "I6_adjudicator_all_pass",
+      "pass": true,
+      "note": "pass 18/18"
+    }
+  ]
+}

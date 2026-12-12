@@ -1,0 +1,93 @@
+{
+  "schema": "causal-rsi-0561-adjudication-v1",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-H-REPLICATE-01",
+  "doc": "0561",
+  "n_witnesses": 14,
+  "n_pass": 14,
+  "all_pass": true,
+  "witnesses": [
+    {
+      "w": "W1_g0_frozen_sse",
+      "pass": true,
+      "adj": "73151975596140/529",
+      "drv": "73151975596140/529"
+    },
+    {
+      "w": "W2_g0_reopt_leaf",
+      "pass": true,
+      "adj": 4,
+      "drv": 4
+    },
+    {
+      "w": "W3_g0_reopt_eval_sse",
+      "pass": true,
+      "adj": "72854926437740/529",
+      "drv": "72854926437740/529"
+    },
+    {
+      "w": "W4_g1_sse",
+      "pass": true,
+      "adj": "72318415822700/529",
+      "drv": "72318415822700/529"
+    },
+    {
+      "w": "W5_g2_sse",
+      "pass": true,
+      "adj": "72318415822700/529",
+      "drv": "72318415822700/529"
+    },
+    {
+      "w": "W6_g3_sse",
+      "pass": true,
+      "adj": "72318415822700/529",
+      "drv": "72318415822700/529"
+    },
+    {
+      "w": "W7_g3_equals_g2",
+      "pass": true,
+      "adj": true,
+      "drv": true
+    },
+    {
+      "w": "W8_g3_tree_equals_g2_tree",
+      "pass": true,
+      "adj": "n/a (driver-reported)",
+      "drv": true
+    },
+    {
+      "w": "W9_hit_count",
+      "pass": true,
+      "adj": 4,
+      "drv": 4
+    },
+    {
+      "w": "W10_n_eval",
+      "pass": true,
+      "adj": 6,
+      "drv": 6
+    },
+    {
+      "w": "W11_verdict",
+      "pass": true,
+      "adj": "MODIFIER_NONGREEDY_H_G3_EQUALS_G2_SCOPED",
+      "drv": "MODIFIER_NONGREEDY_H_G3_EQUALS_G2_SCOPED"
+    },
+    {
+      "w": "W12_g1_lt_g0_frozen",
+      "pass": true,
+      "adj": true,
+      "drv": true
+    },
+    {
+      "w": "W13_n_train",
+      "pass": true,
+      "adj": 6,
+      "drv": 6
+    },
+    {
+      "w": "W14_train_T0_only",
+      "pass": true,
+      "adj": true
+    }
+  ]
+}

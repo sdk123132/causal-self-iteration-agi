@@ -1,0 +1,252 @@
+{
+ "K3": {
+  "rows": [
+   {
+    "acts": false,
+    "delta": 1,
+    "err6": 1,
+    "evidence": 3,
+    "family": "P",
+    "passing": 0,
+    "seed": 257
+   },
+   {
+    "acts": true,
+    "delta": 2,
+    "err6": 1,
+    "evidence": 3,
+    "family": "P",
+    "passing": 2,
+    "seed": 257
+   },
+   {
+    "acts": true,
+    "delta": 3,
+    "err6": 1,
+    "evidence": 3,
+    "family": "P",
+    "passing": 1,
+    "seed": 257
+   },
+   {
+    "acts": false,
+    "delta": 1,
+    "err6": 0,
+    "evidence": 3,
+    "family": "N",
+    "passing": 0,
+    "seed": 257
+   },
+   {
+    "acts": false,
+    "delta": 2,
+    "err6": 0,
+    "evidence": 3,
+    "family": "N",
+    "passing": 2,
+    "seed": 257
+   },
+   {
+    "acts": false,
+    "delta": 3,
+    "err6": 0,
+    "evidence": 3,
+    "family": "N",
+    "passing": 1,
+    "seed": 257
+   },
+   {
+    "acts": false,
+    "delta": 1,
+    "err6": 1,
+    "evidence": 3,
+    "family": "P",
+    "passing": 0,
+    "seed": 263
+   },
+   {
+    "acts": true,
+    "delta": 2,
+    "err6": 1,
+    "evidence": 3,
+    "family": "P",
+    "passing": 2,
+    "seed": 263
+   },
+   {
+    "acts": true,
+    "delta": 3,
+    "err6": 1,
+    "evidence": 3,
+    "family": "P",
+    "passing": 1,
+    "seed": 263
+   },
+   {
+    "acts": false,
+    "delta": 1,
+    "err6": 0,
+    "evidence": 3,
+    "family": "N",
+    "passing": 0,
+    "seed": 263
+   },
+   {
+    "acts": false,
+    "delta": 2,
+    "err6": 0,
+    "evidence": 3,
+    "family": "N",
+    "passing": 2,
+    "seed": 263
+   },
+   {
+    "acts": false,
+    "delta": 3,
+    "err6": 0,
+    "evidence": 3,
+    "family": "N",
+    "passing": 1,
+    "seed": 263
+   }
+  ],
+  "summary": {
+   "N": {
+    "acts": 0,
+    "err": 0,
+    "n": 6
+   },
+   "P": {
+    "acts": 4,
+    "err": 6,
+    "n": 6
+   }
+  }
+ },
+ "K4": {
+  "rows": [
+   {
+    "acts": false,
+    "delta": 1,
+    "err6": 1,
+    "evidence": 4,
+    "family": "P",
+    "passing": 0,
+    "seed": 257
+   },
+   {
+    "acts": true,
+    "delta": 2,
+    "err6": 1,
+    "evidence": 4,
+    "family": "P",
+    "passing": 1,
+    "seed": 257
+   },
+   {
+    "acts": true,
+    "delta": 3,
+    "err6": 1,
+    "evidence": 4,
+    "family": "P",
+    "passing": 1,
+    "seed": 257
+   },
+   {
+    "acts": false,
+    "delta": 1,
+    "err6": 0,
+    "evidence": 4,
+    "family": "N",
+    "passing": 0,
+    "seed": 257
+   },
+   {
+    "acts": false,
+    "delta": 2,
+    "err6": 0,
+    "evidence": 4,
+    "family": "N",
+    "passing": 1,
+    "seed": 257
+   },
+   {
+    "acts": false,
+    "delta": 3,
+    "err6": 0,
+    "evidence": 4,
+    "family": "N",
+    "passing": 1,
+    "seed": 257
+   },
+   {
+    "acts": false,
+    "delta": 1,
+    "err6": 1,
+    "evidence": 4,
+    "family": "P",
+    "passing": 0,
+    "seed": 263
+   },
+   {
+    "acts": true,
+    "delta": 2,
+    "err6": 1,
+    "evidence": 4,
+    "family": "P",
+    "passing": 1,
+    "seed": 263
+   },
+   {
+    "acts": true,
+    "delta": 3,
+    "err6": 1,
+    "evidence": 4,
+    "family": "P",
+    "passing": 1,
+    "seed": 263
+   },
+   {
+    "acts": false,
+    "delta": 1,
+    "err6": 0,
+    "evidence": 4,
+    "family": "N",
+    "passing": 0,
+    "seed": 263
+   },
+   {
+    "acts": false,
+    "delta": 2,
+    "err6": 0,
+    "evidence": 4,
+    "family": "N",
+    "passing": 1,
+    "seed": 263
+   },
+   {
+    "acts": false,
+    "delta": 3,
+    "err6": 0,
+    "evidence": 4,
+    "family": "N",
+    "passing": 1,
+    "seed": 263
+   }
+  ],
+  "summary": {
+   "N": {
+    "acts": 0,
+    "err": 0,
+    "n": 6
+   },
+   "P": {
+    "acts": 4,
+    "err": 6,
+    "n": 6
+   }
+  }
+ },
+ "caliber": "knowledge-volume (evidence count) probe; no source change",
+ "reference_K3_docs": "0200/0210: P err6=6 at 4/6 acts, N err6=0 at 0/6"
+}

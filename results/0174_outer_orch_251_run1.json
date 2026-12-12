@@ -1,0 +1,189 @@
+{
+ "seed": 251,
+ "summary": {
+  "always_arm_raised": 9,
+  "candidates_total": 9,
+  "composed_applied": 0,
+  "composed_rejected": 0,
+  "inner_status_counts": {
+   "no_gap": 3,
+   "propose_failed": 6
+  },
+  "on_equals_off_all_tasks": true,
+  "precondition_true": 3,
+  "task_count": 9
+ },
+ "tasks": [
+  {
+   "always_arm": {
+    "error": "ValueError",
+    "outcome": "raised"
+   },
+   "decompose_candidate_count": 2,
+   "decompose_precondition": true,
+   "delta": 2,
+   "graph_level": 4,
+   "inner_error": "M1 最小 propose 恰好支持一个 DetectionGap",
+   "inner_failed_gate_reasons": [],
+   "inner_status": "propose_failed",
+   "off_equals_inner_bytes": true,
+   "off_equals_on_bytes": true,
+   "on_status": "propose_failed",
+   "on_type": "ModificationTrace",
+   "shape": "A_two_counterexamples",
+   "task_id": "s251-t0"
+  },
+  {
+   "always_arm": {
+    "error": "ValueError",
+    "outcome": "raised"
+   },
+   "decompose_candidate_count": 2,
+   "decompose_precondition": true,
+   "delta": 1,
+   "graph_level": 4,
+   "inner_error": "M1 最小 propose 恰好支持一个 DetectionGap",
+   "inner_failed_gate_reasons": [],
+   "inner_status": "propose_failed",
+   "off_equals_inner_bytes": true,
+   "off_equals_on_bytes": true,
+   "on_status": "propose_failed",
+   "on_type": "ModificationTrace",
+   "shape": "A_two_counterexamples",
+   "task_id": "s251-t1"
+  },
+  {
+   "always_arm": {
+    "error": "ValueError",
+    "outcome": "raised"
+   },
+   "decompose_candidate_count": 2,
+   "decompose_precondition": true,
+   "delta": 3,
+   "graph_level": 4,
+   "inner_error": "M1 最小 propose 恰好支持一个 DetectionGap",
+   "inner_failed_gate_reasons": [],
+   "inner_status": "propose_failed",
+   "off_equals_inner_bytes": true,
+   "off_equals_on_bytes": true,
+   "on_status": "propose_failed",
+   "on_type": "ModificationTrace",
+   "shape": "A_two_counterexamples",
+   "task_id": "s251-t2"
+  },
+  {
+   "always_arm": {
+    "error": "ValueError",
+    "outcome": "raised"
+   },
+   "decompose_candidate_count": 1,
+   "decompose_precondition": false,
+   "delta": 2,
+   "graph_level": 4,
+   "inner_error": "M1 最小 propose 目标必须为 x + 数值截距",
+   "inner_failed_gate_reasons": [],
+   "inner_status": "propose_failed",
+   "off_equals_inner_bytes": true,
+   "off_equals_on_bytes": true,
+   "on_status": "propose_failed",
+   "on_type": "ModificationTrace",
+   "shape": "B_one_counterexample",
+   "task_id": "s251-t3"
+  },
+  {
+   "always_arm": {
+    "error": "ValueError",
+    "outcome": "raised"
+   },
+   "decompose_candidate_count": 1,
+   "decompose_precondition": false,
+   "delta": 1,
+   "graph_level": 4,
+   "inner_error": "M1 最小 propose 目标必须为 x + 数值截距",
+   "inner_failed_gate_reasons": [],
+   "inner_status": "propose_failed",
+   "off_equals_inner_bytes": true,
+   "off_equals_on_bytes": true,
+   "on_status": "propose_failed",
+   "on_type": "ModificationTrace",
+   "shape": "B_one_counterexample",
+   "task_id": "s251-t4"
+  },
+  {
+   "always_arm": {
+    "error": "ValueError",
+    "outcome": "raised"
+   },
+   "decompose_candidate_count": 1,
+   "decompose_precondition": false,
+   "delta": 3,
+   "graph_level": 4,
+   "inner_error": "M1 最小 propose 目标必须为 x + 数值截距",
+   "inner_failed_gate_reasons": [],
+   "inner_status": "propose_failed",
+   "off_equals_inner_bytes": true,
+   "off_equals_on_bytes": true,
+   "on_status": "propose_failed",
+   "on_type": "ModificationTrace",
+   "shape": "B_one_counterexample",
+   "task_id": "s251-t5"
+  },
+  {
+   "always_arm": {
+    "error": "ValueError",
+    "outcome": "raised"
+   },
+   "decompose_candidate_count": 0,
+   "decompose_precondition": false,
+   "delta": 2,
+   "graph_level": 4,
+   "inner_error": "",
+   "inner_failed_gate_reasons": [],
+   "inner_status": "no_gap",
+   "off_equals_inner_bytes": true,
+   "off_equals_on_bytes": true,
+   "on_status": "no_gap",
+   "on_type": "ModificationTrace",
+   "shape": "C_no_counterexample",
+   "task_id": "s251-t6"
+  },
+  {
+   "always_arm": {
+    "error": "ValueError",
+    "outcome": "raised"
+   },
+   "decompose_candidate_count": 0,
+   "decompose_precondition": false,
+   "delta": 1,
+   "graph_level": 4,
+   "inner_error": "",
+   "inner_failed_gate_reasons": [],
+   "inner_status": "no_gap",
+   "off_equals_inner_bytes": true,
+   "off_equals_on_bytes": true,
+   "on_status": "no_gap",
+   "on_type": "ModificationTrace",
+   "shape": "C_no_counterexample",
+   "task_id": "s251-t7"
+  },
+  {
+   "always_arm": {
+    "error": "ValueError",
+    "outcome": "raised"
+   },
+   "decompose_candidate_count": 0,
+   "decompose_precondition": false,
+   "delta": 3,
+   "graph_level": 4,
+   "inner_error": "",
+   "inner_failed_gate_reasons": [],
+   "inner_status": "no_gap",
+   "off_equals_inner_bytes": true,
+   "off_equals_on_bytes": true,
+   "on_status": "no_gap",
+   "on_type": "ModificationTrace",
+   "shape": "C_no_counterexample",
+   "task_id": "s251-t8"
+  }
+ ]
+}

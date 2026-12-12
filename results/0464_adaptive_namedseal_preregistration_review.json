@@ -1,0 +1,85 @@
+{
+ "approved": true,
+ "axis_reviews": {
+  "implementation": {
+   "approved": true,
+   "blocking": 0,
+   "final_result": "0/0",
+   "non_blocking": 0
+  },
+  "specification": {
+   "approved": true,
+   "blocking": 0,
+   "final_result": "0/0",
+   "non_blocking": 0
+  }
+ },
+ "baseline_contract": {
+  "bytes": 35195,
+  "path": "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "b8c2b3fecf1d140f219bc335e4fb83a3a00c379fd48e883c44e63ad70eaf0466"
+ },
+ "baseline_driver": {
+  "bytes": 72073,
+  "path": "logs/automation/m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "d4434d90af4ae3e72d92010a4e8d4a5502c3813d0f193d846ffff8db61bd346b"
+ },
+ "blocking": 0,
+ "git": {
+  "committed": false,
+  "pushed": false,
+  "staged_files": 0,
+  "status_entries_before_review": 399
+ },
+ "manifest_builder": {
+  "bytes": 13562,
+  "path": "logs/automation/m7_4i_81_namedseal_manifest_builder.py",
+  "sha256": "8797f0c4d0763c480b96d39f60593d2520d5a97f1f899ce9c9a0f66dc4fb409e"
+ },
+ "mechanical_checks": {
+  "added_contract_tests_sha256": "f79cb00d2609ca252557233feb17350a9dfd9f7150b1ff64c5089a7eefb3b152",
+  "contract_seal_fields": 19,
+  "expected_boolean_keys": 65,
+  "full_expected_passed_cases": 47,
+  "literal_replacements": 41,
+  "preseal_expected_passed_cases": 35,
+  "preseal_node_ids": 14,
+  "src_changed": 0,
+  "src_extra": 0,
+  "src_missing": 0,
+  "tests_count": 80
+ },
+ "non_blocking": 0,
+ "prereg_doc": {
+  "bytes": 16261,
+  "path": "docs/0464_更正预注册_契约名称核对与顺序封存协议_2026-11-29.md",
+  "sha256": "dc6dfdf3db4ad352397d68de88ad5991bae4386e585bf5d82b53ce31e8c12048"
+ },
+ "prereg_manifest": {
+  "bytes": 18522,
+  "path": "results/0464_adaptive_namedseal_preregistration_manifest_v4.json",
+  "sha256": "1f1bb04ae0497d44b1de3d39e76a7d12d0e4c3dbe593379c0588b74cbb62dbae"
+ },
+ "process_deviations": [
+  "Windows command-line length limit blocked the first manifest-generation command before any write; switched to a standard-library builder.",
+  "Heartbeat interval exceeded five minutes during independent review; the same token remained valid and no takeover occurred."
+ ],
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0464-namedseal-preregistration-review-v1",
+ "scope": "PREREGISTRATION_ONLY",
+ "zero_execution": {
+  "environment_calls": 0,
+  "formal_review_created": false,
+  "formal_runs": 0,
+  "full_pytest_run": 0,
+  "g5_started": false,
+  "new_contract_created": false,
+  "new_driver_created": false,
+  "self_modify_once_calls": 0,
+  "tests_run": 0
+ }
+}

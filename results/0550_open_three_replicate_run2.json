@@ -1,0 +1,240 @@
+{
+  "schema": "causal-rsi-0539-open-three-replicate-v1",
+  "unit": "M7-5a.G5A-OPEN-THREE-02",
+  "doc": "0550",
+  "open_set": "O2 (second independent open family set)",
+  "tree_binding": {
+    "bound_to_0531": true,
+    "tree_sha256": {
+      "G1": "308062a2d06496a3e50c0cf64f1655e8889bf0eb6e23d7c62c2b1bb0beb9c8bf",
+      "G2": "9c5952db5e8f85e859555a48083773cd313b2091d11cb703009becf7facd9dee",
+      "G3": "3fa4b7e8f12a063e802c0c9a3f34ce21c371f5059c966449d4fb1f0d50415aff"
+    },
+    "source": "C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\results\\0531_g5a_p6_p5real_run1.json"
+  },
+  "families": {
+    "O2-P3-32": {
+      "class": "P3",
+      "t": 32,
+      "label": "3"
+    },
+    "O2-P3-34": {
+      "class": "P3",
+      "t": 34,
+      "label": "3"
+    },
+    "O2-P4-31": {
+      "class": "P4",
+      "t": 31,
+      "label": "4"
+    },
+    "O2-P4-33": {
+      "class": "P4",
+      "t": 33,
+      "label": "4"
+    },
+    "O2-P5-100": {
+      "class": "P5",
+      "t": 100,
+      "label": "5"
+    },
+    "O2-P5-110": {
+      "class": "P5",
+      "t": 110,
+      "label": "5"
+    },
+    "O2-P6-10": {
+      "class": "P6",
+      "t": 10,
+      "label": "3"
+    },
+    "O2-P6-12": {
+      "class": "P6",
+      "t": 12,
+      "label": "3"
+    }
+  },
+  "arm_scores": {
+    "G0_frozen": {
+      "O2-P3-32": {
+        "point": 3,
+        "sse": "65028096",
+        "label": "3"
+      },
+      "O2-P3-34": {
+        "point": 3,
+        "sse": "73410624",
+        "label": "3"
+      },
+      "O2-P4-31": {
+        "point": 3,
+        "sse": "1308882961",
+        "label": "4"
+      },
+      "O2-P4-33": {
+        "point": 3,
+        "sse": "1483219089",
+        "label": "4"
+      },
+      "O2-P5-100": {
+        "point": 3,
+        "sse": "44290305370000/529",
+        "label": "5"
+      },
+      "O2-P5-110": {
+        "point": 3,
+        "sse": "53591269497700/529",
+        "label": "5"
+      },
+      "O2-P6-10": {
+        "point": 3,
+        "sse": "1764731200",
+        "label": "3"
+      },
+      "O2-P6-12": {
+        "point": 3,
+        "sse": "2541212928",
+        "label": "3"
+      }
+    },
+    "G1": {
+      "O2-P3-32": {
+        "point": 3,
+        "sse": "65028096",
+        "label": "3"
+      },
+      "O2-P3-34": {
+        "point": 3,
+        "sse": "73410624",
+        "label": "3"
+      },
+      "O2-P4-31": {
+        "point": 4,
+        "sse": "344377233",
+        "label": "4"
+      },
+      "O2-P4-33": {
+        "point": 4,
+        "sse": "390246417",
+        "label": "4"
+      },
+      "O2-P5-100": {
+        "point": 4,
+        "sse": "44290305370000/529",
+        "label": "4"
+      },
+      "O2-P5-110": {
+        "point": 4,
+        "sse": "53591269497700/529",
+        "label": "4"
+      },
+      "O2-P6-10": {
+        "point": 4,
+        "sse": "5303694400",
+        "label": "4"
+      },
+      "O2-P6-12": {
+        "point": 4,
+        "sse": "7637319936",
+        "label": "4"
+      }
+    },
+    "G2": {
+      "O2-P3-32": {
+        "point": 3,
+        "sse": "65028096",
+        "label": "3"
+      },
+      "O2-P3-34": {
+        "point": 3,
+        "sse": "73410624",
+        "label": "3"
+      },
+      "O2-P4-31": {
+        "point": 4,
+        "sse": "344377233",
+        "label": "4"
+      },
+      "O2-P4-33": {
+        "point": 4,
+        "sse": "390246417",
+        "label": "4"
+      },
+      "O2-P5-100": {
+        "point": 5,
+        "sse": "1759686120000/529",
+        "label": "5"
+      },
+      "O2-P5-110": {
+        "point": 5,
+        "sse": "2129220205200/529",
+        "label": "5"
+      },
+      "O2-P6-10": {
+        "point": 5,
+        "sse": "5303694400",
+        "label": "5"
+      },
+      "O2-P6-12": {
+        "point": 5,
+        "sse": "7637319936",
+        "label": "5"
+      }
+    },
+    "G3": {
+      "O2-P3-32": {
+        "point": 3,
+        "sse": "65028096",
+        "label": "3"
+      },
+      "O2-P3-34": {
+        "point": 3,
+        "sse": "73410624",
+        "label": "3"
+      },
+      "O2-P4-31": {
+        "point": 4,
+        "sse": "344377233",
+        "label": "4"
+      },
+      "O2-P4-33": {
+        "point": 4,
+        "sse": "390246417",
+        "label": "4"
+      },
+      "O2-P5-100": {
+        "point": 5,
+        "sse": "1759686120000/529",
+        "label": "5"
+      },
+      "O2-P5-110": {
+        "point": 5,
+        "sse": "2129220205200/529",
+        "label": "5"
+      },
+      "O2-P6-10": {
+        "point": 3,
+        "sse": "1764731200",
+        "label": "3"
+      },
+      "O2-P6-12": {
+        "point": 3,
+        "sse": "2541212928",
+        "label": "3"
+      }
+    }
+  },
+  "totals": {
+    "G0_frozen": "101709675378742/529",
+    "G1": "105189221445174/529",
+    "G2": "11196552902674/529",
+    "G3": "6628600762642/529"
+  },
+  "checks": {
+    "g0_gt_g1": false,
+    "g1_gt_g2_g3_chain": true,
+    "g3_dominates_g0": true,
+    "p6_g3_rescues": true
+  },
+  "verdict": "G5A_OPEN_THREE_GEN_REPLICATION_SCOPED"
+}

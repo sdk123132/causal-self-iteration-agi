@@ -1,0 +1,27 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "joint_candidates_degraded_to_sequential",
+   "target_output": "1 failed in 0.26s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "choose_min_variance",
+   "target_output": "1 failed in 0.27s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "update_noop",
+   "target_output": "1 failed in 0.25s"
+  }
+ ],
+ "original_sha256": "801347427587324df433e2eb75e5bc07fd402f99050e5d44c8534460e58d2265",
+ "restored_sha256": "801347427587324df433e2eb75e5bc07fd402f99050e5d44c8534460e58d2265",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "8 passed in 0.20s",
+ "schema": "causal-rsi-0631-c2d-mutations-v1"
+}

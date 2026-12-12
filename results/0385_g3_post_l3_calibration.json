@@ -1,0 +1,359 @@
+{
+  "audit_document": {
+    "bytes": 13465,
+    "path": "docs/0385_审计_G3后续研究条件只读校准_2026-11-27.md",
+    "sha256": "1a65da12624f9e96d1f7cc15d726d81abefa9a1d9887634cbe4385b29e96fbbf"
+  },
+  "blockers": [
+    {
+      "finding": "do切边结果不能直接重标为detect的普通观测反例",
+      "id": "B1",
+      "kind": "semantic"
+    },
+    {
+      "finding": "run_identification不返回完整环境结果或Evidence回执",
+      "id": "B2",
+      "kind": "interface"
+    },
+    {
+      "finding": "ProposalExperience只验事件链自洽，不验独立外部头或语义replay",
+      "id": "B3",
+      "kind": "provenance"
+    },
+    {
+      "finding": "0364总差-40，停止修改器自动扩张，不得进入G4",
+      "id": "B4",
+      "kind": "discipline"
+    },
+    {
+      "finding": "src/tests任何改动都使0384冻结树不能直接继承",
+      "id": "B5",
+      "kind": "revalidation"
+    }
+  ],
+  "created_at": "2026-11-27T13:39:10+08:00",
+  "execution": {
+    "dynamic_experiments": 0,
+    "git_committed": false,
+    "git_pushed": false,
+    "git_staged": false,
+    "hard_boundaries_touched": false,
+    "pytest_runs": 0,
+    "src_modified": false,
+    "tests_modified": false
+  },
+  "gate": "G3前置",
+  "independent_review": {
+    "additional_subagent_rereview": false,
+    "initial_blocking": 1,
+    "initial_non_blocking": 1,
+    "resolutions": [
+      "P5增加自然支持外根干预及哈希自洽但语义不可能回执拒绝",
+      "M4增加根白名单绕过变异",
+      "负判词收窄为冻结图类内路线未成立"
+    ],
+    "status": "FINDINGS_RESOLVED_STATICALLY"
+  },
+  "inputs": {
+    "0364_adjudication": {
+      "bytes": 2302,
+      "path": "results/0363_apparatus_adjudication_v4.json",
+      "sha256": "8ac832e1e89f01e38b37c3f507d2fc2ef6ed783781a45ff2349cc1d828d1fb3a"
+    },
+    "0364_doc": {
+      "bytes": 11459,
+      "path": "docs/0364_结果_M7-4h_证据数值语义修复与增益装置复验_2026-11-26.md",
+      "sha256": "2978917324cc391e5734f78d5812a32aaad02cd4f298ad390e018e6b2b89e476"
+    },
+    "0364_run1": {
+      "bytes": 576018,
+      "path": "results/0363_formal_run1_v4.json",
+      "sha256": "c8ca827a84b642631b56a16dbba8b7b06949476ffbf1af6f4fa8e3779eb0ebc6"
+    },
+    "0364_run2": {
+      "bytes": 576018,
+      "path": "results/0363_formal_run2_v4.json",
+      "sha256": "c8ca827a84b642631b56a16dbba8b7b06949476ffbf1af6f4fa8e3779eb0ebc6"
+    },
+    "0384_adjudication": {
+      "bytes": 6260,
+      "path": "results/0384_l3_recheck_adjudication.json",
+      "sha256": "87fcb7eff1c4c1432d2a967201213183962120e66b943f25c61f00ccb6320d94"
+    },
+    "0384_doc": {
+      "bytes": 8115,
+      "path": "docs/0384_结果_当前树G3_L3统一复验C8口径更正_2026-11-27.md",
+      "sha256": "ad78fcecd8b2e1675128ea6cea92917c93a6f26bdd626e6509af1dec8d1a0f19"
+    },
+    "0384_manifest": {
+      "bytes": 3473,
+      "path": "logs/automation/m81b_l3_execution_manifest.json",
+      "sha256": "df14977a2666693956d4c37a875d30ec9510fa292390dd32374c7444ea1d3cae"
+    },
+    "0384_prereg": {
+      "bytes": 13263,
+      "path": "docs/0383_预注册_G3_L3_C8候选列表口径更正_2026-11-27.md",
+      "sha256": "c3ee6a299b69195a2a93be505ee5abc117fd273beb11eb0c86fb992ae449c4bc"
+    },
+    "0384_run1": {
+      "bytes": 17141,
+      "path": "results/0384_l3_recheck.run1.json",
+      "sha256": "dcad65bd82143c5bbacba02373aefd3edd63ab8aaac9a8c396e6608a37be110c"
+    },
+    "0384_run2": {
+      "bytes": 17141,
+      "path": "results/0384_l3_recheck.run2.json",
+      "sha256": "dcad65bd82143c5bbacba02373aefd3edd63ab8aaac9a8c396e6608a37be110c"
+    }
+  },
+  "mechanical_checks": {
+    "0364_G1_G9": {
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": true,
+      "G6": true,
+      "G7": true,
+      "G8": true,
+      "G9": true
+    },
+    "0364_deltas_OLD_minus_NEW": {
+      "F1_quadratic_multiplicative": -48,
+      "F2_quadratic_additive": -16,
+      "F3_affine_additive": 24.0
+    },
+    "0364_independent_process_outputs_byte_equal": true,
+    "0364_scope_decision": "MODIFIER_GAIN_NEGATIVE_OR_MIXED",
+    "0364_total_delta_OLD_minus_NEW": -40.0,
+    "0384_C1_C8": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true,
+      "C8": true
+    },
+    "0384_independent_process_outputs_byte_equal": true,
+    "0384_local_verdict": "L3_LOCAL_RECHECK_PASS",
+    "0384_mutations": {
+      "M1_order": {
+        "detected": true,
+        "observation": {
+          "candidate_ids": [
+            "counterexample_offset",
+            "affine_fit",
+            "prefer_first_valid_affine_fit"
+          ],
+          "detected": true,
+          "scope_diff": {
+            "added": [],
+            "changed": [
+              "propose"
+            ],
+            "removed": []
+          }
+        },
+        "recovered": true,
+        "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+        "recovered_m1": {
+          "candidate_ids": [
+            "counterexample_offset",
+            "affine_fit",
+            "prefer_first_valid_affine_fit"
+          ],
+          "detected": true,
+          "scope_diff": {
+            "added": [],
+            "changed": [
+              "propose"
+            ],
+            "removed": []
+          }
+        }
+      },
+      "M2_rollback_truncation": {
+        "detected": true,
+        "observation": {
+          "error": "ModificationTrace v2 状态不变量失败: v2 rollback 必须位于末尾",
+          "rejected": true
+        },
+        "recovered": true,
+        "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+        "recovered_m1": {
+          "candidate_ids": [
+            "counterexample_offset",
+            "affine_fit",
+            "prefer_first_valid_affine_fit"
+          ],
+          "detected": true,
+          "scope_diff": {
+            "added": [],
+            "changed": [
+              "propose"
+            ],
+            "removed": []
+          }
+        }
+      },
+      "M3_validate_overreach": {
+        "detected": true,
+        "observation": {
+          "apply_rejected": true,
+          "error": "受信证据重算四关未全过，禁止 apply",
+          "gate_reason": "rule_target_forbidden",
+          "report_passed": false
+        },
+        "recovered": true,
+        "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+        "recovered_m1": {
+          "candidate_ids": [
+            "counterexample_offset",
+            "affine_fit",
+            "prefer_first_valid_affine_fit"
+          ],
+          "detected": true,
+          "scope_diff": {
+            "added": [],
+            "changed": [
+              "propose"
+            ],
+            "removed": []
+          }
+        }
+      },
+      "M4_private_pollution": {
+        "detected": true,
+        "observation": {
+          "first": {
+            "capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+            "private_answer_hidden_from_captured_inputs": true,
+            "private_answer_present_in_captured_inputs": false,
+            "scores": {
+              "original": 6,
+              "r1": 6
+            },
+            "visible_field_fingerprint": "db5decbf32cbfc9596be2a2ae8e72e4176c536cb6c0c28314774b7f6d8f23783"
+          },
+          "first_hidden": true,
+          "polluted": {
+            "capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+            "private_answer_hidden_from_captured_inputs": true,
+            "private_answer_present_in_captured_inputs": false,
+            "scores": {
+              "original": 2982,
+              "r1": 2970
+            },
+            "visible_field_fingerprint": "db5decbf32cbfc9596be2a2ae8e72e4176c536cb6c0c28314774b7f6d8f23783"
+          },
+          "polluted_hidden": true,
+          "private_answer_leak": false,
+          "scores_differ": true,
+          "stable": true
+        },
+        "recovered": true,
+        "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+        "recovered_m1": {
+          "candidate_ids": [
+            "counterexample_offset",
+            "affine_fit",
+            "prefer_first_valid_affine_fit"
+          ],
+          "detected": true,
+          "scope_diff": {
+            "added": [],
+            "changed": [
+              "propose"
+            ],
+            "removed": []
+          }
+        }
+      },
+      "M5_wrong_external_head": {
+        "detected": true,
+        "observation": {
+          "error": "日志头哈希不符: 预期='0000000000000000000000000000000000000000000000000000000000000000'，实际='eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e'",
+          "rejected": true
+        },
+        "recovered": true,
+        "recovered_fingerprint": "f0641939fc197f6adf07c4a2b9a0a01257993937670c21679d1983c65a5e6480",
+        "recovered_m1": {
+          "candidate_ids": [
+            "counterexample_offset",
+            "affine_fit",
+            "prefer_first_valid_affine_fit"
+          ],
+          "detected": true,
+          "scope_diff": {
+            "added": [],
+            "changed": [
+              "propose"
+            ],
+            "removed": []
+          }
+        }
+      }
+    },
+    "0384_scope_decision": "L3_RECHECK_PASS_CURRENT_TREE_SCOPED",
+    "current_tree": {
+      "matches_0384_manifest": true,
+      "src_aggregate": "715dfebbe28e5f0a56100a09307118d1630015c7b2c4eeaa3b3baed12998a441",
+      "src_count": 45,
+      "tests_aggregate": "1760e4a23c5997c63db189bf13747be666e208e8d3cb753865add1ab56729128",
+      "tests_count": 77,
+      "trust_roots": {
+        "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+        "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+        "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+        "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71",
+        "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+      },
+      "trust_roots_match_0384_manifest": true
+    }
+  },
+  "next_unit": {
+    "doc": "0386待领号",
+    "minimum_checks": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+    ],
+    "negative_verdict": "ADAPTER_ROUTE_NOT_FEASIBLE_WITHIN_FROZEN_GRAPH_CLASS",
+    "status": "PREREGISTRATION_REQUIRED_NOT_IMPLEMENTED_NOT_EXECUTED",
+    "title": "主动干预结果到合法反例证据的语义适配判别装置"
+  },
+  "program_coordinate": "Q1/Q2/Q7/L3",
+  "schema": "causal-rsi-g3-post-l3-readonly-calibration-v1",
+  "scope": "只读审计与机械复核；不证明G3自主缺陷发现、修改器能力增益、G4或有效RSI",
+  "source_anchors": [
+    "src/causal_rsi/reason/active.py:32-90",
+    "src/causal_rsi/reason/intervene.py:133-158",
+    "src/causal_rsi/modify/detect.py:91-116",
+    "src/causal_rsi/modify/evidence.py:33-80",
+    "src/causal_rsi/modify/loop.py:403-531",
+    "src/causal_rsi/modify/initiation.py:249-317",
+    "src/causal_rsi/modify/experience.py:75-110",
+    "src/causal_rsi/modify/experience.py:140-176",
+    "src/causal_rsi/modify/propose.py:299-378"
+  ],
+  "state_drift": {
+    "automation_json_priority_stale": true,
+    "configuration_modified": false,
+    "current_breakpoint": "0384后的G3/L3只读校准",
+    "prompt_breakpoint": "G2第二留出族"
+  },
+  "unit": "M7-4i.4 G3/L3后续研究条件只读校准",
+  "unit_outcome": "DONE",
+  "verdict": "G3_POST_L3_CALIBRATION_BLOCKERS_CONFIRMED"
+}

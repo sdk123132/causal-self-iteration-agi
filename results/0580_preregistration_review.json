@@ -1,0 +1,297 @@
+{
+  "schema": "causal-rsi-0580-prereg-review-v1",
+  "doc": "0580",
+  "doc_sha256": "0316430c44428acce91c1f8f081410bdafc119d7f55f5b0011db966e8358ff5e",
+  "doc_size_bytes": 10585,
+  "spec_axis": {
+    "n_checks": 26,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "S1_break_groups_present",
+        "pass": true,
+        "detail": "three break groups + REG-ORIG in doc"
+      },
+      {
+        "name": "S2_BRK-P4-A_orig_unique",
+        "pass": true,
+        "detail": "orig_matches=['a'] expected=[a]"
+      },
+      {
+        "name": "S2_BRK-P4-A_break_effective",
+        "pass": true,
+        "detail": "break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_BRK-P4-B_orig_unique",
+        "pass": true,
+        "detail": "orig_matches=['a'] expected=[a]"
+      },
+      {
+        "name": "S2_BRK-P4-B_break_effective",
+        "pass": true,
+        "detail": "break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_BRK-P5-A_orig_unique",
+        "pass": true,
+        "detail": "orig_matches=['S'] expected=[S]"
+      },
+      {
+        "name": "S2_BRK-P5-A_break_effective",
+        "pass": true,
+        "detail": "break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_BRK-P5-B_orig_unique",
+        "pass": true,
+        "detail": "orig_matches=['S'] expected=[S]"
+      },
+      {
+        "name": "S2_BRK-P5-B_break_effective",
+        "pass": true,
+        "detail": "break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_BRK-P6-A_orig_unique",
+        "pass": true,
+        "detail": "orig_matches=['q'] expected=[q]"
+      },
+      {
+        "name": "S2_BRK-P6-A_break_effective",
+        "pass": true,
+        "detail": "break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_BRK-P6-B_orig_unique",
+        "pass": true,
+        "detail": "orig_matches=['q'] expected=[q]"
+      },
+      {
+        "name": "S2_BRK-P6-B_break_effective",
+        "pass": true,
+        "detail": "break_matches=[] expected=[]"
+      },
+      {
+        "name": "S3_BRK-P4-A_B_doubled",
+        "pass": true,
+        "detail": "B_orig=92 B_break=184"
+      },
+      {
+        "name": "S3_BRK-P4-B_B_doubled",
+        "pass": true,
+        "detail": "B_orig=100 B_break=200"
+      },
+      {
+        "name": "S3_BRK-P5-A_B_doubled",
+        "pass": true,
+        "detail": "B_orig=2000/23 B_break=4000/23"
+      },
+      {
+        "name": "S3_BRK-P5-B_B_doubled",
+        "pass": true,
+        "detail": "B_orig=2250/23 B_break=4500/23"
+      },
+      {
+        "name": "S3_BRK-P6-A_B_doubled",
+        "pass": true,
+        "detail": "B_orig=54 B_break=108"
+      },
+      {
+        "name": "S3_BRK-P6-B_B_doubled",
+        "pass": true,
+        "detail": "B_orig=72 B_break=144"
+      },
+      {
+        "name": "S4_o1_all_eight_families_preserved",
+        "pass": true,
+        "detail": "O1 compact family groups in doc: True"
+      },
+      {
+        "name": "S5_verdict_tree_present",
+        "pass": true,
+        "detail": "verdict leaves in doc"
+      },
+      {
+        "name": "S6_prediction_is_all_universal",
+        "pass": true,
+        "detail": "prediction = ALL_UNIVERSAL"
+      },
+      {
+        "name": "S7_reg_orig_check_declared",
+        "pass": true,
+        "detail": "REG-ORIG regression check declared"
+      },
+      {
+        "name": "S8_signature_match_field_declared",
+        "pass": true,
+        "detail": "signature_match field declared"
+      },
+      {
+        "name": "S9_no_driver_implemented",
+        "pass": true,
+        "detail": "driver_exists=False"
+      },
+      {
+        "name": "S10_no_test_implemented",
+        "pass": true,
+        "detail": "test_exists=False"
+      }
+    ]
+  },
+  "impl_axis": {
+    "n_checks": 10,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "I1_doc_exists",
+        "pass": true,
+        "detail": "size=10585 B sha=0316430c44428acc…"
+      },
+      {
+        "name": "I2_doc_contains_unit",
+        "pass": true,
+        "detail": "unit tag"
+      },
+      {
+        "name": "I3_doc_contains_qcoord",
+        "pass": true,
+        "detail": "纲领坐标"
+      },
+      {
+        "name": "I4_no_src_drift",
+        "pass": true,
+        "detail": "zero src/tests change this unit (whitelist)"
+      },
+      {
+        "name": "I5_whitelist_declared",
+        "pass": true,
+        "detail": "whitelist"
+      },
+      {
+        "name": "I6_dual_review_required",
+        "pass": true,
+        "detail": "dual review gate"
+      },
+      {
+        "name": "I7_dual_run_required",
+        "pass": true,
+        "detail": "dual run byte-identical"
+      },
+      {
+        "name": "I8_independent_adjudicator",
+        "pass": true,
+        "detail": "independent adjudicator"
+      },
+      {
+        "name": "I9_budget_declared",
+        "pass": true,
+        "detail": "budget"
+      },
+      {
+        "name": "I10_no_backfill_declared",
+        "pass": true,
+        "detail": "no-backfill clause"
+      }
+    ]
+  },
+  "approved": true,
+  "independent_spec_derivation": {
+    "BRK-P4-A": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "23",
+      "u": "-138",
+      "k": "-2208",
+      "B_orig": "92",
+      "B_break": "184",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [],
+      "orig_unique": true,
+      "break_effective": true
+    },
+    "BRK-P4-B": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "25",
+      "u": "-150",
+      "k": "-2400",
+      "B_orig": "100",
+      "B_break": "200",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [],
+      "orig_unique": true,
+      "break_effective": true
+    },
+    "BRK-P5-A": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "80",
+      "u": "-320/23",
+      "k": "-48000/23",
+      "B_orig": "2000/23",
+      "B_break": "4000/23",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [],
+      "orig_unique": true,
+      "break_effective": true
+    },
+    "BRK-P5-B": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "90",
+      "u": "-360/23",
+      "k": "-54000/23",
+      "B_orig": "2250/23",
+      "B_break": "4500/23",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [],
+      "orig_unique": true,
+      "break_effective": true
+    },
+    "BRK-P6-A": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "6",
+      "u": "54",
+      "k": "-600",
+      "B_orig": "54",
+      "B_break": "108",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [],
+      "orig_unique": true,
+      "break_effective": true
+    },
+    "BRK-P6-B": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "8",
+      "u": "72",
+      "k": "-800",
+      "B_orig": "72",
+      "B_break": "144",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [],
+      "orig_unique": true,
+      "break_effective": true
+    }
+  }
+}

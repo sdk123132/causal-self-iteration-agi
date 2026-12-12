@@ -1,0 +1,57 @@
+{
+ "all": {
+  "predict.py::<genexpr>": 3394,
+  "predict.py::__init__": 1460,
+  "predict.py::__post_init__": 1752,
+  "predict.py::_copy_observations": 2628,
+  "predict.py::_evaluate": 6904,
+  "predict.py::_require_bool": 79,
+  "predict.py::_require_numeric": 371,
+  "predict.py::_validated_value": 3066,
+  "predict.py::predict": 5402,
+  "predict.py::values": 584
+ },
+ "caliber": "one world seed 101, one run",
+ "summary": {
+  "H1_same_top5": true,
+  "H2_total": 25640,
+  "top5": [
+   {
+    "calls": 1192,
+    "file": "predict.py",
+    "fn": "_evaluate",
+    "lines": 6904,
+    "lines_per_call": 5.8
+   },
+   {
+    "calls": 146,
+    "file": "predict.py",
+    "fn": "predict",
+    "lines": 5402,
+    "lines_per_call": 37.0
+   },
+   {
+    "calls": 2956,
+    "file": "predict.py",
+    "fn": "<genexpr>",
+    "lines": 3394,
+    "lines_per_call": 1.1
+   },
+   {
+    "calls": 1022,
+    "file": "predict.py",
+    "fn": "_validated_value",
+    "lines": 3066,
+    "lines_per_call": 3.0
+   },
+   {
+    "calls": 292,
+    "file": "predict.py",
+    "fn": "_copy_observations",
+    "lines": 2628,
+    "lines_per_call": 9.0
+   }
+  ],
+  "top5_share": 0.834
+ }
+}

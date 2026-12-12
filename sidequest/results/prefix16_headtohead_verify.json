@@ -1,0 +1,10 @@
+{
+ "n_mismatch": 0,
+ "n_fields_checked": 50,
+ "mismatches": [],
+ "recomputed_logic": {
+  "C2": true,
+  "C3": true,
+  "C4": true
+ }
+}

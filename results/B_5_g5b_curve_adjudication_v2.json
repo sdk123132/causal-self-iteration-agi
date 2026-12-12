@@ -1,0 +1,44 @@
+{
+  "double_run_byte_identical": true,
+  "execution_node": "PC",
+  "manifest_sha256": "7cd43aecbbcf14f85d4861290c6144146f127d69b02a3fca66f7c2dc9635b317",
+  "mutations": {
+    "M1": {
+      "detected": true,
+      "tamper": "heldout_residual+1"
+    },
+    "M2": {
+      "detected": true,
+      "tamper": "delta_bytes+1"
+    },
+    "M3": {
+      "detected": true,
+      "tamper": "propose_meta.version=99"
+    },
+    "M4": {
+      "detected": true,
+      "tamper": "control F1 covered=False"
+    },
+    "M5": {
+      "actual_entries": 2,
+      "detected": true,
+      "recorded_entries": 1,
+      "tamper": "arm P param_table entry count (record dropped F7)"
+    }
+  },
+  "predicted_verdict": "G5b_GATE_FAIL_SCOPED",
+  "prediction_hit": true,
+  "prediction_hit_detail": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+  },
+  "run1_sha256": "cc385cdf5d4026b235a899a8cc75884b977035a3021fb1a86853623fd55491bd",
+  "run2_sha256": "cc385cdf5d4026b235a899a8cc75884b977035a3021fb1a86853623fd55491bd",
+  "scope": "限定当前 propose 表示类；不判 G5a；不回填 A；不重判 B-2/B-4；臂 E/P 接入为人工工程非生成能力；门级判词待独立复审。",
+  "unit": "B-5",
+  "verdict": "G5b_GATE_FAIL_SCOPED"
+}

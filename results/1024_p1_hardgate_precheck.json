@@ -1,0 +1,190 @@
+{
+  "config": {
+    "arms": [
+      "osp",
+      "c1"
+    ],
+    "criterion": "mean(Δ_s)>0 且 95% t 区间下界>0（n=6、df=5、ddof=1）",
+    "imports_driver": false,
+    "k_seeds": 6,
+    "m_seeds": 300,
+    "mc_ranges": [
+      933001,
+      934001
+    ],
+    "n_templates": 100,
+    "r_replicates": 200,
+    "t_crit_df5_975": 2.5705818356363146
+  },
+  "design_checks": {
+    "disjoint_from_0501": true,
+    "disjoint_from_b3": true,
+    "disjoint_from_train": true,
+    "holdout_rule": "h=0..8: t=31+2h, u=-(41+3h), v=11+h, w=-(11+h), y1=1",
+    "holdout_truth_out_of_pool": true,
+    "holdout_truth_terms": 5
+  },
+  "frozen_inputs": {
+    "path": "results/1013_osp_frozen_inputs_v5.json",
+    "sha256": "9887639d5b7c107785bde83a1a89dfdcf5fce9af72c9ff74c605d114ef899089"
+  },
+  "hard_gate_1_reachable_set": {
+    "best_pool_qbar": 2781.3333333333335,
+    "best_pool_structure": [
+      4,
+      3,
+      0
+    ],
+    "denominator": 230,
+    "per_holdout_family": {
+      "N13-H-0": {
+        "count": 7,
+        "ratio_pct": 3.0435
+      },
+      "N13-H-1": {
+        "count": 6,
+        "ratio_pct": 2.6087
+      },
+      "N13-H-2": {
+        "count": 6,
+        "ratio_pct": 2.6087
+      },
+      "N13-H-3": {
+        "count": 6,
+        "ratio_pct": 2.6087
+      },
+      "N13-H-4": {
+        "count": 7,
+        "ratio_pct": 3.0435
+      },
+      "N13-H-5": {
+        "count": 8,
+        "ratio_pct": 3.4783
+      },
+      "N13-H-6": {
+        "count": 7,
+        "ratio_pct": 3.0435
+      },
+      "N13-H-7": {
+        "count": 11,
+        "ratio_pct": 4.7826
+      },
+      "N13-H-8": {
+        "count": 9,
+        "ratio_pct": 3.913
+      }
+    },
+    "union_count": 6,
+    "union_ratio_pct": 2.6087,
+    "union_structures": [
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        4,
+        3,
+        1,
+        0
+      ],
+      [
+        4,
+        3,
+        2
+      ],
+      [
+        4,
+        3,
+        2,
+        0
+      ],
+      [
+        4,
+        3,
+        2,
+        1
+      ],
+      [
+        5,
+        4,
+        3,
+        2
+      ]
+    ]
+  },
+  "hard_gate_2_gate_discrimination": {
+    "consequence": "若四关作接收门，C1 后代恒为 0、比较恒真；故 P1 不使用四关作判据",
+    "four_gates_used_as_filter": false,
+    "pool_descendants_per_training_family": {
+      "N13-T-0": 0,
+      "N13-T-1": 0,
+      "N13-T-2": 0,
+      "N13-T-3": 0,
+      "N13-T-4": 0,
+      "N13-T-5": 0,
+      "N13-T-6": 0,
+      "N13-T-7": 0,
+      "N13-T-8": 0
+    },
+    "pool_descendants_under_four_gates_total": 0,
+    "reason": "四关下池内结构恒无后代：G2 只放行池最优，而池最优因 PROBE4 预测与自身相同必败 G3"
+  },
+  "hard_gate_3_verdict_probability": {
+    "cross_range_disclosure": {
+      "934001": {
+        "mc_base_seed": 934001,
+        "p_verdict_holds": 0.875,
+        "per_seed_delta": {
+          "max": 2299861.99,
+          "mean": 771039.832,
+          "min": -524802.87,
+          "p_gt_0": 0.9567
+        },
+        "singular_fits": 86
+      }
+    },
+    "frozen_range": {
+      "mc_base_seed": 933001,
+      "p_verdict_holds": 0.825,
+      "per_seed_delta": {
+        "max": 2479326.8,
+        "mean": 718347.4005,
+        "min": -770390.18,
+        "p_gt_0": 0.9433
+      },
+      "singular_fits": 64
+    },
+    "note": "两段 replicate rng 不同，非配对比较"
+  },
+  "hard_gate_4_apparatus_anchors": {
+    "denominator_pool_outside": 230,
+    "grammar_generatable": 254,
+    "holdout_families": 9,
+    "obs": [
+      -3,
+      -1,
+      0,
+      1,
+      2,
+      -2
+    ],
+    "pool_size": 25,
+    "probe4": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "train_families": 9
+  },
+  "hard_gate_verdict": {
+    "gate1_reachable_nonempty_and_nontrivial": true,
+    "gate2_registered": true,
+    "gate3_verdict_probability_nontrivial": true,
+    "gate4_anchors_landed": true,
+    "verdict": "HARD_GATE_PASS"
+  },
+  "schema": "a_1024_p1_hardgate_precheck_v1",
+  "unit": "1024 P1 等预算留出对照预注册（C-40）"
+}

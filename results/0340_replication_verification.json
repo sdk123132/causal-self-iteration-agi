@@ -1,0 +1,59 @@
+{
+  "schema": "m7-replication-verification-v2",
+  "correction_doc": "0342",
+  "freeze_doc": "0343",
+  "baseline_commit": "edae875",
+  "freeze": {
+    "frozen_at": "2026-11-25T22:33:41.9367590+08:00",
+    "driver_path": "logs/automation/m7_active_intervention.py",
+    "driver_bytes": 21770,
+    "driver_sha256": "0C70B0A1BC6EAEDF45E81119E13E5A148B4AAABD274DBA0A2209AE5F31CB69D5",
+    "doc_0342_sha256": "A87F05E0576D81A53047D4BDB4C2C490C51504F4F177BC1F20409154F0A4FC23",
+    "doc_0343_sha256": "5459ABD3A9F4941C7B807049622182D680F4ABE47E7DBDCA1414DFDA65C28247"
+  },
+  "commands": [
+    {
+      "run": "run6",
+      "command": "python logs/automation/m7_active_intervention.py --out results/0340_active_intervention.run6.json",
+      "exit_code": 0,
+      "verdict": "ACTIVE_INTERVENTION_PASS_CORE",
+      "bytes": 1175789,
+      "sha256": "A43F8703F9F74200B0FDD02B9049849F98841556551E0DCA36DE43411E3CBCE2"
+    },
+    {
+      "run": "run7",
+      "command": "python logs/automation/m7_active_intervention.py --out results/0340_active_intervention.run7.json",
+      "exit_code": 0,
+      "verdict": "ACTIVE_INTERVENTION_PASS_CORE",
+      "bytes": 1175789,
+      "sha256": "A43F8703F9F74200B0FDD02B9049849F98841556551E0DCA36DE43411E3CBCE2"
+    }
+  ],
+  "byte_equal": true,
+  "sha256_equal": true,
+  "full_regression": {
+    "command": "python -m pytest -p no:cacheprovider -q",
+    "exit_code": 0,
+    "passed": 647,
+    "failed": 0,
+    "xfailed": 0,
+    "duration_seconds": 622.91,
+    "log": "logs/automation/m73_full_regression_final.log"
+  },
+  "invalidated_runs": [
+    {
+      "run": "run1/run2",
+      "reason": "族同构、F2-D环境答案不一致、D7单点、D8缺失、随机逐条未持久化",
+      "bytes": 42434,
+      "sha256": "A5EE2B67E5AACD4B32283AB00B7FE7A851831AA1391EBABBD4E66BA11230DB51"
+    },
+    {
+      "run": "run3/run4",
+      "reason": "装置已修正但0343未冻结；随机仅逐世界聚合、扰动仅计数，不作正式读数",
+      "bytes": 50057,
+      "sha256": "0AEE95D38C118CF0DC1B0E70F0E3F456B02B1E55CC8E801D87BDD0413BBCC772"
+    }
+  ],
+  "verdict_location": "docs/0341_结果_新SCM族主动干预对照_2026-11-25.md",
+  "note": "本清单只记录复现与回归证据，不自行宣告最终判词。"
+}

@@ -1,0 +1,99 @@
+{
+ "schema": "causal-rsi-0476-formal-execution-preregistration-review-v1",
+ "unit": "M7-4i.92",
+ "doc_sha256": "fca4324c26dde9495dca2f77ce2e581c6f68e5647038a2bb7b18d045cfcc6ed4",
+ "manifest_sha256": "18869f364c56a45dc3539ef1c1a9ebc238c99afcd9f4a6f6c1d4ad4612eaa525",
+ "driver_sha256": "b58c71e34e541809d7b5abe5879c6c8bf2b14887a0798574b39096fda9021fd0",
+ "contract_sha256": "0d317b55f1201d3f0797ef7576a0b75a7fd2b0ff4806850ebf29d6a53e9bae29",
+ "static_preflight_sha256": "93ce811b2d8fb17ff807424444f93d0ba0560211d0bcf596caf12fe4f2ccdada",
+ "static_review_sha256": "b731ad189cfd9f8e0762a7e20d5a6db2cd7b5e04fdc0db0cf442118d9eae7009",
+ "reviewer_axes": ["implementation", "specification"],
+ "reviewers": 2,
+ "blocking": 4,
+ "non_blocking": 3,
+ "approved": false,
+ "verdict": "PREREG_REVIEW_BLOCKED",
+ "dynamic_formal_calls": 0,
+ "self_modify_once_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "g5_started": false,
+ "verified": {
+  "doc_and_manifest_hashes": true,
+  "anchor_files": 18,
+  "src_files": 47,
+  "sealed_static_boolean_keys": 65,
+  "sealed_static_all_true": true,
+  "formal_review_absent": true,
+  "execution_preflight_absent": true,
+  "formal_run1_absent": true,
+  "formal_run2_absent": true,
+  "formal_adjudication_absent": true,
+  "stop_absent": true,
+  "jobs_running": []
+ },
+ "axis_results": {
+  "implementation": {"blocking": 2, "non_blocking": 1, "approved": false},
+  "specification": {"blocking": 2, "non_blocking": 2, "approved": false}
+ },
+ "findings": [
+  {
+   "id": "I1",
+   "axis": "implementation",
+   "severity": "blocking",
+   "locations": ["docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:113", "docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:120", "docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:171", "logs/automation/m7_4i_91_unversioned_adaptive_committee.py:722", "logs/automation/m7_4i_91_unversioned_adaptive_committee.py:913", "results/0476_adaptive_formal_execution_preregistration_manifest.json:131"],
+   "issue": "0476 document/manifest hashes and the declared audit fields are not enforced by the sealed driver. run_command/adjudicate validate only ten core fields, and preflight does not bind 0476. The self-reference derivation is stated but no end-to-end gate computes and rejects a mismatched 0476 manifest hash before dynamic calls.",
+   "required_action": "In a new correction preregistration, freeze an external trusted gate or separately preregistered derived driver that recomputes the 0476/0477 correction document and manifest hashes plus the exact formal-review field set and types before every dynamic command. Do not edit the sealed 0475 driver in place."
+  },
+  {
+   "id": "I2",
+   "axis": "implementation",
+   "severity": "blocking",
+   "location": "docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:96",
+   "issue": "The proposed read-only import/preflight dry run does not require -B or PYTHONDONTWRITEBYTECODE=1, so default imports may write pycache despite the no-write claim.",
+   "required_action": "The correction must specify python -B or PYTHONDONTWRITEBYTECODE=1 and a before/after file-set check proving the dry run wrote nothing."
+  },
+  {
+   "id": "I3",
+   "axis": "implementation",
+   "severity": "non_blocking",
+   "locations": ["docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:115", "logs/automation/m7_4i_91_unversioned_adaptive_committee.py:943"],
+   "issue": "The sequence avoids a missing-review run1 failure artifact but cannot guarantee zero failure artifacts: CLI check writes the preflight with xb before returning exit 1 when checks fail, after which the same path cannot be retried.",
+   "required_action": "State that a failed preflight is retained gate evidence and burns the namespace; it must not be deleted, renamed, overwritten, or retried. Only the successful path guarantees no failure artifact."
+  },
+  {
+   "id": "S1",
+   "axis": "specification",
+   "severity": "blocking",
+   "locations": ["docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:113", "logs/automation/m7_4i_91_unversioned_adaptive_committee.py:722", "logs/automation/m7_4i_91_unversioned_adaptive_committee.py:913"],
+   "issue": "The protocol says hash failure yields zero formal calls, but the sealed driver does not bind the 0476 document/manifest or validate the extra review fields. A drifted 0476 could therefore be dynamically accepted.",
+   "required_action": "Close the binding in a new correction preregistration with a trusted outer gate or separately preregistered derived driver, and prove by mutation that document, manifest, review-field, and type drift all refuse launch before self_modify_once."
+  },
+  {
+   "id": "S2",
+   "axis": "specification",
+   "severity": "blocking",
+   "locations": ["docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:128", "docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:136", "logs/automation/m7_4i_91_unversioned_adaptive_committee.py:736", "logs/automation/m7_4i_91_unversioned_adaptive_committee.py:922"],
+   "issue": "run2 is allowed only after a positive run1, and adjudicate requires two positive runs. A complete negative/mixed run1 therefore stops after one run, while the post-review clause requires two runs, adjudication, and 64 files. The negative terminal state and its independent review path are unreachable as written.",
+   "required_action": "Preserve the frozen stop rule and explicitly define negative/mixed terminal handling: stop after run1, retain run1 plus its 32 trace/ledger/replay files and any partials, skip run2/adjudicate, and perform post-review against the actual artifact set. Do not loosen the positive double-run requirement to rescue a negative result."
+  },
+  {
+   "id": "S3",
+   "axis": "specification",
+   "severity": "non_blocking",
+   "location": "docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:183",
+   "issue": "Same-start/same-information language explicitly covers the two processes but does not directly state the M2/M3 common initial surface.",
+   "required_action": "State that both arms share the initial artifact, evidence, probes, four-candidate source, evaluator, adoption policy, and upper budget; only the query strategy differs, and actual 2/3 calls are reported separately."
+  },
+  {
+   "id": "S4",
+   "axis": "specification",
+   "severity": "non_blocking",
+   "locations": ["docs/0476_预注册_无版本封存链正式双跑执行_2026-11-29.md:161", "src/causal_rsi/modify/replay.py:221"],
+   "issue": "The budget text does not disclose the internal replay forwarding call, and JOBS/physical-memory gates lack fixed witness fields.",
+   "required_action": "Report the eight main self_modify_once entries and eight internal replay forwards separately; preserve JOBS and available-memory before/after readings with an explicit stop on exceedance."
+  }
+ ],
+ "decision": "0476 remains unchanged as PREREGISTERED_NOT_EXECUTED and is not approved for 0477 formal review or any dynamic call. A new numbered correction preregistration is required.",
+ "next_unit": "0477独立更正预注册：闭合0476文档/清单/正式review字段的调用前强制绑定、只读预演零写入、负/混合单跑终态后复审、M2/M3同起点与replay/内存见证；保留0476原文和全部封存字节，不启动G5。"
+}

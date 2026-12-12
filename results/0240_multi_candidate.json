@@ -1,0 +1,322 @@
+{
+ "caliber": "multi-candidate search, experimental arm; no source change",
+ "rows": [
+  {
+   "max_err": 1,
+   "max_id": "decompose_at_4",
+   "min_err": 0,
+   "min_id": "l2_2_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "selection_matters": true,
+   "world": [
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "max_err": 1,
+   "max_id": "decompose_at_4",
+   "min_err": 0,
+   "min_id": "l2_2_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "selection_matters": true,
+   "world": [
+    4,
+    2,
+    4
+   ]
+  },
+  {
+   "max_err": 1,
+   "max_id": "decompose_at_4",
+   "min_err": 0,
+   "min_id": "l2_2_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "selection_matters": true,
+   "world": [
+    4,
+    2,
+    5
+   ]
+  },
+  {
+   "max_err": 1,
+   "max_id": "decompose_at_4",
+   "min_err": 0,
+   "min_id": "l2_2_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "selection_matters": true,
+   "world": [
+    4,
+    2,
+    6
+   ]
+  },
+  {
+   "max_err": 1,
+   "max_id": "decompose_at_4",
+   "min_err": 0,
+   "min_id": "l2_2_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "selection_matters": true,
+   "world": [
+    4,
+    2,
+    7
+   ]
+  },
+  {
+   "max_err": 0,
+   "max_id": "l2_4_6",
+   "min_err": 0,
+   "min_id": "decompose_at_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4",
+    "l2_4_6"
+   ],
+   "selection_matters": false,
+   "world": [
+    4,
+    4,
+    2
+   ]
+  },
+  {
+   "max_err": 0,
+   "max_id": "l2_4_6",
+   "min_err": 0,
+   "min_id": "decompose_at_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4",
+    "l2_4_6"
+   ],
+   "selection_matters": false,
+   "world": [
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "max_err": 0,
+   "max_id": "l2_4_6",
+   "min_err": 0,
+   "min_id": "decompose_at_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4",
+    "l2_4_6"
+   ],
+   "selection_matters": false,
+   "world": [
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "max_err": 0,
+   "max_id": "l2_4_6",
+   "min_err": 0,
+   "min_id": "decompose_at_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4",
+    "l2_4_6"
+   ],
+   "selection_matters": false,
+   "world": [
+    4,
+    4,
+    6
+   ]
+  },
+  {
+   "max_err": 0,
+   "max_id": "l2_4_6",
+   "min_err": 0,
+   "min_id": "decompose_at_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4",
+    "l2_4_6"
+   ],
+   "selection_matters": false,
+   "world": [
+    4,
+    4,
+    7
+   ]
+  },
+  {
+   "max_err": 1,
+   "max_id": "decompose_at_4",
+   "min_err": 0,
+   "min_id": "l2_2_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "selection_matters": true,
+   "world": [
+    4,
+    6,
+    2
+   ]
+  },
+  {
+   "max_err": 1,
+   "max_id": "decompose_at_4",
+   "min_err": 0,
+   "min_id": "l2_2_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "selection_matters": true,
+   "world": [
+    4,
+    6,
+    3
+   ]
+  },
+  {
+   "max_err": 1,
+   "max_id": "decompose_at_4",
+   "min_err": 0,
+   "min_id": "l2_2_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "selection_matters": true,
+   "world": [
+    4,
+    6,
+    5
+   ]
+  },
+  {
+   "max_err": 1,
+   "max_id": "decompose_at_4",
+   "min_err": 0,
+   "min_id": "l2_2_4",
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "selection_matters": true,
+   "world": [
+    4,
+    6,
+    7
+   ]
+  }
+ ],
+ "summary": {
+  "examples": [
+   {
+    "max_err": 1,
+    "max_id": "decompose_at_4",
+    "min_err": 0,
+    "min_id": "l2_2_4",
+    "passing": [
+     "decompose_at_4",
+     "l2_2_4"
+    ],
+    "selection_matters": true,
+    "world": [
+     4,
+     2,
+     3
+    ]
+   },
+   {
+    "max_err": 1,
+    "max_id": "decompose_at_4",
+    "min_err": 0,
+    "min_id": "l2_2_4",
+    "passing": [
+     "decompose_at_4",
+     "l2_2_4"
+    ],
+    "selection_matters": true,
+    "world": [
+     4,
+     2,
+     4
+    ]
+   },
+   {
+    "max_err": 1,
+    "max_id": "decompose_at_4",
+    "min_err": 0,
+    "min_id": "l2_2_4",
+    "passing": [
+     "decompose_at_4",
+     "l2_2_4"
+    ],
+    "selection_matters": true,
+    "world": [
+     4,
+     2,
+     5
+    ]
+   },
+   {
+    "max_err": 1,
+    "max_id": "decompose_at_4",
+    "min_err": 0,
+    "min_id": "l2_2_4",
+    "passing": [
+     "decompose_at_4",
+     "l2_2_4"
+    ],
+    "selection_matters": true,
+    "world": [
+     4,
+     2,
+     6
+    ]
+   },
+   {
+    "max_err": 1,
+    "max_id": "decompose_at_4",
+    "min_err": 0,
+    "min_id": "l2_2_4",
+    "passing": [
+     "decompose_at_4",
+     "l2_2_4"
+    ],
+    "selection_matters": true,
+    "world": [
+     4,
+     2,
+     7
+    ]
+   }
+  ],
+  "flag_restored": true,
+  "worlds_scanned": 36,
+  "worlds_where_selection_matters": 9,
+  "worlds_with_two_or_more_passing": 14
+ }
+}

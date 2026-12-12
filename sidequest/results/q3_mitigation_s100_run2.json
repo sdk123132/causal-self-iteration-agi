@@ -1,0 +1,340 @@
+{
+  "cells": {
+    "class-evg": {
+      "apply_bad": 15,
+      "apply_n": 64,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          28
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          15
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          13
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      ],
+      "apply_true": 28,
+      "level": "517/800",
+      "n": 800,
+      "pool_has_truth": "149/200"
+    },
+    "class-lex": {
+      "apply_bad": 30,
+      "apply_n": 60,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          30
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          12
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          9
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ],
+      "apply_true": 9,
+      "level": "143/800",
+      "n": 800,
+      "pool_has_truth": "501/800"
+    },
+    "class-mdl": {
+      "apply_bad": 12,
+      "apply_n": 60,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          34
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          12
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          7
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ],
+      "apply_true": 34,
+      "level": "1/2",
+      "n": 800,
+      "pool_has_truth": "501/800"
+    },
+    "skel-Baligned": {
+      "apply_bad": 40,
+      "apply_n": 58,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          40
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          13
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ]
+      ],
+      "apply_true": 13,
+      "level": "563/800",
+      "n": 800,
+      "pool_has_truth": "31/32"
+    },
+    "skel-D12": {
+      "apply_bad": 40,
+      "apply_n": 58,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          40
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          13
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ]
+      ],
+      "apply_true": 13,
+      "level": "9/50",
+      "n": 800,
+      "pool_has_truth": "473/800"
+    }
+  },
+  "driver_sha256": "6cc8a05e768979a1ae4ccd8810a83e8ebe79fa850279d1ff91744179a26d1c42",
+  "note": "旁路探索，非主线判词；不升级/降级任何 D 门；不改 src/results/docs 编号/状态/锁。",
+  "query_logic": {
+    "M1_collapse_reproduced": true,
+    "M2_evg_mitigates": true,
+    "M2_mdl_mitigates": true,
+    "M3_no_exceed_oracle": true
+  },
+  "schema": "sidequest-q3-mitigation-v1",
+  "setup": {
+    "K": 3,
+    "abstain": false,
+    "arms": [
+      "skel-D12",
+      "class-lex",
+      "class-mdl",
+      "class-evg",
+      "skel-Baligned"
+    ],
+    "d12_frozen": {
+      "q3_applied": 58,
+      "q3_apply_bad": 40,
+      "q3_apply_true": 13,
+      "q3_level_Q3": "near base 133/800"
+    },
+    "holdout": [
+      4864,
+      5664
+    ],
+    "lam_e": 12,
+    "lambda": 1,
+    "q3_block": [
+      7744,
+      7808
+    ],
+    "readout": "A|E3|UNIFORM",
+    "s0_hash": "0600253ecb209bb3a696cae97ae4ced2d1d7dd2229a2e1ee2a4cefee447f097c"
+  },
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  }
+}

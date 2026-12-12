@@ -1,0 +1,39 @@
+{
+  "schema": "causal-rsi-0569-impl-static-check-v1",
+  "doc": "0569",
+  "n_checks": 6,
+  "n_blocking": 0,
+  "checks": [
+    {
+      "name": "I1_no_src_drift",
+      "pass": true,
+      "detail": "drift=[]"
+    },
+    {
+      "name": "I2_no_tests_drift",
+      "pass": true,
+      "detail": "drift=[]"
+    },
+    {
+      "name": "I3_run1_run2_exist",
+      "pass": true,
+      "detail": "run1=2832B run2=2832B"
+    },
+    {
+      "name": "I4_byte_identical",
+      "pass": true,
+      "detail": "sha1=4102e4715a20327b… sha2=4102e4715a20327b…"
+    },
+    {
+      "name": "I5_no_src_tests_import",
+      "pass": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "I6_driver_write_whitelist",
+      "pass": true,
+      "detail": "bad=[]"
+    }
+  ],
+  "static_pass": true
+}

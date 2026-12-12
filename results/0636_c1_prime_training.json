@@ -1,0 +1,20 @@
+{
+ "batch": 128,
+ "epochs": 80,
+ "families": [
+  "linear",
+  "cubic",
+  "tanh",
+  "constant"
+ ],
+ "hidden": 48,
+ "loss_first": 0.09428920408584322,
+ "loss_last": 0.0015969188327607429,
+ "lr": 0.003,
+ "model_seed": 17,
+ "n_train": 12000,
+ "schema": "causal-rsi-0636-c1-prime-training-v1",
+ "train_seed": 30001,
+ "weights_bytes": 110170,
+ "weights_sha256": "d5c93c0e273ec17ee974d6c968d3a74af2dbf90c496ddfdb12c0b52950856048"
+}

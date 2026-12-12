@@ -1,0 +1,85 @@
+{
+ "schema": "causal-rsi-B-1a-crossgen-equal-intervention-prereg-review-v1",
+ "unit": "B-1a",
+ "date": "2026-11-29",
+ "verdict": "PREREG_REVIEW_BLOCKED",
+ "approved": false,
+ "blocking": 2,
+ "non_blocking": 2,
+ "reviewers": 2,
+ "reviewer_axes": ["specification", "implementation"],
+ "doc": {
+  "path": "docs/B-1a_预注册_跨代等干预次数对照_2026-11-29.md",
+  "bytes": 7083,
+  "sha256": "126635b0e91df18a05daec743fa404c157b3023241bec17068d5fc17c2bb939a"
+ },
+ "manifest": {
+  "path": "results/B_1a_crossgen_equal_intervention_preregistration_manifest.json",
+  "bytes": 7862,
+  "sha256": "6cd84c24ed53f1879116dcc4248b37b723928d1e5bb5bfa41f7b0ba13ed9ce55"
+ },
+ "builder": {
+  "path": "logs/automation/b_1a_build_preregistration_manifest.py",
+  "bytes": 10473,
+  "sha256": "d33ece4fed6b2f07b18749cdab6c6d2c0850016f45080da1949db3a1c8f86779"
+ },
+ "axes": {
+  "specification": {
+   "blocking": 2,
+   "non_blocking": 1,
+   "approved": false,
+   "findings": [
+    {
+     "id": "S-B1",
+     "severity": "blocking",
+     "finding": "§4 预算语义矛盾：env cap 32 = evaluator 12 + M1 4 + M2 8 + M1+ 8，却同时写三臂台账上限各 8；若各臂上限 8 则应为 36。run 级 cap 共享语义未冻结，G9 无法机械判定上限相等。",
+     "action": "v2 改为 run 级 env cap 32、三臂共享、M1 余量 4 次不得被其他臂挪用、每次 run 同 cap 32；删除各臂上限 8 的表述。"
+    },
+    {
+     "id": "S-B2",
+     "severity": "blocking",
+     "finding": "§5 判词 STRATEGY_CONTRIBUTION_ZERO 过度声称：M1+ 与 M2 在 D 族预期行为等价时，只能判本装置类策略贡献不可识别，不能判策略贡献为零；且 M4 盲消耗已被列为变异，未说明其与正式臂的区分。",
+     "action": "v2 改为 STRATEGY_NOT_IDENTIFIABLE_IN_THIS_APPARATUS；冻结 applied 图相同判据；明确 M4 仅作承重变异、不是正式臂。"
+    },
+    {
+     "id": "S-N1",
+     "severity": "non_blocking",
+     "finding": "§5 delta_B < 0 判 APPARATUS_FAIL 需冻结 applied 图相同的精确定义，避免仅凭分数推断。",
+     "action": "v2 冻结 content_hash 逐族相等且 applied_m body 相等。"
+    }
+   ]
+  },
+  "implementation": {
+   "blocking": 0,
+   "non_blocking": 1,
+   "approved": false,
+   "findings": [
+    {
+     "id": "I-N1",
+     "severity": "non_blocking",
+     "finding": "锚点未包含 0410 设计证明文档（仅作背景），不影响机械绑定。",
+     "action": "v2 可保留现状；不阻断。"
+    }
+   ]
+  }
+ },
+ "mechanical_verification": {
+  "driver_sha_matched": true,
+  "src_sha_matched": true,
+  "tests_sha_matched": true,
+  "src_count": 47,
+  "trust_root_count": 9,
+  "anchor_count": 11,
+  "future_paths_absent": 8,
+  "verify_passed": true
+ },
+ "counters": {
+  "implementation_artifacts_created": 0,
+  "pytest_runs": 0,
+  "dry_runs": 0,
+  "dynamic_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false
+ },
+ "next_unit": "另立 B-1a v2：修正预算 run 级共享语义与判词 STRATEGY_NOT_IDENTIFIABLE_IN_THIS_APPARATUS，冻结 applied 图相同判据，保留 v1 四件后重建清单并双轴复审；不得执行 B-1b。"
+}

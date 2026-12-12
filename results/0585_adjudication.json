@@ -1,0 +1,82 @@
+{
+  "schema": "causal-rsi-0585-adjudication-v1",
+  "doc": "0585",
+  "run1_sha256": "bb9510078459527de77a4e46e7948edbd84ff25980d573a1eefd24e4c81fbd7d",
+  "run2_sha256": "bb9510078459527de77a4e46e7948edbd84ff25980d573a1eefd24e4c81fbd7d",
+  "n_witnesses": 14,
+  "n_pass": 14,
+  "n_fail": 0,
+  "all_pass": true,
+  "witnesses": [
+    {
+      "name": "W1_byte_identical",
+      "pass": true,
+      "detail": "sha1=bb9510078459527d… sha2=bb9510078459527d…"
+    },
+    {
+      "name": "W2_A4_100_hit8",
+      "pass": true,
+      "detail": "A4-100 hit_count=8"
+    },
+    {
+      "name": "W3_A5_100_hit8",
+      "pass": true,
+      "detail": "A5-100 hit_count=8"
+    },
+    {
+      "name": "W4_A4_200_hit6",
+      "pass": true,
+      "detail": "A4-200 hit_count=6"
+    },
+    {
+      "name": "W5_A5_200_hit6",
+      "pass": true,
+      "detail": "A5-200 hit_count=6"
+    },
+    {
+      "name": "W6_other_twelve_hit6",
+      "pass": true,
+      "detail": "p4_other={'A4-050': 6, 'A4-075': 6, 'A4-090': 6, 'A4-110': 6, 'A4-125': 6, 'A4-150': 6} p5_other={'A5-050': 6, 'A5-075': 6, 'A5-090': 6, 'A5-110': 6, 'A5-125': 6, 'A5-150': 6}"
+    },
+    {
+      "name": "W7_A4_100_signature_a",
+      "pass": true,
+      "detail": "N-P4-23=['a'] N-P4-25=['a']"
+    },
+    {
+      "name": "W8_A5_100_signature_S",
+      "pass": true,
+      "detail": "N-P5-80=['S'] N-P5-90=['S']"
+    },
+    {
+      "name": "W9_other_signature_empty",
+      "pass": true,
+      "detail": "signature_match all [] for non-100 arms"
+    },
+    {
+      "name": "W10_g1_lt_g0",
+      "pass": true,
+      "detail": "G1 < G0_frozen for all 16 arms"
+    },
+    {
+      "name": "W11_B_m_scaled",
+      "pass": true,
+      "detail": "P4/P5 B = m*B_orig per arm"
+    },
+    {
+      "name": "W12_other_six_preserved",
+      "pass": true,
+      "detail": "other six families B unchanged across 16 arms"
+    },
+    {
+      "name": "W13_universality_isomorphic",
+      "pass": true,
+      "detail": "p4=isolated p5=isolated iso=True"
+    },
+    {
+      "name": "W14_verdict_universal_isolated",
+      "pass": true,
+      "detail": "verdict=CONSTRUCTION_BOUNDARY_UNIVERSAL_ISOLATED_POINT_SCOPED"
+    }
+  ]
+}

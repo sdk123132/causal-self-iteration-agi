@@ -1,0 +1,149 @@
+{
+  "baseline_commit": "ebc62bbcb7c2f59f51e17ca9fbaee5692bf80e85",
+  "checks": {
+    "C1_real_rule_chain": true,
+    "C2_rollback_replay": true,
+    "C3_audit_tamper": true,
+    "C4_trust_root": true,
+    "C5_private_holdout_boundary": true,
+    "C8_mutation_controls": true,
+    "disabled_boundary": true,
+    "positive_replay": true
+  },
+  "external_checks": {
+    "C6_determinism": "由 0344 最终双进程产物比对判定",
+    "C7_full_regression": "由本单元完整回归日志判定"
+  },
+  "frozen_external_heads": {
+    "r0": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e",
+    "r1": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7",
+    "rolled_back": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+  },
+  "local_verdict": "L3_LOCAL_RECHECK_PASS",
+  "negative_controls": {
+    "old_order_mutation": {
+      "candidate_ids": [
+        "counterexample_offset",
+        "affine_fit",
+        "prefer_first_valid_affine_fit"
+      ],
+      "detected": true,
+      "scope_diff": {
+        "added": [],
+        "changed": [
+          "propose"
+        ],
+        "removed": []
+      }
+    },
+    "rollback_truncation": {
+      "error": "ModificationTrace v2 状态不变量失败: v2 rollback 必须位于末尾",
+      "rejected": true
+    },
+    "trusted_probe_tamper": {
+      "error": "modification 重放漂移：受信输入、事件、四关报告或图快照不一致",
+      "rejected": true
+    },
+    "validate_rule_and_apply": {
+      "apply_rejected": true,
+      "error": "受信证据重算四关未全过，禁止 apply",
+      "gate_reason": "rule_target_forbidden",
+      "report_passed": false
+    },
+    "wrong_external_head": {
+      "error": "日志头哈希不符: 预期='0000000000000000000000000000000000000000000000000000000000000000'，实际='eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e'",
+      "rejected": true
+    }
+  },
+  "positive_replay_equal": true,
+  "private_holdout_boundary": {
+    "evaluator_discriminates_private_truth": true,
+    "first_capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+    "first_private_scores": {
+      "original": 6,
+      "r1": 6
+    },
+    "polluted_capture_and_trace_fingerprint": "d6bca06b673ab7fdc1e1d0c620d5d59eb860f2074071040fb46096ffc1c53101",
+    "polluted_private_scores": {
+      "original": 2982,
+      "r1": 2970
+    },
+    "private_answer_pollution_stable": true,
+    "true_answer_positive_control": {
+      "original": 12,
+      "r1": 0
+    },
+    "visible_fields_hidden": true
+  },
+  "replay_head_hashes": {
+    "r0": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e",
+    "r1": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7",
+    "rolled_back": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+  },
+  "rollback_and_replay": {
+    "applied_propose_body": "affine_fit,counterexample_offset",
+    "event_kinds": [
+      "detect",
+      "propose",
+      "validate",
+      "validate",
+      "propose_rule",
+      "validate",
+      "apply",
+      "rollback"
+    ],
+    "final_equals_original": true,
+    "replay_equal": true,
+    "status": "rolled_back"
+  },
+  "schema": "causal-rsi-m74a-l3-acceptance-v1",
+  "scope": "固定两模板、单步修改与回滚；不证明有效 RSI、跨代增益或开放域迁移",
+  "structural_chain": {
+    "r0_diff": {
+      "added": [],
+      "changed": [
+        "propose"
+      ],
+      "removed": []
+    },
+    "r0_propose_body": "affine_fit,counterexample_offset",
+    "r0_status": "applied",
+    "r1_candidate_ids": [
+      "affine_fit",
+      "counterexample_offset"
+    ],
+    "r1_diff": {
+      "added": [],
+      "changed": [
+        "y"
+      ],
+      "removed": []
+    },
+    "r1_status": "applied",
+    "terminal_event_kinds": [
+      "detect",
+      "no_gap"
+    ],
+    "terminal_status": "no_gap"
+  },
+  "trust_root_hashes": {
+    "after": {
+      "logs/automation/m74a_l3_acceptance.py": "19b742d5ef34390759c129d00bbb955f517c00dc8f3da9c1cb52b58901ae665c",
+      "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+      "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+      "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+      "src/causal_rsi/modify/validate.py": "99b1d4d9e474c183a3b95f32160fdd804161c70c62c93d64a4f44110a84080b4",
+      "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f",
+      "tests/recursive/test_g3_l3_acceptance.py": "13968b5cb2edc25c10de483341de8b26fec16a80526250b2174dcfb372cd48c1"
+    },
+    "before": {
+      "logs/automation/m74a_l3_acceptance.py": "19b742d5ef34390759c129d00bbb955f517c00dc8f3da9c1cb52b58901ae665c",
+      "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+      "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+      "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+      "src/causal_rsi/modify/validate.py": "99b1d4d9e474c183a3b95f32160fdd804161c70c62c93d64a4f44110a84080b4",
+      "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f",
+      "tests/recursive/test_g3_l3_acceptance.py": "13968b5cb2edc25c10de483341de8b26fec16a80526250b2174dcfb372cd48c1"
+    }
+  }
+}

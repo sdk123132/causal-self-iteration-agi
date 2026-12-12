@@ -1,0 +1,46 @@
+{
+  "schema": "causal-rsi-0849-prereg-reviews-v1",
+  "created_on": "2026-12-04",
+  "formal_scientific_execution_seen": false,
+  "specification": [
+    {
+      "document": "docs/0849_预注册_冻结响应中心平移与形状误差零训练分解_2026-12-04.md",
+      "sha256": "27b27dd6f87fede15caf7795dc341b0b86123a01d5b817ae05013d1450213ab0",
+      "verdict": "FAIL",
+      "blocking": 1,
+      "nonblocking": 1,
+      "finding": "Independent-recompute floating-point mismatch tolerance and nonfinite handling were not frozen."
+    },
+    {
+      "document": "docs/0850_更正预注册_v2_冻结响应中心平移与形状误差零训练分解_2026-12-04.md",
+      "sha256": "0b2890026361d3bbf976150c2fb25b19d4758aee0331c712e213e1f0730561f1",
+      "verdict": "SPEC_PASS",
+      "blocking": 0,
+      "nonblocking": 0
+    }
+  ],
+  "implementation": [
+    {
+      "verdict": "FAIL",
+      "blocking": 4,
+      "nonblocking": 0,
+      "findings": [
+        "Cross-arm row count/reference metadata could be extended or truncated.",
+        "Independent recompute did not reject extra formal output rows.",
+        "Saved aggregate NMSE lacked explicit finite checks on main and independent paths.",
+        "Physical-memory query exceptions lacked a persisted technical-failure artifact."
+      ],
+      "formal_scientific_execution_seen": false
+    },
+    {
+      "verdict": "IMPLEMENTATION_PASS",
+      "blocking": 0,
+      "nonblocking": 0,
+      "contract_tests": "22 passed in 0.21s",
+      "formal_scientific_execution_seen": false
+    }
+  ],
+  "review_transport_note": "One implementation-review subagent exhausted its token budget before returning a verdict; a fresh bounded review returned the recorded four-blocker result. No scientific execution occurred.",
+  "authorized": true,
+  "final_evaluated": false
+}

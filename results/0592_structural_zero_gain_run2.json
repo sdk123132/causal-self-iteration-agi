@@ -1,0 +1,132 @@
+{
+  "schema": "causal-rsi-0592-structural-zero-gain-v1",
+  "unit": "M7-5a.G5A-SCOPED-TO-FORMAL-03",
+  "doc": "0592",
+  "o1": {
+    "family_set": "O1",
+    "g2_leaf_count": 3,
+    "all_gain_zero_exact": true,
+    "leaves": [
+      {
+        "path": [
+          "L",
+          "L"
+        ],
+        "families": [
+          "O-P3-24",
+          "O-P3-30"
+        ],
+        "labels": [
+          3
+        ],
+        "mixed": false,
+        "unsplit_label": 3,
+        "unsplit_sse": "93731904",
+        "max_gain_over_all_splits": "0",
+        "n_candidate_splits": 41
+      },
+      {
+        "path": [
+          "L",
+          "R"
+        ],
+        "families": [
+          "O-P4-23",
+          "O-P4-25"
+        ],
+        "labels": [
+          4
+        ],
+        "mixed": false,
+        "unsplit_label": 4,
+        "unsplit_sse": "413539362",
+        "max_gain_over_all_splits": "0",
+        "n_candidate_splits": 41
+      },
+      {
+        "path": [
+          "R"
+        ],
+        "families": [
+          "O-P5-80",
+          "O-P5-90",
+          "O-P6-24",
+          "O-P6-26"
+        ],
+        "labels": [
+          3,
+          5
+        ],
+        "mixed": true,
+        "unsplit_label": 5,
+        "unsplit_sse": "19654704391600/529",
+        "max_gain_over_all_splits": "0",
+        "n_candidate_splits": 131
+      }
+    ]
+  },
+  "o2": {
+    "family_set": "O2",
+    "g2_leaf_count": 3,
+    "all_gain_zero_exact": true,
+    "leaves": [
+      {
+        "path": [
+          "L",
+          "R"
+        ],
+        "families": [
+          "O2-P3-32",
+          "O2-P3-34",
+          "O2-P6-10",
+          "O2-P6-12"
+        ],
+        "labels": [
+          3
+        ],
+        "mixed": false,
+        "unsplit_label": 3,
+        "unsplit_sse": "4444382848",
+        "max_gain_over_all_splits": "0",
+        "n_candidate_splits": 131
+      },
+      {
+        "path": [
+          "L",
+          "L"
+        ],
+        "families": [
+          "O2-P4-31",
+          "O2-P4-33"
+        ],
+        "labels": [
+          4
+        ],
+        "mixed": false,
+        "unsplit_label": 4,
+        "unsplit_sse": "734623650",
+        "max_gain_over_all_splits": "0",
+        "n_candidate_splits": 41
+      },
+      {
+        "path": [
+          "R"
+        ],
+        "families": [
+          "O2-P5-100",
+          "O2-P5-110"
+        ],
+        "labels": [
+          5
+        ],
+        "mixed": false,
+        "unsplit_label": 5,
+        "unsplit_sse": "3888906325200/529",
+        "max_gain_over_all_splits": "0",
+        "n_candidate_splits": 41
+      }
+    ]
+  },
+  "h_verified": true,
+  "byte_identical": true
+}

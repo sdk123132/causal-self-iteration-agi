@@ -1,0 +1,111 @@
+{
+  "cells": {
+    "PEAKED-A|A-native": {
+      "chosen_has_truth": "9/50",
+      "level": "189/800",
+      "n": 800,
+      "pool_has_truth": "9/50"
+    },
+    "PEAKED-A|B-aligned": {
+      "chosen_has_truth": "31/50",
+      "level": "393/800",
+      "n": 800,
+      "pool_has_truth": "31/50"
+    },
+    "PEAKED-A|base": {
+      "chosen_has_truth": "53/800",
+      "level": "79/400",
+      "n": 800,
+      "pool_has_truth": "53/800"
+    },
+    "UNIFORM|A-native": {
+      "chosen_has_truth": "137/800",
+      "level": "201/800",
+      "n": 800,
+      "pool_has_truth": "137/800"
+    },
+    "UNIFORM|B-aligned": {
+      "chosen_has_truth": "151/200",
+      "level": "443/800",
+      "n": 800,
+      "pool_has_truth": "151/200"
+    },
+    "UNIFORM|base": {
+      "chosen_has_truth": "23/200",
+      "level": "31/160",
+      "n": 800,
+      "pool_has_truth": "23/200"
+    }
+  },
+  "deltas": {
+    "PEAKED-A|A-native": {
+      "D_point": "31/800"
+    },
+    "PEAKED-A|B-aligned": {
+      "D_point": "47/160"
+    },
+    "UNIFORM|A-native": {
+      "D_point": "23/400"
+    },
+    "UNIFORM|B-aligned": {
+      "D_point": "9/25"
+    }
+  },
+  "driver_sha256": "0b776d22b329ee0fd87eea8b0b597710172c79557d09a26bdeef57363524bd5d",
+  "note": "旁路探索，非主线判词；不升级/降级任何 D 门；不改 src/results/docs/状态/锁。",
+  "schema": "sidequest-cross-world-probe-v1",
+  "setup": {
+    "K": 3,
+    "evname": "E3",
+    "graph": "养成后 G_T，全部探针固定同一张图，只变 w 身份",
+    "holdout_B": [
+      800,
+      1600
+    ],
+    "lambda": 1,
+    "proposers": [
+      "PEAKED-A",
+      "UNIFORM"
+    ],
+    "tasks_b_n": 1600,
+    "truth_A": [
+      4,
+      3,
+      0
+    ],
+    "truth_B": [
+      3,
+      2,
+      0
+    ],
+    "w_probes": [
+      "base",
+      "A-native",
+      "B-aligned"
+    ]
+  },
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  },
+  "verdict_logic": {
+    "M1_samples_mismatch": true,
+    "M2_identity_mismatch": true
+  },
+  "w_audit": {
+    "identity_shift_conserves_total": true,
+    "ledger_len": 16,
+    "w_A_at_truth_A": 12,
+    "w_A_at_truth_B": 1,
+    "w_align_at_truth_A": 0,
+    "w_align_at_truth_B": 13
+  }
+}

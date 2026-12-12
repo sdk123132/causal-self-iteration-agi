@@ -1,0 +1,13 @@
+{
+  "schema": "sidequest-hetero-verify-v1",
+  "result_file": "sidequest/results/hetero_mitigation_s100.json",
+  "fields_checked": 37,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "inject_hash_recomputed": "c8b5fc71b5faba3a40c577ca6430ce83b72ede9a6f5448179b20df9e39732c18",
+  "inject_w_recomputed": {
+    "w_210": 0,
+    "w_430": 0
+  },
+  "base_level": "133/800"
+}

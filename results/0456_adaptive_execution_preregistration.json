@@ -1,0 +1,53 @@
+{
+ "anchors": {
+  "0454_doc": "249c3f3bb6f6957173ebcd0386ea99ffe26416725db9b25ad9029b26c215e45a",
+  "0454_manifest": "637a74639bdd3425cc051581b593b95be12273a1b7928aa235fe123e3ce76451",
+  "contract": "6c3e539f548d5d06fe9a956807838323292808f822d208e0bce5bef42be9e59f",
+  "driver": "c4bcda92e72d19223e363c296bc21e9cf408fd4f3bfee55b27b326a634bf3f03",
+  "formal_review": "717ff8d43f8c6f66578114b6e8fbb07f4be20d49f40a1a9fd274078b57e44ea6",
+  "static_v4": "4cbe8c53bdb74298a4cd1fac318a2b39563d7aa559c131fc6eaeb43a9f08560c"
+ },
+ "coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "doc": {
+  "bytes": 5945,
+  "path": "docs/0456_预注册_自适应委员会正式双跑执行_2026-11-29.md",
+  "sha256": "1cd3fe42a5fc640f97a92811eaeeb2740e25cb3bd321dc18ff3a0afbd5df8cce"
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "g5_started": false,
+ "git_add_commit_push": false,
+ "pipeline_shift": 52,
+ "protocol": {
+  "artifact_prefix": "0454_adaptive_formal",
+  "expected_environment_calls_both_runs": 80,
+  "expected_replay_calls_both_runs": 16,
+  "expected_self_modify_once_calls_both_runs": 16,
+  "hard_cap_environment_calls_both_runs": 160,
+  "memory_limit_gib": 10,
+  "post_review_schema": "causal-rsi-0454-formal-post-review-v1",
+  "post_reviewers": 2,
+  "preflight_boolean_keys": 65,
+  "sequence": [
+   "pre_run1",
+   "run1",
+   "run2",
+   "adjudicate",
+   "post_review"
+  ]
+ },
+ "schema": "causal-rsi-0456-execution-preregistration-v1",
+ "self_modify_once_calls": 0,
+ "src_tests_modified": false,
+ "status": "PREREGISTERED_NOT_EXECUTED",
+ "stop_conditions": [
+  "preflight_or_review_or_lock_fail_no_dynamic_call",
+  "run1_fail_stop_before_run2",
+  "run2_fail_stop_before_adjudicate",
+  "adjudicate_fail_no_rerun",
+  "post_review_not_zero_zero_block_positive_claim"
+ ],
+ "ts": "2026-11-29T02:59:22.659320+08:00",
+ "unit": "M7-4i.75"
+}

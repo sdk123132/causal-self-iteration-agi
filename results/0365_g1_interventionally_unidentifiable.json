@@ -1,0 +1,104 @@
+{
+  "schema": "causal-rsi-g1-unidentifiable-adjudication-v1",
+  "preregistration": "docs/0365_预注册_G1全干预不可区分等价类与弃权_2026-11-27.md",
+  "preregistration_sha256": "aa81f05fafad0b98419ce94b5353596d8d4360fc58518be538523dc7532a5702",
+  "driver": "logs/automation/m7_g1_unidentifiable.py",
+  "driver_sha256": "05be9540f50042b3bd724ef7bd3be9e78de66fefd4bdc929cc7f9fc118b74217",
+  "checks": {
+    "D1": true,
+    "D2": true,
+    "D3": true,
+    "D4": true,
+    "D5": true,
+    "D6": true,
+    "D7": true,
+    "D8": true,
+    "M1": true,
+    "M2": true,
+    "M3": true
+  },
+  "details": {
+    "active_edge_control": {
+      "candidate_id": "A",
+      "post_y_candidates": [
+        "A"
+      ],
+      "status": "adopted"
+    },
+    "adaptive": {
+      "actions_used": 1,
+      "real_cost": 1,
+      "action_history": [
+        {
+          "y": 1
+        }
+      ],
+      "final_candidates": [
+        "A",
+        "B"
+      ],
+      "status": "abstain"
+    },
+    "decision": {
+      "status": "abstain",
+      "candidate_id": null,
+      "candidate_ids": [
+        "A",
+        "B"
+      ],
+      "reason": "observationally_or_interventionally_nonidentifiable",
+      "trusted_graph_preserved": true
+    },
+    "edge_counts": {
+      "A": 3,
+      "B": 2,
+      "C": 3
+    },
+    "initial_choice": {
+      "y": 1
+    },
+    "initial_distinct_outcomes": [
+      1,
+      2,
+      1
+    ],
+    "mutations": {
+      "M1_zero_edge_activation_detected": true,
+      "M2_forced_tie_break_would_choose": "A",
+      "M2_actual_candidate_id": null,
+      "M3_starved_actions_used": 0,
+      "M3_starved_final_candidates": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "post_observation_candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "post_y_candidates": [
+      "A",
+      "B"
+    ],
+    "residual_choice": null,
+    "residual_distinct_outcomes": [
+      1,
+      1,
+      1
+    ],
+    "zero_budget_actions_used": 0
+  },
+  "reproducibility": {
+    "run1": "results/0365_g1_interventionally_unidentifiable_run1.json",
+    "run2": "results/0365_g1_interventionally_unidentifiable_run2.json",
+    "run1_bytes": 1897,
+    "run2_bytes": 1897,
+    "run1_sha256": "043784057ab1843d3deffe31e1084063222bdce6098a66ab242b9a035805325f",
+    "run2_sha256": "043784057ab1843d3deffe31e1084063222bdce6098a66ab242b9a035805325f",
+    "independent_process_bytes_equal": true
+  },
+  "scope": "人工三节点确定性装置；只证全冻结干预等价时弃权与正对照判别力",
+  "verdict": "G1_UNIDENTIFIABLE_ABSTENTION_PASS_SCOPED"
+}

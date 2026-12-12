@@ -1,0 +1,28 @@
+{
+  "schema": "causal-rsi-0845-regression-closure-v1",
+  "created_on": "2026-12-04",
+  "result_review": "results/0845_c1_result_review.json",
+  "result_review_sha256": "51a9729ab04d8027c6736a056de60a6cec9e2b6aa05b3b2ea218c9c30362e0f9",
+  "targeted": {
+    "command_scope": "0845 contracts plus 0841 capacity/anchor contracts",
+    "passed": 41,
+    "failed": 0,
+    "seconds": 2.15,
+    "exit_code": 0,
+    "log": "logs/automation/m8_0845_targeted_after_result.log",
+    "sha256": "8582bc8fa2e36c8690bae85d17e93138078e0ff1a661ddefc3fe8c5d73e20d4f"
+  },
+  "full": {
+    "passed": 1171,
+    "skipped": 2,
+    "failed": 0,
+    "warnings": 1,
+    "seconds": 722.35,
+    "exit_code": 0,
+    "log": "logs/automation/m8_0845_full_regression.log",
+    "sha256": "9ef58b6315f973729f336294ef32b7ab1cdbfcfa3ee1b55e35333bf40ba12b2c",
+    "warning_scope": "Existing RankWarning in test_m8_noise_info_ablation.py; no new failure."
+  },
+  "report_sha256_unchanged": "6d12db40a3492485b915ddc354cad3759ce19c942db5ffdb10df78611b219fb3",
+  "final_evaluated": false
+}

@@ -1,0 +1,12 @@
+{
+ "schema": "causal-rsi-0691-piecewise-active-mutations-v1",
+ "cases": [
+  {
+   "name": "active_pick_reversed",
+   "base_acc2": 0.9833333333333333,
+   "mut_acc2": 0.7333333333333333,
+   "red": true
+  }
+ ],
+ "all_red": true
+}

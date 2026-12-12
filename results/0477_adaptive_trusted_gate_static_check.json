@@ -1,0 +1,70 @@
+{
+ "artifacts": [
+  {
+   "bytes": 20756,
+   "path": "logs/automation/m7_4i_93_trusted_execution_gate.py",
+   "sha256": "e29016f1daf00f2fb58e0ce951fa96bd019fb1bdfc75aac86e00d96397670336"
+  },
+  {
+   "bytes": 15375,
+   "path": "logs/automation/test_m7_4i_93_trusted_execution_gate.py",
+   "sha256": "05098ed129667529dd45ea9ac14a355046d5ef3d43f5ae19d0080ac1ad1c98c3"
+  },
+  {
+   "bytes": 902,
+   "path": "logs/automation/m7_4i_93_trusted_gate_red_missing.log",
+   "sha256": "c09c42fde0345972d55a4762324e56f1e3c9a92f955014e712f4bbe804c73a62"
+  },
+  {
+   "bytes": 101,
+   "path": "logs/automation/m7_4i_93_trusted_gate_green_final_v2.log",
+   "sha256": "2b1b79e58bd42a9de3861cd1f7ea6af00de3a20bd7bf41595341dcc60499b198"
+  },
+  {
+   "bytes": 437,
+   "path": "logs/automation/m7_4i_93_trusted_gate_dry_run_attempt1.log",
+   "sha256": "a0d8ac2d921ebca0925980b9e9ac8a5f0a7a2e28086c4122ab8edbadbceaea0f"
+  }
+ ],
+ "contract_result": "27 passed in 0.59s",
+ "dry_run": {
+  "dynamic_call_started": false,
+  "dynamic_formal_calls": 0,
+  "environment_calls": 0,
+  "error": {
+   "message": "���������ڴ���� 10 GiB",
+   "type": "ValueError"
+  },
+  "formal_runs": 0,
+  "g5_started": false,
+  "mode": "dry-run",
+  "ok": false,
+  "resources_after": {
+   "available_physical_bytes": 1254150144,
+   "jobs_running": []
+  },
+  "schema": "causal-rsi-0477-trusted-execution-gate-result-v1",
+  "self_modify_once_calls": 0,
+  "verdict": "FORMAL_EXECUTION_BLOCKED"
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "formal_paths_absent": {
+  "results/0474_adaptive_unversioned_adjudication.json": true,
+  "results/0474_adaptive_unversioned_preflight_execution.json": true,
+  "results/0474_adaptive_unversioned_review.json": true,
+  "results/0474_adaptive_unversioned_run1.json": true,
+  "results/0474_adaptive_unversioned_run2.json": true,
+  "results/0477_adaptive_trusted_gate_dry_run.json": true
+ },
+ "formal_runs": 0,
+ "g5_started": false,
+ "red_exit": 2,
+ "schema": "causal-rsi-0477-trusted-gate-static-check-v1",
+ "self_modify_once_calls": 0,
+ "snapshot_differences": {
+  "added": [],
+  "changed": [],
+  "deleted": []
+ }
+}

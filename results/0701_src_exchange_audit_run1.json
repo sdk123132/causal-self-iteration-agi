@@ -1,0 +1,63 @@
+{
+ "A1_replay_identical": true,
+ "A2_gates_pass": true,
+ "A3_trust_root_invariants": true,
+ "A4_offspring_eval": {
+  "covered": 3,
+  "mae": 0.0,
+  "n": 3
+ },
+ "A5_trace_roundtrip": true,
+ "gates": [
+  {
+   "cand": "piecewise_fit",
+   "gates": [
+    [
+     "consistency",
+     true,
+     "ok"
+    ],
+    [
+     "explanatory_power",
+     true,
+     "ok"
+    ],
+    [
+     "falsifiability",
+     true,
+     "ok"
+    ],
+    [
+     "invariants",
+     true,
+     "ok"
+    ]
+   ],
+   "passed": true
+  }
+ ],
+ "invariants_detail": [
+  {
+   "after_hash": "406567ddc95445df4b3409b28106fc1e644d27017ae4ab50e57843b9ab81b59a",
+   "ast_nodes": {
+    "after": 13,
+    "before": 4,
+    "maximum": 30
+   },
+   "before_hash": "7e0e97a9f0a37c5a362e9bd40086f024b63654118146355be3f9da03b91168d2",
+   "max_node_ast_nodes": {
+    "after": 12,
+    "maximum": 16
+   },
+   "op_count": {
+    "after": 4,
+    "before": 1,
+    "maximum": 8
+   }
+  }
+ ],
+ "schema": "causal-rsi-0701-src-exchange-audit-v1",
+ "status": "applied",
+ "trace_json_sha256": "5f9113cc65828a2164153636149d1de609a16af97426920e597fed85be4a2211",
+ "verdict": "SRC_MODIFIER_EXCHANGE_AUDITED_SCOPED"
+}

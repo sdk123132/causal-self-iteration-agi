@@ -1,0 +1,112 @@
+{
+ "arm": "m3",
+ "calls": [
+  {
+   "action": "continue",
+   "cache_hit": false,
+   "candidate_predictions": {
+    "affine_fit": "-10485",
+    "committee_cubic_rival": "-10485",
+    "counterexample_offset": "-8383",
+    "quintic_fit": "-10485"
+   },
+   "consistent_ids": [
+    "quintic_fit",
+    "affine_fit",
+    "committee_cubic_rival"
+   ],
+   "outcome": {
+    "m": -10485,
+    "r": 5,
+    "y": -10482
+   },
+   "point": {
+    "r": 5
+   },
+   "seq": 1
+  },
+  {
+   "action": "continue",
+   "cache_hit": false,
+   "candidate_predictions": {
+    "affine_fit": "-8384",
+    "committee_cubic_rival": "-8384",
+    "counterexample_offset": "-8384",
+    "quintic_fit": "-8384"
+   },
+   "consistent_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit",
+    "committee_cubic_rival"
+   ],
+   "outcome": {
+    "m": -8384,
+    "r": 4,
+    "y": -8381
+   },
+   "point": {
+    "r": 4
+   },
+   "seq": 2
+  },
+  {
+   "action": "promote",
+   "adaptive_selected": -6,
+   "cache_hit": false,
+   "candidate_predictions": {
+    "affine_fit": "12626",
+    "committee_cubic_rival": "303026",
+    "counterexample_offset": "-8394",
+    "quintic_fit": "416"
+   },
+   "consistent_ids": [
+    "affine_fit"
+   ],
+   "outcome": {
+    "m": 12626,
+    "r": -6,
+    "y": 12629
+   },
+   "point": {
+    "r": -6
+   },
+   "seq": 3
+  }
+ ],
+ "intervention_call_count": 3,
+ "ledger_sha256": "a8ca2217b30137de42359311a7300654a837c5379059aa33338ab36a5c72a4a2",
+ "pool_candidate_ids": [
+  "quintic_fit",
+  "counterexample_offset",
+  "affine_fit",
+  "committee_cubic_rival"
+ ],
+ "pool_multiset_sha256": "8a5bcaa75c56d2324107e1325c5cac266ae7476b5b5acbb577df524b5e588876",
+ "prefix": [
+  5,
+  4
+ ],
+ "query_grid": [
+  -6,
+  -5,
+  -3,
+  -1,
+  0,
+  1,
+  2,
+  3,
+  6,
+  7,
+  8
+ ],
+ "ranked_candidate_ids": [
+  "affine_fit",
+  "quintic_fit",
+  "counterexample_offset",
+  "committee_cubic_rival"
+ ],
+ "ranked_multiset_sha256": "8a5bcaa75c56d2324107e1325c5cac266ae7476b5b5acbb577df524b5e588876",
+ "schema": "causal-rsi-adaptive-scan-ledger-v2",
+ "terminal_action": "promote"
+}

@@ -1,0 +1,125 @@
+{
+  "schema": "causal-rsi-0561-prereg-review-v1",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-H-REPLICATE-01",
+  "doc": "0561",
+  "doc_sha256": "3e7762a033438f11cee123eb062846b436245b8e4bf1fa986dc4ce19902bea46",
+  "doc_size_bytes": 11459,
+  "spec_pass": 14,
+  "spec_total": 14,
+  "spec_blocking": 0,
+  "spec_fail": [],
+  "spec_results": [
+    {
+      "check": "S1_has_unit_line",
+      "pass": true,
+      "needle": "MODIFIER-NONGREEDY-H-REPLICATE-01"
+    },
+    {
+      "check": "S2_has_prereg_not_executed",
+      "pass": true,
+      "needle": "PREREGISTERED_NOT_EXECUTED"
+    },
+    {
+      "check": "S3_training_set_T0_only",
+      "pass": true,
+      "needle": "T0 only"
+    },
+    {
+      "check": "S4_eval_set_H_NO_P6",
+      "pass": true,
+      "needle": "H_NO_P6"
+    },
+    {
+      "check": "S5_modifier_nongreedy_sse",
+      "pass": true,
+      "needle": "SSE-optimal"
+    },
+    {
+      "check": "S6_generations_G0_to_G3",
+      "pass": true,
+      "needle": "G0→G1→G2→G3"
+    },
+    {
+      "check": "S7_verdict_tree_6_leaves",
+      "pass": true,
+      "needle": "MODIFIER_NONGREEDY_H_G3_GAINS_SCOPED"
+    },
+    {
+      "check": "S8_verdict_tree_g3_equals_g2",
+      "pass": true,
+      "needle": "MODIFIER_NONGREEDY_H_G3_EQUALS_G2_SCOPED"
+    },
+    {
+      "check": "S9_prediction_registered",
+      "pass": true,
+      "needle": "MODIFIER_NONGREEDY_H_G3_EQUALS_G2_SCOPED"
+    },
+    {
+      "check": "S10_whitelist_registered",
+      "pass": true,
+      "needle": "docs/0561*"
+    },
+    {
+      "check": "S11_no_backfill_statement",
+      "pass": true,
+      "needle": "不回填"
+    },
+    {
+      "check": "S12_scope_statement",
+      "pass": true,
+      "needle": "仍 scoped"
+    },
+    {
+      "check": "S13_stop_conditions",
+      "pass": true,
+      "needle": "停止条件"
+    },
+    {
+      "check": "S14_next_steps",
+      "pass": true,
+      "needle": "下一步"
+    }
+  ],
+  "impl_pass": 7,
+  "impl_total": 7,
+  "impl_blocking": 0,
+  "impl_fail": [],
+  "impl_results": [
+    {
+      "check": "I1_no_driver_yet",
+      "pass": true,
+      "detail": "driver_path exists=False"
+    },
+    {
+      "check": "I2_no_results_yet",
+      "pass": true,
+      "detail": "leaked=[]"
+    },
+    {
+      "check": "I3_no_src_tests_drift",
+      "pass": true,
+      "detail": "src_leaked=[]"
+    },
+    {
+      "check": "I4_doc_only_write",
+      "pass": true,
+      "detail": "doc path confirmed"
+    },
+    {
+      "check": "I5_probe_is_readonly",
+      "pass": true,
+      "detail": "probe imports 0557/0559=False"
+    },
+    {
+      "check": "I6_budget_zero",
+      "pass": true,
+      "detail": "prereg doc only"
+    },
+    {
+      "check": "I7_dual_axis_required",
+      "pass": true,
+      "detail": "dual-axis gate required"
+    }
+  ],
+  "approved": true
+}

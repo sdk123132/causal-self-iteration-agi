@@ -1,0 +1,111 @@
+{
+  "schema": "causal-rsi-0596-prereg-review-v1",
+  "doc_sha256": "727666853de867b1245437bf66c8adf6db72bac951bad105da6cf54637c8235f",
+  "doc_size": 7004,
+  "checks": [
+    {
+      "name": "S1_doc_exists",
+      "pass": true,
+      "detail": "doc_size=7004"
+    },
+    {
+      "name": "S2_MANY1_pt3_Q4",
+      "pass": true,
+      "detail": "pt3=['Q4']"
+    },
+    {
+      "name": "S3_MANY1_pt5_S",
+      "pass": true,
+      "detail": "pt5=['S']"
+    },
+    {
+      "name": "S4_MANY1_pt4_none",
+      "pass": true,
+      "detail": "pt4=[]"
+    },
+    {
+      "name": "S5_SSE3_lt_SSE4",
+      "pass": true,
+      "detail": "SSE@3=575572/9 @4=25528057/4"
+    },
+    {
+      "name": "S6_MANY1_fi2_neg",
+      "pass": true,
+      "detail": "fi2=-0.032831"
+    },
+    {
+      "name": "S7_MANY2_scaled",
+      "pass": true,
+      "detail": "MANY2=(2,-1,5/3)"
+    },
+    {
+      "name": "S8_param_isolated",
+      "pass": true,
+      "detail": "overlap=[]"
+    },
+    {
+      "name": "S9_five_leaves",
+      "pass": true,
+      "detail": "doc has L1..L5"
+    },
+    {
+      "name": "S10_prediction_L1",
+      "pass": true,
+      "detail": "prediction=L1"
+    },
+    {
+      "name": "I1_base_six_families",
+      "pass": true,
+      "detail": "existing=8"
+    },
+    {
+      "name": "I2_replace_OP6",
+      "pass": true,
+      "detail": "OP6 replaced"
+    },
+    {
+      "name": "I3_mechanism_reuse",
+      "pass": true,
+      "detail": "mechanism reuse stated"
+    },
+    {
+      "name": "I4_gen_chain",
+      "pass": true,
+      "detail": "chain stated"
+    },
+    {
+      "name": "I5_zero_src_changes",
+      "pass": true,
+      "detail": "zero src changes stated"
+    },
+    {
+      "name": "I6_boundary",
+      "pass": true,
+      "detail": "boundary stated"
+    },
+    {
+      "name": "I7_F_criteria",
+      "pass": true,
+      "detail": "F1..F5 frozen"
+    },
+    {
+      "name": "I8_doc_sha256",
+      "pass": true,
+      "detail": "sha256=727666853de867b1..."
+    },
+    {
+      "name": "I9_adjudicator_planned",
+      "pass": true,
+      "detail": "adjudicator planned"
+    },
+    {
+      "name": "I10_formal_run_planned",
+      "pass": true,
+      "detail": "0597 planned"
+    }
+  ],
+  "blocking": 0,
+  "non_blocking": 0,
+  "approved": true,
+  "reviewers": 2
+}

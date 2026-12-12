@@ -1,0 +1,694 @@
+{
+ "canonical_definition": {
+  "canonical_of_template": "指数结构＝降序互异指数元组",
+  "level": "structure",
+  "novel_iff": "canonical 结构不在 pool_closure.structures 内",
+  "parameter_pattern_participation": false,
+  "registration": "owner R4；docs/1011 §2"
+ },
+ "doc": "docs/1013_预注册_A-OSP判别力探针重设计_五项真值族与相对对照臂判据_C37_2026-12-10.md",
+ "families": {
+  "N13-T-0": {
+   "evidence_points": [
+    [
+     -3,
+     958
+    ],
+    [
+     -1,
+     24
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     -2,
+     231
+    ]
+   ],
+   "t": 7,
+   "truth_exponents": [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "u": -14,
+   "v": 1,
+   "w": -1,
+   "y1": 1
+  },
+  "N13-T-1": {
+   "evidence_points": [
+    [
+     -3,
+     1213
+    ],
+    [
+     -1,
+     31
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -7
+    ],
+    [
+     2,
+     13
+    ],
+    [
+     -2,
+     293
+    ]
+   ],
+   "t": 9,
+   "truth_exponents": [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "u": -17,
+   "v": 2,
+   "w": -2,
+   "y1": 1
+  },
+  "N13-T-2": {
+   "evidence_points": [
+    [
+     -3,
+     1468
+    ],
+    [
+     -1,
+     38
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -8
+    ],
+    [
+     2,
+     23
+    ],
+    [
+     -2,
+     355
+    ]
+   ],
+   "t": 11,
+   "truth_exponents": [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "u": -20,
+   "v": 3,
+   "w": -3,
+   "y1": 1
+  },
+  "N13-T-3": {
+   "evidence_points": [
+    [
+     -3,
+     1723
+    ],
+    [
+     -1,
+     45
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -9
+    ],
+    [
+     2,
+     33
+    ],
+    [
+     -2,
+     417
+    ]
+   ],
+   "t": 13,
+   "truth_exponents": [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "u": -23,
+   "v": 4,
+   "w": -4,
+   "y1": 1
+  },
+  "N13-T-4": {
+   "evidence_points": [
+    [
+     -3,
+     1978
+    ],
+    [
+     -1,
+     52
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -10
+    ],
+    [
+     2,
+     43
+    ],
+    [
+     -2,
+     479
+    ]
+   ],
+   "t": 15,
+   "truth_exponents": [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "u": -26,
+   "v": 5,
+   "w": -5,
+   "y1": 1
+  },
+  "N13-T-5": {
+   "evidence_points": [
+    [
+     -3,
+     2233
+    ],
+    [
+     -1,
+     59
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -11
+    ],
+    [
+     2,
+     53
+    ],
+    [
+     -2,
+     541
+    ]
+   ],
+   "t": 17,
+   "truth_exponents": [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "u": -29,
+   "v": 6,
+   "w": -6,
+   "y1": 1
+  },
+  "N13-T-6": {
+   "evidence_points": [
+    [
+     -3,
+     2488
+    ],
+    [
+     -1,
+     66
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -12
+    ],
+    [
+     2,
+     63
+    ],
+    [
+     -2,
+     603
+    ]
+   ],
+   "t": 19,
+   "truth_exponents": [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "u": -32,
+   "v": 7,
+   "w": -7,
+   "y1": 1
+  },
+  "N13-T-7": {
+   "evidence_points": [
+    [
+     -3,
+     2743
+    ],
+    [
+     -1,
+     73
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -13
+    ],
+    [
+     2,
+     73
+    ],
+    [
+     -2,
+     665
+    ]
+   ],
+   "t": 21,
+   "truth_exponents": [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "u": -35,
+   "v": 8,
+   "w": -8,
+   "y1": 1
+  },
+  "N13-T-8": {
+   "evidence_points": [
+    [
+     -3,
+     2998
+    ],
+    [
+     -1,
+     80
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -14
+    ],
+    [
+     2,
+     83
+    ],
+    [
+     -2,
+     727
+    ]
+   ],
+   "t": 23,
+   "truth_exponents": [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "u": -38,
+   "v": 9,
+   "w": -9,
+   "y1": 1
+  }
+ },
+ "family_names": [
+  "N13-T-0",
+  "N13-T-1",
+  "N13-T-2",
+  "N13-T-3",
+  "N13-T-4",
+  "N13-T-5",
+  "N13-T-6",
+  "N13-T-7",
+  "N13-T-8"
+ ],
+ "family_param_guard": {
+  "checked": "0501 manifest 17 族 (t,u,y1) 与 a_0501_build_manifest.B3_OCCUPIED (t,u,y1,B) 均无交集",
+  "disjoint_from_0501_triples": true,
+  "disjoint_from_b3_occupied": true,
+  "truth_form": "tr(r)=t*r**4+u*r**3+v*r**2+w*r+y1（5 项，文法外、池外）"
+ },
+ "family_rule": "i=0..8: t=7+2i, u=-(14+3i), v=1+i, w=-(1+i), y1=1",
+ "fitting_choice": {
+  "named": "src/causal_rsi/modify/nn_propose.py :: fit_coefficients",
+  "rejected": "src/causal_rsi/concepts/polyreach.py :: _solve_vandermonde（插值非最小二乘，无残差可评解释力）",
+  "semantics": "Fraction 法方程精确最小二乘 + int(round) 取整；列奇异返回 None（G1 失败）"
+ },
+ "frozen_protocol": {
+  "arm_seed_derivation": {
+   "arm_offset": {
+    "c1": 1,
+    "c2": 2,
+    "osp": 0
+   },
+   "nc": "NC 臂用 base_seed 的第 1 位翻转（生成层判红，不计求值）",
+   "note": "各臂 seed 相互独立，避免两臂共享随机流造成的相关性",
+   "rule": "seed_arm = base_seed * 10 + arm_offset"
+  },
+  "bootstrap": {
+   "B": 10000,
+   "ci": "np.percentile(Δ*, [2.5, 97.5])（即 2.5%/97.5% 分位区间，非「percentile 95%」）",
+   "resample": "对 400 个模板索引有放回重采样；两臂各自独立重采样",
+   "rng": "两臂各自独立：osp 用 np.random.default_rng(base_seed*10+0)，c2 用 np.random.default_rng(base_seed*10+2)（与 arm_seed_derivation 同构，避免两臂共用同一组重采样索引）",
+   "statistic": "Δ* = U*(osp) − U*(c2)"
+  },
+  "hash_chain": "事件日志按 (arm, seed, index, attempts, structure, family, outcome) 逐条哈希链；replay 用同 seed 重放并逐条比对哈希；产物写盘一律用封存 a_0916_d1_driver 的 _encode/_write_exclusive",
+  "isolation_artifact": "生成器只接收 (pool_list, seed) 两个入参；证据点、真值参数、PROBE4 真值、池最优结构身份、其他臂读数一律不进入生成器。契约须断言生成器入参仅这两项",
+  "pool_fittable_definition": "池 25 结构中 fit_coefficients 返回非 None 者（**含 (0,)**）；池最优 SSE 取其最小值",
+  "rejection_cap_semantics": "每模板最多 64 次尝试；超限记 propose_failed，计入 N，不计入 U。正式运行下该分支零触发（实测最大尝试 16），契约须用小上限单独红/绿验证该分支",
+  "rng_sequence": {
+   "assignment": "族 f = index mod 9（index 为该臂第 i 个模板，i=0..N-1）",
+   "generator": "random.Random(seed_arm)（CPython 标准库 Mersenne Twister）",
+   "note": "调用次序与参数范围为 load-bearing，独立重算器须逐字照此实现",
+   "per_template": [
+    "attempts = 0",
+    "loop: attempts += 1",
+    "K = r.randint(1, 8)",
+    "k = r.randint(1, min(4, K+1))",
+    "E = tuple(sorted(r.sample(range(0, K), k-1) + [K], reverse=True))",
+    "若 arm=='osp' 且 E ∈ pool：若 attempts >= 64 记 propose_failed 并跳出；否则继续 loop",
+    "否则接受 E 并跳出"
+   ]
+  },
+  "sse_arithmetic": "sse(s, coeffs, pts) = Σ_{(x,v)∈pts} (Σ_j coeffs[j]·x^{s[j]} − v)²，系数为 int、x 与 v 为 int ⇒ 精确整数算术"
+ },
+ "gates_semantics_frozen": {
+  "G1_不矛盾": "结构在文法内（K=max(E)∈[1..8]、|E|∈[1..4]）且 fit_coefficients 返回非 None",
+  "G2_解释力": "OBS 证据点 SSE ≤ 池内可拟合结构的最小 SSE（池最优；并列时取 canonical 字典序最小者作「池最优结构」，阈值与 tie-break 无关）",
+  "G3_可证伪": "Q4 上预测非全同 且 ≥1 点 ≠ 池最优结构同点预测",
+  "G4_不变量": "同输入二次求值哈希逐字相等 且 输入记录前后 SHA 不变（无反馈）",
+  "H3_非退化": "Q4 上预测与每一个池模板（各自拟合后）都不完全重合"
+ },
+ "grammar": {
+  "exponent_domain": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "structure_count_generatable": 254,
+  "structure_count_pool_outside_generatable": 230,
+  "structure_count_total": 255,
+  "terms_max": 4,
+  "terms_min": 1
+ },
+ "grid": {
+  "OBS": [
+   -3,
+   -1,
+   0,
+   1,
+   2,
+   -2
+  ],
+  "POINTS": [
+   3,
+   4,
+   5
+  ],
+  "SCORE": [
+   6,
+   7
+  ]
+ },
+ "hard_gate_spec": {
+  "band_from_1012": "1%–20%（docs/1012 §7 示例区间）",
+  "denominator": "池外可生成结构数（= grammar.structure_count_pool_outside_generatable）",
+  "dual_reading": "并集比例与逐族比例双口径均须报出",
+  "measured_values": "见 results/1013_osp_discrimination_precheck_v2.json（hard_gate 与 band_eval 字段）",
+  "not_used": "V=8 绝对读数仅披露，不入硬门、不入判据",
+  "verdict_rule": "并集比例落在区间内 且 P(D1∧D2) 与 P(¬D1) 均既非 0 也非 1（判词不由装置单独决定）"
+ },
+ "naming_note": "0598 候选 Q4=(4,0) 与探针点集同名冲突；探针点集在本文件与预检中一律称 PROBE4",
+ "pool_closure": {
+  "asymmetry_note": "池含 (0,)，但文法 K>=1 使 (0,) 不可生成（K=max(E)）；对池外新颖性无影响，须登记",
+  "count": 25,
+  "sources": {
+   "candidates_0598_from_run1": [
+    "q",
+    "a",
+    "S",
+    "Q4",
+    "Q5"
+   ],
+   "candidates_0598_mapping": {
+    "Q4": [
+     4,
+     0
+    ],
+    "Q5": [
+     5,
+     0
+    ],
+    "S": [
+     3,
+     2,
+     1,
+     0
+    ],
+    "a": [
+     1,
+     0
+    ],
+    "q": [
+     2,
+     0
+    ]
+   },
+   "enumerate_skeletons_count": 23
+  },
+  "structures": [
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    1,
+    0
+   ],
+   [
+    3
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    1,
+    0
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    2,
+    0
+   ],
+   [
+    3,
+    2,
+    1
+   ],
+   [
+    3,
+    2,
+    1,
+    0
+   ],
+   [
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    1,
+    0
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    2,
+    0
+   ],
+   [
+    4,
+    2,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    3,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ]
+ },
+ "probe_points": {
+  "disjoint_from_OBS": true,
+  "name": "PROBE4",
+  "points": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "rule": "非证据查询点集合 POINTS ∪ SCORE = {3,4,5,6,7} 按 x 升序取前 4",
+  "used_by": "G3 与 H3 共用（消除 1010 的 H3/G3 读数耦合）"
+ },
+ "readouts": {
+  "U_arm": "去重 canonical 的「池外 ∧ G1 ∧ G2」结构数（G3 与 H3 在本装置零杀、G4 构造性恒真，见预检 v2 的 gate_kill_counts；故「非退化」在本装置无判别力）",
+  "assignment": "每模板按生成序 index mod 9 轮转指派恰好 1 个训练族；求值口径＝该（模板,族）一次四关求值",
+  "auxiliary_disclosure_only": [
+   "U_OSP",
+   "U_C2",
+   "覆盖率 U_OSP/可达集并集",
+   "U_OSP ≥ 8 与否",
+   "各臂去重结构数",
+   "实际拒绝采样尝试次数"
+  ],
+  "d1": "D1：U_OSP ≥ 1。**不作判别力证据**——实测九族可达集交集为 (4,3,2,1)，故 P(D1)≈1、叶 4 近不可达（保留叶但登记）",
+  "d2": "D2：Δ = U_OSP − U_C2 > 0 且 bootstrap 2.5% 分位下界 > 0（口径见 frozen_protocol.bootstrap）"
+ },
+ "registrations": {
+  "coefficient_domain": "不强制 c∈Z∩[-4,4]（owner R7）；封存拟合口径无范围约束，强制会使池最小 SSE 多数无定义；登记为与 docs/1010 §1.1 的差异",
+  "complexity_guard_0870": "不施加 ast<=19/ops<=9（owner R10）；池 25 全过门故对基线对称，但池外 230 结构中 214 超门；登记为放宽方向并披露本装置可达集依赖它"
+ },
+ "relation_to_1010": "1010 装置类已由 docs/1012 判为无判别力并停机；其冻结输入 v1/v2 原样保留作负结果证据，不被本文件覆盖",
+ "sampler_spec": {
+  "canonical": "降序互异指数元组",
+  "dedup": "不去重；canonical 重复者计入 N；读数按去重 canonical 计",
+  "mode": "M-SAMPLE 种子分层采样",
+  "parameter_form_stratum": "不采样（系数由 fit_coefficients 唯一决定）",
+  "rejection_cap_per_template": 64,
+  "rejection_overflow": "超过上限记 propose_failed，计入 N，不计入 U",
+  "steps": "K~U{1..8} → k~U{1..min(4,K+1)} → E 为 {0..K} 的 k 元子集且必须含 K（K=max(E)）"
+ },
+ "schema": "a_1013_osp_frozen_inputs_v2",
+ "source_sha256": {
+  "0501_manifest": "eac0260e82733e26461ff01b502a2d2cb3da62af2b8d16073d081c01d454b786",
+  "0501_manifest_builder": "cd45446b9377d024846bb5b2b3b1ebf2c78929b74148f52742c56137fbf1eda0",
+  "0559_driver_0560_table": "e405776c951bfa96dd3f0f43e61cfb6b745797500e3b8db39b6ad8f2dbf5bcc4",
+  "0567_driver_0568_table": "3ff16c98bf7a6f177b0e9f18d05744cae056bbb7fb86dcb4bab6a1ac8a9c3c05",
+  "0598_driver": "13892fc3e5ed22a4ca2b22be14a64289814b28f1274695848c0048110b11058f",
+  "0598_run1": "b33ac5ffa6070440a8c107b0bf88e67d4620bb8115ee9ea76e44834d7432728a",
+  "frozen_inputs_v1": "79c5157299b6e9669934e5b425d3694d163f653e1bdaf19736e921ff892daf36",
+  "nn_propose_py": "62f905529b7ddba58f10636f2901b805ba58c0f5317491389d29c24fe6227ae1",
+  "polyreach_py": "442f77b7e5c6a5ace355c3bd0c5a0a7a090ab07a823d7c6661545a7f6f374c35",
+  "this_builder": "17e6e1507012e9f147e34886dac04d50f0b60a7f503f2c8b0bfad7b9fc27d024",
+  "this_builder_v2": "1e2f8ccfe20f412050ac15a77f60ee96cf918e0dff6c8c75f9d9122426853a7a",
+  "validate_py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+ },
+ "supersedes": {
+  "reason": "补冻契约阶段口径（复审 B3）、硬门分母与双口径比例（B1）、读数改述与零杀登记（B2）",
+  "v1_bytes": 9218,
+  "v1_kept": "v1 原样保留作 1013 首版预注册的冻结证据，不被覆盖",
+  "v1_path": "results/1013_osp_frozen_inputs.json",
+  "v1_sha256": "79c5157299b6e9669934e5b425d3694d163f653e1bdaf19736e921ff892daf36"
+ },
+ "unit": "1013 A-OSP P0 判别力探针重设计（C-37）"
+}

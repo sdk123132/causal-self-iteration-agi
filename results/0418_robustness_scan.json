@@ -1,0 +1,125 @@
+{
+ "scan_a": {
+  "non_root": {
+   "(-1, 3)": {
+    "first": "reduced_quartic_fit",
+    "picked_truth": true
+   },
+   "(2, 4)": {
+    "first": "quadratic_fit",
+    "picked_truth": false
+   },
+   "(4, 5)": {
+    "first": "slope_anchored_cubic_fit",
+    "picked_truth": false
+   },
+   "(5, 6)": {
+    "first": "reduced_quartic_fit",
+    "picked_truth": true
+   },
+   "(6, 7)": {
+    "first": "reduced_quartic_fit",
+    "picked_truth": true
+   },
+   "(7, 8)": {
+    "first": "reduced_quartic_fit",
+    "picked_truth": true
+   }
+  },
+  "pass": false,
+  "root": {
+   "(-2, 3)": {
+    "order": [
+     "slope_anchored_cubic_fit",
+     "reduced_quartic_fit",
+     "quadratic_fit",
+     "counterexample_offset",
+     "affine_fit"
+    ],
+    "order_preserved": true
+   },
+   "(-2, 4)": {
+    "order": [
+     "slope_anchored_cubic_fit",
+     "reduced_quartic_fit",
+     "quadratic_fit",
+     "counterexample_offset",
+     "affine_fit"
+    ],
+    "order_preserved": true
+   },
+   "(0, -2)": {
+    "order": [
+     "quadratic_fit",
+     "affine_fit",
+     "slope_anchored_cubic_fit",
+     "reduced_quartic_fit",
+     "counterexample_offset"
+    ],
+    "order_preserved": false
+   },
+   "(0, 3)": {
+    "order": [
+     "quadratic_fit",
+     "affine_fit",
+     "slope_anchored_cubic_fit",
+     "reduced_quartic_fit",
+     "counterexample_offset"
+    ],
+    "order_preserved": false
+   },
+   "(0, 4)": {
+    "order": [
+     "quadratic_fit",
+     "affine_fit",
+     "slope_anchored_cubic_fit",
+     "reduced_quartic_fit",
+     "counterexample_offset"
+    ],
+    "order_preserved": false
+   },
+   "(3, 4)": {
+    "order": [
+     "slope_anchored_cubic_fit",
+     "reduced_quartic_fit",
+     "quadratic_fit",
+     "counterexample_offset",
+     "affine_fit"
+    ],
+    "order_preserved": true
+   }
+  }
+ },
+ "scan_b_multivariable": {
+  "message": "multivariable propose 目标必须为 a*x1 + b*x2 仿射形状",
+  "note": "boundary finding: multivariable targets need multi-dimensional discrimination points; single-input points fail fast (honest)",
+  "outcome": "exception",
+  "pass": true,
+  "type": "ValueError"
+ },
+ "scan_b_v6": {
+  "order": [
+   "affine_fit",
+   "counterexample_offset"
+  ],
+  "pass": true,
+  "picked_truth": true
+ },
+ "scan_c": {
+  "deepening_M2": {
+   "expected_max": 2,
+   "interventions": 2
+  },
+  "depth2_quad_affine": {
+   "expected_max": 1,
+   "interventions": 1
+  },
+  "depth4_with_cubic": {
+   "expected_max": 2,
+   "interventions": 1
+  },
+  "pass": true
+ },
+ "schema": "causal-rsi-robustness-scan-v1",
+ "verdict": "ROBUSTNESS_FAIL_SCOPED"
+}

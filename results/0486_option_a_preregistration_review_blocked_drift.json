@@ -1,0 +1,119 @@
+{
+ "schema": "causal-rsi-0486-option-a-prereg-review-blocked-drift-v1",
+ "unit": "M7-4i.101",
+ "pipeline_shift": 79,
+ "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "verdict": "PREREG_REVIEW_BLOCKED",
+ "approved": false,
+ "implementation_approved": false,
+ "blocking": 6,
+ "non_blocking": 2,
+ "reviewers": 2,
+ "reviewer_axes": ["implementation", "specification"],
+ "doc": {
+  "path": "docs/0486_更正预注册_方案A函数面与锚点冲突闭合_2026-11-29.md",
+  "bytes": 15850,
+  "sha256": "0540f42a1471df893ff3f943c41a77b1c9d7b1cb4e17050fb7a54153b2a6f5ec"
+ },
+ "manifest": {
+  "path": "results/0486_option_a_preregistration_manifest.json",
+  "bytes": 58025,
+  "sha256": "78b341083208f11f07d885047a76d30b5242a790e72afff92c33ee3773c08d9e"
+ },
+ "builder": {
+  "path": "logs/automation/m7_4i_101_build_option_a_correction_manifest.py",
+  "bytes": 26645,
+  "sha256": "78b38b03f7131cab212a478534153d4f8a79ab74942c11e9aed1b340fc5b8d1b"
+ },
+ "mechanical_verification": {
+  "initial_no_write_rebuild_passed": true,
+  "initial_anchor_count": 112,
+  "initial_anchor_aggregate_sha256": "da6fb35b4ad8b99a089dd7d168e43f9a3fa2890717ce594b0c67d623e8471276",
+  "current_anchor_count": 112,
+  "current_anchor_aggregate_sha256": "c5f84276d5d10cc25bad37e0235160fb6ba680da74ce108f8f1b19664128c358",
+  "current_drift_count": 2,
+  "current_drift": [
+   {
+    "path": "automation.json",
+    "frozen": {"bytes": 11278, "sha256": "77839e856b520bc04b4e416362bd39d067689954bfcfaa3ef593cd43ce462c24"},
+    "current": {"bytes": 11337, "sha256": "7778f0cf81c170ffe74d1aeed3a134a65e9d1f87e2a4ccb84a54d166c732a383"}
+   },
+   {
+    "path": "docs/0485_更正预注册_方案A远程新鲜见证_2026-11-29.md",
+    "frozen": {"bytes": 15578, "sha256": "e0590f08c5a5b3d4e8c1d29490ddbab98a447a5dca8353445c74504e6e369707"},
+    "current": {"bytes": 17011, "sha256": "77f5464c7f47bb7f7dc509a643a73f2a9fba742e321481e59e7f6227c1a3e4f1"}
+   }
+  ]
+ },
+ "superseded_by": {
+  "doc": {
+   "path": "docs/0485_更正预注册_方案A远程新鲜见证_2026-11-29.md",
+   "bytes": 17011,
+   "sha256": "77f5464c7f47bb7f7dc509a643a73f2a9fba742e321481e59e7f6227c1a3e4f1"
+  },
+  "manifest": {
+   "path": "results/0485_option_a_preregistration_manifest_v4.json",
+   "bytes": 31453,
+   "sha256": "8ffbc384a7cbef381cf8cf4ae1374162ae6def423869f1ab40242b3844161748"
+  },
+  "review": {
+   "path": "results/0485_option_a_preregistration_review_v3.json",
+   "bytes": 1148,
+   "sha256": "0c417e3c14668a315d97f0f389b158bc7e9feb0051b1c99439e7a4dc7da82674"
+  },
+  "verdict": "PREREG_REVIEW_PASS",
+  "blocking": 0,
+  "non_blocking": 0,
+  "next_unit": "领取0486，按0485 v4实现方案A静态门/契约/读取器/状态侧档/派生执行器/唯一require_lock，先红后绿"
+ },
+ "concurrent_write_detected": {
+  "detected": true,
+  "lock_token_still_valid": true,
+  "files_changed_during_review": ["automation.json", "docs/0485_更正预注册_方案A远程新鲜见证_2026-11-29.md"],
+  "new_0485_versions_observed": ["v2", "v3", "v4", "review_v1", "review_v2", "review_v3"],
+  "action": "停止旧0486草案，不覆盖并发文件，不删除已写工件"
+ },
+ "axes": [
+  {
+   "axis": "specification",
+   "blocking": 6,
+   "non_blocking": 2,
+   "approved": false,
+   "findings": [
+    "B1 当前树重锚在复审快照中已失效，automation.json与0485文档继续变化。",
+    "B2 0486原位修改s100_exec/只读读取器/进程内seq与最新0485 v4独立wrapper/状态侧档/跨进程seq规格冲突。",
+    "B3 0486 §3.1仍把s100_exec.py列为字节不可变，§3.4又允许原位修改。",
+    "B4 candidate_manifest_schema与dry_run_witness_schema的exact_field_count仍为16/20，exact_fields已为19/22。",
+    "B2 schema path元数据仍指向0480历史路径，未映射到0487。",
+    "B6 0486/0487/0488/0489编号顺延未同步到最新AUTOMATION/automation/0485权威文件。",
+    "N1 adjudicate增量说明应改为相对run2增加run2的33个工件，adjudication是输出。",
+    "N2 automation控制面环境变量缺M772_LOCK_TOKEN。"
+   ]
+  },
+  {
+   "axis": "implementation",
+   "blocking": null,
+   "non_blocking": null,
+   "approved": false,
+   "status": "STOPPED_AFTER_SPEC_SUPERSESSION",
+   "findings": ["规格轴已发现6阻断且最新0485 v4通过，实现轴复审在完成前停止，避免继续审查过期草案。"]
+  }
+ ],
+ "dynamic_formal_calls": 0,
+ "self_modify_once_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "dry_runs": 0,
+ "pytest_runs": 0,
+ "full_pytest_runs": 0,
+ "g5_started": false,
+ "git_add_commit_push_allowed": false,
+ "hard_boundaries_touched": false,
+ "process_deviation": {
+  "heartbeat_gap_seconds": 791,
+  "limit_seconds": 300,
+  "lock_taken_over": false,
+  "note": "17:12:37至17:25:48心跳间隔791秒，超过300秒；token未被接管。"
+ },
+ "next_unit": "先复核0485 v4/review_v3与PROGRESS/auto-state/automation一致性；0486号已被本阻断草案占用，后续实现须由最新会话明确保留为阻断预注册并顺延至0487，或另号更正，不得覆盖/删除本草案。"
+}

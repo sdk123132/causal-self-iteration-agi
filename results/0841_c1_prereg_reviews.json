@@ -1,0 +1,72 @@
+{
+  "schema": "causal-rsi-0841-prereg-reviews-v1",
+  "unit": "0841 corrected by 0841 v2",
+  "created_on": "2026-12-04",
+  "execution_authorized": true,
+  "formal_training_executed_before_authorization": false,
+  "specification": {
+    "original_doc": "docs/0841_预注册_C1容量响应锚点新种子技术重跑_2026-12-04.md",
+    "original_sha256": "4b52e1c518ca3f92c3607600f5c3d06bfe22674eb2cdd9661ef532bdbe6dedec",
+    "corrected_doc": "docs/0841_更正预注册_v2_C1容量响应锚点新种子技术重跑_2026-12-04.md",
+    "corrected_sha256": "972f4f1d60b6191ccc98a771599b7d1879c2303a0c41e6934b8fa680e2bbec01",
+    "reviewer_id": "84a1342e-385a-4b3d-9381-74faec585c31",
+    "verdict": "SPEC_PASS",
+    "blocking": 0,
+    "nonblocking": 0
+  },
+  "implementation": {
+    "reviewer_id": "c705461a-9c29-4b8c-a588-ab5e090c4ffe",
+    "initial_verdict": "BLOCK",
+    "initial_blocking": 1,
+    "initial_nonblocking": 0,
+    "initial_blocker": "runner lacked a one-attempt guard and could overwrite selection evidence on a second invocation",
+    "final_verdict": "IMPLEMENTATION_PASS",
+    "final_blocking": 0,
+    "final_nonblocking": 0,
+    "files": {
+      "logs/automation/m8_0841_capacity_anchor_diagnostic.py": "6eac77d580fe2244d1179a0c175de5384666a9c3b61693204bb94cf10341772c",
+      "logs/automation/m8_0841_independent_recompute.py": "e0d5ba2eeb826e1467bf60bf33aa1295d9acc507220a1f3129364821bf86c7c5",
+      "logs/automation/m8_0841_sequential_runner.py": "0e6d802dd6de713c9a12cd07e7ea418a34cefde02cd99614b8a545760213bab0",
+      "tests/realdata/test_m8_0841_capacity_anchor.py": "91bfa56baf6b835e4b5ac3dff6ea17ae1e9b4a4d7454b76db52c1a389eb05b5f"
+    }
+  },
+  "targeted_tests": {
+    "files": [
+      "tests/realdata/test_m8_0841_capacity_anchor.py",
+      "tests/realdata/test_m8_0839_capacity_anchor.py",
+      "tests/realdata/test_m8_c1_raw_sequence_family.py"
+    ],
+    "passed": 54,
+    "failed": 0,
+    "primary_log": "logs/automation/m8_0841_targeted_tests_after_single_attempt_fix.log",
+    "primary_log_sha256": "63f9a91a3a8708a09c4d07c81a428bf6c1c25795ac6316f4788a53f7df03bb77",
+    "primary_log_seconds": 2.41,
+    "independent_reviewer_rerun_passed": 54,
+    "independent_reviewer_rerun_failed": 0,
+    "independent_reviewer_rerun_seconds": 2.38
+  },
+  "one_attempt_guard": {
+    "sentinel": "results/0841_c1_execution_attempt.sentinel",
+    "creation_mode": "exclusive open('x') before deadline, logs, subprocesses, or arm artifacts",
+    "second_invocation_return_code": 125,
+    "second_invocation_mutates_existing_files": false,
+    "success_and_failure_second_invocation_tests": true
+  },
+  "predecessor_incident": {
+    "unit": "0839/0840",
+    "selection_invalidated": true,
+    "reason": "external wrapper repaired after BASE selection was seen",
+    "result_review": "results/0839_c1_result_review.json",
+    "correction_doc": "docs/0840_审查补记_执行包装失效与回归收尾_2026-12-04.md"
+  },
+  "frozen_scope": {
+    "arms": ["BASE", "ANCHOR", "WIDE", "WIDE_ANCHOR"],
+    "train_seeds": [961001, 961002, 961003],
+    "selection_seeds": [961004, 961005],
+    "new_final_split": false,
+    "old_final_labels_read": false,
+    "selection_is_formal_C1_confirmation": false,
+    "fifth_arm_allowed": false,
+    "manual_or_automatic_retry_allowed": false
+  }
+}

@@ -1,0 +1,113 @@
+{
+ "approved": true,
+ "axes": {
+  "implementation": {
+   "approved": true,
+   "blocking": 0,
+   "findings": [],
+   "non_blocking": 0
+  },
+  "specification": {
+   "approved": true,
+   "blocking": 0,
+   "findings": [],
+   "non_blocking": 0
+  }
+ },
+ "blocking": 0,
+ "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "doc": {
+  "bytes": 13555,
+  "path": "docs/0488_更正预注册_方案A执行节点改PC_2026-12-01.md",
+  "sha256": "31199c428bb6d5f135cd860d26b9974ce3fff61c3732c66dedf8cf34eeef1afd"
+ },
+ "dry_runs": 0,
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "full_pytest_runs": 0,
+ "g5_started": false,
+ "git_add_commit_push_allowed": false,
+ "hard_boundaries_touched": false,
+ "implementation_approved": true,
+ "implementation_artifacts_created": 0,
+ "manifest": {
+  "bytes": 53986,
+  "path": "results/0488_option_a_pc_correction_preregistration_manifest.json",
+  "sha256": "bc87320a43821765f3a2ed5ebb3f9e80a99d4cf96c7978b533fd40ad65ce940e"
+ },
+ "mechanical_verification": {
+  "anchor_aggregate_sha256": "b583333e255ac7189e6a78bf6203222db66defee0e63fc5d8cd3bd44988d3fd1",
+  "anchor_count": 142,
+  "future_exact_paths_absent": 27,
+  "future_globs_absent": 8,
+  "preserved_0486_artifact_count": 4,
+  "preserved_0487_v1_artifact_count": 4,
+  "prior_0487_anchor_count": 140,
+  "review_schema_validated": true,
+  "src_count": 47,
+  "state_reconciliation_verified": true,
+  "trust_root_count": 9,
+  "verify_passed": true
+ },
+ "next_unit": "领取0489/M7-4i.107：按0485 v4＋0487 v4＋0488在Windows PC先写完整PC契约（新门/见证读取器/写入器/派生驱动均不存在，采exit2/0tests红态），再实现m7_4i_107静态链、候选封存、真实dry-run与双轴静态复审；0490正式review/preflight，0491动态执行；不得提前启动正式G5。",
+ "non_blocking": 0,
+ "pipeline_shift": 82,
+ "preserved_0487_v4": {
+  "builder": {
+   "bytes": 30001,
+   "path": "logs/automation/m7_4i_104_build_option_a_numbering_manifest_v4.py",
+   "sha256": "da08854a8e1021d7433343d83de1745b4350a8588c18656b05e56f6a2b6bebbf"
+  },
+  "doc": {
+   "bytes": 9456,
+   "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29_v4.md",
+   "sha256": "ead415e50d87fd33cf02e5931885968deff6a9162d40de6682a95f3b92d1d5bc"
+  },
+  "manifest": {
+   "bytes": 48499,
+   "path": "results/0487_option_a_implementation_preregistration_manifest_v4.json",
+   "sha256": "a26c91162eb697e2005ff316648c8bd9993a20eab0237a60e333c85ba236bd94"
+  },
+  "review": {
+   "bytes": 4596,
+   "path": "results/0487_option_a_implementation_preregistration_review_v4.json",
+   "sha256": "557d8c126c19cf364b229e3ec0b8a8de16876f1165135334018fa4e21e30eb51"
+  }
+ },
+ "prior_0487_binding": {
+  "doc": {
+   "bytes": 9456,
+   "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29_v4.md",
+   "sha256": "ead415e50d87fd33cf02e5931885968deff6a9162d40de6682a95f3b92d1d5bc"
+  },
+  "manifest": {
+   "bytes": 48499,
+   "path": "results/0487_option_a_implementation_preregistration_manifest_v4.json",
+   "sha256": "a26c91162eb697e2005ff316648c8bd9993a20eab0237a60e333c85ba236bd94"
+  },
+  "review": {
+   "bytes": 4596,
+   "path": "results/0487_option_a_implementation_preregistration_review_v4.json",
+   "sha256": "557d8c126c19cf364b229e3ec0b8a8de16876f1165135334018fa4e21e30eb51"
+  },
+  "review_approved": true,
+  "review_blocking": 0,
+  "review_doc_matches_actual": true,
+  "review_manifest_matches_actual": true,
+  "review_non_blocking": 0,
+  "review_reviewers": 2,
+  "review_schema": "causal-rsi-0487-option-a-implementation-prereg-review-v4",
+  "review_verdict": "PREREG_REVIEW_PASS"
+ },
+ "pytest_runs": 0,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0488-option-a-pc-correction-prereg-review-v1",
+ "self_modify_once_calls": 0,
+ "unit": "M7-4i.106",
+ "verdict": "PREREG_REVIEW_PASS"
+}

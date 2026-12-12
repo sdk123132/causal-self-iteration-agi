@@ -1,0 +1,46 @@
+{
+ "caliber": "one world per family, seed-101 b",
+ "rows": [
+  {
+   "candidate": "l2_2_4",
+   "closed_err": 32,
+   "covers": true,
+   "family": "A_three",
+   "inner_status": "no_valid_candidate",
+   "open_err": 0,
+   "open_status": "decomposed_applied",
+   "open_type": "ComposedTrace",
+   "reason": "history_coverage_regressed"
+  },
+  {
+   "closed_err": 4,
+   "family": "B_single_gap",
+   "inner_status": "no_valid_candidate",
+   "open_status": "no_valid_candidate",
+   "open_type": "ModificationTrace",
+   "reason": "history_coverage_regressed"
+  },
+  {
+   "closed_err": 62,
+   "family": "C_four",
+   "inner_status": "no_valid_candidate",
+   "open_status": "no_valid_candidate",
+   "open_type": "ModificationTrace",
+   "reason": "history_coverage_regressed"
+  },
+  {
+   "closed_err": 42,
+   "family": "D_two",
+   "inner_status": "no_valid_candidate",
+   "open_status": "no_valid_candidate",
+   "open_type": "ModificationTrace",
+   "reason": "history_coverage_regressed"
+  }
+ ],
+ "summary": {
+  "A_applied": true,
+  "B_type": "ModificationTrace",
+  "C_status": "no_valid_candidate",
+  "D_rejected": true
+ }
+}

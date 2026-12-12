@@ -1,0 +1,259 @@
+{
+ "absence_semantics": "B-1a 创建时点：8 个执行/结果路径全部缺席；不表示 B-1b 已获批准",
+ "anchor_count": 11,
+ "anchors": [
+  {
+   "bytes": 5732,
+   "path": "docs/0411_预注册_跨代正式电池_斜率锚定规则D系族M1M2双臂_2026-11-28.md",
+   "sha256": "d0ca016b7341ccd7a27cd146897fe1483cd286b97673e0dd73a54a1d1762e91e"
+  },
+  {
+   "bytes": 4496,
+   "path": "docs/0412_结果_跨代正式电池执行_跨代留出对照限定通过_2026-11-28.md",
+   "sha256": "5d2c1da1251a5574f7e494aeb59706bee1fcab26e98cc76b99dfcc90a44850ba"
+  },
+  {
+   "bytes": 3010,
+   "path": "docs/0414_预注册_跨代第二电池_D9-D12同规则_2026-11-28.md",
+   "sha256": "a943b46d205bff1972284d78da9356de1e166dfe9ff4842f332bb8ef388fc341"
+  },
+  {
+   "bytes": 3837,
+   "path": "docs/0415_结果_跨代第二电池执行_缺口1闭合_2026-11-28.md",
+   "sha256": "83fffad5ab77a7f6dcae6d7350f409c00944f36356f2198d40e213fae1938ede"
+  },
+  {
+   "bytes": 46560,
+   "path": "logs/automation/m7_4i_31_crossgen_driver.py",
+   "sha256": "cca525847e372fabb00b276083d2b3a0c80f697ed18a3cec04b358c598666ad1"
+  },
+  {
+   "bytes": 6098,
+   "path": "src/causal_rsi/modify/discriminate.py",
+   "sha256": "ef207a93da4a6bcb4928bd53152b58481d813a80029ef001f7e67a7841b366ba"
+  },
+  {
+   "bytes": 8689,
+   "path": "tests/modify/test_discriminate.py",
+   "sha256": "6fc1a6d874af877ea094d185f3e3b3f2b67f30184e7d3e27e0826f75f1e1ad3e"
+  },
+  {
+   "bytes": 16128,
+   "path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+   "sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873"
+  },
+  {
+   "bytes": 7754,
+   "path": "results/B_attribution_necessity_synthesis_v2.json",
+   "sha256": "61239efb0339c9478b7d7e54e1ead72cae9eb1e37062beb58a8e87bc0b61645b"
+  },
+  {
+   "bytes": 7083,
+   "path": "docs/B-1a_预注册_跨代等干预次数对照_2026-11-29.md",
+   "sha256": "126635b0e91df18a05daec743fa404c157b3023241bec17068d5fc17c2bb939a"
+  },
+  {
+   "bytes": 10473,
+   "path": "logs/automation/b_1a_build_preregistration_manifest.py",
+   "sha256": "d33ece4fed6b2f07b18749cdab6c6d2c0850016f45080da1949db3a1c8f86779"
+  }
+ ],
+ "approved": false,
+ "arms": [
+  {
+   "adaptive": false,
+   "id": "M1",
+   "interventions_per_family": 1,
+   "points": [
+    3
+   ],
+   "source": "discriminating_proposer(points=(3,4))"
+  },
+  {
+   "adaptive": true,
+   "id": "M2",
+   "interventions_per_family": "1-2",
+   "points": [
+    3,
+    5
+   ],
+   "source": "M1 source + iterative deepening wrapper"
+  },
+  {
+   "adaptive": false,
+   "id": "M1+",
+   "interventions_per_family": 2,
+   "points": [
+    3,
+    5
+   ],
+   "source": "M1 source + fixed second point 5"
+  }
+ ],
+ "baseline_driver": {
+  "bytes": 46560,
+  "path": "logs/automation/m7_4i_31_crossgen_driver.py",
+  "sha256": "cca525847e372fabb00b276083d2b3a0c80f697ed18a3cec04b358c598666ad1"
+ },
+ "budget": {
+  "env_calls": 32,
+  "from_json_calls": 0,
+  "modify_calls": 12,
+  "replay_calls": 12
+ },
+ "builder": {
+  "bytes": 10473,
+  "path": "logs/automation/b_1a_build_preregistration_manifest.py",
+  "sha256": "d33ece4fed6b2f07b18749cdab6c6d2c0850016f45080da1949db3a1c8f86779"
+ },
+ "charter": "00_CHARTER_B.md 4.2/6.2; A G4 crossgen attribution gap",
+ "counters": {
+  "dry_runs": 0,
+  "dynamic_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false,
+  "implementation_artifacts_created": 0,
+  "pytest_runs": 0
+ },
+ "criteria": {
+  "delta_A": "score_M1 - score_M1+ per family; positive = adding a discrimination point helps",
+  "delta_B": "score_M1+ - score_M2 per family; positive = M2 strategy better at equal intervention count",
+  "score_arithmetic": "exact Fraction",
+  "score_point": [
+   5,
+   6
+  ]
+ },
+ "date": "2026-11-29",
+ "doc": {
+  "bytes": 7083,
+  "path": "docs/B-1a_预注册_跨代等干预次数对照_2026-11-29.md",
+  "sha256": "126635b0e91df18a05daec743fa404c157b3023241bec17068d5fc17c2bb939a"
+ },
+ "downgrade_rule": "if STRATEGY_CONTRIBUTION_ZERO, 0412/0415 cross-generation wording must be downgraded to increased-discrimination-point gain; original verdicts unchanged, separate correction registration",
+ "fixture": {
+  "consistent_set": [
+   0,
+   -2,
+   3,
+   4
+  ],
+  "deepening_points": [
+   5,
+   4
+  ],
+  "diff": "Q4 - S = t*r*(r+2)*(r-3)*(r-4)",
+  "discrimination_points": [
+   3,
+   4
+  ],
+  "evidence_probes": [
+   3,
+   4
+  ],
+  "families": [
+   "D5",
+   "D6",
+   "D7",
+   "D8"
+  ],
+  "hash_source": "logs/automation/m7_4i_31_crossgen_driver.py",
+  "score_probes": [
+   5,
+   6
+  ],
+  "slope_anchored_cubic": "S = 5t*r^3 + 2t*r^2 + k*r + y1",
+  "truth": "Q4 = t*r^4 + y1",
+  "validation_config": {
+   "max_node_ast": 19,
+   "max_ops": 10,
+   "max_total_ast": 24
+  },
+  "wrong": "k*r + y1, k = -24t"
+ },
+ "future_paths": [
+  "logs/automation/b_1a_crossgen_equal_intervention_driver.py",
+  "results/B_1a_crossgen_equal_intervention_preflight.json",
+  "results/B_1a_crossgen_equal_intervention_run1.json",
+  "results/B_1a_crossgen_equal_intervention_run2.json",
+  "results/B_1a_crossgen_equal_intervention_adjudication.json",
+  "results/B_1a_crossgen_equal_intervention_run1_trace.json",
+  "results/B_1a_crossgen_equal_intervention_run1_replay_trace.json",
+  "results/B_1a_crossgen_equal_intervention_formal_review.json"
+ ],
+ "future_paths_absent": true,
+ "mutations": [
+  "M1_generation_bypass",
+  "M2_point5_tamper",
+  "M3_consistency_reverse",
+  "M4_m1plus_point5_blind_consume"
+ ],
+ "next_unit": "B-1a 双轴预注册复审 0/0/2/true 后领取 B-1b：派生三臂驱动、先红后绿、S100 双跑与裁决；不得启动 G5a/G5b",
+ "open_gap": "G4_CROSSGEN_ATTRIBUTION_OPEN",
+ "resource_gate": {
+  "abort_celsius": 46,
+  "available_physical_floor_bytes": 6442450944,
+  "fan_pwm": 255,
+  "jobs_must_be_empty": true,
+  "local_pc_experiments_allowed": false,
+  "max_new_physical_memory_bytes": 6442450944,
+  "min_fan_rpm": 1000,
+  "remote_auto_research_allowed": false,
+  "stop_must_be_absent": true,
+  "warn_celsius": 44
+ },
+ "runtime_checks": [
+  "G1_trust_roots",
+  "G2_mechanism",
+  "G3_multiset",
+  "G4_point_policy",
+  "G5_replay",
+  "G6_binding_restore",
+  "G7_evaluator_sanity",
+  "G8_arm_executed",
+  "G9_budget",
+  "G10_intervention_ledger"
+ ],
+ "schema": "causal-rsi-B-1a-crossgen-equal-intervention-preregistration-manifest-v1",
+ "source_binding": {
+  "integration_manifest": {
+   "bytes": 16128,
+   "path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+   "sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873"
+  },
+  "src_count": 47,
+  "src_discriminate": {
+   "bytes": 6098,
+   "path": "src/causal_rsi/modify/discriminate.py",
+   "sha256": "ef207a93da4a6bcb4928bd53152b58481d813a80029ef001f7e67a7841b366ba"
+  },
+  "tests_discriminate": {
+   "bytes": 8689,
+   "path": "tests/modify/test_discriminate.py",
+   "sha256": "6fc1a6d874af877ea094d185f3e3b3f2b67f30184e7d3e27e0826f75f1e1ad3e"
+  },
+  "trust_root_count": 9
+ },
+ "status": "PREREGISTERED_NOT_EXECUTED",
+ "unit": "B-1a",
+ "upstream_b1_v2": {
+  "bytes": 7754,
+  "path": "results/B_attribution_necessity_synthesis_v2.json",
+  "sha256": "61239efb0339c9478b7d7e54e1ead72cae9eb1e37062beb58a8e87bc0b61645b"
+ },
+ "verdict": "PREREG_REVIEW_PENDING",
+ "verdict_tree": [
+  "APPARATUS_FAIL",
+  "STRATEGY_CONTRIBUTION_ZERO",
+  "STRATEGY_INDEPENDENT_GAIN",
+  "MIXED_STRATEGY_CONTRIBUTION",
+  "CROSSGEN_NEGATIVE_OR_MIXED"
+ ],
+ "verdict_tree_semantics": {
+  "APPARATUS_FAIL": "budget/check/mutation/dual-run failure; any delta_B <0; unexplained delta_A <0",
+  "CROSSGEN_NEGATIVE_OR_MIXED": "delta_A total <=0 or any delta_A <0",
+  "MIXED_STRATEGY_CONTRIBUTION": "delta_B nonzero in part of families; report per family",
+  "STRATEGY_CONTRIBUTION_ZERO": "delta_A all >=0 with at least one >0 and total >0; delta_B all zero and applied graphs identical",
+  "STRATEGY_INDEPENDENT_GAIN": "delta_A all >=0 with at least one >0 and total >0; delta_B all >=0 with at least one >0 and total >0"
+ }
+}

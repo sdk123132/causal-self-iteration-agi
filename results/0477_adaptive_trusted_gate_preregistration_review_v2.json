@@ -1,0 +1,73 @@
+{
+ "approved": false,
+ "axis_results": {
+  "implementation": {
+   "approved": false,
+   "blocking": 3,
+   "non_blocking": 0
+  },
+  "specification": {
+   "approved": false,
+   "blocking": 2,
+   "non_blocking": 0
+  }
+ },
+ "blocking": 5,
+ "decision": "v2 preserved; v3 must use versioned manifest, derive field_count from exact_fields, handle first-check absent preflight, and remove arm-level stop claim.",
+ "doc": {
+  "bytes": 20034,
+  "path": "docs/0477_更正预注册_外置受信执行门与终态后复审协议_2026-11-29_v2.md",
+  "sha256": "ca3b000bb1f14df41efc8c5a66872cb41e883b9dd34a6f0cd811cb892519843a"
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "findings": [
+  {
+   "axis": "implementation",
+   "id": "I1",
+   "issue": "First check cannot hold execution preflight handle before the file is created.",
+   "severity": "blocking"
+  },
+  {
+   "axis": "implementation",
+   "id": "I2",
+   "issue": "Sealed run_command executes all eight arms; post-call recheck cannot stop later arms.",
+   "severity": "blocking"
+  },
+  {
+   "axis": "implementation",
+   "id": "I3",
+   "issue": "Manifest exact_fields has 28 entries but field_count is 24.",
+   "severity": "blocking"
+  },
+  {
+   "axis": "specification",
+   "id": "S1",
+   "issue": "Manifest field_count conflicts with 28-field document.",
+   "severity": "blocking"
+  },
+  {
+   "axis": "specification",
+   "id": "S2",
+   "issue": "Document still binds preserved v1 manifest rather than v2.",
+   "severity": "blocking"
+  }
+ ],
+ "formal_runs": 0,
+ "g5_started": false,
+ "manifest": {
+  "bytes": 16337,
+  "path": "results/0477_adaptive_trusted_gate_preregistration_manifest_v2.json",
+  "sha256": "dd4d8555845cca0234b987d6c42d791d41edfe9ef4e49d2226298f762314ac8a"
+ },
+ "non_blocking": 0,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "revision": "v2",
+ "schema": "causal-rsi-0477-trusted-gate-preregistration-review-v1",
+ "self_modify_once_calls": 0,
+ "verdict": "PREREG_REVIEW_BLOCKED"
+}

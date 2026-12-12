@@ -1,0 +1,117 @@
+{
+  "schema": "sidequest-q3aff-verify-v1",
+  "note": "独立重算（不 import q3_afffirst_probe）；重算 skel-afffirst/skel-aff 两臂全字段。",
+  "result_file": "sidequest/results/q3_afffirst_s100_run1.json",
+  "fields_checked": 16,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "recomputed": {
+    "skel-afffirst": {
+      "level": "529/800",
+      "pool_has_truth": "683/800",
+      "n": 800,
+      "apply_n": 56,
+      "apply_bad": 5,
+      "apply_true": 35,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          35
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          2
+        ]
+      ],
+      "state_hash": "4f4610a33fe6f56a37bca2e8d32b02b6336e1c96124d36350dd24694d38e33d8"
+    },
+    "skel-aff": {
+      "level": "277/400",
+      "pool_has_truth": "93/100",
+      "n": 800,
+      "apply_n": 55,
+      "apply_bad": 6,
+      "apply_true": 43,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          43
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      ],
+      "state_hash": "f370b9af9b6e612ac91709a5b0acc3c7b472146ca41ffbeb54953125de2c1130"
+    }
+  }
+}

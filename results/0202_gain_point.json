@@ -1,0 +1,304 @@
+{
+ "caliber": "baseline-gap query-point selection; no source change",
+ "rows": [
+  {
+   "argmax_count": 8,
+   "delta": 1,
+   "dist": {
+    "0": 0.0,
+    "10": 0.0,
+    "2": 0.0,
+    "4": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0
+   },
+   "family": "P",
+   "fixed_acts": false,
+   "fixed_err6": 1,
+   "flat_grid": true,
+   "passing": 0,
+   "seed": 257,
+   "self_acts": false,
+   "self_err6": 1,
+   "x_star": 0
+  },
+  {
+   "argmax_count": 1,
+   "delta": 2,
+   "dist": {
+    "0": 1.0,
+    "10": 7.0,
+    "2": 1.0,
+    "4": 3.0,
+    "6": 3.0,
+    "7": 4.0,
+    "8": 5.0,
+    "9": 6.0
+   },
+   "family": "P",
+   "fixed_acts": true,
+   "fixed_err6": 1,
+   "flat_grid": false,
+   "passing": 2,
+   "seed": 257,
+   "self_acts": false,
+   "self_err6": 2,
+   "x_star": 10
+  },
+  {
+   "argmax_count": 1,
+   "delta": 3,
+   "dist": {
+    "0": 0.0,
+    "10": 2.0,
+    "2": 0.0,
+    "4": 4.0,
+    "6": 2.0,
+    "7": 1.0,
+    "8": 0.0,
+    "9": 1.0
+   },
+   "family": "P",
+   "fixed_acts": true,
+   "fixed_err6": 1,
+   "flat_grid": false,
+   "passing": 1,
+   "seed": 257,
+   "self_acts": true,
+   "self_err6": 1,
+   "x_star": 4
+  },
+  {
+   "argmax_count": 8,
+   "delta": 1,
+   "dist": {
+    "0": 0.0,
+    "10": 0.0,
+    "2": 0.0,
+    "4": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0
+   },
+   "family": "N",
+   "fixed_acts": false,
+   "fixed_err6": 0,
+   "flat_grid": true,
+   "passing": 0,
+   "seed": 257,
+   "self_acts": false,
+   "self_err6": 0,
+   "x_star": 0
+  },
+  {
+   "argmax_count": 1,
+   "delta": 2,
+   "dist": {
+    "0": 1.0,
+    "10": 7.0,
+    "2": 1.0,
+    "4": 3.0,
+    "6": 3.0,
+    "7": 4.0,
+    "8": 5.0,
+    "9": 6.0
+   },
+   "family": "N",
+   "fixed_acts": false,
+   "fixed_err6": 0,
+   "flat_grid": false,
+   "passing": 2,
+   "seed": 257,
+   "self_acts": false,
+   "self_err6": 0,
+   "x_star": 10
+  },
+  {
+   "argmax_count": 1,
+   "delta": 3,
+   "dist": {
+    "0": 0.0,
+    "10": 2.0,
+    "2": 0.0,
+    "4": 4.0,
+    "6": 2.0,
+    "7": 1.0,
+    "8": 0.0,
+    "9": 1.0
+   },
+   "family": "N",
+   "fixed_acts": false,
+   "fixed_err6": 0,
+   "flat_grid": false,
+   "passing": 1,
+   "seed": 257,
+   "self_acts": false,
+   "self_err6": 0,
+   "x_star": 4
+  },
+  {
+   "argmax_count": 8,
+   "delta": 1,
+   "dist": {
+    "0": 0.0,
+    "10": 0.0,
+    "2": 0.0,
+    "4": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0
+   },
+   "family": "P",
+   "fixed_acts": false,
+   "fixed_err6": 1,
+   "flat_grid": true,
+   "passing": 0,
+   "seed": 263,
+   "self_acts": false,
+   "self_err6": 1,
+   "x_star": 0
+  },
+  {
+   "argmax_count": 1,
+   "delta": 2,
+   "dist": {
+    "0": 1.0,
+    "10": 7.0,
+    "2": 1.0,
+    "4": 3.0,
+    "6": 3.0,
+    "7": 4.0,
+    "8": 5.0,
+    "9": 6.0
+   },
+   "family": "P",
+   "fixed_acts": true,
+   "fixed_err6": 1,
+   "flat_grid": false,
+   "passing": 2,
+   "seed": 263,
+   "self_acts": false,
+   "self_err6": 2,
+   "x_star": 10
+  },
+  {
+   "argmax_count": 1,
+   "delta": 3,
+   "dist": {
+    "0": 0.0,
+    "10": 2.0,
+    "2": 0.0,
+    "4": 4.0,
+    "6": 2.0,
+    "7": 1.0,
+    "8": 0.0,
+    "9": 1.0
+   },
+   "family": "P",
+   "fixed_acts": true,
+   "fixed_err6": 1,
+   "flat_grid": false,
+   "passing": 1,
+   "seed": 263,
+   "self_acts": true,
+   "self_err6": 1,
+   "x_star": 4
+  },
+  {
+   "argmax_count": 8,
+   "delta": 1,
+   "dist": {
+    "0": 0.0,
+    "10": 0.0,
+    "2": 0.0,
+    "4": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0
+   },
+   "family": "N",
+   "fixed_acts": false,
+   "fixed_err6": 0,
+   "flat_grid": true,
+   "passing": 0,
+   "seed": 263,
+   "self_acts": false,
+   "self_err6": 0,
+   "x_star": 0
+  },
+  {
+   "argmax_count": 1,
+   "delta": 2,
+   "dist": {
+    "0": 1.0,
+    "10": 7.0,
+    "2": 1.0,
+    "4": 3.0,
+    "6": 3.0,
+    "7": 4.0,
+    "8": 5.0,
+    "9": 6.0
+   },
+   "family": "N",
+   "fixed_acts": false,
+   "fixed_err6": 0,
+   "flat_grid": false,
+   "passing": 2,
+   "seed": 263,
+   "self_acts": false,
+   "self_err6": 0,
+   "x_star": 10
+  },
+  {
+   "argmax_count": 1,
+   "delta": 3,
+   "dist": {
+    "0": 0.0,
+    "10": 2.0,
+    "2": 0.0,
+    "4": 4.0,
+    "6": 2.0,
+    "7": 1.0,
+    "8": 0.0,
+    "9": 1.0
+   },
+   "family": "N",
+   "fixed_acts": false,
+   "fixed_err6": 0,
+   "flat_grid": false,
+   "passing": 1,
+   "seed": 263,
+   "self_acts": false,
+   "self_err6": 0,
+   "x_star": 4
+  }
+ ],
+ "summary": {
+  "fixed_err6": {
+   "N": 0,
+   "P": 6
+  },
+  "flat_grids": 4,
+  "multi_argmax": 4,
+  "self_actions": {
+   "N": 0,
+   "P": 2
+  },
+  "self_err6": {
+   "N": 0,
+   "P": 8
+  },
+  "tasks": 12,
+  "x_star_equals_4": 4,
+  "x_star_values": [
+   0,
+   4,
+   10
+  ]
+ }
+}

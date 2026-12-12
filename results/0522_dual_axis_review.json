@@ -1,0 +1,85 @@
+{
+  "schema": "causal-rsi-0522-dual-axis-review-v1",
+  "doc": "0522_预注册_G5a第三代复合G3树生长与正式双跑_2026-12-01.md",
+  "doc_sha256": "b035f1645676c04c165c53488b20b156f6144fdade643103829d63f6c88c83ea",
+  "checks": [
+    {
+      "check": "S1_starts_with_0522",
+      "ok": true,
+      "detail": "doc header"
+    },
+    {
+      "check": "S2_verdict_declared",
+      "ok": true,
+      "detail": "verdict declared"
+    },
+    {
+      "check": "S3_predicted_in_tree",
+      "ok": true,
+      "detail": "predicted verdict in tree"
+    },
+    {
+      "check": "S4_verdict_leaves",
+      "ok": true,
+      "detail": "all verdict leaves present"
+    },
+    {
+      "check": "S5_boundary",
+      "ok": true,
+      "detail": "boundary clauses"
+    },
+    {
+      "check": "I1_t2_count_3",
+      "ok": true,
+      "detail": "T2=['T2-P4-11', 'T2-P4-13', 'T2-P4-15']"
+    },
+    {
+      "check": "I2_h3_count_3",
+      "ok": true,
+      "detail": "H3=['H3-P5-30', 'H3-P5-40', 'H3-P5-50']"
+    },
+    {
+      "check": "I3_g3_tree_grown",
+      "ok": true,
+      "detail": "{\"leaf\": \"4\"}"
+    },
+    {
+      "check": "I4_g0_total",
+      "ok": true,
+      "detail": "G0=0"
+    },
+    {
+      "check": "I5_g1_total",
+      "ok": true,
+      "detail": "G1=0"
+    },
+    {
+      "check": "I6_g2_total",
+      "ok": true,
+      "detail": "G2=0"
+    },
+    {
+      "check": "I7_g3_total",
+      "ok": true,
+      "detail": "G3=0"
+    },
+    {
+      "check": "I8_two_generation_strict",
+      "ok": false,
+      "detail": "G0>G1>G2: False"
+    },
+    {
+      "check": "I9_three_generation_gain",
+      "ok": false,
+      "detail": "G2>G3: False"
+    },
+    {
+      "check": "I10_predicted_verdict",
+      "ok": true,
+      "detail": "predicted=APPARATUS_FAIL"
+    }
+  ],
+  "blocking": 0,
+  "non_blocking": 2,
+  "approved": true
+}

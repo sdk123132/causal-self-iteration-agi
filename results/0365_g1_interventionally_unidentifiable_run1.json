@@ -1,0 +1,92 @@
+{
+  "checks": {
+    "D1": true,
+    "D2": true,
+    "D3": true,
+    "D4": true,
+    "D5": true,
+    "D6": true,
+    "D7": true,
+    "D8": true,
+    "M1": true,
+    "M2": true,
+    "M3": true
+  },
+  "details": {
+    "active_edge_control": {
+      "candidate_id": "A",
+      "post_y_candidates": [
+        "A"
+      ],
+      "status": "adopted"
+    },
+    "adaptive": {
+      "action_history": [
+        {
+          "y": 1
+        }
+      ],
+      "actions_used": 1,
+      "final_candidates": [
+        "A",
+        "B"
+      ],
+      "real_cost": 1,
+      "status": "abstain"
+    },
+    "decision": {
+      "candidate_id": null,
+      "candidate_ids": [
+        "A",
+        "B"
+      ],
+      "reason": "observationally_or_interventionally_nonidentifiable",
+      "status": "abstain",
+      "trusted_graph_preserved": true
+    },
+    "edge_counts": {
+      "A": 3,
+      "B": 2,
+      "C": 3
+    },
+    "initial_choice": {
+      "y": 1
+    },
+    "initial_distinct_outcomes": [
+      1,
+      2,
+      1
+    ],
+    "mutations": {
+      "M1_zero_edge_activation_detected": true,
+      "M2_actual_candidate_id": null,
+      "M2_forced_tie_break_would_choose": "A",
+      "M3_starved_actions_used": 0,
+      "M3_starved_final_candidates": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "post_observation_candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "post_y_candidates": [
+      "A",
+      "B"
+    ],
+    "residual_choice": null,
+    "residual_distinct_outcomes": [
+      1,
+      1,
+      1
+    ],
+    "zero_budget_actions_used": 0
+  },
+  "schema": "causal-rsi-g1-unidentifiable-v1",
+  "scope": "人工三节点确定性装置；只证全冻结干预等价时弃权与正对照判别力",
+  "unit": "M7-5-G1-unidentifiable",
+  "verdict": "G1_UNIDENTIFIABLE_ABSTENTION_PASS_SCOPED"
+}

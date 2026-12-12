@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "budget": true,
+    "families": true,
+    "frozen_sha": true,
+    "generator_deterministic": true,
+    "generator_isolated_signature": true,
+    "generator_pool_outside": true,
+    "grammar_size": true,
+    "nc_changes_output": true,
+    "no_stop": true,
+    "pool_best_sse": true,
+    "pool_fittable_25": true,
+    "pool_size": true,
+    "probe4": true,
+    "rejection_overflow_branch": true,
+    "resource_gate": true,
+    "seeds": true,
+    "src_unchanged": true,
+    "t_crit": true
+  },
+  "eval_loops": 0,
+  "implementation": {
+    "driver_sha256": "8a4d0e501975a4c352f8b121929fb781e5e3fbc91a5138f277d5b1d84316e42b",
+    "frozen_inputs_sha256": "9887639d5b7c107785bde83a1a89dfdcf5fce9af72c9ff74c605d114ef899089",
+    "gate_script_sha256": "f467c824f0a048a7c6b92df8a185b1120944041f4fc1e93a3a1f128dc2521ab5"
+  },
+  "resource_gate": {
+    "cmd": [
+      "C:\\Users\\MR\\anaconda3\\python.exe",
+      "C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\scripts\\pc_resource_gate.py",
+      "--no-gpu"
+    ],
+    "returncode": 0,
+    "skipped": false,
+    "stderr": "",
+    "stdout": "{\n  \"now\": \"2026-12-11T16:00:58+08:00\",\n  \"thresholds\": {\n    \"min_mem_gib\": 3.0,\n    \"max_cpu_pct\": 70.0,\n    \"max_gpu_pct\": 80.0,\n    \"min_gpu_free_mib\": 2048\n  },\n  \"memory\": {\n    \"total_gib\": 31.22,\n    \"avail_gib\": 13.22,\n    \"load_pct\": 57,\n    \"commit_avail_gib\": 35.67\n  },\n  \"cpu_busy_pct\": 9.6,\n  \"gpus\": [],\n  \"checks\": {\n    \"mem_ok\": true,\n    \"cpu_ok\": true,\n    \"gpu_ok\": true,\n    \"gpu_skipped\": true\n  },\n  \"pass\": true\n}\n"
+  },
+  "schema": "a_1018_osp_precheck_v1",
+  "status": "OSP_P0_PRECHECK_PASS",
+  "unit": "1018 A-OSP D2 稳定性预注册（C-38）",
+  "verdict": "OSP_P0_PRECHECK_PASS"
+}

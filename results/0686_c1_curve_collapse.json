@@ -1,0 +1,91 @@
+{
+ "schema": "causal-rsi-0686-c1-curve-collapse-v1",
+ "seed": 71001,
+ "per_group": 40,
+ "groups": {
+  "seen|0": {
+   "n": 80,
+   "c1_argmax_hist": {
+    "constant": 1.0
+   },
+   "obs_argmax_hist": {
+    "linear": 0.9,
+    "tanh": 0.0625,
+    "quadratic": 0.0375
+   },
+   "c1_argmax_top_share": 1.0,
+   "c1_acc": 0.0,
+   "obs_acc": 0.5625,
+   "median_std_ratio": 0.0,
+   "median_corr": 0.0,
+   "median_c1_std": 0.0,
+   "median_true_std": 0.5727841031396999
+  },
+  "seen|8": {
+   "n": 80,
+   "c1_argmax_hist": {
+    "cubic": 0.1125,
+    "tanh": 0.3625,
+    "linear": 0.4875,
+    "quadratic": 0.0375
+   },
+   "obs_argmax_hist": {
+    "linear": 0.7625,
+    "tanh": 0.2375
+   },
+   "c1_argmax_top_share": 0.4875,
+   "c1_acc": 0.7,
+   "obs_acc": 0.7375,
+   "median_std_ratio": 0.9958629566983681,
+   "median_corr": 0.9996677866682151,
+   "median_c1_std": 0.5862670485359653,
+   "median_true_std": 0.5727841031396999
+  },
+  "heldout|0": {
+   "n": 80,
+   "c1_argmax_hist": {
+    "constant": 1.0
+   },
+   "obs_argmax_hist": {
+    "constant": 0.4625,
+    "tanh": 0.275,
+    "quadratic": 0.0375,
+    "linear": 0.2125,
+    "cubic": 0.0125
+   },
+   "c1_argmax_top_share": 1.0,
+   "c1_acc": 0.4625,
+   "obs_acc": 0.9375,
+   "median_std_ratio": 0.0,
+   "median_corr": 0.0,
+   "median_c1_std": 0.0,
+   "median_true_std": 1.425417905564077
+  },
+  "heldout|8": {
+   "n": 80,
+   "c1_argmax_hist": {
+    "cubic": 0.3875,
+    "constant": 0.3375,
+    "linear": 0.2375,
+    "quadratic": 0.025,
+    "tanh": 0.0125
+   },
+   "obs_argmax_hist": {
+    "constant": 0.4625,
+    "tanh": 0.325,
+    "linear": 0.2125
+   },
+   "c1_argmax_top_share": 0.3875,
+   "c1_acc": 0.5125,
+   "obs_acc": 1.0,
+   "median_std_ratio": 0.934499025147068,
+   "median_corr": 0.9798870731054379,
+   "median_c1_std": 1.4263908352541868,
+   "median_true_std": 1.425417905564077
+  }
+ },
+ "C1_collapse_topshare>=0.80": true,
+ "C2_flatten_stdratio<0.30": true,
+ "C3_median_corr_seen0": 0.0,
+ "verdict": "C1_CURVE_COLLAPSE_CONFIRMED"
+}

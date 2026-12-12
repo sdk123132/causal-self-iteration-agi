@@ -1,0 +1,8 @@
+{
+ "checks": 45,
+ "divergences": 0,
+ "reproduction_ok": true,
+ "schema": "causal-rsi-cleanroom-reproduction-v1",
+ "semantic_equivalence": true,
+ "verdict": "INDEPENDENT_IMPL_REPRODUCTION_PASS"
+}

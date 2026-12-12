@@ -1,0 +1,244 @@
+{
+  "schema": "sidequest-evidence-vs-aff-v1",
+  "note": "旁路：主线装置内证据升级 vs afffirst 对照；非主线门、非主线判词、不回填 D 层。",
+  "setup": {
+    "s0_hash": "0600253ecb209bb3a696cae97ae4ced2d1d7dd2229a2e1ee2a4cefee447f097c",
+    "base_level": "133/800",
+    "q3_block": [
+      7744,
+      7808
+    ],
+    "q1_block": [
+      7616,
+      7680
+    ],
+    "holdout": [
+      4864,
+      5664
+    ],
+    "steps": 64,
+    "k": 3,
+    "lambda": 1,
+    "arms": {
+      "Q3_none": {
+        "block": [
+          7744,
+          7808
+        ],
+        "schedule": "E3",
+        "rule": "lex"
+      },
+      "Q3_aff": {
+        "block": [
+          7744,
+          7808
+        ],
+        "schedule": "E3",
+        "rule": "afffirst"
+      },
+      "Q1_none": {
+        "block": [
+          7616,
+          7680
+        ],
+        "schedule": "E3",
+        "rule": "lex"
+      },
+      "Q3_up16": {
+        "block": [
+          7744,
+          7808
+        ],
+        "schedule": "up16",
+        "rule": "lex"
+      },
+      "Q3_up64": {
+        "block": [
+          7744,
+          7808
+        ],
+        "schedule": "E6",
+        "rule": "lex"
+      },
+      "Q1_up16": {
+        "block": [
+          7616,
+          7680
+        ],
+        "schedule": "up16",
+        "rule": "lex"
+      },
+      "Q1_up64": {
+        "block": [
+          7616,
+          7680
+        ],
+        "schedule": "E6",
+        "rule": "lex"
+      }
+    },
+    "variant_def": {
+      "E3": [
+        -2,
+        0,
+        1
+      ],
+      "E6": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    "seed_label": "E3 (fixed across variants, identical to mainline D18)",
+    "frozen_anchors": {
+      "Q3_none_hash": "154573acda01fdd57c97214033bf4e4dbcdbbfa48677fa92ea7b9cbfdb9c07bb",
+      "Q3_none_D": "11/800",
+      "Q1_none_hash": "3d5ae6470876cfd4c4efb0b1a9ce85ac019a94d2a229bc08e5e62e358ae256d1",
+      "base": "133/800"
+    }
+  },
+  "base": {
+    "level": "133/800",
+    "violations": 0
+  },
+  "cells": {
+    "Q3_none": {
+      "schedule": "E3",
+      "rule": "lex",
+      "block": [
+        7744,
+        7808
+      ],
+      "final_hash": "154573acda01fdd57c97214033bf4e4dbcdbbfa48677fa92ea7b9cbfdb9c07bb",
+      "D": "11/800",
+      "level": "9/50",
+      "apply_via": 786,
+      "applied_count": 58,
+      "w210": 40,
+      "w310": 1,
+      "w430": 13,
+      "measure_violations": 0
+    },
+    "Q3_aff": {
+      "schedule": "E3",
+      "rule": "afffirst",
+      "block": [
+        7744,
+        7808
+      ],
+      "final_hash": "4f4610a33fe6f56a37bca2e8d32b02b6336e1c96124d36350dd24694d38e33d8",
+      "D": "99/200",
+      "level": "529/800",
+      "apply_via": 726,
+      "applied_count": 56,
+      "w210": 5,
+      "w310": 1,
+      "w430": 35,
+      "measure_violations": 0
+    },
+    "Q1_none": {
+      "schedule": "E3",
+      "rule": "lex",
+      "block": [
+        7616,
+        7680
+      ],
+      "final_hash": "3d5ae6470876cfd4c4efb0b1a9ce85ac019a94d2a229bc08e5e62e358ae256d1",
+      "D": "109/200",
+      "level": "569/800",
+      "apply_via": 717,
+      "applied_count": 57,
+      "w210": 1,
+      "w310": 1,
+      "w430": 51,
+      "measure_violations": 0
+    },
+    "Q3_up16": {
+      "schedule": "up16",
+      "rule": "lex",
+      "block": [
+        7744,
+        7808
+      ],
+      "final_hash": "1d4fde8e45648d49ba2e005614049c1ad96a91137cb20a7a8dd2b61f5c46ed0a",
+      "D": "12/25",
+      "level": "517/800",
+      "apply_via": 745,
+      "applied_count": 44,
+      "w210": 10,
+      "w310": 0,
+      "w430": 28,
+      "measure_violations": 0
+    },
+    "Q3_up64": {
+      "schedule": "E6",
+      "rule": "lex",
+      "block": [
+        7744,
+        7808
+      ],
+      "final_hash": "1b8db278a409a5d9674c9bf0dcde463f612f4dde70c033646600837933a18256",
+      "D": "399/800",
+      "level": "133/200",
+      "apply_via": 704,
+      "applied_count": 48,
+      "w210": 0,
+      "w310": 2,
+      "w430": 37,
+      "measure_violations": 0
+    },
+    "Q1_up16": {
+      "schedule": "up16",
+      "rule": "lex",
+      "block": [
+        7616,
+        7680
+      ],
+      "final_hash": "b2e30c8344dca8fe4d27f9521c8c06ffe2680230a8aee992361b5b994ad13219",
+      "D": "213/400",
+      "level": "559/800",
+      "apply_via": 699,
+      "applied_count": 47,
+      "w210": 0,
+      "w310": 0,
+      "w430": 42,
+      "measure_violations": 0
+    },
+    "Q1_up64": {
+      "schedule": "E6",
+      "rule": "lex",
+      "block": [
+        7616,
+        7680
+      ],
+      "final_hash": "dfae9099057ce56dab1bf4980ee7195c543c2cd716d5b3d2a5d50459710885c6",
+      "D": "209/400",
+      "level": "551/800",
+      "apply_via": 690,
+      "applied_count": 45,
+      "w210": 0,
+      "w310": 0,
+      "w430": 40,
+      "measure_violations": 0
+    }
+  },
+  "anchors": {
+    "s0": true,
+    "base": true,
+    "Q3_none_hash": true,
+    "Q3_none_D": true,
+    "Q1_none_hash": true,
+    "Q3_aff_D_in_band": true
+  },
+  "logic": {
+    "A1_rescue": true,
+    "A2_no_cost": false,
+    "A3_mechanism": true,
+    "A4_aff_control": true
+  },
+  "verdict": "EVIDENCE_UPGRADE_PARTIAL",
+  "driver_sha256": "b9b1d31b98a7ad865ff5b1c9c586739887782e465c920a18e9627f4f86ef1799"
+}

@@ -1,0 +1,99 @@
+{
+ "caliber": "linear three-segment 2x/5/x+6, b=1",
+ "rows": [
+  {
+   "inner": "no_valid_candidate",
+   "l1": 0,
+   "l2": 0,
+   "open": "no_valid_candidate",
+   "p": 2,
+   "q": 6,
+   "reason": "history_coverage_regressed"
+  },
+  {
+   "inner": "no_valid_candidate",
+   "l1": 0,
+   "l2": 0,
+   "open": "no_valid_candidate",
+   "p": 2,
+   "q": 5,
+   "reason": "history_coverage_regressed"
+  },
+  {
+   "inner": "no_valid_candidate",
+   "l1": 0,
+   "l2": 0,
+   "open": "no_valid_candidate",
+   "p": 2,
+   "q": 4,
+   "reason": "history_coverage_regressed"
+  },
+  {
+   "inner": "no_valid_candidate",
+   "l1": 0,
+   "l2": 0,
+   "open": "no_valid_candidate",
+   "p": 3,
+   "q": 6,
+   "reason": "history_coverage_regressed"
+  },
+  {
+   "inner": "no_valid_candidate",
+   "l1": 0,
+   "l2": 0,
+   "open": "no_valid_candidate",
+   "p": 3,
+   "q": 5,
+   "reason": "history_coverage_regressed"
+  },
+  {
+   "inner": "no_valid_candidate",
+   "l1": 0,
+   "l2": 0,
+   "open": "no_valid_candidate",
+   "p": 3,
+   "q": 4,
+   "reason": "history_coverage_regressed"
+  },
+  {
+   "inner": "no_valid_candidate",
+   "l1": 0,
+   "l2": 0,
+   "open": "decomposed_rejected",
+   "p": 4,
+   "q": 6,
+   "reason": "counterexample_not_explained"
+  }
+ ],
+ "summary": {
+  "N1_deterministic": true,
+  "N2_complete": true,
+  "errs": {
+   "2,4": null,
+   "2,5": null,
+   "2,6": null,
+   "3,4": null,
+   "3,5": null,
+   "3,6": null,
+   "4,6": null
+  },
+  "l2_solvable": {
+   "2,4": false,
+   "2,5": false,
+   "2,6": false,
+   "3,4": false,
+   "3,5": false,
+   "3,6": false,
+   "4,6": false
+  },
+  "taken": {
+   "2,4": false,
+   "2,5": false,
+   "2,6": false,
+   "3,4": false,
+   "3,5": false,
+   "3,6": false,
+   "4,6": false
+  }
+ }
+}

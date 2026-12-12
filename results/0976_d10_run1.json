@@ -1,0 +1,2611 @@
+{
+  "conditions": {
+    "arm_A": {
+      "D": "433/800",
+      "ci": [
+        "201/400",
+        "93/160"
+      ],
+      "level_arm": "283/400",
+      "level_base": "133/800",
+      "pass": true
+    },
+    "arm_C": {
+      "D": "433/800",
+      "ci": [
+        "201/400",
+        "93/160"
+      ],
+      "level_arm": "283/400",
+      "level_base": "133/800",
+      "pass": true
+    }
+  },
+  "config": {
+    "K": 3,
+    "a2": "N/A",
+    "abstain": false,
+    "base_level": "133/800",
+    "budget": {
+      "closed_loops_formal": 2472,
+      "closed_loops_formal_two_runs": 4944,
+      "holdout_per_state": 800,
+      "interact_steps": 64,
+      "nf_control_tasks": 8,
+      "states_measured": 3
+    },
+    "carrier": "skeleton_counts_23",
+    "criteria": {
+      "A0a_cells": "8",
+      "A0a_min_cells": "6",
+      "K": "3",
+      "ci_B": "10000",
+      "ci_q": "0.95",
+      "ci_seed_a0c": "920001",
+      "ci_seed_a2": "920001",
+      "ci_seed_a3": "920002",
+      "ci_seed_a4": "920002",
+      "ci_seed_e2": "920004",
+      "delta": "1/20",
+      "epsilon": "1/20",
+      "holdout_n_formal": "800",
+      "holdout_n_pre": "160",
+      "lambda": "1",
+      "percentile_idx": "(250, 9750)",
+      "resample_bound_a0": "160",
+      "resample_bound_formal": "800"
+    },
+    "holdout_block": [
+      4864,
+      5664
+    ],
+    "interact_blocks": [
+      [
+        2400,
+        2416
+      ],
+      [
+        3216,
+        3232
+      ],
+      [
+        4032,
+        4048
+      ],
+      [
+        4848,
+        4864
+      ]
+    ],
+    "lambda": 1,
+    "readout_proposer": "UNIFORM",
+    "tasks": 6540
+  },
+  "e2": {
+    "ci": [
+      "0",
+      "0"
+    ],
+    "mean": "0"
+  },
+  "flags": {
+    "a1_vi": true,
+    "apparatus_ok": true,
+    "base_level_ok": true,
+    "d_a_fidelity_ok": true,
+    "e1": true,
+    "e2_conflict": false,
+    "e2_zero": true,
+    "nf_control": {
+      "applied": 3,
+      "changed": 3
+    },
+    "nf_control_ok": true,
+    "segmentation_ok": true,
+    "stored_hash_ok": true
+  },
+  "hashes": {
+    "arm_A": "17a5d9172267707a3282586cf5e166340fa32dd966323ece66c5ded9671ce71e",
+    "arm_C": "17a5d9172267707a3282586cf5e166340fa32dd966323ece66c5ded9671ce71e",
+    "arm_C_segments": [
+      "53b8075d7105467050ab7838dc8fcce7d41441e5abef89d7c40ec3a55bec5aa5",
+      "87af600378f58ba62dd469ca13c1b6145925329f0564b0d11ff554b44a366156",
+      "8f0068a89f7b20ae4ccbfb559b5a71d4ead2479d0df09b3a87794930a0b9ce7c",
+      "17a5d9172267707a3282586cf5e166340fa32dd966323ece66c5ded9671ce71e"
+    ],
+    "d9_gen_hashes": [
+      "53b8075d7105467050ab7838dc8fcce7d41441e5abef89d7c40ec3a55bec5aa5",
+      "87af600378f58ba62dd469ca13c1b6145925329f0564b0d11ff554b44a366156",
+      "8f0068a89f7b20ae4ccbfb559b5a71d4ead2479d0df09b3a87794930a0b9ce7c",
+      "17a5d9172267707a3282586cf5e166340fa32dd966323ece66c5ded9671ce71e"
+    ],
+    "stored_gen4": "17a5d9172267707a3282586cf5e166340fa32dd966323ece66c5ded9671ce71e"
+  },
+  "implementation": {
+    "driver_sha256": "9dcf63c1b638cb05f8492f9f7f4159737b191808aee3fb044684bc4ef388820a"
+  },
+  "ledger_arm_C": [
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 2,
+      "chosen": 3,
+      "index": 2400,
+      "passed": [
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2401,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": false,
+      "applied_index": null,
+      "chosen": 3,
+      "index": 2402,
+      "passed": [],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "skeleton": null
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2403,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2404,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2405,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2406,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": false,
+      "applied_index": null,
+      "chosen": 3,
+      "index": 2407,
+      "passed": [],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "skeleton": null
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2408,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 1,
+      "chosen": 3,
+      "index": 2409,
+      "passed": [
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "skeleton": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2410,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2411,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2412,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2413,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2414,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 2415,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3216,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3217,
+      "passed": [
+        0,
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 2,
+      "chosen": 3,
+      "index": 3218,
+      "passed": [
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        3,
+        1
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": false,
+      "applied_index": null,
+      "chosen": 3,
+      "index": 3219,
+      "passed": [],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "skeleton": null
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3220,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3221,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3222,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 2,
+      "chosen": 3,
+      "index": 3223,
+      "passed": [
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": false,
+      "applied_index": null,
+      "chosen": 3,
+      "index": 3224,
+      "passed": [],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "skeleton": null
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3225,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3226,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3227,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3228,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 1,
+      "chosen": 3,
+      "index": 3229,
+      "passed": [
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        3,
+        1
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3230,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 3231,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4032,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4033,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4034,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4035,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4036,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4037,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4038,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4039,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": false,
+      "applied_index": null,
+      "chosen": 3,
+      "index": 4040,
+      "passed": [],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "skeleton": null
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4041,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4042,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4043,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4044,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4045,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4046,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4047,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": false,
+      "applied_index": null,
+      "chosen": 3,
+      "index": 4848,
+      "passed": [],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "skeleton": null
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4849,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": false,
+      "applied_index": null,
+      "chosen": 3,
+      "index": 4850,
+      "passed": [],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "skeleton": null
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4851,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4852,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4853,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4854,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 1,
+      "chosen": 3,
+      "index": 4855,
+      "passed": [
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        3,
+        1
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4856,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4857,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2
+        ],
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4858,
+      "passed": [
+        0,
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4859,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4860,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4861,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 1,
+      "chosen": 3,
+      "index": 4862,
+      "passed": [
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        1,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 4863,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    }
+  ],
+  "schema": "causal-rsi-0976-d10-run-v1",
+  "stage": "formal",
+  "states": {
+    "arm_A_from_d9": {
+      "behavior_hash": "17a5d9172267707a3282586cf5e166340fa32dd966323ece66c5ded9671ce71e",
+      "event_hash": "943ba36ce1cb35eb6ed29ac2345981f56b7669f22bae0e939de704f24845ebbc",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 41
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 12
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -9
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 64,
+      "w": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        51
+      ]
+    },
+    "arm_C": {
+      "behavior_hash": "17a5d9172267707a3282586cf5e166340fa32dd966323ece66c5ded9671ce71e",
+      "event_hash": "943ba36ce1cb35eb6ed29ac2345981f56b7669f22bae0e939de704f24845ebbc",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 41
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 12
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -9
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 64,
+      "w": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        51
+      ]
+    },
+    "s0": {
+      "behavior_hash": "0600253ecb209bb3a696cae97ae4ced2d1d7dd2229a2e1ee2a4cefee447f097c",
+      "event_hash": "a1b339df4a48e0e7f0a109759d1f473a4b5d129759895cdfb08696683ebacc12",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": -90
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -6
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 0,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  },
+  "unit": "0976",
+  "verdict": "D10_跨代结构不可区分"
+}

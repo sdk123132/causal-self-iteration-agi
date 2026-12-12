@@ -1,0 +1,45 @@
+{
+ "caliber": "line hits in decompose*/validate only",
+ "summary": {
+  "mean_carry_build": 5060.7,
+  "mean_duplicate_bound": 4098.7,
+  "mean_gate_build": 4098.7,
+  "per_seed": [
+   {
+    "C": 5959,
+    "G": 4997,
+    "I": 1009,
+    "T": 5999,
+    "carry_build": 4950,
+    "duplicate_bound": 3988,
+    "gate_build": 3988,
+    "seed": 101
+   },
+   {
+    "C": 6125,
+    "G": 5163,
+    "I": 1009,
+    "T": 6165,
+    "carry_build": 5116,
+    "duplicate_bound": 4154,
+    "gate_build": 4154,
+    "seed": 103
+   },
+   {
+    "C": 6125,
+    "G": 5163,
+    "I": 1009,
+    "T": 6165,
+    "carry_build": 5116,
+    "duplicate_bound": 4154,
+    "gate_build": 4154,
+    "seed": 107
+   }
+  ],
+  "targets": [
+   "concepts/decompose.py",
+   "concepts/decompose_nested.py",
+   "modify/validate.py"
+  ]
+ }
+}

@@ -1,0 +1,138 @@
+{
+  "doc": "0565",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-OPEN-02",
+  "passed": true,
+  "n_witnesses": 18,
+  "n_pass": 18,
+  "run1_sha256_16": "00e673705d59ac66",
+  "run2_sha256_16": "00e673705d59ac66",
+  "byte_identical": true,
+  "external_recompute": {
+    "g0_frozen_sse": "101709675378742/529",
+    "g0_leaf": 5,
+    "g1_sse": "7717006836242/529",
+    "g1_split": {
+      "fi": 1,
+      "thr": "1801151614/105471865023",
+      "Lm": 3,
+      "Rm": 5,
+      "gain": "10149420288",
+      "path": []
+    },
+    "g2_sse": "6628600762642/529",
+    "g2_split": {
+      "fi": 2,
+      "thr": "-8884561/390058454",
+      "Lm": 4,
+      "Rm": 3,
+      "gain": "2057478400",
+      "path": [
+        "L"
+      ]
+    },
+    "final_sse": "6628600762642/529",
+    "hit_count": 8,
+    "picks": {
+      "O2-P3-32": 3,
+      "O2-P3-34": 3,
+      "O2-P4-31": 4,
+      "O2-P4-33": 4,
+      "O2-P5-100": 5,
+      "O2-P5-110": 5,
+      "O2-P6-10": 3,
+      "O2-P6-12": 3
+    }
+  },
+  "witnesses": [
+    {
+      "witness": "byte_identical",
+      "pass": true,
+      "note": "run1 sha=00e673705d59ac66 run2 sha=00e673705d59ac66"
+    },
+    {
+      "witness": "g0_frozen_matches_0551",
+      "pass": true,
+      "note": "g0_frozen=101709675378742/529 baseline=101709675378742/529"
+    },
+    {
+      "witness": "g0_reopt_leaf_5",
+      "pass": true,
+      "note": "g0_leaf=5"
+    },
+    {
+      "witness": "g1_split_d1d2",
+      "pass": true,
+      "note": "G1 fi=1"
+    },
+    {
+      "witness": "g2_split_d1d2",
+      "pass": true,
+      "note": "G2 fi=2"
+    },
+    {
+      "witness": "g1_lt_g0_frozen",
+      "pass": true,
+      "note": "G1=7717006836242/529 G0_frozen=101709675378742/529"
+    },
+    {
+      "witness": "final_lt_g0_frozen",
+      "pass": true,
+      "note": "final=6628600762642/529 G0_frozen=101709675378742/529"
+    },
+    {
+      "witness": "final_matches_0551_g3",
+      "pass": true,
+      "note": "final=6628600762642/529 baseline_G3=6628600762642/529"
+    },
+    {
+      "witness": "hit_8_of_8",
+      "pass": true,
+      "note": "ext_hit=8/8"
+    },
+    {
+      "witness": "p6_correct",
+      "pass": true,
+      "note": "P6=3/3"
+    },
+    {
+      "witness": "p5_correct",
+      "pass": true,
+      "note": "P5=5/5"
+    },
+    {
+      "witness": "p3_correct",
+      "pass": true,
+      "note": "P3=3/3"
+    },
+    {
+      "witness": "p4_correct",
+      "pass": true,
+      "note": "P4=4/4"
+    },
+    {
+      "witness": "verdict_predicted",
+      "pass": true,
+      "note": "verdict=MODIFIER_NONGREEDY_O2_GAIN_FULL_SCOPED"
+    },
+    {
+      "witness": "n_eval_8",
+      "pass": true,
+      "note": "n_eval=8"
+    },
+    {
+      "witness": "ext_picks_match_driver",
+      "pass": true,
+      "note": "ext={'O2-P3-32': 3, 'O2-P3-34': 3, 'O2-P4-31': 4, 'O2-P4-33': 4, 'O2-P5-100': 5, 'O2-P5-110': 5, 'O2-P6-10': 3, 'O2-P6-12': 3} driver={'O2-P3-32': 3, 'O2-P3-34': 3, 'O2-P4-31': 4, 'O2-P4-33': 4, 'O2-P5-100': 5, 'O2-P5-110': 5, 'O2-P6-10': 3, 'O2-P6-12': 3}"
+    },
+    {
+      "witness": "ext_final_sse_match_driver",
+      "pass": true,
+      "note": "ext_final=6628600762642/529 driver_final=6628600762642/529"
+    },
+    {
+      "witness": "split_history_match",
+      "pass": true,
+      "note": "ext=[{'fi': 1, 'thr': '1801151614/105471865023', 'path': []}, {'fi': 2, 'thr': '-8884561/390058454', 'path': ['L']}] drv=[{'fi': 1, 'thr': '1801151614/105471865023', 'path': []}, {'fi': 2, 'thr': '-8884561/390058454', 'path': ['L']}]"
+    }
+  ]
+}

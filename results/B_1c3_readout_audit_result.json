@@ -1,0 +1,31 @@
+{
+  "budget": {
+    "env_calls": 0,
+    "from_json_calls": 0,
+    "modify_calls": 0,
+    "replay_calls": 0
+  },
+  "byte_identical": true,
+  "checks": {
+    "aggregate_cases": true,
+    "empty_aggregate": true,
+    "family_readbacks": true,
+    "local_reevaluations": true,
+    "magnitude_lemma": true,
+    "mutations": true,
+    "setup": true,
+    "synthetic_cases": true
+  },
+  "implementation": {
+    "contract": "ec768c65aaca7be1c2fac4b5e2116d70a729c2d83a8248556fc60065dbfa5b04",
+    "driver": "2b726847db512168750b8555b40ab099613e215c9d28667590bc9f6c6b146254"
+  },
+  "independent_recompute_match": true,
+  "magnitude_artifact_written": true,
+  "predicted_verdict": "READOUT_SIGN_FAITHFUL",
+  "prediction_match": true,
+  "run_sha256": "fbe8083cad0fc3d9d8a2827fd02b976268b501a9aca08a4e55f6cd602c44f36e",
+  "schema": "causal-rsi-B-1c-3-readout-audit-adjudication-v1",
+  "unit": "B-1c-3",
+  "verdict": "READOUT_SIGN_FAITHFUL"
+}

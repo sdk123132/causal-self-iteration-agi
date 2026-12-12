@@ -1,0 +1,11 @@
+{
+  "schema": "causal-rsi-0545-modifier-growth-v1",
+  "unit": "M7-5a.MODIFIER-GROWTH-01",
+  "doc": "0545",
+  "g0_is_leaf3": true,
+  "g0_sse": "75146551788508/529",
+  "g1_sse": "6504812077306/529",
+  "g2_sse": "6801861235706/529",
+  "g3_sse": "5968301462266/529",
+  "verdict": "MODIFIER_GROWTH_PASS_SCOPED"
+}

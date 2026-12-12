@@ -1,0 +1,10 @@
+B|pkA-inj-none(anchor) 101/800
+C|pkA-inj-afffirst(anchor) 69/400
+C|pkC-base(anchor) 259/400
+C|pkC-rescue(anchor) 51/80
+C|pkC-inj-none 4/25
+C|pkC-inj-afffirst 463/800
+WRITTEN sidequest/results/cworld2_s100_run1.json
+logic {"M0_anchors": true, "M1_F11_cross_world": true, "M2_closure": false, "M3_no_exceed_rescue": true}
+{"abort_reason": null, "elapsed_seconds": 786.506, "event": "end", "fan_pwm": 255, "fan_rpm": 9732, "max_temp_c": 32.406, "pid": 306941, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 30.375, "pvt_cmn_pvtc1_t1": 31.485, "pvt_cmn_pvtc1_t2": 32.406, "pvt_mcu_pvtc1_t1": 29.095, "pvt_mcu_pvtc1_t2": 29.46}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_230953_ed77a5c7.log", "remote_trace": "logs/automation/remote_thermal/20261209_230953_ed77a5c7.jsonl", "returncode": 0, "run_id": "20261209_230953_ed77a5c7"}

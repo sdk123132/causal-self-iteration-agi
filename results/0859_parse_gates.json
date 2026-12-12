@@ -1,0 +1,70 @@
+{
+  "parse_gates": {
+    "G1": {
+      "pass": true,
+      "per_r": {
+        "+1.0": {
+          "pass": true,
+          "selected_x": [
+            1.0
+          ]
+        },
+        "+2.0": {
+          "pass": true,
+          "selected_x": [
+            2.0
+          ]
+        },
+        "-1.0": {
+          "pass": true,
+          "selected_x": [
+            -1.0
+          ]
+        },
+        "-2.0": {
+          "pass": true,
+          "selected_x": [
+            -2.0
+          ]
+        }
+      }
+    },
+    "G2": {
+      "n_unique_best_x": 4,
+      "pass": true,
+      "unique_best_x": [
+        -2.0,
+        -1.0,
+        1.0,
+        2.0
+      ]
+    },
+    "G3": {
+      "oracle_mean": 0.955221333391481,
+      "pass": true
+    },
+    "G4": {
+      "difference": 0.432750517176835,
+      "fixed_development_x": -0.5,
+      "fixed_mean": 0.522470816214646,
+      "oracle_mean": 0.955221333391481,
+      "pass": true
+    },
+    "G5": {
+      "pass": true,
+      "random_analytic_mean": 0.5488758225036727
+    },
+    "G6": {
+      "initial_posterior": [
+        0.5,
+        0.5
+      ],
+      "pass": true,
+      "public_pairs_isolated": 48
+    },
+    "all_pass": true,
+    "geometry_units": 8,
+    "task_rows": 96
+  },
+  "schema": "0859-parse-gates"
+}

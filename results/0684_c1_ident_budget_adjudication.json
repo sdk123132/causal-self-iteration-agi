@@ -1,0 +1,32 @@
+{
+ "schema": "causal-rsi-0684-c1-ident-budget-adjudication-v1",
+ "obs_bic_seen_acc_curve": {
+  "0": 0.60625,
+  "2": 0.69375,
+  "4": 0.7375,
+  "8": 0.8125
+ },
+ "c1_curve_seen_acc_curve": {
+  "0": 0.0,
+  "2": 0.00625,
+  "4": 0.025,
+  "8": 0.60625
+ },
+ "obs_minus_c1_gap_curve": {
+  "0": 0.60625,
+  "2": 0.6875,
+  "4": 0.7125,
+  "8": 0.20625000000000004
+ },
+ "active_minus_random_obs_seen8": 0.012499999999999956,
+ "obs_bic_heldout_acc8": 1.0,
+ "checks": {
+  "D1_obs_bic_seen_acc8>=0.90": false,
+  "D2_rep_bottleneck_gap8>=0.15": true,
+  "D3_active_gain>=0.05": false,
+  "D4_run1_run2_identical": true,
+  "budget_mobility_(acc8-acc0)>=0.15": true,
+  "saturated_(acc8-acc4)<0.02": false
+ },
+ "verdict": "P0B_ROOTCAUSE_REPRESENTATION_PLUS_BUDGET_ACTIVE_NO_GAIN"
+}

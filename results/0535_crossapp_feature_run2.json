@@ -1,0 +1,165 @@
+{
+  "doc": "0535",
+  "apparatus": "SSE-regression depth-3 CART; single independent variable = feature construction",
+  "verdict": "G5A_FEATURE_AXIS_SENSITIVE_SCOPED",
+  "arms": {
+    "ORIG": {
+      "construction": {
+        "combined_scale": true,
+        "candidate_residual_block": true,
+        "feature_dim": 50,
+        "note": "0531 adjudicator features, baseline control"
+      },
+      "totals": {
+        "G0": "75146551788508/529",
+        "G1": "75080557743516/529",
+        "G2": "5968301462266/529",
+        "G3": "5200735733818/529"
+      },
+      "per_family": {
+        "H-P3-26": {
+          "G0": 3,
+          "G1": 3,
+          "G2": 3,
+          "G3": 3
+        },
+        "H-P3-28": {
+          "G0": 3,
+          "G1": 3,
+          "G2": 3,
+          "G3": 3
+        },
+        "H-P4-27": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 4,
+          "G3": 4
+        },
+        "H-P4-29": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 4,
+          "G3": 4
+        },
+        "H-P5-85": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 5,
+          "G3": 5
+        },
+        "H-P5-95": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 5,
+          "G3": 5
+        },
+        "H-PN-11": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 5,
+          "G3": 3
+        },
+        "H-PN-13": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 5,
+          "G3": 3
+        },
+        "H-P6-1": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 5,
+          "G3": 3
+        },
+        "H-P6-2": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 5,
+          "G3": 3
+        }
+      },
+      "strict_three_generation": true,
+      "two_generation_strict": true,
+      "third_increment_vanished": false
+    },
+    "BING": {
+      "construction": {
+        "combined_scale": true,
+        "candidate_residual_block": true,
+        "feature_dim": 50,
+        "note": "independent block order; first-diff 6 / second-diff 4 / candidate 12 / residual 24 / truth 6"
+      },
+      "totals": {
+        "G0": "75146551788508/529",
+        "G1": "74312992015068/529",
+        "G2": "5200735733818/529",
+        "G3": "5200735733818/529"
+      },
+      "per_family": {
+        "H-P3-26": {
+          "G0": 3,
+          "G1": 3,
+          "G2": 3,
+          "G3": 3
+        },
+        "H-P3-28": {
+          "G0": 3,
+          "G1": 3,
+          "G2": 3,
+          "G3": 3
+        },
+        "H-P4-27": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 4,
+          "G3": 4
+        },
+        "H-P4-29": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 4,
+          "G3": 4
+        },
+        "H-P5-85": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 5,
+          "G3": 5
+        },
+        "H-P5-95": {
+          "G0": 3,
+          "G1": 4,
+          "G2": 5,
+          "G3": 5
+        },
+        "H-PN-11": {
+          "G0": 3,
+          "G1": 3,
+          "G2": 3,
+          "G3": 3
+        },
+        "H-PN-13": {
+          "G0": 3,
+          "G1": 3,
+          "G2": 3,
+          "G3": 3
+        },
+        "H-P6-1": {
+          "G0": 3,
+          "G1": 3,
+          "G2": 3,
+          "G3": 3
+        },
+        "H-P6-2": {
+          "G0": 3,
+          "G1": 3,
+          "G2": 3,
+          "G3": 3
+        }
+      },
+      "strict_three_generation": false,
+      "two_generation_strict": true,
+      "third_increment_vanished": true
+    }
+  }
+}

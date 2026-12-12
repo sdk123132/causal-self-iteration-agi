@@ -1,0 +1,587 @@
+{
+  "arms": {
+    "ANCHOR": {
+      "candidate": false,
+      "checks": {
+        "abstain0_ge_0.95": true,
+        "abstain6_false_le_0.05": true,
+        "brier_le_0.70": true,
+        "entropy_in_0.20_1.50": true,
+        "joint_in_0.35_0.95": true,
+        "legacy_parity_exact": true,
+        "max_offdiag_le_0.80": true,
+        "metrics_finite": true,
+        "min_family_recall_ge_0.35": true,
+        "nmse_le_0.50": false,
+        "oracle_acc_ge_0.90": false,
+        "oracle_bump_recall_ge_0.75": false,
+        "per_var_acc_ge_0.65": true,
+        "reload_exact": true,
+        "zero_input_rejected": true
+      },
+      "first_loss": 1.7406147750130638,
+      "last_loss": 0.45363527718060387,
+      "oracle_control": {
+        "confusion": [
+          [
+            305,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            324,
+            1,
+            8,
+            0
+          ],
+          [
+            1,
+            47,
+            259,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            323,
+            0
+          ],
+          [
+            148,
+            0,
+            0,
+            5,
+            173
+          ]
+        ],
+        "per_var_acc": 0.865,
+        "recall": {
+          "bump": 0.5306748466257669,
+          "constant": 1.0,
+          "cubic": 0.9969135802469136,
+          "linear": 0.972972972972973,
+          "tanh": 0.8301282051282052
+        }
+      },
+      "selection_metrics": {
+        "abstain0_correct": 1.0,
+        "abstain6_false": 0.0,
+        "brier_mean": 0.269776297717063,
+        "confusion": [
+          [
+            199,
+            0,
+            0,
+            0,
+            106
+          ],
+          [
+            0,
+            282,
+            31,
+            20,
+            0
+          ],
+          [
+            1,
+            58,
+            241,
+            10,
+            2
+          ],
+          [
+            0,
+            10,
+            4,
+            309,
+            1
+          ],
+          [
+            90,
+            0,
+            3,
+            1,
+            232
+          ]
+        ],
+        "entropy_mean": 0.43230465155096126,
+        "joint_acc": 0.62125,
+        "max_confusion_offdiag": 0.3475409836065574,
+        "min_recall": 0.6524590163934426,
+        "n_samples": 1600,
+        "n_tasks": 800,
+        "nmse": 25.058885131383477,
+        "per_seed_acc": {
+          "961004": 0.80375,
+          "961005": 0.775
+        },
+        "per_seed_min_acc": 0.775,
+        "per_var_acc": 0.789375,
+        "recall": {
+          "bump": 0.7116564417177914,
+          "constant": 0.6524590163934426,
+          "cubic": 0.9537037037037037,
+          "linear": 0.8468468468468469,
+          "tanh": 0.7724358974358975
+        }
+      },
+      "technical_status": "PASS"
+    },
+    "BASE": {
+      "candidate": false,
+      "checks": {
+        "abstain0_ge_0.95": true,
+        "abstain6_false_le_0.05": true,
+        "brier_le_0.70": true,
+        "entropy_in_0.20_1.50": true,
+        "joint_in_0.35_0.95": true,
+        "legacy_parity_exact": true,
+        "max_offdiag_le_0.80": true,
+        "metrics_finite": true,
+        "min_family_recall_ge_0.35": true,
+        "nmse_le_0.50": false,
+        "oracle_acc_ge_0.90": false,
+        "oracle_bump_recall_ge_0.75": false,
+        "per_var_acc_ge_0.65": true,
+        "reload_exact": true,
+        "zero_input_rejected": true
+      },
+      "first_loss": 1.7187955650078195,
+      "last_loss": 0.43991712225141955,
+      "oracle_control": {
+        "confusion": [
+          [
+            305,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            329,
+            1,
+            3,
+            0
+          ],
+          [
+            0,
+            61,
+            245,
+            5,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            322,
+            0
+          ],
+          [
+            133,
+            0,
+            1,
+            3,
+            189
+          ]
+        ],
+        "per_var_acc": 0.86875,
+        "recall": {
+          "bump": 0.5797546012269938,
+          "constant": 1.0,
+          "cubic": 0.9938271604938271,
+          "linear": 0.987987987987988,
+          "tanh": 0.7852564102564102
+        }
+      },
+      "selection_metrics": {
+        "abstain0_correct": 1.0,
+        "abstain6_false": 0.0,
+        "brier_mean": 0.26049475030039787,
+        "confusion": [
+          [
+            178,
+            0,
+            0,
+            0,
+            127
+          ],
+          [
+            0,
+            307,
+            12,
+            14,
+            0
+          ],
+          [
+            0,
+            68,
+            234,
+            8,
+            2
+          ],
+          [
+            0,
+            11,
+            3,
+            310,
+            0
+          ],
+          [
+            80,
+            0,
+            1,
+            3,
+            242
+          ]
+        ],
+        "entropy_mean": 0.4221759249190499,
+        "joint_acc": 0.63,
+        "max_confusion_offdiag": 0.4163934426229508,
+        "min_recall": 0.5836065573770491,
+        "n_samples": 1600,
+        "n_tasks": 800,
+        "nmse": 40.208740988419564,
+        "per_seed_acc": {
+          "961004": 0.81125,
+          "961005": 0.7775
+        },
+        "per_seed_min_acc": 0.7775,
+        "per_var_acc": 0.794375,
+        "recall": {
+          "bump": 0.7423312883435583,
+          "constant": 0.5836065573770491,
+          "cubic": 0.9567901234567902,
+          "linear": 0.9219219219219219,
+          "tanh": 0.75
+        }
+      },
+      "technical_status": "PASS"
+    },
+    "WIDE": {
+      "candidate": false,
+      "checks": {
+        "abstain0_ge_0.95": true,
+        "abstain6_false_le_0.05": true,
+        "brier_le_0.70": true,
+        "entropy_in_0.20_1.50": true,
+        "joint_in_0.35_0.95": true,
+        "legacy_parity_exact": true,
+        "max_offdiag_le_0.80": true,
+        "metrics_finite": true,
+        "min_family_recall_ge_0.35": true,
+        "nmse_le_0.50": false,
+        "oracle_acc_ge_0.90": false,
+        "oracle_bump_recall_ge_0.75": false,
+        "per_var_acc_ge_0.65": true,
+        "reload_exact": true,
+        "zero_input_rejected": true
+      },
+      "first_loss": 1.4716425246124847,
+      "last_loss": 0.3746422804157274,
+      "oracle_control": {
+        "confusion": [
+          [
+            305,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            320,
+            9,
+            4,
+            0
+          ],
+          [
+            0,
+            30,
+            280,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            323,
+            0
+          ],
+          [
+            141,
+            0,
+            0,
+            0,
+            185
+          ]
+        ],
+        "per_var_acc": 0.883125,
+        "recall": {
+          "bump": 0.5674846625766872,
+          "constant": 1.0,
+          "cubic": 0.9969135802469136,
+          "linear": 0.960960960960961,
+          "tanh": 0.8974358974358975
+        }
+      },
+      "selection_metrics": {
+        "abstain0_correct": 1.0,
+        "abstain6_false": 0.0,
+        "brier_mean": 0.23681176600639858,
+        "confusion": [
+          [
+            195,
+            0,
+            0,
+            0,
+            110
+          ],
+          [
+            0,
+            294,
+            32,
+            7,
+            0
+          ],
+          [
+            0,
+            34,
+            273,
+            5,
+            0
+          ],
+          [
+            0,
+            15,
+            1,
+            307,
+            1
+          ],
+          [
+            80,
+            0,
+            2,
+            1,
+            243
+          ]
+        ],
+        "entropy_mean": 0.35938429675826905,
+        "joint_acc": 0.66375,
+        "max_confusion_offdiag": 0.36065573770491804,
+        "min_recall": 0.639344262295082,
+        "n_samples": 1600,
+        "n_tasks": 800,
+        "nmse": 58.3224450832952,
+        "per_seed_acc": {
+          "961004": 0.83,
+          "961005": 0.81
+        },
+        "per_seed_min_acc": 0.81,
+        "per_var_acc": 0.82,
+        "recall": {
+          "bump": 0.745398773006135,
+          "constant": 0.639344262295082,
+          "cubic": 0.9475308641975309,
+          "linear": 0.8828828828828829,
+          "tanh": 0.875
+        }
+      },
+      "technical_status": "PASS"
+    },
+    "WIDE_ANCHOR": {
+      "candidate": false,
+      "checks": {
+        "abstain0_ge_0.95": true,
+        "abstain6_false_le_0.05": true,
+        "brier_le_0.70": true,
+        "entropy_in_0.20_1.50": true,
+        "joint_in_0.35_0.95": true,
+        "legacy_parity_exact": true,
+        "max_offdiag_le_0.80": true,
+        "metrics_finite": true,
+        "min_family_recall_ge_0.35": true,
+        "nmse_le_0.50": false,
+        "oracle_acc_ge_0.90": false,
+        "oracle_bump_recall_ge_0.75": false,
+        "per_var_acc_ge_0.65": true,
+        "reload_exact": true,
+        "zero_input_rejected": true
+      },
+      "first_loss": 1.48266984502965,
+      "last_loss": 0.38265717333175886,
+      "oracle_control": {
+        "confusion": [
+          [
+            305,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            324,
+            7,
+            2,
+            0
+          ],
+          [
+            0,
+            26,
+            283,
+            2,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            323,
+            0
+          ],
+          [
+            157,
+            0,
+            0,
+            0,
+            169
+          ]
+        ],
+        "per_var_acc": 0.8775,
+        "recall": {
+          "bump": 0.5184049079754601,
+          "constant": 1.0,
+          "cubic": 0.9969135802469136,
+          "linear": 0.972972972972973,
+          "tanh": 0.907051282051282
+        }
+      },
+      "selection_metrics": {
+        "abstain0_correct": 1.0,
+        "abstain6_false": 0.0,
+        "brier_mean": 0.22604349125486428,
+        "confusion": [
+          [
+            207,
+            0,
+            0,
+            0,
+            98
+          ],
+          [
+            0,
+            294,
+            35,
+            4,
+            0
+          ],
+          [
+            0,
+            27,
+            279,
+            5,
+            1
+          ],
+          [
+            0,
+            12,
+            1,
+            311,
+            0
+          ],
+          [
+            85,
+            0,
+            2,
+            1,
+            238
+          ]
+        ],
+        "entropy_mean": 0.36224236653921,
+        "joint_acc": 0.68875,
+        "max_confusion_offdiag": 0.32131147540983607,
+        "min_recall": 0.6786885245901639,
+        "n_samples": 1600,
+        "n_tasks": 800,
+        "nmse": 29.394422411207966,
+        "per_seed_acc": {
+          "961004": 0.8475,
+          "961005": 0.81375
+        },
+        "per_seed_min_acc": 0.81375,
+        "per_var_acc": 0.830625,
+        "recall": {
+          "bump": 0.7300613496932515,
+          "constant": 0.6786885245901639,
+          "cubic": 0.9598765432098766,
+          "linear": 0.8828828828828829,
+          "tanh": 0.8942307692307693
+        }
+      },
+      "technical_status": "PASS"
+    }
+  },
+  "candidates_in_priority_order": [],
+  "descriptive_contrasts": {
+    "anchor_narrow": {
+      "arms": [
+        "ANCHOR",
+        "BASE"
+      ],
+      "bump_recall": -0.030674846625766916,
+      "nmse": -15.149855857036087,
+      "per_var_acc": -0.0050000000000000044
+    },
+    "anchor_wide": {
+      "arms": [
+        "WIDE_ANCHOR",
+        "WIDE"
+      ],
+      "bump_recall": -0.015337423312883458,
+      "nmse": -28.928022672087234,
+      "per_var_acc": 0.010624999999999996
+    },
+    "wide_with_anchor": {
+      "arms": [
+        "WIDE_ANCHOR",
+        "ANCHOR"
+      ],
+      "bump_recall": 0.018404907975460127,
+      "nmse": 4.335537279824489,
+      "per_var_acc": 0.0412499999999999
+    },
+    "wide_without_anchor": {
+      "arms": [
+        "WIDE",
+        "BASE"
+      ],
+      "bump_recall": 0.0030674846625766694,
+      "nmse": 18.113704094875636,
+      "per_var_acc": 0.025624999999999898
+    }
+  },
+  "final_evaluated": false,
+  "independent_recompute": true,
+  "independent_recompute_scope": "data, sample keys, metrics, selection and weight digests; parity/reload/zero are driver gates bound to external contract tests, not standalone-forward recomputation",
+  "mismatches": [],
+  "schema": "causal-rsi-0841-capacity-anchor-adjudication-v1",
+  "scope": "fresh-seed diagnostic only; not full C1/C2/RSI; formal confirmation requires a new unit",
+  "selected_arm": null,
+  "selection_priority": [
+    "BASE",
+    "ANCHOR",
+    "WIDE",
+    "WIDE_ANCHOR"
+  ],
+  "technical_failures": [],
+  "technical_status": "PASS",
+  "verdict": "C1_CAPACITY_ANCHOR_DIAGNOSTIC_FAIL"
+}

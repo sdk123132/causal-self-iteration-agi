@@ -1,0 +1,274 @@
+{
+  "schema": "causal-rsi-0454-preregistration-manifest-v1",
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "unit": "M7-4i.73",
+  "pipeline_shift": 50,
+  "coordinates": "Q1/Q2/Q6/L4→L5前置",
+  "doc": {
+    "path": "docs/0454_预注册_自适应委员会正式双跑与裁决协议_2026-11-29.md",
+    "bytes": 21369,
+    "sha256": "249c3f3bb6f6957173ebcd0386ea99ffe26416725db9b25ad9029b26c215e45a"
+  },
+  "anchors": [
+    {
+      "path": "docs/0446_预注册_自主自适应委员会扫描compounding_2026-11-28.md",
+      "bytes": 11384,
+      "sha256": "2e000fd50460c3bf73ff17edc2a54170cb9af208dd00744ef02fc22f387fe651"
+    },
+    {
+      "path": "docs/0452_预注册_ledger候选池语义与execute_arm接线更正_2026-11-28.md",
+      "bytes": 13565,
+      "sha256": "aba55019b53f2f46a4ec05070344bbc799b2fb69149f1f94027935ff88099e1c"
+    },
+    {
+      "path": "docs/0453_结果_ledger候选池接线更正与静态门_2026-11-28.md",
+      "bytes": 5575,
+      "sha256": "b0f29531cdeac058ddc063323cd54bd1eec9a0479295787742042e627858d4d8"
+    },
+    {
+      "path": "logs/automation/m7_4i_72_adaptive_committee.py",
+      "bytes": 56561,
+      "sha256": "4ca9716ca104092dda910f9078f4fe1c21abc1dffdbb01d08aea58519f988e08"
+    },
+    {
+      "path": "logs/automation/test_m7_4i_72_adaptive_committee.py",
+      "bytes": 29066,
+      "sha256": "8af1de71a7edf92c6f05f3727f5fa94e147c33fdbd47aed19dd516dde7eac8ed"
+    },
+    {
+      "path": "results/0453_adaptive_preflight_cost_final.json",
+      "bytes": 10080,
+      "sha256": "4e2d1fe65ae4a735b8b14c71cb12d475b881e409daaf4081acdb8236904ea2df"
+    },
+    {
+      "path": "logs/automation/m7_4i_72_cost_binding_green.log",
+      "bytes": 115,
+      "sha256": "7160f99a9e083ffa1ea3ce8ec232ea77431043292793e1a85e5a8bc292b6ada4"
+    },
+    {
+      "path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+      "bytes": 16128,
+      "sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873"
+    },
+    {
+      "path": "results/0448_expected_score_ledger.json",
+      "bytes": 5502,
+      "sha256": "557d3925c49f832c3d2d746ad49f4c76cf359ba81fb0458aefdef8fa75b5a1d3"
+    }
+  ],
+  "inherited_anchors": {
+    "docs/0448_更正预注册_0446四族评分算术漂移_2026-11-28.md": "32d364ffc1a083d61f6b435908b570a89d6c3cc8f7d456ff2c3b46cdf6680bea",
+    "docs/0451_结果_自适应委员会正式首进程ledger装置失败_2026-11-28.md": "26104e6d6cd6863740f491e9fa7fd53a504e33d0b97fc79eae0aa9d32acf43ff",
+    "logs/automation/m7_4i_69_adaptive_committee.py": "9335dbf3585fcad9913498e42f64ac94c171910be410165ff528a6dac6acba41",
+    "logs/automation/test_m7_4i_69_adaptive_committee.py": "886a0cd5772af2771e5c37222787670a0ec9b5b6c561aa95496ba87a6f740086"
+  },
+  "failure_evidence": {
+    "files": 18,
+    "bytes": 285990,
+    "aggregate_sha256": "acec47e256c8e4b6f33dc88c80744eedaa55d33fdb16dbd056558e40f1efae26",
+    "verdict_preserved": "APPARATUS_FAIL"
+  },
+  "baseline": {
+    "preflight_boolean_checks": 57,
+    "preflight_true_checks": 57,
+    "preflight_all": true,
+    "dynamic_formal_calls": 0,
+    "self_modify_once_calls": 0,
+    "environment_calls": 0,
+    "formal_runs": 0,
+    "g5_started": false,
+    "prefix_files_before_0454": 0
+  },
+  "formal_protocol": {
+    "implementation_unit": "0455",
+    "formal_execution_unit": "后续独立单元",
+    "driver_path": "logs/automation/m7_4i_73_formal_adaptive_committee.py",
+    "contract_path": "logs/automation/test_m7_4i_73_formal_adaptive_committee.py",
+    "artifact_prefix": "0454_adaptive_formal",
+    "results_namespace": "0454_adaptive_*",
+    "logs_namespace": "m7_4i_73_*",
+    "lock_env": "M754_LOCK_TOKEN",
+    "lock_command": "scripts/auto_research.py status --token <TOKEN>",
+    "stages": [
+      "static",
+      "pre_run1",
+      "run1",
+      "run2",
+      "adjudicate"
+    ],
+    "stage_in_preflight_object": false,
+    "preflight": {
+      "base_boolean_keys": 57,
+      "removed_keys": [
+        "static_only"
+      ],
+      "added_keys": [
+        "formal_0454_doc_hash",
+        "formal_0454_manifest_hash",
+        "frozen_0453_driver_hash",
+        "frozen_0453_contract_hash",
+        "frozen_0453_preflight_hash",
+        "formal_prefix_exclusive",
+        "formal_run_payload_no_run_index",
+        "formal_entrypoints_enabled",
+        "formal_lock_binding"
+      ],
+      "expected_boolean_keys": 65,
+      "all_required": true
+    },
+    "allowed_changed_functions": [
+      "execute_arm",
+      "preflight",
+      "run_command",
+      "verify_run",
+      "adjudicate",
+      "main",
+      "require_lock"
+    ],
+    "execute_arm_ast_rule": "仅将runtime_stub门禁条件与错误文本替换为formal_authorized；整个函数AST与0453规范化后必须一致",
+    "reconstruct_ledger_ast_identical": true,
+    "recorder_ast_identical": true,
+    "run_payload": {
+      "embedded_run_index_allowed": false,
+      "timestamp_allowed": false,
+      "pid_allowed": false,
+      "run_specific_path_allowed": false,
+      "external_run_index_usage": "仅文件名定位与verify_run参数",
+      "run1_run2_raw_byte_identical_required": true,
+      "embedded_preflight_identical_required": true,
+      "preflight_binding": "results/0454_adaptive_preflight_execution.json完整对象与文件哈希",
+      "verify_run_calls_preflight": false,
+      "integrity_derived_by_verifier": true
+    },
+    "review_gate": {
+      "path": "results/0454_adaptive_formal_review.json",
+      "schema": "causal-rsi-0454-formal-review-v1",
+      "required_fields": [
+        "prereg_doc_sha256",
+        "prereg_manifest_sha256",
+        "driver_sha256",
+        "contract_sha256",
+        "static_preflight_sha256",
+        "blocking",
+        "non_blocking",
+        "reviewers",
+        "approved"
+      ],
+      "blocking": 0,
+      "non_blocking": 0,
+      "reviewers": 2,
+      "approved": true,
+      "checked_before_dynamic_calls": true
+    },
+    "outputs": [
+      "results/0454_adaptive_preregistration_manifest.json",
+      "results/0454_adaptive_preflight_static.json",
+      "results/0454_adaptive_formal_review.json",
+      "results/0454_adaptive_preflight_execution.json",
+      "results/0454_adaptive_formal_run1.json",
+      "results/0454_adaptive_formal_run2.json",
+      "results/0454_adaptive_formal_run{1,2}_{N1..N4}_{m2,m3}_trace.json",
+      "results/0454_adaptive_formal_run{1,2}_{N1..N4}_{m2,m3}_replay_trace.json",
+      "results/0454_adaptive_formal_run{1,2}_{N1..N4}_{m2,m3}_ledger.json",
+      "results/0454_adaptive_formal_run{1,2}_{N1..N4}_{m2,m3}_replay_ledger.json",
+      "results/0454_adaptive_formal_partial_run{1,2}_{N1..N4}_{m2,m3}.json",
+      "results/0454_adaptive_formal_adjudication.json",
+      "results/0454_adaptive_formal_post_review.json"
+    ],
+    "log_outputs": [
+      "logs/automation/m7_4i_73_red_missing.log",
+      "logs/automation/m7_4i_73_red_static_only.log",
+      "logs/automation/m7_4i_73_green_final.log",
+      "logs/automation/m7_4i_73_compile_final.log",
+      "logs/automation/m7_4i_73_preflight_static.log",
+      "logs/automation/m7_4i_73_preflight_execution.log",
+      "logs/automation/m7_4i_73_run1.log",
+      "logs/automation/m7_4i_73_run2.log",
+      "logs/automation/m7_4i_73_adjudicate.log"
+    ],
+    "commands": [
+      "M754_LOCK_TOKEN=$TOKEN C:/Users/MR/anaconda3/python.exe logs/automation/m7_4i_73_formal_adaptive_committee.py check --stage static --preflight-name 0454_adaptive_preflight_static.json",
+      "M754_LOCK_TOKEN=$TOKEN C:/Users/MR/anaconda3/python.exe logs/automation/m7_4i_73_formal_adaptive_committee.py check --stage pre_run1 --preflight-name 0454_adaptive_preflight_execution.json",
+      "M754_LOCK_TOKEN=$TOKEN C:/Users/MR/anaconda3/python.exe logs/automation/m7_4i_73_formal_adaptive_committee.py run --run-index 1",
+      "M754_LOCK_TOKEN=$TOKEN C:/Users/MR/anaconda3/python.exe logs/automation/m7_4i_73_formal_adaptive_committee.py run --run-index 2",
+      "M754_LOCK_TOKEN=$TOKEN C:/Users/MR/anaconda3/python.exe logs/automation/m7_4i_73_formal_adaptive_committee.py adjudicate"
+    ],
+    "budget": {
+      "families": 4,
+      "arms_per_family": 2,
+      "runs": 2,
+      "m2_sequence": [
+        5,
+        4
+      ],
+      "m3_sequence": [
+        5,
+        4,
+        -6
+      ],
+      "main_environment_calls_per_run": 20,
+      "replay_environment_calls_per_run": 20,
+      "expected_environment_calls_both_runs": 80,
+      "hard_cap_environment_calls_both_runs": 160,
+      "expected_self_modify_once_calls_both_runs": 16,
+      "expected_replay_calls_both_runs": 16,
+      "memory_limit_gib": 10
+    },
+    "expected_scores": {
+      "N1": {
+        "m2": "217857600",
+        "m3": "0",
+        "delta": "217857600"
+      },
+      "N2": {
+        "m2": "871430400",
+        "m3": "0",
+        "delta": "871430400"
+      },
+      "N3": {
+        "m2": "3485721600",
+        "m3": "0",
+        "delta": "3485721600"
+      },
+      "N4": {
+        "m2": "217857600",
+        "m3": "0",
+        "delta": "217857600"
+      }
+    },
+    "verdict_tree": [
+      "FORMAL_EXECUTION_BLOCKED",
+      "APPARATUS_FAIL",
+      "ADAPTIVE_SCAN_NEGATIVE_OR_MIXED",
+      "ADAPTIVE_SCAN_COMPOUNDING_PASS_SCOPED"
+    ],
+    "efficiency_only_reachable": false,
+    "post_review_schema": "causal-rsi-0454-formal-post-review-v1"
+  },
+  "independent_review": {
+    "spec_axis": {
+      "blocking": 0,
+      "non_blocking": 0
+    },
+    "implementation_axis": {
+      "blocking": 0,
+      "non_blocking": 0
+    },
+    "final": {
+      "blocking": 0,
+      "non_blocking": 0
+    }
+  },
+  "hard_boundaries": {
+    "src_tests_modified": false,
+    "formal_driver_implemented": false,
+    "self_modify_once_calls": 0,
+    "environment_calls": 0,
+    "formal_runs": 0,
+    "g5_started": false,
+    "git_add_commit_push": false,
+    "old_0438_0444_rescue": false,
+    "0451_rejudged": false
+  },
+  "next_unit": "0455只实现正式适配驱动、先红后绿契约、65项静态preflight与独立复审0/0；不得执行正式run，不启动G5"
+}

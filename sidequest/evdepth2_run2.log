@@ -1,0 +1,21 @@
+E6sub5-base level= 201/800
+E6sub5-none16 level= 579/800
+E6sub5-aff16 level= 579/800
+E6sub5-afffirst16 level= 287/400
+E6sub5-rescue16 level= 599/800
+E6sub4-base level= 1/4
+E6sub4-none16 level= 579/800
+E6sub4-aff16 level= 579/800
+E6sub4-afffirst16 level= 287/400
+E6sub4-rescue16 level= 597/800
+B-E6-base level= 103/400
+B-E6-none16 level= 209/400
+B-E6-afffirst16 level= 209/400
+B-E6-rescue16 level= 143/200
+B-none16-E3(anchor) 101/800
+q3-none-E3(anchor) 9/50
+q3-none-E6 level= 119/160
+q3-afffirst-E6 level= 149/200
+WRITTEN sidequest/results/evdepth2_s100_run2.json logic= {"A1_depth_monotone_base": true, "A2_takeover_E6sub5": false, "A2_takeover_E6sub4": false, "A2_afffirst_E6sub5": false, "A2_afffirst_E6sub4": false, "B0_b_anchor": true, "B1_takeover_B_E6": false, "B2_afffirst_B_E6": false, "C0_q3_anchor": true, "C1_q3_e6_kills_takeover": true, "C2_q3_e6_afffirst_gain": true}
+{"abort_reason": null, "elapsed_seconds": 2069.8, "event": "end", "fan_pwm": 255, "fan_rpm": 9708, "max_temp_c": 30.935, "pid": 228873, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 29.64, "pvt_cmn_pvtc1_t1": 30.75, "pvt_cmn_pvtc1_t2": 30.935, "pvt_mcu_pvtc1_t1": 28.36, "pvt_mcu_pvtc1_t2": 28.725}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_143757_1760d213.log", "remote_trace": "logs/automation/remote_thermal/20261209_143757_1760d213.jsonl", "returncode": 0, "run_id": "20261209_143757_1760d213"}

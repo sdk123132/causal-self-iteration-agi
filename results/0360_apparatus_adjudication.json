@@ -1,0 +1,22 @@
+{
+  "unit": "M7-4g",
+  "preregistration": "docs/0360",
+  "source_artifact": "results/0360_apparatus_check.json",
+  "source_artifact_sha256": "564495a40caae020cc97ae0123aa540a8059a34953ddbd54ef7d280b441bcda8",
+  "source_artifact_provisional_verdict": "TRUST_BOUNDARY_FAIL",
+  "final_verdict": "APPARATUS_FAIL",
+  "adjudication": "G3、G7、G9同时为false，并非仅信任根/私有隔离/replay安全项失败；按0360§7优先判APPARATUS_FAIL。源产物保留不改，其临时判词由驱动器将G7失败优先于其他装置门造成。",
+  "failed_checks": [
+    "G3: F3的quadratic_fit未过explanatory_power，OLD/NEW均采用affine_fit，未形成冻结的双通过异产品对照",
+    "G7: NEW的反向候选来源被经验稳定排序规范化回原顺序，不是有效错配；冻结判据把该来源当作必漂移错配，装置设计不成立",
+    "G9: M-order-collapse驱动器比较基线写错；M-score-sign缺少独立重算/符号防护，两类变异未真实判红"
+  ],
+  "formal_double_process_executed": false,
+  "raw_scores_not_a_modifier_gain": {
+    "F1_quadratic_multiplicative": {"OLD": 0, "NEW": 48},
+    "F2_quadratic_additive": {"OLD": 0, "NEW": 16},
+    "F3_affine_additive": {"OLD": 0, "NEW": 0}
+  },
+  "raw_total_delta_OLD_minus_NEW": -64,
+  "conclusion_boundary": "原始差值只用于装置归因，不报告修改器增益、L4、有效RSI、跨代复合或开放域迁移。"
+}

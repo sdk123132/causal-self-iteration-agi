@@ -1,0 +1,44 @@
+{
+  "schema": "causal-rsi-0563-adjudication-v1",
+  "unit": "M7-5a.G5A-SCOPED-DEMOTION-01",
+  "doc": "0563",
+  "inventory_sha256_16": "929d98042b1f4c3c",
+  "n_witnesses": 7,
+  "n_passed": 7,
+  "all_pass": true,
+  "witnesses": [
+    {
+      "witness": "F1_strict_three_gen",
+      "pass": true,
+      "detail": "75146551788508/529>75080557743516/529>5968301462266/529>5200735733818/529=True"
+    },
+    {
+      "witness": "F2_open_migration_both_pass",
+      "pass": true
+    },
+    {
+      "witness": "F3_modifier_open_8of8",
+      "pass": true
+    },
+    {
+      "witness": "F4_negative_closure",
+      "pass": true
+    },
+    {
+      "witness": "F5_all_adjudications_pass",
+      "pass": true
+    },
+    {
+      "witness": "verdict_matches_inventory",
+      "pass": true,
+      "recomputed": "G5A_SCOPED_DEMOTION_REGISTERED",
+      "inventory": "G5A_SCOPED_DEMOTION_REGISTERED"
+    },
+    {
+      "witness": "prediction_hit_consistent",
+      "pass": true
+    }
+  ],
+  "recomputed_verdict": "G5A_SCOPED_DEMOTION_REGISTERED",
+  "inventory_verdict": "G5A_SCOPED_DEMOTION_REGISTERED"
+}

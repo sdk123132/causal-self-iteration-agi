@@ -1,0 +1,39 @@
+{
+  "schema": "causal-rsi-0841-execution-manifest-v1",
+  "created_on": "2026-12-04",
+  "execution_node": "PC",
+  "python": "C:\\Users\\MR\\anaconda3\\python.exe",
+  "command": "C:\\Users\\MR\\anaconda3\\python.exe -B logs\\automation\\m8_0841_sequential_runner.py --arm ALL",
+  "review_binding": "results/0841_c1_prereg_reviews.json",
+  "review_binding_sha256": "3ef8cd122d3c9eee3a3eb922402f00c4041e371de95c477b0a288b602202ceb3",
+  "spec_sha256": "972f4f1d60b6191ccc98a771599b7d1879c2303a0c41e6934b8fa680e2bbec01",
+  "driver_sha256": "6eac77d580fe2244d1179a0c175de5384666a9c3b61693204bb94cf10341772c",
+  "independent_recompute_sha256": "e0d5ba2eeb826e1467bf60bf33aa1295d9acc507220a1f3129364821bf86c7c5",
+  "runner_sha256": "0e6d802dd6de713c9a12cd07e7ea418a34cefde02cd99614b8a545760213bab0",
+  "tests_sha256": "91bfa56baf6b835e4b5ac3dff6ea17ae1e9b4a4d7454b76db52c1a389eb05b5f",
+  "arm_order": ["BASE", "ANCHOR", "WIDE", "WIDE_ANCHOR"],
+  "one_attempt_sentinel": "results/0841_c1_execution_attempt.sentinel",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "minimum_free_physical_memory": "6 GiB",
+  "total_timeout_seconds": 1800,
+  "retry_allowed": false,
+  "sentinel_removal_allowed": false,
+  "post_selection_code_repair_allowed": false,
+  "final_evaluated_by_this_unit": false,
+  "expected_diagnostic_schema": "causal-rsi-0841-capacity-anchor-diagnostic-v1",
+  "expected_failure_schema": "causal-rsi-0841-capacity-anchor-technical-failure-v1",
+  "pre_run_required_absent": [
+    "STOP",
+    "results/0841_c1_execution_attempt.sentinel",
+    "results/0841_c1_base.json",
+    "results/0841_c1_anchor.json",
+    "results/0841_c1_wide.json",
+    "results/0841_c1_wide_anchor.json",
+    "results/0841_c1_capacity_anchor_adjudication.json"
+  ]
+}

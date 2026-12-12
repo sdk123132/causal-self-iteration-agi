@@ -1,0 +1,68 @@
+{
+  "schema": "causal-rsi-B-1c-3-d10-discriminability-prereg-review-v1",
+  "unit": "B-1c-3",
+  "version": 1,
+  "date": "2026-11-30",
+  "verdict": "PREREG_REVIEW_BLOCKED",
+  "approved": false,
+  "implementation_approved": false,
+  "reviewers": 2,
+  "reviewer_axes": ["specification", "implementation"],
+  "blocking": 4,
+  "non_blocking": 3,
+  "doc": {
+    "path": "docs/B-1c-3_预注册_D10装置判别力审计_2026-11-30.md",
+    "bytes": 10650,
+    "sha256": "b7f609f40d755f03124f2fc4402fbf6adadfc0aa21c4373af748ea2f9d80081c"
+  },
+  "manifest": {
+    "path": "results/B_1c3_d10_discriminability_preregistration_manifest_v1.json",
+    "bytes": 9180,
+    "sha256": "0db349072bef175edcc80ffe3cbeef33541c1da669ed10eca2891b2bff3d793f"
+  },
+  "builder": {
+    "path": "logs/automation/b_1c3_build_preregistration_manifest.py",
+    "bytes": 17590,
+    "sha256": "7a97d5e799e4c3d56cf5b6ae6f46e1d86ea8d1f9711ac4a98e69cbfe9177daab"
+  },
+  "specification_findings": {
+    "blocking": 3,
+    "non_blocking": 2,
+    "items": [
+      "verdict precedence between anchor/setup failure and magnitude/readback failure was not fully disjoint",
+      "aggregate fixtures froze class compositions but not complete scores/deltas/prediction_match inputs",
+      "local invalidation did not map failed checks to D10, D9/D12, D11, or global no-exclusion cases"
+    ],
+    "non_blocking_items": [
+      "AST gate under-approximated the registered L1 functional",
+      "G4 negative-direction addendum needed to be conditional on D10/global readback validity"
+    ]
+  },
+  "implementation_findings": {
+    "blocking": 1,
+    "non_blocking": 1,
+    "items": [
+      "AST gate could accept post-loop or truth-key family scaling because it did not compare the complete function AST"
+    ],
+    "non_blocking_items": [
+      "manifest write used exists-then-write instead of exclusive creation"
+    ],
+    "verified": [
+      "14 anchors matched bytes/SHA and six future paths were absent",
+      "all 12 frozen arm residuals/scores reconstructed exactly with Fraction",
+      "D10 M0=M1 and delta_strategy=-delta_info held",
+      "C-WORSE correctly used M1!=M0+",
+      "local re-evaluation labels matched the frozen contingency table",
+      "manifest --verify was byte-reproducible"
+    ]
+  },
+  "counters": {
+    "implementation_artifacts_created": 0,
+    "pytest_runs": 0,
+    "dry_runs": 0,
+    "dynamic_calls": 0,
+    "formal_runs": 0,
+    "g5_started": false
+  },
+  "disposition": "v1 retained; no implementation or execution approved; correct in v2 and repeat dual-axis review"
+}

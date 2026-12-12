@@ -1,0 +1,7 @@
+{
+ "all_rejected": true,
+ "initial_n": 3,
+ "rejected": 600,
+ "schema": "causal-rsi-0751-guard-v1",
+ "total": 600
+}

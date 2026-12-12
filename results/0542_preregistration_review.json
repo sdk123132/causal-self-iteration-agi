@@ -1,0 +1,97 @@
+{
+  "doc": "0542",
+  "doc_sha256_16": "6095d8e2f5752241",
+  "doc_bytes": 2836,
+  "n_checks": 16,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "2836 B"
+    },
+    {
+      "check": "freezes_correction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_synthetic_f0",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_synthetic_f2",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "spec_baseline_root_f0",
+      "pass": true,
+      "note": "baseline G1 root feature=0"
+    },
+    {
+      "check": "spec_baseline_hp6_H-P6-1",
+      "pass": true,
+      "note": "baseline G1 on H-P6-1 = 4 (want 4, wrong)"
+    },
+    {
+      "check": "spec_baseline_hp6_H-P6-2",
+      "pass": true,
+      "note": "baseline G1 on H-P6-2 = 4 (want 4, wrong)"
+    },
+    {
+      "check": "spec_baseline_hp4_H-P4-27",
+      "pass": true,
+      "note": "baseline G1 on H-P4-27 = 4 (want 4, correct)"
+    },
+    {
+      "check": "spec_baseline_hp4_H-P4-29",
+      "pass": true,
+      "note": "baseline G1 on H-P4-29 = 4 (want 4, correct)"
+    },
+    {
+      "check": "spec_crack_root_shifted",
+      "pass": true,
+      "note": "G1_crack root feature=2 (want != 0)"
+    },
+    {
+      "check": "spec_crack_hp6_correct",
+      "pass": true,
+      "note": "G1_crack on H-P6 should be 3 (correct)"
+    },
+    {
+      "check": "spec_crack_hp4_no_regress",
+      "pass": true,
+      "note": "G1_crack on H-P4 should stay 4 (no regression)"
+    }
+  ],
+  "external_recompute": {
+    "baseline_root": 0,
+    "crack_root": 2,
+    "crack_hp6_correct": true,
+    "crack_hp4_no_regress": true
+  }
+}

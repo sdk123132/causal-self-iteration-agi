@@ -1,0 +1,66 @@
+{
+  "schema": "causal-rsi-0839-result-review-v1",
+  "unit": "0839/0840",
+  "reviewer_id": "873988a1-8b1e-4a09-8ddb-87c1d597c4f5",
+  "verdict": "CONFIRM",
+  "blocking": 0,
+  "nonblocking": 2,
+  "scope": "technical failure and no-selection adjudication only; not a four-arm scientific verdict",
+  "scientific_verdict": null,
+  "technical_status": "FAIL",
+  "selected_arm": null,
+  "final_evaluated": false,
+  "selection_invalidated": true,
+  "selection_invalidated_reason": "External PowerShell execution wrapper was repaired after BASE selection output had been seen; 0839 section 7.1.4 gives no wrapper exemption.",
+  "execution_incident": {
+    "failed_wrapper_job_id": "pwsh-3",
+    "repaired_wrapper_job_id": "pwsh-4",
+    "base_completed_before_wrapper_repair": true,
+    "anchor_completed_when_stopped": true,
+    "wide_result_exists": false,
+    "wide_anchor_result_exists": false,
+    "wide_status_wording": "not completed and no result; existing artifacts cannot independently prove whether a process ever started",
+    "original_wrapper_source_file_persisted": false,
+    "complete_terminal_transcript_persisted": false,
+    "reported_root_cause": "PowerShell child-process exit-code handling stopped the first wrapper after BASE",
+    "root_cause_evidence_limit": "session execution record, not an independently persisted wrapper/terminal artifact",
+    "remaining_training_process_after_stop": false
+  },
+  "independent_metric_audit": {
+    "rows_per_completed_arm": 1600,
+    "tasks_per_completed_arm": 800,
+    "checks_true_per_completed_arm": "12/15",
+    "false_checks": ["nmse_le_0.50", "oracle_acc_ge_0.90", "oracle_bump_recall_ge_0.75"],
+    "six_table_metrics_and_deltas_match": true,
+    "cross_arm_data_digests_equal": true,
+    "sample_keys_equal": true,
+    "adjudication_unchanged_by_readonly_recompute": true
+  },
+  "nonblocking_disposition": [
+    {
+      "issue": "full regression was pending at review time",
+      "status": "CLOSED",
+      "passed": 1130,
+      "skipped": 2,
+      "failed": 0,
+      "warnings": 1,
+      "seconds": 663.35,
+      "log": "logs/automation/m8_0839_full_regression.log",
+      "log_sha256": "33df2109b7ff72329418284f5ae78fdeeab27b5a1196022994894942766569ef"
+    },
+    {
+      "issue": "original failed/repaired wrapper sources and complete terminal transcript were not persisted",
+      "status": "DISCLOSED_NOT_RETROACTIVELY_FABRICATED",
+      "correction_doc": "docs/0840_审查补记_执行包装失效与回归收尾_2026-12-04.md",
+      "prospective_control": "0841 pre-reviewed runner, per-arm stdout/stderr and one-attempt sentinel"
+    }
+  ],
+  "claims": {
+    "base_anchor_descriptive_only": true,
+    "four_arm_scientific_failure": false,
+    "parameter_count_root_cause_proven": false,
+    "full_C1": false,
+    "C2": false,
+    "effective_RSI": false
+  }
+}

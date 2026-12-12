@@ -1,0 +1,43 @@
+{
+  "eval_loops_total": 4800,
+  "formal_products": {
+    "run1": "2adc2f5e720b0461f953a1c9e1626924df422ed33f0006bb74d1de2d8fad72e5",
+    "run2": "ee03cb726b63fc95a6d5936c54ac50d7039002b2977860848a9b405fe50ad4ef"
+  },
+  "frozen_inputs_sha256": "67c92aefc7b3f05963c6d514bad6cff9a468821b2729db0e5db66c65be8062e3",
+  "imports_driver": false,
+  "mismatch_total": 0,
+  "ok": true,
+  "pass1_eq_pass2": true,
+  "pass1_mismatches": [],
+  "pass2_mismatches": [],
+  "passes": 2,
+  "recomputed_readings": {
+    "run1": {
+      "ci_2p5": -1.0,
+      "ci_97p5": 4.0,
+      "d2_holds": false,
+      "delta": 2,
+      "nc_ok": true,
+      "u_c1": 0,
+      "u_c2": 5,
+      "u_osp": 7
+    },
+    "run2": {
+      "ci_2p5": 2.0,
+      "ci_97p5": 8.0,
+      "d2_holds": true,
+      "delta": 6,
+      "nc_ok": true,
+      "u_c1": 0,
+      "u_c2": 4,
+      "u_osp": 10
+    }
+  },
+  "recomputed_verdicts": {
+    "run1": "OSP_P0_REJECTION_NO_MARGINAL_GAIN",
+    "run2": "OSP_P0_DISCRIMINATION_SCOPED"
+  },
+  "schema": "a_1013_osp_verify_v1",
+  "unit": "1013 A-OSP P0 判别力探针重设计（C-37）"
+}

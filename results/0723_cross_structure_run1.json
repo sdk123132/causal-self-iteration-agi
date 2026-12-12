@@ -1,0 +1,62 @@
+{
+ "argmin_ratio_valid": 0.0,
+ "degenerate_families": 4,
+ "n": 4,
+ "rows": [
+  {
+   "best": "3",
+   "chosen": 3,
+   "cls": "cubic",
+   "is_argmin": true,
+   "name": "X-cubic-1",
+   "sse_by_point": {
+    "3": "27731305",
+    "4": "27731305",
+    "5": "27731305",
+    "NONE": "27731305"
+   }
+  },
+  {
+   "best": "3",
+   "chosen": 3,
+   "cls": "cubic",
+   "is_argmin": true,
+   "name": "X-cubic-2",
+   "sse_by_point": {
+    "3": "41729233",
+    "4": "41729233",
+    "5": "41729233",
+    "NONE": "41729233"
+   }
+  },
+  {
+   "best": "3",
+   "chosen": 3,
+   "cls": "quintic",
+   "is_argmin": true,
+   "name": "X-quintic-1",
+   "sse_by_point": {
+    "3": "9036288",
+    "4": "9036288",
+    "5": "9036288",
+    "NONE": "9036288"
+   }
+  },
+  {
+   "best": "3",
+   "chosen": 3,
+   "cls": "quintic",
+   "is_argmin": true,
+   "name": "X-quintic-2",
+   "sse_by_point": {
+    "3": "16064512",
+    "4": "16064512",
+    "5": "16064512",
+    "NONE": "16064512"
+   }
+  }
+ ],
+ "schema": "causal-rsi-0723-cross-structure-v1",
+ "valid discriminating families": 0,
+ "verdict": "G5_CROSS_STRUCTURE_NO_TRANSFER"
+}

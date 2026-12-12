@@ -1,0 +1,12 @@
+{
+ "schema": "causal-rsi-0733-d0-joint-mutations-v1",
+ "cases": [
+  {
+   "name": "always_adaptive",
+   "new_over_old": 1.0138236429174563,
+   "red": true,
+   "note": "恒 adaptive 若 <=0.95 则性质3 上下文选择退化为全局 adaptive"
+  }
+ ],
+ "all_red": true
+}

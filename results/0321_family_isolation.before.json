@@ -1,0 +1,37 @@
+{
+ "caliber": "public construction/export mutation only",
+ "frozen": {
+  "json_bytes": 3859,
+  "json_sha256": "e63e8569fcd9454a339908518dbc9452b84c37ffefc70f773c40611b53078c76",
+  "omega": {
+   "H1": "1",
+   "H2": "4/7",
+   "H3": "1",
+   "L1": "0",
+   "L2": "0",
+   "L3": "0",
+   "M1": "2/5",
+   "M2": "2/5",
+   "M3": "2/5"
+  },
+  "roundtrip_equal": true,
+  "task_ids": [
+   "L1",
+   "L2",
+   "L3",
+   "M1",
+   "M2",
+   "M3",
+   "H1",
+   "H2",
+   "H3"
+  ]
+ },
+ "polluted": {
+  "family_split": true,
+  "spec_export": true,
+  "spec_input": true,
+  "task_export": true
+ },
+ "polluted_count": 4
+}

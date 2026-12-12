@@ -1,0 +1,18 @@
+{
+  "schema": "causal-rsi-g1-unidentifiable-nonlinear-failure-v1",
+  "unit": "M7-5-G1-unidentifiable-nonlinear",
+  "date": "2026-11-27",
+  "attempt": "initial_run1",
+  "exit_code": 1,
+  "failed_check": "D1",
+  "error": "AssertionError: D1",
+  "observed_node_order": ["u", "v", "w", "x"],
+  "driver_incorrect_expected_order": ["x", "u", "v", "w"],
+  "observed_node_set": ["u", "v", "w", "x"],
+  "graphs_differ": true,
+  "u_ast_differ": true,
+  "result_file_written": false,
+  "root_cause": "驱动器把冻结的节点集合要求误写为 CausalIR.nodes 的元组顺序；该属性按 nid 字典序返回。",
+  "correction": "仅把元组顺序等式改为节点集合等式；D1 冻结判据、候选、观测、动作和判词树均不改。",
+  "verdict": "DRIVER_ASSERTION_IMPLEMENTATION_ERROR"
+}

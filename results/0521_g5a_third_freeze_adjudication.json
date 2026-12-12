@@ -1,0 +1,163 @@
+{
+  "schema": "causal-rsi-0521-g5a-third-freeze-adjudication-v1",
+  "unit": "M7-5a.G5A-MIN-06",
+  "adjudicator": "independent_no_driver_import",
+  "run1_sha256": "6ce1f198476b1188cb3e630c1e115888c02d3d5be656112c6aa69432d37c3ee4",
+  "run2_sha256": "6ce1f198476b1188cb3e630c1e115888c02d3d5be656112c6aa69432d37c3ee4",
+  "manifest_sha256": "47fa3c20bd20f5ddb9a5eedc03ccf8acf4ae5f8a543bde5efcaffc85b43ca71f",
+  "checks": [
+    {
+      "check": "run1_run2_byte_identical",
+      "ok": true,
+      "detail": "sha1=6ce1f198476b1188 sha2=6ce1f198476b1188"
+    },
+    {
+      "check": "manifest_sha256",
+      "ok": true,
+      "detail": "run1=47fa3c20bd20f5dd actual=47fa3c20bd20f5dd"
+    },
+    {
+      "check": "H3-P5-30_truths",
+      "ok": true,
+      "detail": "{'6': 54433, '7': 96727}"
+    },
+    {
+      "check": "H3-P5-30_fixed_scores",
+      "ok": true,
+      "detail": "{'F3': None, 'F4': None, 'F5': 225811600}"
+    },
+    {
+      "check": "H3-P5-30_feature_0",
+      "ok": true,
+      "detail": "recomputed=102/1057 run=102/1057"
+    },
+    {
+      "check": "H3-P5-30_feature_count",
+      "ok": true,
+      "detail": "count=50"
+    },
+    {
+      "check": "H3-P5-40_truths",
+      "ok": true,
+      "detail": "{'6': 56593, '7': 103587}"
+    },
+    {
+      "check": "H3-P5-40_fixed_scores",
+      "ok": true,
+      "detail": "{'F3': None, 'F4': None, 'F5': 493565760}"
+    },
+    {
+      "check": "H3-P5-40_feature_0",
+      "ok": true,
+      "detail": "recomputed=62/2647 run=62/2647"
+    },
+    {
+      "check": "H3-P5-40_feature_count",
+      "ok": true,
+      "detail": "count=50"
+    },
+    {
+      "check": "H3-P5-50_truths",
+      "ok": true,
+      "detail": "{'6': 58753, '7': 110447}"
+    },
+    {
+      "check": "H3-P5-50_fixed_scores",
+      "ok": true,
+      "detail": "{'F3': None, 'F4': None, 'F5': 864770320}"
+    },
+    {
+      "check": "H3-P5-50_feature_0",
+      "ok": true,
+      "detail": "recomputed=2/437 run=2/437"
+    },
+    {
+      "check": "H3-P5-50_feature_count",
+      "ok": true,
+      "detail": "count=50"
+    },
+    {
+      "check": "T2-P4-11_truths",
+      "ok": true,
+      "detail": "{'6': 1, '7': 3774}"
+    },
+    {
+      "check": "T2-P4-11_fixed_scores",
+      "ok": true,
+      "detail": "{'F3': None, 'F4': 43360713, 'F5': None}"
+    },
+    {
+      "check": "T2-P4-11_feature_0",
+      "ok": true,
+      "detail": "recomputed=-55/2674 run=-55/2674"
+    },
+    {
+      "check": "T2-P4-11_feature_count",
+      "ok": true,
+      "detail": "count=50"
+    },
+    {
+      "check": "T2-P4-13_truths",
+      "ok": true,
+      "detail": "{'6': 1, '7': 4460}"
+    },
+    {
+      "check": "T2-P4-13_fixed_scores",
+      "ok": true,
+      "detail": "{'F3': None, 'F4': 60561657, 'F5': None}"
+    },
+    {
+      "check": "T2-P4-13_feature_0",
+      "ok": true,
+      "detail": "recomputed=-13/632 run=-13/632"
+    },
+    {
+      "check": "T2-P4-13_feature_count",
+      "ok": true,
+      "detail": "count=50"
+    },
+    {
+      "check": "T2-P4-15_truths",
+      "ok": true,
+      "detail": "{'6': 1, '7': 5146}"
+    },
+    {
+      "check": "T2-P4-15_fixed_scores",
+      "ok": true,
+      "detail": "{'F3': None, 'F4': 80629425, 'F5': None}"
+    },
+    {
+      "check": "T2-P4-15_feature_0",
+      "ok": true,
+      "detail": "recomputed=-75/3646 run=-75/3646"
+    },
+    {
+      "check": "T2-P4-15_feature_count",
+      "ok": true,
+      "detail": "count=50"
+    },
+    {
+      "check": "verdict",
+      "ok": true,
+      "detail": "THIRD_GRADE_FREEZE_PASS_SCOPED"
+    },
+    {
+      "check": "t2_discrimination",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "check": "h3_sse_diff",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "check": "disjoint",
+      "ok": true,
+      "detail": "True"
+    }
+  ],
+  "all_ok": true,
+  "verdict": "THIRD_GRADE_FREEZE_PASS_SCOPED",
+  "matches_predicted": true
+}

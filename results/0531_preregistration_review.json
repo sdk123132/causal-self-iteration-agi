@@ -1,0 +1,155 @@
+{
+  "doc": "0531",
+  "doc_sha256_16": "cefd4e1178b9c1ba",
+  "doc_bytes": 7638,
+  "n_checks": 20,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "7638 B"
+    },
+    {
+      "check": "freezes_p5_real_ratio",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_driver_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_stop_conditions",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "p3_consistent_at_3_a",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "p4_consistent_at_4_a",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "p5_real_consistent_at_5_S",
+      "pass": true,
+      "note": "ips=[[(5, 'S')], [(5, 'S')], [(5, 'S')], [(5, 'S')], [(5, 'S')]]"
+    },
+    {
+      "check": "p6_consistent_at_3_q",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "pn_none",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "dryrun_three_generation_strict",
+      "pass": true,
+      "note": "G0=75146551788508/529 G1=75080557743516/529 G2=5968301462266/529 G3=5200735733818/529"
+    },
+    {
+      "check": "dryrun_h_p5_g1_4_g2_5",
+      "pass": true,
+      "note": "h_p5=[('H-P5-85', 4, 5), ('H-P5-95', 4, 5)]"
+    },
+    {
+      "check": "dryrun_h_pn_g2_5_g3_3",
+      "pass": true,
+      "note": "h_pn=[('H-PN-11', 5, 3), ('H-PN-13', 5, 3)]"
+    },
+    {
+      "check": "dryrun_h_p6_g2_5_g3_3",
+      "pass": true,
+      "note": "h_p6=[('H-P6-1', 5, 3), ('H-P6-2', 5, 3)]"
+    }
+  ],
+  "external_recompute": {
+    "totals": {
+      "G0": "75146551788508/529",
+      "G1": "75080557743516/529",
+      "G2": "5968301462266/529",
+      "G3": "5200735733818/529"
+    },
+    "h_p5": [
+      [
+        "H-P5-85",
+        4,
+        5
+      ],
+      [
+        "H-P5-95",
+        4,
+        5
+      ]
+    ],
+    "h_pn": [
+      [
+        "H-PN-11",
+        5,
+        3
+      ],
+      [
+        "H-PN-13",
+        5,
+        3
+      ]
+    ],
+    "h_p6": [
+      [
+        "H-P6-1",
+        5,
+        3
+      ],
+      [
+        "H-P6-2",
+        5,
+        3
+      ]
+    ]
+  }
+}

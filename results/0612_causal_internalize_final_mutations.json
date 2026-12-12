@@ -1,0 +1,33 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "attention_includes_observations",
+   "target_output": "1 failed in 0.36s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "attention_uniform",
+   "target_output": "1 failed in 0.34s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "abstain_constant",
+   "target_output": "1 failed in 0.36s"
+  },
+  {
+   "all_red": false,
+   "exit_code": 0,
+   "name": "reload_skips_encoder",
+   "target_output": "1 passed in 0.26s"
+  }
+ ],
+ "original_sha256": "06cfa313e6be9febd31e7691d527ff051c019cccf4a40d4f0b0fa73966cd4c62",
+ "restored_sha256": "06cfa313e6be9febd31e7691d527ff051c019cccf4a40d4f0b0fa73966cd4c62",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "9 passed in 0.30s",
+ "schema": "causal-rsi-0612-causal-internalization-final-mutations-v1"
+}

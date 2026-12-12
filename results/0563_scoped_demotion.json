@@ -1,0 +1,62 @@
+{
+  "schema": "causal-rsi-0563-scoped-demotion-v1",
+  "unit": "M7-5a.G5A-SCOPED-DEMOTION-01",
+  "doc": "0563",
+  "execution_node": "PC",
+  "read_only": true,
+  "imported_driver": null,
+  "checks": [
+    {
+      "check": "F1_0532_three_gen_strict",
+      "pass": true,
+      "g0": "75146551788508/529",
+      "g1": "75080557743516/529",
+      "g2": "5968301462266/529",
+      "g3": "5200735733818/529",
+      "strict_decreasing": true,
+      "adjudication_passed": true,
+      "verdict_doc": "G5A_THREE_GENERATION_GAIN_SCOPED"
+    },
+    {
+      "check": "F2_open_migration_O1_O2",
+      "pass": true,
+      "o1_adjudication": true,
+      "o2_adjudication": true,
+      "o1_verdict": "G5A_OPEN_THREE_GEN_P6_BEARING_SCOPED",
+      "o2_verdict": "G5A_OPEN_THREE_GEN_REPLICATION_SCOPED"
+    },
+    {
+      "check": "F3_modifier_open_8of8",
+      "pass": true,
+      "n_eval": 8,
+      "adjudication_passed_all": true,
+      "n_passed": 14,
+      "n_witnesses": 14
+    },
+    {
+      "check": "F4_negative_closure_G3eqG2",
+      "pass": true,
+      "no_p6_delta_g3_minus_g2": "0",
+      "modifier_no_p6_passed": true,
+      "nongreedy_h_all_pass": true
+    },
+    {
+      "check": "F5_any_adjudication_nonpass",
+      "pass": false,
+      "adjudications": {
+        "0531": true,
+        "0537": true,
+        "0550": true,
+        "0559": true,
+        "0553": true,
+        "0557": true,
+        "0561": true
+      }
+    }
+  ],
+  "triggered_failure_criteria": [],
+  "f5_triggered": false,
+  "verdict": "G5A_SCOPED_DEMOTION_REGISTERED",
+  "predicted_verdict": "G5A_SCOPED_DEMOTION_REGISTERED",
+  "prediction_hit": true
+}

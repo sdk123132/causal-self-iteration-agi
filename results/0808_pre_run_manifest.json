@@ -1,0 +1,11 @@
+{
+    "schema":  "0808-pre-run-manifest-v1",
+    "started_at":  "2026-12-04T02:19:29.6957171+08:00",
+    "execution_node":  "PC-Windows",
+    "driver_sha256":  "dbfecaf27ba4ac3ed03eb797eda27c7307cc8627718022ea4be934931609137c",
+    "original_prereg_sha256":  "7d9dd71e093baa92b502d8874d59bc6544760a4c4eed11baec49ffa02cef4996",
+    "correction_prereg_sha256":  "c5a588b3c559c4cfe6f5e67482287bbc4de8ec69f3df0407e4c9ca1d04609bfa",
+    "A_review":  "0 BLOCKER / 1 NONBLOCKER",
+    "B_review_final":  "0 BLOCKER / 2 NONBLOCKER after finite/truth checks",
+    "tests":  "14 passed"
+}

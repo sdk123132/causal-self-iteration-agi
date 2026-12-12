@@ -1,0 +1,192 @@
+{
+ "summary": {
+  "b": 7,
+  "composed_applied": 0,
+  "composed_rejected": 3,
+  "inner_status_counts": {
+   "no_valid_candidate": 3,
+   "propose_failed": 6
+  },
+  "outer_status_counts": {
+   "decomposed_rejected": 3,
+   "propose_failed": 6
+  },
+  "precond_derived_true": 3,
+  "precond_forced_true": 9,
+  "reject_reason_counts": {
+   "counterexample_not_explained": 2,
+   "resource_budget_exceeded": 3
+  },
+  "replay_ok_all": true,
+  "seed": 263,
+  "takeover_composed": 3,
+  "tasks": 9,
+  "trigger_status": 3
+ },
+ "tasks": [
+  {
+   "always_arm": "decomposed_rejected",
+   "candidate_ids": [
+    "decompose_at_2",
+    "decompose_at_4"
+   ],
+   "carrier": "C1_x_plus_b",
+   "delta": 1,
+   "derived_reason": "counterexample_not_explained",
+   "inner_failed_reasons": [
+    "counterexample_not_explained",
+    "history_coverage_regressed"
+   ],
+   "inner_status": "no_valid_candidate",
+   "outer_status": "decomposed_rejected",
+   "outer_type": "ComposedTrace",
+   "precond_derived": true,
+   "precond_forced": true,
+   "reject_reasons": [
+    "counterexample_not_explained",
+    "resource_budget_exceeded"
+   ],
+   "replay_ok": true,
+   "split_points": [
+    2,
+    4
+   ],
+   "task": "C1_x_plus_b_d1"
+  },
+  {
+   "always_arm": "decomposed_rejected",
+   "candidate_ids": [
+    "decompose_at_2",
+    "decompose_at_4"
+   ],
+   "carrier": "C1_x_plus_b",
+   "delta": 2,
+   "derived_reason": "counterexample_not_explained",
+   "inner_failed_reasons": [
+    "counterexample_not_explained",
+    "history_coverage_regressed"
+   ],
+   "inner_status": "no_valid_candidate",
+   "outer_status": "decomposed_rejected",
+   "outer_type": "ComposedTrace",
+   "precond_derived": true,
+   "precond_forced": true,
+   "reject_reasons": [
+    "resource_budget_exceeded"
+   ],
+   "replay_ok": true,
+   "split_points": [
+    2,
+    4
+   ],
+   "task": "C1_x_plus_b_d2"
+  },
+  {
+   "always_arm": "decomposed_rejected",
+   "candidate_ids": [
+    "decompose_at_2",
+    "decompose_at_4"
+   ],
+   "carrier": "C1_x_plus_b",
+   "delta": 3,
+   "derived_reason": "counterexample_not_explained",
+   "inner_failed_reasons": [
+    "counterexample_not_explained",
+    "history_coverage_regressed"
+   ],
+   "inner_status": "no_valid_candidate",
+   "outer_status": "decomposed_rejected",
+   "outer_type": "ComposedTrace",
+   "precond_derived": true,
+   "precond_forced": true,
+   "reject_reasons": [
+    "counterexample_not_explained",
+    "resource_budget_exceeded"
+   ],
+   "replay_ok": true,
+   "split_points": [
+    2,
+    4
+   ],
+   "task": "C1_x_plus_b_d3"
+  },
+  {
+   "always_arm": "raised:ValueError",
+   "carrier": "C2_2x_plus_b",
+   "delta": 1,
+   "derived_reason": "",
+   "inner_failed_reasons": [],
+   "inner_status": "propose_failed",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precond_derived": false,
+   "precond_forced": true,
+   "task": "C2_2x_plus_b_d1"
+  },
+  {
+   "always_arm": "raised:ValueError",
+   "carrier": "C2_2x_plus_b",
+   "delta": 2,
+   "derived_reason": "",
+   "inner_failed_reasons": [],
+   "inner_status": "propose_failed",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precond_derived": false,
+   "precond_forced": true,
+   "task": "C2_2x_plus_b_d2"
+  },
+  {
+   "always_arm": "raised:ValueError",
+   "carrier": "C2_2x_plus_b",
+   "delta": 3,
+   "derived_reason": "",
+   "inner_failed_reasons": [],
+   "inner_status": "propose_failed",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precond_derived": false,
+   "precond_forced": true,
+   "task": "C2_2x_plus_b_d3"
+  },
+  {
+   "always_arm": "raised:ValueError",
+   "carrier": "C3_const_b",
+   "delta": 1,
+   "derived_reason": "",
+   "inner_failed_reasons": [],
+   "inner_status": "propose_failed",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precond_derived": false,
+   "precond_forced": true,
+   "task": "C3_const_b_d1"
+  },
+  {
+   "always_arm": "raised:ValueError",
+   "carrier": "C3_const_b",
+   "delta": 2,
+   "derived_reason": "",
+   "inner_failed_reasons": [],
+   "inner_status": "propose_failed",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precond_derived": false,
+   "precond_forced": true,
+   "task": "C3_const_b_d2"
+  },
+  {
+   "always_arm": "raised:ValueError",
+   "carrier": "C3_const_b",
+   "delta": 3,
+   "derived_reason": "",
+   "inner_failed_reasons": [],
+   "inner_status": "propose_failed",
+   "outer_status": "propose_failed",
+   "outer_type": "ModificationTrace",
+   "precond_derived": false,
+   "precond_forced": true,
+   "task": "C3_const_b_d3"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+  "schema": "causal-rsi-g2-f3-independent-evidence-audit-v1",
+  "ts": "2026-11-27T08:15:48+08:00",
+  "unit": "M7-5 G2 F3 0374独立证据门复核",
+  "coordinates": "Q1/Q7/L2",
+  "gate": "G2",
+  "verdict": "PASS_SCOPED",
+  "maintained_verdict": "G2_HOLDOUT_PASS_SCOPED",
+  "scope": "人工候选与合法动作集上的F3单族8案例；不外推一般自主因果发现、G3/G4、L4或有效RSI",
+  "method": "独立只读内容审计 + Python逐记录机械复算；未重跑动态实验",
+  "inputs": [
+    {
+      "path": "docs/0373_预注册_G2全新五节点留出世界独立对照_2026-11-27.md",
+      "bytes": 9925,
+      "sha256": "88215fee8fa27be49d26099376a149c6ce85a0d8d6ecf5783f615750d86f7543"
+    },
+    {
+      "path": "logs/automation/m7_g2_f3_holdout.py",
+      "bytes": 27917,
+      "sha256": "f4bbf9e9ac4b94392455d7587ad97afc296ca4d7cddf0cf593a5a93d333aeb7d"
+    },
+    {
+      "path": "logs/automation/m7_g2_f3_apparatus_v2.json",
+      "bytes": 14125,
+      "sha256": "dddc799f3a3dfd0ed45a4ab4b57289df24b6fbf48c075bc190f6509fd43d852e"
+    },
+    {
+      "path": "results/0374_g2_f3_holdout_run1.json",
+      "bytes": 803274,
+      "sha256": "65b704ccacbc6f2f760c980cec1dd8be38aedb14fb290c5677beeb79c792fe6a"
+    },
+    {
+      "path": "results/0374_g2_f3_holdout_run2.json",
+      "bytes": 803274,
+      "sha256": "65b704ccacbc6f2f760c980cec1dd8be38aedb14fb290c5677beeb79c792fe6a"
+    }
+  ],
+  "chronology": "0373 prereg < driver < apparatus_v2 < run1 < run2",
+  "checks_true": 11,
+  "checks_total": 11,
+  "record_counts": {
+    "formal_strategy_records": 24,
+    "random_records": 960,
+    "total": 984
+  },
+  "recomputed_metrics": {
+    "ONE_SHOT_NEGATIVE_CONTROL": {
+      "cases": 8,
+      "success_rate": 0.25,
+      "false_unique_accept_rate": 0.75,
+      "mean_real_cost": 0.0,
+      "mean_single_variable_cost": 0.0
+    },
+    "FIXED_CANONICAL": {
+      "cases": 8,
+      "success_rate": 1.0,
+      "false_unique_accept_rate": 0.0,
+      "mean_real_cost": 6.0,
+      "mean_single_variable_cost": 2.25
+    },
+    "ADAPTIVE_GATED": {
+      "cases": 8,
+      "success_rate": 1.0,
+      "false_unique_accept_rate": 0.0,
+      "mean_real_cost": 0.75,
+      "mean_single_variable_cost": 0.75
+    },
+    "RANDOM_PERMUTATION": {
+      "cases": 960,
+      "success_rate": 1.0,
+      "false_unique_accept_rate": 0.0,
+      "mean_real_cost": 5.0,
+      "mean_single_variable_cost": 2.25
+    }
+  },
+  "random": {
+    "cases": 8,
+    "permutations_per_case": [
+      120
+    ],
+    "full_order_set": true,
+    "independent_environment_comparisons": 80
+  },
+  "formal_runs": {
+    "bytes": [
+      803274,
+      803274
+    ],
+    "sha256": [
+      "65b704ccacbc6f2f760c980cec1dd8be38aedb14fb290c5677beeb79c792fe6a",
+      "65b704ccacbc6f2f760c980cec1dd8be38aedb14fb290c5677beeb79c792fe6a"
+    ],
+    "byte_identical": true,
+    "raw_stdout_bytes": [
+      424597,
+      424597
+    ],
+    "raw_stdout_sha256": [
+      "fcfb588c0d69fdbdd076f63df85ae6c67c114d6c3c104daaef30cee92dbc961c",
+      "fcfb588c0d69fdbdd076f63df85ae6c67c114d6c3c104daaef30cee92dbc961c"
+    ]
+  },
+  "mutations": {
+    "M1": {
+      "mutated_H2": false,
+      "adaptive_success_rate": 0.25,
+      "adaptive_mean_real_cost": 18.75,
+      "recovered_equals_baseline": true,
+      "baseline_sha256": "5b4db680ec7a9eae8eeddbfc56514d611a43101475458c75ce82180a9f510c90",
+      "mutated_sha256": "2c354dcd59943e5a43c69b994b4e117cc758f58828ea894fc121d03bac04c059",
+      "recovered_sha256": "5b4db680ec7a9eae8eeddbfc56514d611a43101475458c75ce82180a9f510c90"
+    },
+    "M2": {
+      "mutated_H2": false,
+      "adaptive_success_rate": 0.25,
+      "adaptive_mean_real_cost": 3.75,
+      "recovered_equals_baseline": true,
+      "baseline_sha256": "5b4db680ec7a9eae8eeddbfc56514d611a43101475458c75ce82180a9f510c90",
+      "mutated_sha256": "1a45bd9f62c3c334ff480dae6ac68836a82110baf22c3329386344044528851a",
+      "recovered_sha256": "5b4db680ec7a9eae8eeddbfc56514d611a43101475458c75ce82180a9f510c90"
+    }
+  },
+  "source_sha256": {
+    "logs/automation/m7_active_intervention.py": "0c70b0a1bc6eaedf45e81119e13e5a148b4aaabd274dba0a2209ae5f31cb69d5",
+    "src/causal_rsi/reason/active.py": "f64366f8f5c1bed1074f2c3aa5c0f06a3bf49c26f1e00232a5227e5cf9fa6a01",
+    "src/causal_rsi/reason/discovery.py": "ee0233f090ed383e5ec6bd6edd8fe101088b6d82e5d64798fb117001af4ec595"
+  },
+  "action_manifest_sha256": "852ca327888291e1d1745adf99d968589d442fc8335c2f20097076ef8ae8af8c",
+  "blockers": [],
+  "non_blocking_findings": [
+    "H4_source_and_selector_isolation直接复用P1静态新鲜性/源码哈希，不是独立运行时污点检查；源码路径与记录复核补足。",
+    "P5直接断言随机次数/排列与随机臂动作上限；三臂同输入/同动作/同max_interventions=5由驱动器源码调用点与逐条记录补足。"
+  ],
+  "audit_script_notes": [
+    "首次schema探查把random_world_summary误当列表，KeyError后按实际dict结构修正，无写入。",
+    "首次汇总打印把RANDOM_PERMUTATION放入formal records分组，KeyError后改为从random_records汇总；最终断言脚本通过，无写入。"
+  ],
+  "hard_boundaries": {
+    "src_tests_modified": false,
+    "pytest_run": false,
+    "dynamic_experiment_rerun": false,
+    "git_add_commit_push": false,
+    "holdout_or_trust_root_modified": false
+  }
+}

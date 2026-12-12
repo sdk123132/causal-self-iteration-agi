@@ -1,0 +1,100 @@
+{
+  "schema": "causal-rsi-0499-dual-axis-review-v1",
+  "unit": "0499/M7-5a.G5A-MIN-02",
+  "axes": [
+    "specification",
+    "implementation"
+  ],
+  "specification": {
+    "passed": true,
+    "checks": [
+      {
+        "pass": true,
+        "detail": "0496 manifest frozen"
+      },
+      {
+        "pass": true,
+        "detail": "tree_G1 binds manifest"
+      },
+      {
+        "pass": true,
+        "detail": "tree_G2 binds manifest"
+      },
+      {
+        "pass": true,
+        "detail": "arms match manifest six arms"
+      },
+      {
+        "pass": true,
+        "detail": "budget matches manifest"
+      },
+      {
+        "pass": true,
+        "detail": "predicted verdict matches manifest"
+      },
+      {
+        "pass": true,
+        "detail": "family sets match"
+      },
+      {
+        "pass": true,
+        "detail": "H_final list matches manifest"
+      },
+      {
+        "pass": true,
+        "detail": "0498 static gate passed"
+      },
+      {
+        "pass": true,
+        "detail": "M1-M12 all true"
+      }
+    ]
+  },
+  "implementation": {
+    "passed": true,
+    "checks": [
+      {
+        "pass": true,
+        "detail": "G0 total matches static_deduction"
+      },
+      {
+        "pass": true,
+        "detail": "G1 total matches static_deduction"
+      },
+      {
+        "pass": true,
+        "detail": "G2 total matches static_deduction"
+      },
+      {
+        "pass": true,
+        "detail": "two-generation strict"
+      },
+      {
+        "pass": true,
+        "detail": "two trees differ"
+      },
+      {
+        "pass": true,
+        "detail": "per-family repro 6/6 informative"
+      },
+      {
+        "pass": true,
+        "detail": "ablation witness"
+      },
+      {
+        "pass": true,
+        "detail": "feature idx within 50-dim, no answer leak"
+      },
+      {
+        "pass": true,
+        "detail": "equal-budget control zero interventions"
+      }
+    ]
+  },
+  "blocking": 0,
+  "approved": true,
+  "implementation_approved": true,
+  "reviewers": 2,
+  "failed_spec": [],
+  "failed_impl": []
+}

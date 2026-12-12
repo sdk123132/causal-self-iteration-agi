@@ -1,0 +1,61 @@
+{
+  "files": {
+    "base_0768_driver": {
+      "bytes": 41450,
+      "path": "logs/automation/m8_rsi_both_valid_swap.py",
+      "sha256": "6ddfd7186b03ae1e287ccf60fe7f85befe4828ac3bc7cde3c178e1e101a816dd"
+    },
+    "exact_0810_driver": {
+      "bytes": 24237,
+      "path": "logs/automation/m8_learned_order_exact.py",
+      "sha256": "1156bd23214ef0b5521ec58a648864e9fcc6a889c7420c23c6ba7f28c3386c64"
+    },
+    "independent_adjudicator": {
+      "bytes": 25185,
+      "path": "logs/automation/m8_learned_order_real_loop_independent.py",
+      "sha256": "4cec78aa7deead8288059ed46f9f9d6951561627f907cdd9f874e23dac5af184"
+    },
+    "learned_order_module": {
+      "bytes": 10244,
+      "path": "src/causal_rsi/modify/learned_order.py",
+      "sha256": "22b6184e2786cb8a05138ca8953aa39747ef0ca6bca6f7aa0940796a465283b5"
+    },
+    "preflight_0810": {
+      "bytes": 8606,
+      "path": "results/0810_preflight_switch_plan.json",
+      "sha256": "b41818160e63edf764c2c4e493463862e087f62895e3b28b3114102ff8cd123c"
+    },
+    "real_loop_driver": {
+      "bytes": 22403,
+      "path": "logs/automation/m8_learned_order_real_loop.py",
+      "sha256": "1d63bd1ca65fb596016aa4c9ee1af2d71d7ce5a379d3ce81a23d83f0722cc810"
+    },
+    "result_0768_run1": {
+      "bytes": 1051833,
+      "path": "results/0768_rsi_both_valid_run1.json",
+      "sha256": "9e565f94cad035a64eb7cf283384d0f7f65bcb0c34ed8fc643d197359f831a94"
+    },
+    "result_0768_run2": {
+      "bytes": 1051833,
+      "path": "results/0768_rsi_both_valid_run2.json",
+      "sha256": "9e565f94cad035a64eb7cf283384d0f7f65bcb0c34ed8fc643d197359f831a94"
+    },
+    "result_0810_run1": {
+      "bytes": 1481849,
+      "path": "results/0810_learned_order_run1.json",
+      "sha256": "24cfc3f4d71c1337780425337b3977358a8d726cb55b6808fc540e97bec76ccc"
+    },
+    "result_0810_run2": {
+      "bytes": 1481849,
+      "path": "results/0810_learned_order_run2.json",
+      "sha256": "24cfc3f4d71c1337780425337b3977358a8d726cb55b6808fc540e97bec76ccc"
+    },
+    "rule_artifact": {
+      "bytes": 388,
+      "path": "src/causal_rsi/modify/learned_order_pure_q2.json",
+      "sha256": "5a205b69a01dde2eb68de4b96973b95b1597d967bfad2a86bc918a57ea85c523"
+    }
+  },
+  "note": "External pre-run binding; event log does not commit proposer identity. Manifest itself is not self-hashed.",
+  "schema": "causal-rsi-0814-frozen-manifest-v1"
+}

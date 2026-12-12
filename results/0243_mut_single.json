@@ -1,0 +1,75 @@
+{
+ "baseline": {
+  "covers_all": 3,
+  "flag_restored": true,
+  "reached_no_valid_candidate": 3,
+  "selected_l2": 3,
+  "status_counts": {
+   "no_valid_candidate": 3
+  },
+  "tasks": 3,
+  "zero_error": 3
+ },
+ "driver": "m123_l2_end_to_end.py",
+ "mutants": [
+  {
+   "diffs": {},
+   "name": "M-A-pick-largest",
+   "red": false,
+   "restore_verified": true,
+   "summary": {
+    "covers_all": 3,
+    "flag_restored": true,
+    "reached_no_valid_candidate": 3,
+    "selected_l2": 3,
+    "status_counts": {
+     "no_valid_candidate": 3
+    },
+    "tasks": 3,
+    "zero_error": 3
+   }
+  },
+  {
+   "diffs": {
+    "covers_all": [
+     3,
+     0
+    ],
+    "selected_l2": [
+     3,
+     0
+    ],
+    "zero_error": [
+     3,
+     0
+    ]
+   },
+   "name": "M-B-fold-shifts-value",
+   "red": true,
+   "restore_verified": true,
+   "summary": {
+    "covers_all": 0,
+    "flag_restored": true,
+    "reached_no_valid_candidate": 3,
+    "selected_l2": 0,
+    "status_counts": {
+     "no_valid_candidate": 3
+    },
+    "tasks": 3,
+    "zero_error": 0
+   }
+  }
+ ],
+ "post_restore_baseline": {
+  "covers_all": 3,
+  "flag_restored": true,
+  "reached_no_valid_candidate": 3,
+  "selected_l2": 3,
+  "status_counts": {
+   "no_valid_candidate": 3
+  },
+  "tasks": 3,
+  "zero_error": 3
+ },
+ "result_restored": true
+}

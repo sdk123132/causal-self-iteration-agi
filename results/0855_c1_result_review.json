@@ -1,0 +1,52 @@
+{
+  "schema": "causal-rsi-0855-result-review-v1",
+  "created_on": "2026-12-04",
+  "report": "docs/0857_结果_冻结响应逐行仿射形状充分性零训练诊断_2026-12-04.md",
+  "report_sha256": "0a594eddf531682cd3ad979ecc9d67777bd90bcd214ab25fe76d829d2fd46b0f",
+  "verdict": "CONFIRM",
+  "blocking": 0,
+  "nonblocking": 0,
+  "files_read_by_final_reviewer": [
+    "docs/0855_预注册_冻结响应逐行仿射形状充分性零训练诊断_2026-12-04.md",
+    "docs/0856_更正预注册_v2_冻结响应逐行仿射形状充分性零训练诊断_2026-12-04.md",
+    "docs/0857_结果_冻结响应逐行仿射形状充分性零训练诊断_2026-12-04.md",
+    "results/0855_c1_prereg_reviews.json",
+    "results/0855_c1_affine_shape_execution_manifest.json",
+    "results/0855_c1_affine_shape_preflight.json",
+    "results/0855_c1_affine_shape_run1.json",
+    "results/0855_c1_affine_shape_run2.json",
+    "results/0855_c1_affine_shape_adjudication.json"
+  ],
+  "review_transport_note": "The independent reviewer used bounded read-only recomputation over the 6400 formal rows and exact hashes; neither the main driver nor the independent-recompute executable was run again, and no sentinel or final file was touched.",
+  "reviewer_independent_recheck": {
+    "formal_rows": 6400,
+    "rows_per_arm": 1600,
+    "maximum_absolute_difference": 2.8421709430404007e-14,
+    "comparison_tolerance": "1e-10 mixed absolute/relative",
+    "all_eight_surface_metrics_confirmed": true,
+    "all_family_metrics_confirmed": true,
+    "complete_verdict_tree_confirmed": true
+  },
+  "independent_recompute": {
+    "technical_status": "PASS",
+    "mismatches": [],
+    "technical_failures": [],
+    "scientific_verdict": "FROZEN_RESPONSE_AFFINE_SHAPE_SUFFICIENT_DIAGNOSTIC",
+    "diagnostic_pass_surface_count": 8,
+    "minimum_affine_nmse": 0.18500599005792848,
+    "maximum_affine_nmse": 0.25273866852727483,
+    "bump_family_affine_nmse_range": [0.5323064585358994, 0.5831963385716228],
+    "selected_arm": null,
+    "gate_pass_arms": [],
+    "final_evaluated": false
+  },
+  "dual_run": {
+    "byte_identical": true,
+    "bytes_each": 11020918,
+    "sha256_each": "dc925a97dc0d10c96a979593bc2329729c38df3bc4d589d1acb6bdd98b41401e",
+    "stderr_zero_files": 2
+  },
+  "adjudication_sha256": "839c022067e765147bf4fcef385db52b262ba2947f478013ce9d7e1b88656400",
+  "scope": "Oracle per-row affine shape sufficiency only; no deployable calibrator, C1 restoration, C2, generalization, parameter-count root-cause, or RSI claim.",
+  "final_evaluated": false
+}

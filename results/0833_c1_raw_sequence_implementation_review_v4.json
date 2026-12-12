@@ -1,0 +1,30 @@
+{
+  "schema": "causal-rsi-0833-implementation-review-v4",
+  "date": "2026-12-04",
+  "axis": "implementation_axis",
+  "reviewer_agent": "880402fc-6e04-49bf-840e-b12ee8c2967e",
+  "approved": true,
+  "blocking": 0,
+  "nonblocking": 0,
+  "mode": "fresh read-only review of the current tree; no writes, tests, training, or network",
+  "file_identity": {
+    "tests/realdata/test_m8_c1_raw_sequence_family.py": "5EECB9DA2683CB950F278C2F97625CC119B31823F4FA235E29A2C205AAB4CF5A",
+    "logs/automation/m8_0833_independent_recompute.py": "E8B5251BDC41F98105A98C8A6DD584E8712327845AE6F84EDF33127D8F3D364C",
+    "logs/automation/m8_c1_raw_sequence_family.py": "0699B6F3F70CFEF54D2191F2DD05B8E1BFDA3B065112CFBECCB29E055B8D4B65"
+  },
+  "v3_disposition": "Both v3 findings were withdrawn after the reviewer re-read the current file and matched its SHA256; they were stale/inapplicable, not production defects.",
+  "closed": [
+    "canonical JSON dictionary order comparison and sorted round-trip regression",
+    "explicit train/dev/final row mapping and complete dev-pass/dev-fail branches",
+    "all first-round implementation blockers and nonblockers",
+    "max/min pooling gradient root cause",
+    "Q_TRAIN information boundary and noise-free evaluation",
+    "offset-free NMSE denominator and closed counts",
+    "label-only permutations with fixed model/shuffle seeds",
+    "delete/reload exactness for family, abstention, and response outputs",
+    "zero-input and dev gates before final evaluation",
+    "mutually exclusive verdict routing",
+    "non-hardcoded dual-run and independent-recompute adjudication"
+  ],
+  "scope": "Static implementation approval only; it is not a scientific PASS and no formal run had occurred when issued."
+}

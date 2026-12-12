@@ -1,0 +1,12 @@
+{
+ "schema": "causal-rsi-0711-c2hybrid-selective-mutations-v1",
+ "cases": [
+  {
+   "name": "active_pick_reversed",
+   "base": 1.0,
+   "mut": 0.9117647058823529,
+   "red": true
+  }
+ ],
+ "all_red": true
+}

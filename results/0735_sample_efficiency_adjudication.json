@@ -1,0 +1,22 @@
+{
+ "schema": "causal-rsi-0735-sample-efficiency-adjudication-v1",
+ "recomputed": {
+  "A1": true,
+  "A2": true,
+  "A3": true,
+  "verdict": "N3PRIME_SAMPLE_EFFICIENCY_PASS_SCOPED"
+ },
+ "witnesses": {
+  "byte_identical_run1_run2": true,
+  "curve_recompute_match": true,
+  "auc_recompute_match": true,
+  "reach_match": true,
+  "A1_match": true,
+  "A2_match": true,
+  "A3_match": true,
+  "verdict_match": true,
+  "A1_A2_A3_all_true": true,
+  "mutation_all_red": true
+ },
+ "all_true": true
+}

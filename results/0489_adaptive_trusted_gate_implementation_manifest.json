@@ -1,0 +1,70 @@
+{
+ "candidate_manifest": {
+  "bytes": 1838,
+  "path": "results/0489_adaptive_trusted_gate_candidate_manifest.json",
+  "sha256": "992af58f6b70e23b3cf287c0928a1d008f0185902afbdc57aa267d9f19cf11a4"
+ },
+ "contract": {
+  "bytes": 54417,
+  "path": "logs/automation/test_m7_4i_107_trusted_execution_gate_pc.py",
+  "sha256": "abd6e696adfd2480bef958c27bd9c351c4fe7031ae43a62ae586decfb7c1ddc2"
+ },
+ "creation_order": [
+  "write full contract while gate absent; collect exit 2 / 0 tests",
+  "derive new gate; final green contract",
+  "write candidate manifest xb after prereg review and green logs",
+  "run one read-only dry-run; external xb witness only on success",
+  "write static check; two-axis static review 0/0/2/true",
+  "write final implementation manifest xb"
+ ],
+ "dry_run_witness": {
+  "bytes": 1652,
+  "path": "results/0489_adaptive_trusted_gate_dry_run.json",
+  "sha256": "839873299be3f99326e858d3353fcbe492923735d29c161cce62d758c72ccc11"
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "formal_outputs_absent": true,
+ "formal_runs": 0,
+ "g5_started": false,
+ "gate": {
+  "bytes": 59109,
+  "path": "logs/automation/m7_4i_107_trusted_execution_gate_pc.py",
+  "sha256": "0a8e9d656756c2369bfcaedca5d6e260601f42160d50ddec2c014f2ccd14e3e1"
+ },
+ "prereg_doc": {
+  "bytes": 13555,
+  "path": "docs/0488_更正预注册_方案A执行节点改PC_2026-12-01.md",
+  "sha256": "31199c428bb6d5f135cd860d26b9974ce3fff61c3732c66dedf8cf34eeef1afd"
+ },
+ "prereg_manifest": {
+  "bytes": 53986,
+  "path": "results/0488_option_a_pc_correction_preregistration_manifest.json",
+  "sha256": "bc87320a43821765f3a2ed5ebb3f9e80a99d4cf96c7978b533fd40ad65ce940e"
+ },
+ "prereg_review": {
+  "bytes": 3979,
+  "path": "results/0488_option_a_pc_correction_preregistration_review.json",
+  "sha256": "5e801bf9e86e2db7be45ace88ff1efe6be7424a93bf08df7104dd38cfa8c0ddd"
+ },
+ "schema": "causal-rsi-0489-trusted-gate-implementation-manifest-v1",
+ "self_modify_once_calls": 0,
+ "source_inventory": {
+  "manifest_path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+  "src_aggregate": "5df39684e449275d8169baa25f1c6c83db0215b8ff99a9e5dd347dcf16112bed",
+  "src_count": 47,
+  "trust_root_count": 9
+ },
+ "static_check": {
+  "bytes": 2083,
+  "path": "results/0489_adaptive_trusted_gate_static_check.json",
+  "sha256": "40ea385679be7950274cfef66bcd0b4a3791264c95aa843cdbe9e4fdff760fce"
+ },
+ "static_review": {
+  "bytes": 1407,
+  "path": "results/0489_adaptive_trusted_gate_static_review.json",
+  "sha256": "22e43c48066aa1790951ccd2cab8025375a02222be6f57db7322d62840ecabca"
+ },
+ "unit": "M7-4i.107",
+ "verdict": "TRUSTED_GATE_STATIC_PASS"
+}

@@ -1,0 +1,272 @@
+{
+ "absence_semantics": "B-1c-1 创建时点：14 个执行/结果路径全部缺席；不表示 B-1c-1b 已获批准",
+ "anchor_count": 13,
+ "anchors": [
+  {
+   "bytes": 9488,
+   "path": "docs/0402_预注册_主动判别修改器与六族留出对照_2026-11-28.md",
+   "sha256": "a5b397259828ddd70d85338dd512894ebd7e96d332d14f5b13e85e4d5aaa4766"
+  },
+  {
+   "bytes": 7856,
+   "path": "docs/0403_结果_主动判别修改器六族留出对照_修改器增益限定通过_2026-11-28.md",
+   "sha256": "5565c3667355d68d4714c3402ef15eaaba32f56c8d69abb71d5f95dc2269ac73"
+  },
+  {
+   "bytes": 5393,
+   "path": "docs/0406_预注册_主动判别修改器第二电池G4方向同起点对照_2026-11-28.md",
+   "sha256": "8cd36197e7e32b5453141689be9fc4303bd9e41df203ce44df633bcd1a970379"
+  },
+  {
+   "bytes": 4221,
+   "path": "docs/0407_结果_主动判别修改器第二电池_G4前置留出对照限定通过_2026-11-28.md",
+   "sha256": "817cb9b2d0425c8ff82ff70761b72c56f37fff7738a627abc706a261084c9dcd"
+  },
+  {
+   "bytes": 44280,
+   "path": "logs/automation/m7_4i_21_battery_driver.py",
+   "sha256": "50ca4e4b6bc47b585c0a90ccc0f2bfc8d66d93213d0ce47fdd717c7de0c2c3d3"
+  },
+  {
+   "bytes": 42882,
+   "path": "logs/automation/m7_4i_26_battery2_driver.py",
+   "sha256": "ee1b6b91783cdcca53a0782be76efd6bc5e3f6f2c4d26db7a974afff5f80487e"
+  },
+  {
+   "bytes": 6098,
+   "path": "src/causal_rsi/modify/discriminate.py",
+   "sha256": "ef207a93da4a6bcb4928bd53152b58481d813a80029ef001f7e67a7841b366ba"
+  },
+  {
+   "bytes": 8689,
+   "path": "tests/modify/test_discriminate.py",
+   "sha256": "6fc1a6d874af877ea094d185f3e3b3f2b67f30184e7d3e27e0826f75f1e1ad3e"
+  },
+  {
+   "bytes": 16128,
+   "path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+   "sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873"
+  },
+  {
+   "bytes": 830,
+   "path": "results/B_1b_crossgen_equal_intervention_adjudication.json",
+   "sha256": "c7e071c1e3784ee9bdda419819faf70d3495578ab5d69b93ffc0adc1fe1ce4b0"
+  },
+  {
+   "bytes": 3630,
+   "path": "docs/B-1b_更正登记v2_预算策略未分离与G4挂起_2026-11-29.md",
+   "sha256": "c528ea65d6dc248c0b4cad003b6558ce977bee4e599b09e7c5dff468628716b1"
+  },
+  {
+   "bytes": 6915,
+   "path": "docs/B-1c-1_预注册_FC不饱和族等消耗对照_2026-11-29.md",
+   "sha256": "02dd19f2c36cff315f306b717687f14646344f44454fe7e8edbaba6874e7da60"
+  },
+  {
+   "bytes": 11781,
+   "path": "logs/automation/b_1c1_build_preregistration_manifest.py",
+   "sha256": "34b285a02df777f3914ec3c69c7760aaa8b78d66b45a1e8f56748a21fc77faf5"
+  }
+ ],
+ "approved": false,
+ "arms": [
+  {
+   "formal": true,
+   "id": "M0",
+   "interventions_per_family": 0,
+   "points": [],
+   "source": "frozen V11 order"
+  },
+  {
+   "formal": true,
+   "id": "M1",
+   "interventions_per_family": 1,
+   "points": [
+    3,
+    4
+   ],
+   "source": "discriminating_proposer(points=(3,4))"
+  },
+  {
+   "formal": true,
+   "id": "M0+",
+   "interventions_per_family": 1,
+   "points": [
+    5
+   ],
+   "source": "M0 order + fixed point 5 intervention"
+  },
+  {
+   "formal": false,
+   "id": "M0+blind",
+   "interventions_per_family": 1,
+   "points": [
+    5
+   ],
+   "role": "mutation_M4_only",
+   "source": "M0+ with point5 outcome not used for ranking"
+  }
+ ],
+ "batteries": {
+  "C": {
+   "budget": {
+    "env_calls": 15,
+    "from_json_calls": 0,
+    "modify_calls": 9,
+    "replay_calls": 9
+   },
+   "families": [
+    "C1",
+    "C2",
+    "C3"
+   ]
+  },
+  "F": {
+   "budget": {
+    "env_calls": 15,
+    "from_json_calls": 0,
+    "modify_calls": 9,
+    "replay_calls": 9
+   },
+   "families": [
+    "F1",
+    "F2",
+    "F3"
+   ]
+  }
+ },
+ "budget": {
+  "env_calls": 15,
+  "from_json_calls": 0,
+  "modify_calls": 9,
+  "replay_calls": 9
+ },
+ "budget_decomposition": {
+  "M0plus_ledger": 3,
+  "M1_ledger": 3,
+  "evaluator_private": 9
+ },
+ "builder": {
+  "bytes": 11781,
+  "path": "logs/automation/b_1c1_build_preregistration_manifest.py",
+  "sha256": "34b285a02df777f3914ec3c69c7760aaa8b78d66b45a1e8f56748a21fc77faf5"
+ },
+ "charter": "00_CHARTER_B.md 4.2/6.2; A G4 same-start attribution gap",
+ "counters": {
+  "dry_runs": 0,
+  "dynamic_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false,
+  "implementation_artifacts_created": 0,
+  "pytest_runs": 0
+ },
+ "criteria": {
+  "applied_strategy_same": "per-family content_hash equal AND applied_m body equal; score equality alone is not identity",
+  "delta_info": "score_M0 - score_M0+ per family; positive = one extra intervention (regardless of point choice) helps",
+  "delta_strategy": "score_M0+ - score_M1 per family; positive = M1 strategy better at equal intervention count"
+ },
+ "date": "2026-11-29",
+ "doc": {
+  "bytes": 6915,
+  "path": "docs/B-1c-1_预注册_FC不饱和族等消耗对照_2026-11-29.md",
+  "sha256": "02dd19f2c36cff315f306b717687f14646344f44454fe7e8edbaba6874e7da60"
+ },
+ "future_paths": [
+  "logs/automation/b_1c1_fc_equal_intervention_driver.py",
+  "results/B_1c1_f_equal_intervention_preflight.json",
+  "results/B_1c1_f_equal_intervention_run1.json",
+  "results/B_1c1_f_equal_intervention_run2.json",
+  "results/B_1c1_f_equal_intervention_adjudication.json",
+  "results/B_1c1_c_equal_intervention_preflight.json",
+  "results/B_1c1_c_equal_intervention_run1.json",
+  "results/B_1c1_c_equal_intervention_run2.json",
+  "results/B_1c1_c_equal_intervention_adjudication.json",
+  "results/B_1c1_f_equal_intervention_run1_trace.json",
+  "results/B_1c1_f_equal_intervention_run1_replay_trace.json",
+  "results/B_1c1_c_equal_intervention_run1_trace.json",
+  "results/B_1c1_c_equal_intervention_run1_replay_trace.json",
+  "results/B_1c1_fc_equal_intervention_result.json"
+ ],
+ "future_paths_absent": true,
+ "g4_linkage": {
+  "INFO_ONLY_NO_STRATEGY": "0403/0407 attribution downgraded to one-extra-intervention information; G4 stays under review with deeper downgrade",
+  "STRATEGY_HAS_INDEPENDENT_GAIN": "0403/0407 attribution stands; G4 same-start item may be restored at review",
+  "STRATEGY_NOT_IDENTIFIABLE_IN_THIS_APPARATUS": "battery cannot discriminate; G4 stays under review"
+ },
+ "g4_status_at_creation": "GATE_UNDER_REVIEW",
+ "m0_unused_allowance_not_transferable": true,
+ "mutations": [
+  "M1_mechanism_bypass",
+  "M2_point_tamper",
+  "M3_consistency_reverse",
+  "M4_m0plus_point5_blind_consume"
+ ],
+ "next_unit": "B-1c-1 双轴预注册复审 0/0/2/true 后领取 B-1c-1b：派生三臂驱动、先红后绿、S100 F/C 双电池双跑与裁决；不得启动 G5a/G5b",
+ "resource_gate": {
+  "abort_celsius": 46,
+  "available_physical_floor_bytes": 6442450944,
+  "fan_pwm": 255,
+  "jobs_must_be_empty": true,
+  "local_pc_experiments_allowed": false,
+  "max_new_physical_memory_bytes": 6442450944,
+  "min_fan_rpm": 1000,
+  "remote_auto_research_allowed": false,
+  "stop_must_be_absent": true,
+  "warn_celsius": 44
+ },
+ "runtime_checks": [
+  "G1_trust_roots",
+  "G2_mechanism",
+  "G3_multiset",
+  "G4_point_policy",
+  "G5_replay",
+  "G6_binding_restore",
+  "G7_evaluator_sanity",
+  "G8_arm_executed",
+  "G9_budget",
+  "G10_intervention_ledger"
+ ],
+ "schema": "causal-rsi-B-1c-1-fc-equal-intervention-preregistration-manifest-v1",
+ "status": "PREREGISTERED_NOT_EXECUTED",
+ "unit": "B-1c-1",
+ "unsaturated_precheck": {
+  "excluded_expected": [
+   "F4",
+   "F5",
+   "F6",
+   "C4",
+   "C5",
+   "C6"
+  ],
+  "expected_families": [
+   "F1",
+   "F2",
+   "F3",
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "family_set_frozen_after_run1": true,
+  "min_families_per_battery": 2,
+  "no_extra_run": true,
+  "rule": "M0 score >0 and M1 score < M0; otherwise exclude and log"
+ },
+ "upstream_b1b_correction_v2": {
+  "bytes": 3630,
+  "path": "docs/B-1b_更正登记v2_预算策略未分离与G4挂起_2026-11-29.md",
+  "sha256": "c528ea65d6dc248c0b4cad003b6558ce977bee4e599b09e7c5dff468628716b1"
+ },
+ "verdict": "PREREG_REVIEW_PENDING",
+ "verdict_tree": [
+  "APPARATUS_FAIL",
+  "STRATEGY_HAS_INDEPENDENT_GAIN",
+  "INFO_ONLY_NO_STRATEGY",
+  "STRATEGY_NOT_IDENTIFIABLE_IN_THIS_APPARATUS"
+ ],
+ "verdict_tree_semantics": {
+  "APPARATUS_FAIL": "precheck families <2, budget/check/mutation/dual-run failure, any delta_strategy <0, unexplained delta_info <0",
+  "INFO_ONLY_NO_STRATEGY": "delta_strategy all 0 and applied all identical, delta_info all >=0 with at least one >0 and total >0",
+  "STRATEGY_HAS_INDEPENDENT_GAIN": "delta_strategy all >=0 with at least one >0 and total >0, applied not all identical",
+  "STRATEGY_NOT_IDENTIFIABLE_IN_THIS_APPARATUS": "delta_strategy all 0 and applied all identical, delta_info all 0"
+ }
+}

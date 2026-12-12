@@ -1,0 +1,22 @@
+{
+  "schema": "causal-rsi-0833-specification-review-v1",
+  "date": "2026-12-04",
+  "axis": "specification_axis",
+  "reviewer_agent": "9ba57a76-38f7-4015-8186-7aad4305f7a1",
+  "approved": false,
+  "blocking": 5,
+  "nonblocking": 3,
+  "mode": "read-only; no tests, training, writes, or network",
+  "findings": [
+    {"id": "B1", "severity": "blocking", "location": "0833:44-48,90,97-102", "issue": "four-point response targets have no frozen information source or training budget"},
+    {"id": "B2", "severity": "blocking", "location": "0833:57-58,106-108,114-127", "issue": "development gate circularly includes final-seed and global reproducibility predicates"},
+    {"id": "B3", "severity": "blocking", "location": "0833:114-127", "issue": "abstention filtering versus full evaluation domain is undefined"},
+    {"id": "B4", "severity": "blocking", "location": "0833:50,91,119,131;0756:13-15", "issue": "minimum evaluated counts and empty-family/count-failure semantics are not inherited explicitly"},
+    {"id": "B5", "severity": "blocking", "location": "0833:129-140", "issue": "final verdict branches overlap on NMSE and omit max-offdiag-only failure"},
+    {"id": "N1", "severity": "nonblocking", "issue": "denoised input check does not independently prove trainer learnability"},
+    {"id": "N2", "severity": "nonblocking", "issue": "metric formulas should be explicitly bound to 0753"},
+    {"id": "N3", "severity": "nonblocking", "issue": "retain each permutation accuracy and maximum; mean remains the only gate"}
+  ],
+  "required_disposition": "write a correction preregistration before formal execution; do not modify 0833",
+  "correction_document": "docs/0835_更正预注册_C1原始记录序列编码器门序与信息边界_2026-12-04.md"
+}

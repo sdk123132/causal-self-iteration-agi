@@ -1,0 +1,16 @@
+{
+ "arm": "m2",
+ "binding_before": {
+  "loop": "causal_rsi.modify.propose.propose",
+  "replay": "causal_rsi.modify.propose.propose"
+ },
+ "calls": [],
+ "error": {
+  "message": "must not execute",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4i_73_formal_adaptive_committee.py\", line 737, in execute_arm\n    trace = self_modify_once(graph, evidence, PROBES, enabled=True, rollback_after_apply=True,\n                             allow_rule_modification=False, validation_config=CONFIG)\n  File \"C:\\Users\\MR\\anaconda3\\Lib\\unittest\\mock.py\", line 1169, in __call__\n    return self._mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\anaconda3\\Lib\\unittest\\mock.py\", line 1173, in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\anaconda3\\Lib\\unittest\\mock.py\", line 1228, in _execute_mock_call\n    raise effect\nAssertionError: must not execute\n",
+  "type": "AssertionError"
+ },
+ "family": "N1",
+ "pool_candidates": [],
+ "terminal_action": "error"
+}

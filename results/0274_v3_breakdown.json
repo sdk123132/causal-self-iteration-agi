@@ -1,0 +1,53 @@
+{
+ "caliber": "3 cases, two runs",
+ "rows": [
+  {
+   "case": "V3",
+   "inner": "no_valid_candidate",
+   "l1_pass": [
+    "decompose_at_4"
+   ],
+   "l2_pass": [
+    "l2_2_6"
+   ],
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "candidate": "l2_2_6",
+   "case": "V1",
+   "inner": "no_valid_candidate",
+   "l1_pass": [],
+   "l2_pass": [
+    "l2_2_6"
+   ],
+   "open_err": 1,
+   "open_status": "decomposed_applied",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  },
+  {
+   "case": "V1_shift",
+   "inner": "no_valid_candidate",
+   "l1_pass": [],
+   "l2_pass": [],
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed",
+   "strict": false
+  }
+ ],
+ "summary": {
+  "Q1_deterministic": true,
+  "V1_err": 1,
+  "V1_shift_err": null,
+  "V1_shift_status": "no_valid_candidate",
+  "V3_l1": [
+   "decompose_at_4"
+  ],
+  "V3_l2": [
+   "l2_2_6"
+  ],
+  "V3_reason": "history_coverage_regressed"
+ }
+}

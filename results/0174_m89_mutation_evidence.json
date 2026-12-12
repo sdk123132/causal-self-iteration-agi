@@ -1,0 +1,48 @@
+{
+ "baseline": {
+  "exit": 0,
+  "sha256": "ef052bcb8c74d72782aab8098eba13939f54f517dae2f0263e0500a24559ea9d",
+  "tail": "10 passed in 0.16s"
+ },
+ "mutants": [
+  {
+   "exit": 1,
+   "name": "M-F2-DIFF",
+   "red": true,
+   "tail": "1 failed, 9 passed in 0.32s"
+  },
+  {
+   "exit": 0,
+   "name": "M-F3-ALWAYS",
+   "red": false,
+   "tail": "10 passed in 0.15s"
+  },
+  {
+   "exit": 1,
+   "name": "M-F3b-BOTH-GUARDS",
+   "red": true,
+   "tail": "2 failed, 8 passed in 0.32s"
+  },
+  {
+   "exit": 1,
+   "name": "M-F4-SELF",
+   "red": true,
+   "tail": "1 failed, 9 passed in 0.30s"
+  },
+  {
+   "exit": 1,
+   "name": "M-F5-GRID",
+   "red": true,
+   "tail": "1 failed, 9 passed in 0.28s"
+  },
+  {
+   "exit": 1,
+   "name": "M-F6-OWN-GATE",
+   "red": true,
+   "tail": "1 failed, 9 passed in 0.27s"
+  }
+ ],
+ "restore_verified": true,
+ "restored_sha256": "ef052bcb8c74d72782aab8098eba13939f54f517dae2f0263e0500a24559ea9d",
+ "target": "src/causal_rsi/modify/orchestrate.py"
+}

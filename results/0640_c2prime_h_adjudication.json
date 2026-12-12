@@ -1,0 +1,75 @@
+{
+ "boundary": "2变量、3候选族(linear/tanh_soft/constant)、6条记录预算；候选信念为显式模块；不判端到端神经后验/图发现/开放域/RSI。",
+ "byte_identical": true,
+ "checks": {
+  "N1_equal_budget_reload": true,
+  "N2_candidate_contraction": true,
+  "N3_identification_gain": false,
+  "N4_abstention": true,
+  "N5_calibration": false,
+  "N7_mutations_restore": true
+ },
+ "metrics": {
+  "active": {
+   "abstain_one_rate": 1.0,
+   "acc": 0.8708333333333333,
+   "brier": 0.2270755342138411,
+   "heldout": {
+    "acc": 0.9966666666666667,
+    "brier": 0.1474563681152404,
+    "mean_H": 2.1933333333333334
+   },
+   "mean_H": 2.0283333333333333,
+   "misabstain_rate": 0.14333333333333334,
+   "pred_mse": 0.1868391650747816,
+   "seen": {
+    "acc": 0.745,
+    "brier": 0.3066947003124417,
+    "mean_H": 1.8633333333333333
+   }
+  },
+  "fixed": {
+   "abstain_one_rate": 1.0,
+   "acc": 0.8475,
+   "brier": 0.2553354052872812,
+   "heldout": {
+    "acc": 0.995,
+    "brier": 0.15436050283012526,
+    "mean_H": 2.24
+   },
+   "mean_H": 2.0775,
+   "misabstain_rate": 0.13833333333333334,
+   "pred_mse": 0.07378627286628107,
+   "seen": {
+    "acc": 0.7,
+    "brier": 0.3563103077444372,
+    "mean_H": 1.915
+   }
+  },
+  "random": {
+   "abstain_one_rate": 1.0,
+   "acc": 0.8408333333333333,
+   "brier": 0.2628616989015819,
+   "heldout": {
+    "acc": 0.9983333333333333,
+    "brier": 0.15225332323748947,
+    "mean_H": 2.2483333333333335
+   },
+   "mean_H": 2.085,
+   "misabstain_rate": 0.14333333333333334,
+   "pred_mse": 0.23282101820781917,
+   "seen": {
+    "acc": 0.6833333333333333,
+    "brier": 0.3734700745656743,
+    "mean_H": 1.9216666666666666
+   }
+  }
+ },
+ "mutation_sha256": "acf67413996dfbc8c1a756f9ba41a748e0c4081f53bb6e061be83f5383c11b9e",
+ "run_sha256": [
+  "475d40266f186dd28ee930b7faf605883302cc02d47724abf3a5cd6d855d6138",
+  "475d40266f186dd28ee930b7faf605883302cc02d47724abf3a5cd6d855d6138"
+ ],
+ "schema": "causal-rsi-0640-c2prime-h-adjudication-v1",
+ "verdict": "HYBRID_NO_IDENTIFICATION_GAIN"
+}

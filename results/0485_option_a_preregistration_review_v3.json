@@ -1,0 +1,36 @@
+{
+  "schema": "causal-rsi-0485-option-a-prereg-review-v3",
+  "unit": "M7-4i.100",
+  "doc": {
+    "path": "docs/0485_更正预注册_方案A远程新鲜见证_2026-11-29.md",
+    "bytes": 17011,
+    "sha256": "77f5464c7f47bb7f7dc509a643a73f2a9fba742e321481e59e7f6227c1a3e4f1"
+  },
+  "manifest": {
+    "path": "results/0485_option_a_preregistration_manifest_v4.json",
+    "bytes": 31453,
+    "sha256": "8ffbc384a7cbef381cf8cf4ae1374162ae6def423869f1ab40242b3844161748"
+  },
+  "owner_decision": "A_windows_managed_remote_fresh_witness",
+  "reviewers": 2,
+  "reviewer_axes": [
+    "implementation",
+    "specification"
+  ],
+  "blocking": 0,
+  "non_blocking": 0,
+  "approved": true,
+  "verdict": "PREREG_REVIEW_PASS",
+  "findings": [],
+  "implementation_artifacts_created": 0,
+  "pytest_runs": 0,
+  "full_pytest_runs": 0,
+  "dry_runs": 0,
+  "dynamic_formal_calls": 0,
+  "self_modify_once_calls": 0,
+  "environment_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false,
+  "git_add_commit_push_allowed": false,
+  "next_unit": "领取0486，按0485 v4实现方案A静态门/契约/读取器/状态侧档/派生执行器/唯一require_lock，先红后绿"
+}

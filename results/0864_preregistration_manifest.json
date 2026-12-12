@@ -1,0 +1,75 @@
+{
+  "adapter_driver_closure": {
+    "a_0864_adjudicate": "2ba693c3339891d696b3c23c5fd63b76fd1763ba3dbed9b0b64f6cc10a3f9bd2",
+    "a_0864_appendix_c_builder": "825d65c2de036920d9bfab6b8e1b07ba39a2113901ca2b38dadaddca4067023b",
+    "a_0864_contract": "cd8848af2c570e2cee30d897ffc206d60e8c5698df97414dcb3e8c681db8c2e7",
+    "a_0864_driver": "06d64b9ae5fb1eaf2afd601306f11d2b23fef8dee4814c2234474cb85dd4be04",
+    "a_0864_manifest_builder": "700877a70edae154c4f9550236793c10a7e40589ffefc43a86c9fe45ea6f004f",
+    "a_0864_random_proposer": "50cc0d04d0825831087e52600a036b851ffc63719c4fa71e9a09e3514382ae8a",
+    "llm_client_0864": "facd74a6e444980065fc85307d995e9375aba345ee9db3e8c60978c69e4c4481",
+    "llm_propose": "9d33500a7ae9eea2a7c9be6738346f1d41dc81980b2ebf1505000f80ed7ba3a7",
+    "tests/test_llm_propose": "651d67c7dd9ce96f46012cc793c40faec0c170103cdb4cd8594ad763b3c2867d"
+  },
+  "appendix_A": {
+    "bytes": 10747,
+    "path": "results/0864_appendix_A_manifest.json",
+    "sha256": "08519428de37bc95c75c2a792991bd6a0132d8b969c5a818e4d0d77044ca45fb"
+  },
+  "appendix_B": {
+    "note": "模型冻结表未就绪（CAUSAL_RSI_LLM_KEY 不存在）；科学 run1/run2/裁决 BLOCKED，不猜提供方/模型/端点。",
+    "path": "results/0864_appendix_B_model_freeze.json",
+    "status": "PENDING_CREDENTIAL"
+  },
+  "appendix_C": {
+    "bytes": 17222,
+    "path": "results/0864_appendix_C_prompt_freeze.json",
+    "sha256": "0f35d8bf9160de4bf5b1c3b84fc8f1c6dc1352859c856367c02ef2a7f122dea2"
+  },
+  "ast_shape_sha256": "3957ef18146b1f9b3689e4a309dabcee0969caff35dee07e5b12e2b9df74a442",
+  "b4_frozen_config": {
+    "driver_config_match": true,
+    "manifest_path": "results/B_4_g4_swap_preregistration_manifest_v3.json",
+    "manifest_sha256": "a13ec6ee08323ffab5032bf2f14692d73cf8b6a5081d2b824bfb787c0af9a5c0",
+    "probes": [
+      {
+        "r": 3
+      },
+      {
+        "r": 4
+      }
+    ],
+    "score_probes": [
+      6,
+      7
+    ],
+    "validation_config": [
+      24,
+      19,
+      10
+    ],
+    "validation_max_node_ast": 19
+  },
+  "regression": {
+    "baseline_passed": 1262,
+    "delta": 31,
+    "failed": 0,
+    "passed": 1293,
+    "seconds": 581.92,
+    "skipped": 2
+  },
+  "schema": "causal-rsi-0864-preregistration-manifest-v1",
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "trust_root_baseline": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71"
+  },
+  "unit": "0864",
+  "whitelist_closure_seal_hash": "6b366eb888167eb1fc093dee9ad269ce7c3c1e391f3c5ae7491b40b981967896"
+}

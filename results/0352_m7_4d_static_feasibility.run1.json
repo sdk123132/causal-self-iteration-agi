@@ -1,0 +1,1005 @@
+{
+  "adapter_has_no_v11_reference": true,
+  "base_graph_metrics": {
+    "max_node_ast": 3,
+    "total_ast": 9,
+    "total_ops": 2
+  },
+  "budgets": {
+    "default": [
+      11,
+      5,
+      3
+    ],
+    "v11_specialized": [
+      13,
+      7,
+      4
+    ]
+  },
+  "candidate_generation_inputs": {
+    "candidate_order": [
+      "quadratic_fit",
+      "counterexample_offset",
+      "affine_fit"
+    ],
+    "coefficients": {
+      "intercept": "1",
+      "offset": "3",
+      "quad_a": "1",
+      "quad_c": "1",
+      "slope": "2"
+    },
+    "counterexample": {
+      "x": "2",
+      "y": "5"
+    },
+    "history": {
+      "x": "0",
+      "y": "1"
+    },
+    "original_y_at_counterexample": "3",
+    "private_answers_used": false
+  },
+  "criteria": {
+    "S1": false,
+    "S2": true,
+    "S3": false,
+    "S4": false,
+    "S5": false,
+    "S6_adapter_unreachable": false
+  },
+  "kind": "static_audit_not_dynamic_gate_measurement",
+  "passing_candidates_by_budget": {
+    "default": [],
+    "v11_specialized": []
+  },
+  "preregistration": {
+    "path": "docs/0352_预注册_M7-4d_候选生成器静态可行性_2026-11-26.md",
+    "sha256": "c2e462de50f1331663532c60d8d5e6f9574f43a839ff759567b23d2890727cc9"
+  },
+  "preregistration_correction": {
+    "path": "docs/0354_更正_M7-4d_offset静态预期_2026-11-26.md",
+    "sha256": "60c5717b38e363ddffe9219e31f65ae7b3c8534fbaf1bf3307201e89677bfe3b"
+  },
+  "private_holdout_closed_form": {
+    "results": {
+      "affine_fit": {
+        "absolute_errors": {
+          "y": "9",
+          "z": "18"
+        },
+        "predicted": {
+          "y": "1",
+          "z": "2"
+        },
+        "total_absolute_error": "27"
+      },
+      "counterexample_offset": {
+        "absolute_errors": {
+          "y": "7",
+          "z": "14"
+        },
+        "predicted": {
+          "y": "3",
+          "z": "6"
+        },
+        "total_absolute_error": "21"
+      },
+      "quadratic_fit": {
+        "absolute_errors": {
+          "y": "9",
+          "z": "18"
+        },
+        "predicted": {
+          "y": "1",
+          "z": "2"
+        },
+        "total_absolute_error": "27"
+      }
+    },
+    "truth": {
+      "y": "10",
+      "z": "20"
+    },
+    "x": "4"
+  },
+  "reproducibility_note": "S7 requires an external byte comparison of the run1/run2 JSON files.",
+  "resource_predicate_occurrences": 2,
+  "scope": "Existing V11 candidate generation is statically feasible only under its pre-existing specialized budget; the M7-4b adapter cannot consume that pool. No dynamic gate, product gain, L4, or effective-RSI claim.",
+  "script": {
+    "path": "logs/automation/m7_4d_static_feasibility.py",
+    "sha256": "8eb0557c05ae9b1fcbb98c755e2fc217d8e226cdce40913a55db73971be28d5d"
+  },
+  "source_anchors": [
+    {
+      "count": 1,
+      "label": "CandidatePatch contract",
+      "line": 27,
+      "source": "propose.py"
+    },
+    {
+      "count": 1,
+      "label": "quadratic coefficient",
+      "line": 310,
+      "source": "propose.py"
+    },
+    {
+      "count": 1,
+      "label": "quadratic intercept",
+      "line": 311,
+      "source": "propose.py"
+    },
+    {
+      "count": 1,
+      "label": "quadratic AST",
+      "line": 316,
+      "source": "propose.py"
+    },
+    {
+      "count": 1,
+      "label": "V11 offset formula",
+      "line": 329,
+      "source": "propose.py"
+    },
+    {
+      "count": 1,
+      "label": "affine coefficient",
+      "line": 338,
+      "source": "propose.py"
+    },
+    {
+      "count": 1,
+      "label": "V11 frozen candidate order",
+      "line": 348,
+      "source": "propose.py"
+    },
+    {
+      "count": 1,
+      "label": "V11 dispatch",
+      "line": 351,
+      "source": "propose.py"
+    },
+    {
+      "count": 1,
+      "label": "binding target",
+      "line": 391,
+      "source": "propose.py"
+    },
+    {
+      "count": 2,
+      "label": "loop binding",
+      "line": null,
+      "source": "propose.py"
+    },
+    {
+      "count": 2,
+      "label": "replay binding",
+      "line": null,
+      "source": "propose.py"
+    },
+    {
+      "count": 1,
+      "label": "adapter import",
+      "line": 13,
+      "source": "experience.py"
+    },
+    {
+      "count": 1,
+      "label": "adapter direct call",
+      "line": 149,
+      "source": "experience.py"
+    },
+    {
+      "count": 1,
+      "label": "default proposer binding",
+      "line": 28,
+      "source": "loop.py"
+    },
+    {
+      "count": 1,
+      "label": "first passing candidate",
+      "line": 498,
+      "source": "loop.py"
+    },
+    {
+      "count": 1,
+      "label": "V11 order declaration",
+      "line": 13,
+      "source": "rule.py"
+    },
+    {
+      "count": 1,
+      "label": "V11 flag",
+      "line": 212,
+      "source": "rule.py"
+    },
+    {
+      "count": 1,
+      "label": "V11 interface order",
+      "line": 111,
+      "source": "interface.py"
+    },
+    {
+      "count": 1,
+      "label": "V11 interface metadata",
+      "line": 137,
+      "source": "interface.py"
+    },
+    {
+      "count": 1,
+      "label": "four gates",
+      "line": 31,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "default total AST budget",
+      "line": 150,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "default node AST budget",
+      "line": 151,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "default ops budget",
+      "line": 152,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "history monotonicity",
+      "line": 226,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "counterexample coverage",
+      "line": 234,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "new coverage required",
+      "line": 250,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "falsifiability requires change",
+      "line": 297,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "AST size rule",
+      "line": 304,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "op count rule",
+      "line": 312,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "graph total AST rule",
+      "line": 321,
+      "source": "validate.py"
+    },
+    {
+      "count": 1,
+      "label": "variable invariant path",
+      "line": 327,
+      "source": "validate.py"
+    }
+  ],
+  "source_sha256": {
+    "src/causal_rsi/modify/experience.py": "c2501bc189320f12edd7bbdafa7ff6c9372ed84dd124016df3825580bd3dca36",
+    "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+    "src/causal_rsi/modify/propose.py": "11224bf5eb76fba5994a231927a62944f45cc794748f13365b517d898269f6a5",
+    "src/causal_rsi/modify/rule.py": "64837b86ebdd75afe38f54dfce115b7058dcffee5d07fd5ed0fa0247bf9e5001",
+    "src/causal_rsi/modify/validate.py": "99b1d4d9e474c183a3b95f32160fdd804161c70c62c93d64a4f44110a84080b4",
+    "src/causal_rsi/recursive/interface.py": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+  },
+  "src_manifest": {
+    "file_count": 45,
+    "files": [
+      {
+        "path": "src/causal_rsi/__init__.py",
+        "sha256": "b05ed8bd22fb9ef4a11b35c511afbdf4c531c5fdd11f8c39c9e67e8e9ca49d9e"
+      },
+      {
+        "path": "src/causal_rsi/audit/__init__.py",
+        "sha256": "c8ad7d39dd2b95428bee266bc2030172127b680562d958225978b7e206bfa024"
+      },
+      {
+        "path": "src/causal_rsi/audit/eventlog.py",
+        "sha256": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809"
+      },
+      {
+        "path": "src/causal_rsi/concepts/__init__.py",
+        "sha256": "1e4c0a172bac9575da9ee59f35db93f2b5d9dcf372a534151fa41cdbb7facacc"
+      },
+      {
+        "path": "src/causal_rsi/concepts/decompose.py",
+        "sha256": "492a25e122ebfafdf87367b40e5157896c63d5b93b0c3e68d21935619e2b0b11"
+      },
+      {
+        "path": "src/causal_rsi/concepts/decompose_nested.py",
+        "sha256": "2023f707d3951f782aba0dce905bfa0c4df47196cbc5190216b06b2776a095ac"
+      },
+      {
+        "path": "src/causal_rsi/concepts/guard.py",
+        "sha256": "1ed75bbd357516f10f92df9ab47d80beca85d7dae5602d99444db2bc7eacc2c7"
+      },
+      {
+        "path": "src/causal_rsi/concepts/loop.py",
+        "sha256": "03528f6b95adb8843914a8485a334114163bdb822a2e31a1c605ecc309f1204e"
+      },
+      {
+        "path": "src/causal_rsi/concepts/polyreach.py",
+        "sha256": "442f77b7e5c6a5ace355c3bd0c5a0a7a090ab07a823d7c6661545a7f6f374c35"
+      },
+      {
+        "path": "src/causal_rsi/concepts/select_smallest.py",
+        "sha256": "e099e7300e6a2356a0e71665c8caac839090ab4fa430a1d7e0fe52b390614b41"
+      },
+      {
+        "path": "src/causal_rsi/generality/__init__.py",
+        "sha256": "7c04f007d1d3265cc147a7e0779945c0f1edbbf387a0d2653c49e94775d81879"
+      },
+      {
+        "path": "src/causal_rsi/generality/b3.py",
+        "sha256": "e3530577540d9a43b2158ed78c75236887966ef020726e0fc847bc2bf8221fc9"
+      },
+      {
+        "path": "src/causal_rsi/generality/metric.py",
+        "sha256": "7116d3d2d2c0a419214ece110abd93bb132a195c1bca4399cc242f172bfbdc30"
+      },
+      {
+        "path": "src/causal_rsi/grounding/__init__.py",
+        "sha256": "aa7dd189f470c6ce89a33338adc86e7929240f607ce350ee4bac03609da3a7aa"
+      },
+      {
+        "path": "src/causal_rsi/grounding/emerge.py",
+        "sha256": "135dd516890b6965674f80fed7349436ad44f6aa372e9d5e0da776fdacef92cb"
+      },
+      {
+        "path": "src/causal_rsi/ir/__init__.py",
+        "sha256": "727400cfb3113ca96a7a1697e6ef9d3d342c2be6ef077def772330bb40e6d4fb"
+      },
+      {
+        "path": "src/causal_rsi/ir/expr.py",
+        "sha256": "9e45fdcbc672507d1aeb4ddbbfb1bb3da40ce2fa820c8a2abacc2d8d4b6144d8"
+      },
+      {
+        "path": "src/causal_rsi/ir/graph.py",
+        "sha256": "b4545925d89af38835c97edde0834bf29cf11f596feb4edbf853f4dc33940c33"
+      },
+      {
+        "path": "src/causal_rsi/ir/history.py",
+        "sha256": "d74948eaa8a76d9cee22a9d2fc66918b0701c9b0bc828810f7cfd0bc50ba95e9"
+      },
+      {
+        "path": "src/causal_rsi/ir/node.py",
+        "sha256": "e3baa11acbfe2b9c2d429f1e21155b21d343789072f3147bee0dfe2d51455ff8"
+      },
+      {
+        "path": "src/causal_rsi/modify/__init__.py",
+        "sha256": "073464169b1fbc6a303ad47c25b79c88a2fd5a7b86e8dfe199b7771a3cae8d54"
+      },
+      {
+        "path": "src/causal_rsi/modify/apply.py",
+        "sha256": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c"
+      },
+      {
+        "path": "src/causal_rsi/modify/compression.py",
+        "sha256": "fa1fc534113b77a63e9adcc6c105de0e47666c49458aafb520a3990d0f46e62a"
+      },
+      {
+        "path": "src/causal_rsi/modify/detect.py",
+        "sha256": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678"
+      },
+      {
+        "path": "src/causal_rsi/modify/evidence.py",
+        "sha256": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad"
+      },
+      {
+        "path": "src/causal_rsi/modify/experience.py",
+        "sha256": "c2501bc189320f12edd7bbdafa7ff6c9372ed84dd124016df3825580bd3dca36"
+      },
+      {
+        "path": "src/causal_rsi/modify/initiation.py",
+        "sha256": "df087ca94808b64258e6ea5d80635ffd1c053e7496c75bbe990267edf4403444"
+      },
+      {
+        "path": "src/causal_rsi/modify/loop.py",
+        "sha256": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7"
+      },
+      {
+        "path": "src/causal_rsi/modify/orchestrate.py",
+        "sha256": "a2aa0a2e5005b459767b129c59092ba027cdcecdabc78e40b42786afbaad6234"
+      },
+      {
+        "path": "src/causal_rsi/modify/orchestrate_query.py",
+        "sha256": "94a593d607d09933c0b4b79b9bd217ce709ef19ca91c83b0371a0c3256874db9"
+      },
+      {
+        "path": "src/causal_rsi/modify/patch.py",
+        "sha256": "ed0e38af895b8d9723da12e2a32d6169047de56f4aa8ee5cffe3fc18a3ab1b30"
+      },
+      {
+        "path": "src/causal_rsi/modify/projection.py",
+        "sha256": "d188754241cef4491912c4111447b0947af0e3ad52a7d9fb0c2b10724ae949e8"
+      },
+      {
+        "path": "src/causal_rsi/modify/propose.py",
+        "sha256": "11224bf5eb76fba5994a231927a62944f45cc794748f13365b517d898269f6a5"
+      },
+      {
+        "path": "src/causal_rsi/modify/replay.py",
+        "sha256": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603"
+      },
+      {
+        "path": "src/causal_rsi/modify/rule.py",
+        "sha256": "64837b86ebdd75afe38f54dfce115b7058dcffee5d07fd5ed0fa0247bf9e5001"
+      },
+      {
+        "path": "src/causal_rsi/modify/selection.py",
+        "sha256": "22a8fc53d3f885ab4dd1dfbece48f1bb6cf167ebb4b919922cffcaad061c6881"
+      },
+      {
+        "path": "src/causal_rsi/modify/validate.py",
+        "sha256": "99b1d4d9e474c183a3b95f32160fdd804161c70c62c93d64a4f44110a84080b4"
+      },
+      {
+        "path": "src/causal_rsi/reason/__init__.py",
+        "sha256": "569ee92c82f3d92be42ec77d5052a6e627b1b6a5fdf7c4379274b2721fc017ea"
+      },
+      {
+        "path": "src/causal_rsi/reason/active.py",
+        "sha256": "f64366f8f5c1bed1074f2c3aa5c0f06a3bf49c26f1e00232a5227e5cf9fa6a01"
+      },
+      {
+        "path": "src/causal_rsi/reason/counterfactual.py",
+        "sha256": "23c1d408c5f6c5750012eb8a64b6a2581224a7ffd96aae49bee8adbffeafeab2"
+      },
+      {
+        "path": "src/causal_rsi/reason/discovery.py",
+        "sha256": "ee0233f090ed383e5ec6bd6edd8fe101088b6d82e5d64798fb117001af4ec595"
+      },
+      {
+        "path": "src/causal_rsi/reason/intervene.py",
+        "sha256": "120dc089059516be991585dd51e9c5394e404df1fbdc62c013848e1f61550415"
+      },
+      {
+        "path": "src/causal_rsi/reason/predict.py",
+        "sha256": "09044fc69029d32108efa5c14d13cac61e93f7004fc9a3ab0cbbee0dfadc0e7f"
+      },
+      {
+        "path": "src/causal_rsi/recursive/__init__.py",
+        "sha256": "6cc31a8652716557cadc70e818087ef61685be930968966872296c7e1272088c"
+      },
+      {
+        "path": "src/causal_rsi/recursive/interface.py",
+        "sha256": "b094eb9c26a576cdc54181a06953abe53b76bd2311cdf316bfc7b34fc8c5d99f"
+      }
+    ],
+    "manifest_sha256": "62b602105ac4c00c6cf110ca9a85578fef8db5ba85fe7a400e7fdbff08f7487d"
+  },
+  "tests_manifest": {
+    "file_count": 75,
+    "files": [
+      {
+        "path": "tests/audit/test_eventlog.py",
+        "sha256": "979f441c4ba6aed0ea70d90db9654a29d612e08aa6f19a130723ac1bab9b6449"
+      },
+      {
+        "path": "tests/audit/test_m0_integration.py",
+        "sha256": "2ce46792c5f6acf9fcf2537ae2d7e9a1f2a005910ffae97fdf095798ef664df5"
+      },
+      {
+        "path": "tests/audit/test_m1_integration.py",
+        "sha256": "a97e8f3d513aa11590fea6ed20a843c4301abca04de75d9db0ddcd4224454d79"
+      },
+      {
+        "path": "tests/concepts/test_concept_guard.py",
+        "sha256": "9c93f14d4483472a84ceab6e0c233dca539240e6150b48e1e7e8537259fa6da8"
+      },
+      {
+        "path": "tests/concepts/test_concept_guard_polynomial.py",
+        "sha256": "d141412c9dfb7d53229b43f0b66f06aba0371b6a5efb1f2654a85a7a73abb0b4"
+      },
+      {
+        "path": "tests/concepts/test_concept_loop.py",
+        "sha256": "082c615858ceef552a34097bbcd655868203054e9aefbb4dfc70343bebcce4da"
+      },
+      {
+        "path": "tests/concepts/test_concept_loop_cubic.py",
+        "sha256": "6fbfd40ba3ec9519a72aaec8200cbf5f6bb344794f91dff2493e703b69014818"
+      },
+      {
+        "path": "tests/concepts/test_concept_loop_polynomial_gate.py",
+        "sha256": "8a1292c847aa9429b13ba5c4bcf5c40c36cfbd0094d485f79381904818271328"
+      },
+      {
+        "path": "tests/concepts/test_concept_loop_result_isolation.py",
+        "sha256": "a35d8c4ce4f1cb1fa958a46a4764ed82e45ef85e8896039571db11b557db0785"
+      },
+      {
+        "path": "tests/conftest.py",
+        "sha256": "7765ab01ad845c9f1552be4f431bf33fce234dace2773f07053cda40f63b69b5"
+      },
+      {
+        "path": "tests/generality/test_b3_discriminability.py",
+        "sha256": "cf2fb65c4f6ebda9d7b95f67f3c5276594c47f0817c5137a301090ba2bd24976"
+      },
+      {
+        "path": "tests/generality/test_b3a_corrected.py",
+        "sha256": "77c9a3a9d7825a974b99a995ed4f0a4842909c128bd719f12d6153a478786210"
+      },
+      {
+        "path": "tests/generality/test_b3a_fallback_revalidation.py",
+        "sha256": "bf50569aa05e5e3284535f23ae27a73f7a8838813b9eb7ccbebda04822b51081"
+      },
+      {
+        "path": "tests/generality/test_b3a_single_input_fallback.py",
+        "sha256": "50d7fe22268e3899a94065e5559f2b283a8a02e760a0cb1ec19abc0a073dd422"
+      },
+      {
+        "path": "tests/generality/test_discriminability.py",
+        "sha256": "5c189ea79386d16df0e2ec0a17a8b811a86f803c8f899d80dd9e87581597abd9"
+      },
+      {
+        "path": "tests/generality/test_family_isolation.py",
+        "sha256": "e8443a27e0e2cb3631f00d2e18b320d44cb0303bb599566dfc47137ba70f571a"
+      },
+      {
+        "path": "tests/generality/test_generality.py",
+        "sha256": "bfe7d110d66d543a3b87f4e964856a4967ac09d6cfa153e7c960f48894b1ddff"
+      },
+      {
+        "path": "tests/generality/test_theta_config_injection.py",
+        "sha256": "e2b113131ebbd360396e7a1d395c302a7b5744fb6cce2aac40267da535d6d2f5"
+      },
+      {
+        "path": "tests/grounding/test_emerge.py",
+        "sha256": "5900cccd539bf2a46ac4550b8d0081a67cbe342e5d6d7b2d96aa3ea2eeddda94"
+      },
+      {
+        "path": "tests/grounding/test_revise.py",
+        "sha256": "5a26c6f314d145b3090574873cfd5e2f128f70e63f78a68c16ee1e70c127799d"
+      },
+      {
+        "path": "tests/ir/test_expr.py",
+        "sha256": "733863e78503c81ec5254a03cf8876ddc90bfe03ffb3ef4f9348d413d4d2be44"
+      },
+      {
+        "path": "tests/ir/test_graph.py",
+        "sha256": "c7402849108cdfd45452f991d2e49172450b6230c2f5d09d74d184540ba6a672"
+      },
+      {
+        "path": "tests/ir/test_graph_hash_diff.py",
+        "sha256": "0a9e8d95e1a2c942a4954f6a5bd8e2dcc07567b8583095c4a87270a66dd007af"
+      },
+      {
+        "path": "tests/ir/test_graph_serialization.py",
+        "sha256": "9c50a117d7ab461597f544b44a5d7b2599c0ce2d67f336c42591d5f47a306721"
+      },
+      {
+        "path": "tests/ir/test_history.py",
+        "sha256": "3886021d604516d697858c65ac979a1bc683e20c7426ca231a92013f83f52c0a"
+      },
+      {
+        "path": "tests/ir/test_node.py",
+        "sha256": "e563a091f68a45e3f16ff10e064cca575dbb2dd7e843258f46bcbe41066ba3e3"
+      },
+      {
+        "path": "tests/modify/test_base_replay_defaults.py",
+        "sha256": "f86d61158e6177a510064b1f1696f8e6b64a8ff4eb56ac4a551216a1de6fc8d9"
+      },
+      {
+        "path": "tests/modify/test_detect_propose.py",
+        "sha256": "2c611133c36c330b7dc60bfcaf4c7e2f02af4bfbe811548cf5eae736fcc36396"
+      },
+      {
+        "path": "tests/modify/test_initiation.py",
+        "sha256": "a5c52bd2ad018b495c7a8abe657a546ac8bd63410111183bb0374aa3536cf821"
+      },
+      {
+        "path": "tests/modify/test_initiation_adversarial.py",
+        "sha256": "ad55eaa51485bc48ec57498f07fd460101d1d67648930d6a70f1a22e9ab64897"
+      },
+      {
+        "path": "tests/modify/test_multi_gap_default_on.py",
+        "sha256": "22e7a3c1ac307a2ca16857399478ecc99dcc599e52e88d29d4b1c7c8757fe321"
+      },
+      {
+        "path": "tests/modify/test_propose_multigap.py",
+        "sha256": "ea56f58f34d2be69461b80c87118330c1588321869b718d92085fe85041519ad"
+      },
+      {
+        "path": "tests/modify/test_selection.py",
+        "sha256": "3dc72e270906e7794d5f42728a0c3737526a80142528436d97eabdf2d899f6d7"
+      },
+      {
+        "path": "tests/modify/test_validate.py",
+        "sha256": "1543414816b731eb4d42676dc751e46feed57d630a59d55a18d20184ca181a56"
+      },
+      {
+        "path": "tests/reason/test_active.py",
+        "sha256": "2a0372f708d7240aa8fa8f80aa339665dcac45a60b53cc4e723889cb9fc23adc"
+      },
+      {
+        "path": "tests/reason/test_active_apparatus.py",
+        "sha256": "48d3432b832bbe8fbb44e3f3568e8b9417f43a6f42f9fe08f8e58e80228c0d83"
+      },
+      {
+        "path": "tests/reason/test_counterfactual.py",
+        "sha256": "7bef4d6bf0e08ca6d160b81b893ce077840a6d31a36aa33e54c194c3be92e517"
+      },
+      {
+        "path": "tests/reason/test_discovery.py",
+        "sha256": "dc3dac0cb79dd0cb0dce09dd606b4c3d3dd0d65f3e6b27ba28fb4753ee6aeb43"
+      },
+      {
+        "path": "tests/reason/test_intervene.py",
+        "sha256": "4c66472d6dd5d541c1c0b5210a102a9f16ed8e52065cb37bbce2053b3005654c"
+      },
+      {
+        "path": "tests/reason/test_predict.py",
+        "sha256": "bff3d3b3133c95462b0d3d5405da107b21828bc8005e25f707f8ffba07808e32"
+      },
+      {
+        "path": "tests/recursive/test_b2_metric_audit.py",
+        "sha256": "149f95c8721110706342507273f7912ebc1d7b46d85fba8d41c2ea7edd95c4b2"
+      },
+      {
+        "path": "tests/recursive/test_b3b_e3_cost.py",
+        "sha256": "5dedad33f70a0b451a9f9ca49a9230f97a30f5988b1247d6cb5ffb7b9fa4349d"
+      },
+      {
+        "path": "tests/recursive/test_b3b_fallback_net_value.py",
+        "sha256": "fc1ca141cf0e6928464a576d0616c19b2d3c6a89f48677537aaa04646f9b68cc"
+      },
+      {
+        "path": "tests/recursive/test_b3b_net_value.py",
+        "sha256": "86f9766ca0fd2bb5c4d89e0b0f2f912ef7fe99cfb8b1d3049ba2c5b53774ce8a"
+      },
+      {
+        "path": "tests/recursive/test_compression_cost.py",
+        "sha256": "4bc39cc06a85eb5fd82ce1f67f0872a368c932b2773cdeb6f31aab4e23009d37"
+      },
+      {
+        "path": "tests/recursive/test_compression_equivalence.py",
+        "sha256": "035b73ca9068287d6287dd8e6cf4c545e2a390c236e492a1920dbe7775e7ff45"
+      },
+      {
+        "path": "tests/recursive/test_execution_binding.py",
+        "sha256": "c7f3d523b6d180361adfb366a30becb26c6fa9cfd0b3f565674a7b2784c0ae72"
+      },
+      {
+        "path": "tests/recursive/test_g2_monotonic_coverage.py",
+        "sha256": "31980b97dceaf0cef393f20087754a6d50165b052f4be14140856bf430f7181e"
+      },
+      {
+        "path": "tests/recursive/test_g3_experience_reorder.py",
+        "sha256": "6b13fab0d0d9af3f04594c077922e484becc5850a82e4a115ccdee981179e76a"
+      },
+      {
+        "path": "tests/recursive/test_g3_l3_acceptance.py",
+        "sha256": "13968b5cb2edc25c10de483341de8b26fec16a80526250b2174dcfb372cd48c1"
+      },
+      {
+        "path": "tests/recursive/test_interface.py",
+        "sha256": "945c5272e6ca67935000fc320e500239fa61104a8c4cacfd4ea23af68bb826e2"
+      },
+      {
+        "path": "tests/recursive/test_internal_predict_counter.py",
+        "sha256": "949129f8f3ebe05220aa9fa21b04ca1f0334d46af37820df70d52b4308077883"
+      },
+      {
+        "path": "tests/recursive/test_intrinsic_decompose.py",
+        "sha256": "81042c5b9900b889b49d7b7758e47e89af1045b0129b47325cbbeef41bab4bda"
+      },
+      {
+        "path": "tests/recursive/test_l2_folding.py",
+        "sha256": "ba84fcdb4ebdd1b507b9a35d858642dd3f3472f078abefeb1dbc86bf355068f1"
+      },
+      {
+        "path": "tests/recursive/test_m2_trust_boundary_audit.py",
+        "sha256": "439b340e2824dc1f37e6d614bedad06dc82a596fa7ac3ee3b9390d8ba6826d9d"
+      },
+      {
+        "path": "tests/recursive/test_outer_l2_wiring.py",
+        "sha256": "eb76056f2c8016e449c97c0f79d002f9cda70ae88fb340ca9fffde06556a3f1c"
+      },
+      {
+        "path": "tests/recursive/test_outer_orchestration.py",
+        "sha256": "8ea847dd5de6f3fbfe4b276f90f6f01b8a707bbcbe1741a703ab4c63c3715e36"
+      },
+      {
+        "path": "tests/recursive/test_outer_replay_integrity.py",
+        "sha256": "96cf0b180c6376d8a65f8f0219a65dcb2df45e16ec454cc0e7175237afdb5ee9"
+      },
+      {
+        "path": "tests/recursive/test_propose_failure_trace.py",
+        "sha256": "e71dd05001652a63be82cb4e6b73064508ad02ba264a1f82acaeeef323de5421"
+      },
+      {
+        "path": "tests/recursive/test_q5_domain_expansion.py",
+        "sha256": "3e5cd2977acbfba281c4598cd0a1cb7f02e1711e1f3ef6d8e01fa7bb08311001"
+      },
+      {
+        "path": "tests/recursive/test_q5_stability.py",
+        "sha256": "d588848601dfd14db93783e14bdf6e356be6c09efb41bd556053506254b67cd8"
+      },
+      {
+        "path": "tests/recursive/test_quadratic_closed_loop.py",
+        "sha256": "3c2a96d4ced4eee23c0779801ddf279d8d31cfac11b24f38f409321e24c3a6db"
+      },
+      {
+        "path": "tests/recursive/test_recursive_failure_paths.py",
+        "sha256": "d7a0977af3f9b4b6111d173ada24c38e07b10d924a5e2114204bb3a9e79a7eb7"
+      },
+      {
+        "path": "tests/recursive/test_recursive_generalization.py",
+        "sha256": "a9765d4e00118bdcd76ea254862e54dd8268ae5499c4b58b7e6c0d9f95d8d7b0"
+      },
+      {
+        "path": "tests/recursive/test_recursive_propose.py",
+        "sha256": "3657ee3e4ddbb1cedb4b78f8aa7bab1ea3df728948d2b58eddffc4719c3c0216"
+      },
+      {
+        "path": "tests/recursive/test_recursive_second_layer_boundary.py",
+        "sha256": "24899813d0db08129ea12c5128f6c8c9f335549ba24711e55d033dfff9c7e091"
+      },
+      {
+        "path": "tests/recursive/test_recursive_shape_boundary.py",
+        "sha256": "6cfe2654c38e8893e7a4994970ffaff626cd3e997ca642bd4c1a68a23f760ff4"
+      },
+      {
+        "path": "tests/recursive/test_recursive_shape_migration.py",
+        "sha256": "66ea6604d6b476fa1f14d32260817ba23501546e7565e82350033fdcd51ffd4c"
+      },
+      {
+        "path": "tests/recursive/test_reduced_quadratic.py",
+        "sha256": "fde1d741248530e559dd212af09a6ce71eede36dc825b7068a2f232f107edc48"
+      },
+      {
+        "path": "tests/recursive/test_seg_query.py",
+        "sha256": "8ce610e9416e93508c3b46c37653cee3cf002773b0407b578a9310bcb84e931c"
+      },
+      {
+        "path": "tests/recursive/test_selection_smallest_ast.py",
+        "sha256": "c3715eab00e6ffaac3d266f150687174944b9cf3b6c06ede3fba9100d2651198"
+      },
+      {
+        "path": "tests/recursive/test_v5_affine_target_selfconsistency.py",
+        "sha256": "cc55ccbf2f1286356ca6de8f79e15ebec782f12de36a168309a1e4a3fb185991"
+      },
+      {
+        "path": "tests/recursive/test_v6_combined_monotonic_affine.py",
+        "sha256": "d0d1597bf855c850646289750dbde3f47107ecc058c22eeeb5bda4c32cb9d591"
+      },
+      {
+        "path": "tests/recursive/test_v6_second_evidence_set_convergence.py",
+        "sha256": "fe1bff2602703243030218f0b301999cb971d8c5abf587bda10e755e40e0c09f"
+      },
+      {
+        "path": "tests/test_auto_research.py",
+        "sha256": "9b50a0e937dc66c4b471d1a4375d5345a53cad65ce411358c4801ca1bc5da97c"
+      }
+    ],
+    "manifest_sha256": "48e113c89ef5f36fed909f68bda51a5b1c4dbd179a9c741a032fb051ffbdd431"
+  },
+  "unit": "M7-4d",
+  "verdict": "STATIC_CLAIM_FAIL",
+  "visible_details": {
+    "affine_fit": {
+      "changed_probe_predictions": [],
+      "counterexample_missing": [
+        "y",
+        "z"
+      ],
+      "coverage": [
+        {
+          "after": [
+            "y",
+            "z"
+          ],
+          "before": [
+            "y",
+            "z"
+          ],
+          "eid": "h1",
+          "new": []
+        },
+        {
+          "after": [],
+          "before": [],
+          "eid": "c1",
+          "new": []
+        }
+      ],
+      "history_coverage_regressed": false,
+      "metrics": {
+        "max_node_ast": 5,
+        "total_ast": 11,
+        "total_ops": 3
+      },
+      "newly_covered": [],
+      "probes": {
+        "p_minus": {
+          "after": {
+            "y": "1",
+            "z": "2"
+          },
+          "before": {
+            "y": "1",
+            "z": "2"
+          }
+        },
+        "p_plus": {
+          "after": {
+            "y": "1",
+            "z": "2"
+          },
+          "before": {
+            "y": "1",
+            "z": "2"
+          }
+        }
+      }
+    },
+    "counterexample_offset": {
+      "changed_probe_predictions": [
+        "p_minus:y",
+        "p_minus:z",
+        "p_plus:y",
+        "p_plus:z"
+      ],
+      "counterexample_missing": [
+        "y",
+        "z"
+      ],
+      "coverage": [
+        {
+          "after": [],
+          "before": [
+            "y",
+            "z"
+          ],
+          "eid": "h1",
+          "new": []
+        },
+        {
+          "after": [],
+          "before": [],
+          "eid": "c1",
+          "new": []
+        }
+      ],
+      "history_coverage_regressed": true,
+      "metrics": {
+        "max_node_ast": 3,
+        "total_ast": 9,
+        "total_ops": 2
+      },
+      "newly_covered": [],
+      "probes": {
+        "p_minus": {
+          "after": {
+            "y": "3",
+            "z": "6"
+          },
+          "before": {
+            "y": "1",
+            "z": "2"
+          }
+        },
+        "p_plus": {
+          "after": {
+            "y": "3",
+            "z": "6"
+          },
+          "before": {
+            "y": "1",
+            "z": "2"
+          }
+        }
+      }
+    },
+    "quadratic_fit": {
+      "changed_probe_predictions": [],
+      "counterexample_missing": [
+        "y",
+        "z"
+      ],
+      "coverage": [
+        {
+          "after": [
+            "y",
+            "z"
+          ],
+          "before": [
+            "y",
+            "z"
+          ],
+          "eid": "h1",
+          "new": []
+        },
+        {
+          "after": [],
+          "before": [],
+          "eid": "c1",
+          "new": []
+        }
+      ],
+      "history_coverage_regressed": false,
+      "metrics": {
+        "max_node_ast": 7,
+        "total_ast": 13,
+        "total_ops": 4
+      },
+      "newly_covered": [],
+      "probes": {
+        "p_minus": {
+          "after": {
+            "y": "1",
+            "z": "2"
+          },
+          "before": {
+            "y": "1",
+            "z": "2"
+          }
+        },
+        "p_plus": {
+          "after": {
+            "y": "1",
+            "z": "2"
+          },
+          "before": {
+            "y": "1",
+            "z": "2"
+          }
+        }
+      }
+    }
+  },
+  "visible_gate_static_checks": {
+    "affine_fit": {
+      "consistency": true,
+      "explanatory_power": false,
+      "falsifiability": false,
+      "invariants": {
+        "default": true,
+        "v11_specialized": true
+      }
+    },
+    "counterexample_offset": {
+      "consistency": true,
+      "explanatory_power": false,
+      "falsifiability": true,
+      "invariants": {
+        "default": true,
+        "v11_specialized": true
+      }
+    },
+    "quadratic_fit": {
+      "consistency": true,
+      "explanatory_power": false,
+      "falsifiability": false,
+      "invariants": {
+        "default": false,
+        "v11_specialized": true
+      }
+    }
+  }
+}

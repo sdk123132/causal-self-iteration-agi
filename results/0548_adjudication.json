@@ -1,0 +1,16 @@
+{
+  "doc": "0547",
+  "passed": true,
+  "witnesses": {
+    "byte_identical": true,
+    "n_11_gen": true,
+    "best_lt_g0": true,
+    "saturation": true,
+    "driver_best_match": true,
+    "verdict_match": true
+  },
+  "n_witnesses": 6,
+  "ext_g0": "75146551788508/529",
+  "ext_best": "5200735733818/529",
+  "ext_best_gen": 5
+}

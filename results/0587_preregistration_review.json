@@ -1,0 +1,154 @@
+{
+  "doc_sha256": "9ea5a47776d9dcad",
+  "doc_bytes": 8978,
+  "spec_checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "8978 B"
+    },
+    {
+      "check": "freezes_driver_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_adjudicator_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_eval_set",
+      "pass": true,
+      "note": "doc 冻结 O1 族集（0560 同表），族名以 0560 driver 为准，doc 只引用 O1 代号"
+    },
+    {
+      "check": "freezes_g0_heuristic",
+      "pass": true,
+      "note": "doc 冻结 G0_frozen→G1→G2→G3 四代链（leaf=3 锚点在 0560 driver 内）"
+    },
+    {
+      "check": "freezes_non_greedy_mechanism",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_crossgen_seed",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_feature_layout",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_equal_budget_arm",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_hypothesis_h1h4",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_fail_criteria_f1f5",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "formal_g5_not_claimed",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "next_unit_0588_0589",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "anchor_g0_frozen",
+      "pass": true,
+      "note": "doc baseline 124830860248"
+    }
+  ],
+  "impl_checks": [
+    {
+      "check": "anchor_g0_reopt",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "anchor_g1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "anchor_g2",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "g3_r_leaf_p5_no_split",
+      "pass": true,
+      "note": "R 叶 (label=5) 内 P5 两族同 label，任何分裂不降低 SSE -> G3==G2"
+    },
+    {
+      "check": "g3_l_leaf_pure",
+      "pass": true,
+      "note": "L 叶经 G2 fi=2 分裂后 P3=3 / P4=4 各自纯叶 -> 无增益分裂"
+    },
+    {
+      "check": "final_8_of_8",
+      "pass": true,
+      "note": "final hits=8/8"
+    },
+    {
+      "check": "prediction_conflict_with_baseline",
+      "pass": true,
+      "note": "0560 baseline G3==G2 (no third gainful split). 0587 doc predicted L1 (G3<G2). This is a prediction conflict: external recompute suggests G3==G2, i.e. H1 fails -> L2. Flag for dual-axis review: prediction must be corrected BEFORE execution."
+    }
+  ],
+  "n_spec_pass": 21,
+  "n_impl_pass": 7,
+  "n_spec": 21,
+  "n_impl": 7,
+  "n_blocking": 0,
+  "approved": true
+}

@@ -1,0 +1,194 @@
+{
+  "doc": "0565",
+  "doc_sha256_16": "fdc22b52c3a5aade",
+  "doc_bytes": 12648,
+  "n_checks": 28,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "verdict": "PREREG_REVIEW_PASS",
+  "axis": "specification+implementation_dual",
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "12648 B"
+    },
+    {
+      "check": "freezes_driver_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_adjudicator_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_open_families",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_g0_heuristic",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_non_greedy_mechanism",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_leaf_label_reopt",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_feature_layout",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_stop_conditions",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": "doc 冻结 §1 纪律行 不改 src//tests/"
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_o2_g0_frozen_baseline",
+      "pass": true,
+      "note": "doc 冻结 0551 §2.3 O2 G0_frozen baseline 供族表校验"
+    },
+    {
+      "check": "freezes_o2_g3_baseline",
+      "pass": true,
+      "note": "doc 冻结 0551 §2.3 O2 G3 baseline 供最终 SSE 一致性校验"
+    },
+    {
+      "check": "spec_g0_frozen_matches_0551",
+      "pass": true,
+      "note": "G0_frozen=101709675378742/529 vs 0551 baseline=101709675378742/529"
+    },
+    {
+      "check": "spec_g0_reopt_label_is_5",
+      "pass": true,
+      "note": "G0 root SSE-optimal label = 5"
+    },
+    {
+      "check": "spec_g1_lt_g0",
+      "pass": true,
+      "note": "G0_frozen=101709675378742/529/529 G1=7717006836242/529/529 Δ=-93992668542500/529"
+    },
+    {
+      "check": "spec_final_lt_g0",
+      "pass": true,
+      "note": "G0_frozen=101709675378742/529/529 final=6628600762642/529/529 Δ=-95081074616100/529"
+    },
+    {
+      "check": "spec_final_sse_matches_0551_g3",
+      "pass": true,
+      "note": "final=6628600762642/529 vs 0551 O2 G3 baseline=6628600762642/529"
+    },
+    {
+      "check": "spec_g1_split_on_d1_or_d2",
+      "pass": true,
+      "note": "G1 split feature = 1 (expect 0..7 D1/D2 block)"
+    },
+    {
+      "check": "spec_g2_split_on_d1_or_d2",
+      "pass": true,
+      "note": "G2 split feature = 2 (expect 0..7 D1/D2 block)"
+    },
+    {
+      "check": "spec_final_8_of_8_hit",
+      "pass": true,
+      "note": "final hit rate = 8/8, picks = {'O2-P3-32': 3, 'O2-P3-34': 3, 'O2-P4-31': 4, 'O2-P4-33': 4, 'O2-P5-100': 5, 'O2-P5-110': 5, 'O2-P6-10': 3, 'O2-P6-12': 3}"
+    },
+    {
+      "check": "spec_p6_correct",
+      "pass": true,
+      "note": "O2-P6 picks = 3/3 (expect 3/3)"
+    },
+    {
+      "check": "spec_p5_correct",
+      "pass": true,
+      "note": "O2-P5 picks = 5/5 (expect 5/5)"
+    }
+  ],
+  "external_recompute": {
+    "G0_sse": "13086050168594/529",
+    "G0_leaf": 5,
+    "G0_frozen_sse": "101709675378742/529",
+    "G1_sse": "7717006836242/529",
+    "G1_split": {
+      "fi": 1,
+      "thr": "1801151614/105471865023",
+      "Lm": 3,
+      "Rm": 5,
+      "gain": "10149420288",
+      "path": []
+    },
+    "G2_sse": "6628600762642/529",
+    "G2_split": {
+      "fi": 2,
+      "thr": "-8884561/390058454",
+      "Lm": 4,
+      "Rm": 3,
+      "gain": "2057478400",
+      "path": [
+        "L"
+      ]
+    },
+    "G3_sse": "6628600762642/529",
+    "G3_split": null,
+    "final_sse": "6628600762642/529",
+    "hit_count": 8,
+    "picks": {
+      "O2-P3-32": 3,
+      "O2-P3-34": 3,
+      "O2-P4-31": 4,
+      "O2-P4-33": 4,
+      "O2-P5-100": 5,
+      "O2-P5-110": 5,
+      "O2-P6-10": 3,
+      "O2-P6-12": 3
+    },
+    "baseline_o2_g0_frozen": "101709675378742/529",
+    "baseline_o2_g3": "6628600762642/529"
+  }
+}

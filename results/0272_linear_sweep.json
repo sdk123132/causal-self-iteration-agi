@@ -1,0 +1,65 @@
+{
+ "caliber": "5 variants, breakpoints 2 and 6",
+ "rows": {
+  "C": {
+   "candidate": "l2_2_6",
+   "closed_err": 22,
+   "covers": true,
+   "inner": "no_valid_candidate",
+   "open_err": 0,
+   "open_status": "decomposed_applied",
+   "reason": "history_coverage_regressed"
+  },
+  "V1": {
+   "candidate": "l2_2_6",
+   "closed_err": 7,
+   "covers": true,
+   "inner": "no_valid_candidate",
+   "open_err": 1,
+   "open_status": "decomposed_applied",
+   "reason": "history_coverage_regressed"
+  },
+  "V2": {
+   "candidate": "l2_2_6",
+   "closed_err": 9,
+   "covers": true,
+   "inner": "no_valid_candidate",
+   "open_err": 1,
+   "open_status": "decomposed_applied",
+   "reason": "history_coverage_regressed"
+  },
+  "V3": {
+   "closed_err": 5,
+   "inner": "no_valid_candidate",
+   "open_status": "no_valid_candidate",
+   "reason": "history_coverage_regressed"
+  },
+  "V4": {
+   "candidate": "l2_2_6",
+   "closed_err": 14,
+   "covers": true,
+   "inner": "no_valid_candidate",
+   "open_err": 1,
+   "open_status": "decomposed_applied",
+   "reason": "counterexample_not_explained"
+  }
+ },
+ "summary": {
+  "L1_deterministic": true,
+  "L2_control_err": 0,
+  "linear_errs": {
+   "V1": 1,
+   "V2": 1,
+   "V3": null,
+   "V4": 1
+  },
+  "nonzero_count": 4,
+  "statuses": {
+   "C": "decomposed_applied",
+   "V1": "decomposed_applied",
+   "V2": "decomposed_applied",
+   "V3": "no_valid_candidate",
+   "V4": "decomposed_applied"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "causal-rsi-0833-implementation-review-v2",
+  "date": "2026-12-04",
+  "axis": "implementation_axis",
+  "reviewer_agent": "880402fc-6e04-49bf-840e-b12ee8c2967e",
+  "approved": false,
+  "blocking": 2,
+  "nonblocking": 0,
+  "mode": "read-only; no tests, training, writes, or network",
+  "findings": [
+    {
+      "id": "B1",
+      "severity": "blocking",
+      "location": "m8_0833_independent_recompute.py same()",
+      "issue": "dictionary comparison required key order although canonical JSON recursively sorts keys",
+      "required_fix": "compare key sets and recursively compare values; add sorted JSON round-trip regression",
+      "resolution_before_report_completed": "fixed with set(a)==set(b), with a sorted-json round-trip counterexample; red then green"
+    },
+    {
+      "id": "B2",
+      "severity": "blocking",
+      "location": "m8_0833_independent_recompute.py recompute split loop",
+      "issue": "train split selected predictions_final whenever dev passed",
+      "required_fix": "explicit train->None, dev->predictions_dev, final->predictions_final mapping and dev-pass/dev-fail tests",
+      "resolution_after_report": "explicit mapping added; both branches passed in the 12-test targeted suite"
+    }
+  ],
+  "closed_first_round_findings": ["B1_fixed_permutation_seeds", "B2_three_output_delete_reload", "B3_pre_final_blocking_controls", "B4_verdict_routing", "N1_nonvacuous_head_updates", "N2_invalid_row_mutation", "N3_saved_permutation_seeds"],
+  "gradient_fix": "confirmed closed by source inspection and the persistent finite-difference contract",
+  "note": "Formal execution had not started. This v2 rejection is retained even though both defects were subsequently corrected; see v3 for fresh review."
+}

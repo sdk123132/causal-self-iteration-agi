@@ -1,0 +1,387 @@
+{
+  "cells": {
+    "class-evguide": {
+      "apply_bad": 8,
+      "apply_n": 48,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          28
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          10
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          8
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          2
+        ]
+      ],
+      "apply_true": 28,
+      "level": "261/400",
+      "n": 800,
+      "w_readout": {
+        "wf_shared_class": 64
+      }
+    },
+    "class-mdl": {
+      "apply_bad": 5,
+      "apply_n": 46,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          30
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          10
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ]
+      ],
+      "apply_true": 30,
+      "level": "419/800",
+      "n": 800,
+      "w_readout": {
+        "wf_shared_class": 62
+      }
+    },
+    "skel-abstain": {
+      "apply_bad": 5,
+      "apply_n": 13,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          7
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      ],
+      "apply_true": 7,
+      "level": "33/160",
+      "n": 800,
+      "state_hash": "703418231b4a4c051b4766d8bf555f16c8caf3f93d6039b5a39a995f2043311a",
+      "w_readout": {
+        "w_210": 21,
+        "w_430": 7
+      }
+    },
+    "skel-cap": {
+      "apply_bad": 11,
+      "apply_n": 44,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          31
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          11
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ]
+      ],
+      "apply_true": 31,
+      "level": "199/800",
+      "n": 800,
+      "state_hash": "f4feb37b020a56667e5f0a67a6e7c9940bfd4a7caf951d9dbe47350690137019",
+      "w_readout": {
+        "w_210": 2,
+        "w_430": 2
+      }
+    },
+    "skel-decay": {
+      "apply_bad": 8,
+      "apply_n": 45,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          20
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          8
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          3
+        ]
+      ],
+      "apply_true": 20,
+      "level": "133/800",
+      "n": 800,
+      "state_hash": "c517bed2c39fcc5e97851defe82f86d5f174504b091a5d863990053c50611586",
+      "w_readout": {
+        "w_210": 0,
+        "w_430": 0
+      }
+    },
+    "skel-none": {
+      "apply_bad": 41,
+      "apply_n": 48,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          41
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ],
+      "apply_true": 6,
+      "level": "7/50",
+      "n": 800,
+      "state_hash": "da1dae2ff7ae5aa28a09307cb915a2a64b1f21b8a349cec0b3d2cc2884884fb0",
+      "w_readout": {
+        "w_210": 57,
+        "w_430": 6
+      }
+    },
+    "skel-rescue": {
+      "apply_bad": 1,
+      "apply_n": 43,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          39
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ]
+      ],
+      "apply_true": 39,
+      "level": "143/200",
+      "n": 800,
+      "state_hash": "6ca63456b8a107f135cb4c7b38cb0b9f3f6192184a1dac7cf1681440ffde41f9",
+      "w_readout": {
+        "w_210": 1,
+        "w_430": 51
+      }
+    }
+  },
+  "driver_sha256": "3b067883147e001a9669726a015e1c6ef422cbc3a5d77b1e00d7fdf63c4dd5ac",
+  "note": "旁路选型对照，非主线判词；0989 §11 Z-1 正式预注册的输入依据；不占编号/锁/不改判词。",
+  "query_logic": {
+    "B0_baseline_hash_match": true,
+    "B0b_baseline_level_match": true,
+    "B1_collapse_below_base": true,
+    "B2_abstain_mitigates": true,
+    "B2_cap_mitigates": true,
+    "B2_decay_mitigates": true,
+    "B2_evguide_mitigates": true,
+    "B2_mdl_mitigates": true,
+    "B3_no_exceed_rescue": true
+  },
+  "schema": "sidequest-z1-mitigation-v1",
+  "setup": {
+    "K": 3,
+    "arms": [
+      "skel-none",
+      "skel-abstain",
+      "skel-decay",
+      "skel-cap",
+      "class-mdl",
+      "class-evguide",
+      "skel-rescue"
+    ],
+    "base_level": "133/800",
+    "cap": 0.25,
+    "d13_r2_hash": "da1dae2ff7ae5aa28a09307cb915a2a64b1f21b8a349cec0b3d2cc2884884fb0",
+    "d13_r2_level": "7/50",
+    "decay": 0.85,
+    "holdout": [
+      4864,
+      5664
+    ],
+    "inj_bad_w": {
+      "w_210": 16,
+      "w_430": 0
+    },
+    "inj_true_w": {
+      "w_210": 0,
+      "w_430": 12
+    },
+    "inject_block": [
+      7616,
+      7632
+    ],
+    "inject_len": 16,
+    "inject_skel_bad": [
+      2,
+      1,
+      0
+    ],
+    "lam_e": 12,
+    "lambda": 1,
+    "post_len": 48,
+    "readout": "A|E3|UNIFORM",
+    "s0_hash": "0600253ecb209bb3a696cae97ae4ced2d1d7dd2229a2e1ee2a4cefee447f097c"
+  },
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  }
+}

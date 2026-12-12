@@ -1,0 +1,69 @@
+{
+  "schema": "causal-rsi-0547-growth-curve-v1",
+  "unit": "M7-5a.MODIFIER-GROWTH-CURVE-01",
+  "doc": "0547",
+  "generations": [
+    {
+      "gen": 0,
+      "train_sse": "57960549846822/529",
+      "test_sse": "75146551788508/529"
+    },
+    {
+      "gen": 1,
+      "train_sse": "3104242696271/529",
+      "test_sse": "6504812077306/529"
+    },
+    {
+      "gen": 2,
+      "train_sse": "3464473177039/529",
+      "test_sse": "6801861235706/529"
+    },
+    {
+      "gen": 3,
+      "train_sse": "3010169602127/529",
+      "test_sse": "5968301462266/529"
+    },
+    {
+      "gen": 4,
+      "train_sse": "57506246271910/529",
+      "test_sse": "74312992015068/529"
+    },
+    {
+      "gen": 5,
+      "train_sse": "2766795102863/529",
+      "test_sse": "5200735733818/529"
+    },
+    {
+      "gen": 6,
+      "train_sse": "2875994312975/529",
+      "test_sse": "6034295507258/529"
+    },
+    {
+      "gen": 7,
+      "train_sse": "2875994312975/529",
+      "test_sse": "6034295507258/529"
+    },
+    {
+      "gen": 8,
+      "train_sse": "2875994312975/529",
+      "test_sse": "6034295507258/529"
+    },
+    {
+      "gen": 9,
+      "train_sse": "2875994312975/529",
+      "test_sse": "6034295507258/529"
+    },
+    {
+      "gen": 10,
+      "train_sse": "2875994312975/529",
+      "test_sse": "6034295507258/529"
+    }
+  ],
+  "g0_test_sse": "75146551788508/529",
+  "best_test_sse": "5200735733818/529",
+  "best_gen": 5,
+  "saturation_detected": true,
+  "explosion_detected": false,
+  "verdict": "MODIFIER_GROWTH_CURVE_PASS_SCOPED",
+  "byte_identical": true
+}

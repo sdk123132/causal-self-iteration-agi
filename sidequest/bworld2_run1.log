@@ -1,0 +1,10 @@
+base 31/160
+inj[2, 1, 0]-none level= 101/800 apply_inj= 54
+inj[2, 1, 0]-evguide level= 107/800 apply_inj= 64
+inj[2, 1, 0]-evgaff level= 13/80 apply_inj= 20
+inj[3, 1, 0]-none level= 127/800 apply_inj= 50
+inj[3, 1, 0]-evguide level= 13/80 apply_inj= 64
+inj[3, 1, 0]-evgaff level= 29/160 apply_inj= 28
+WRITTEN sidequest/results/b_world_evguide_s100_run1.json logic= {"S1_evguide_rescues_inj[2, 1, 0]": true, "S2_evgaff_best_inj[2, 1, 0]": true, "S1_evguide_rescues_inj[3, 1, 0]": true, "S2_evgaff_best_inj[3, 1, 0]": true}
+{"abort_reason": null, "elapsed_seconds": 810.26, "event": "end", "fan_pwm": 255, "fan_rpm": 9756, "max_temp_c": 30.935, "pid": 208562, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 29.64, "pvt_cmn_pvtc1_t1": 30.75, "pvt_cmn_pvtc1_t2": 30.935, "pvt_mcu_pvtc1_t1": 29.095, "pvt_mcu_pvtc1_t2": 28.725}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_122448_369dc5b9.log", "remote_trace": "logs/automation/remote_thermal/20261209_122448_369dc5b9.jsonl", "returncode": 0, "run_id": "20261209_122448_369dc5b9"}

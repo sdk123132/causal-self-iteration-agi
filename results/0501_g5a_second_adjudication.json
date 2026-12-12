@@ -1,0 +1,25 @@
+{
+ "informative_hits": {
+  "G0_frozen": 2,
+  "G1": 4,
+  "G2": 6
+ },
+ "passed": true,
+ "run_sha256": "227212d2939f05dacbc4d25f7acf39758cd3597838366ca83ee88eba12ff53e3",
+ "schema": "0501_g5a_second_adjudication",
+ "total_sse": {
+  "G0_frozen": "5399268963",
+  "G1": "5392384899",
+  "G2": "257603649"
+ },
+ "verdict": "G5A_TWO_GENERATION_GAIN_SCOPED",
+ "witnesses": {
+  "ablation_witness": true,
+  "byte_identical": true,
+  "external_recompute_ok": true,
+  "hits_strict_increasing": true,
+  "prediction_match": true,
+  "trees_bound_ok": true,
+  "two_generation_strict": true
+ }
+}

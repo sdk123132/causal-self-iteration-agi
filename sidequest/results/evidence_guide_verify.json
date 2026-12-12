@@ -1,0 +1,9 @@
+{
+  "fields_checked": 36,
+  "frozen_driver_sha256": "7772471c34d3099f99e223e7dadbaf978cc85e6967cf1363d43e68e6457a7714",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "note": "独立重算：不 import 主驱动，内联重写采样/亲和度/排序/闭环，复用主线 driver。",
+  "schema": "sidequest-evidence-guide-verify-v1",
+  "verify_sha256": "8d19218da9db63c5c0a38defac92fc638a6b719cce064cd725389a4890f6cef4"
+}

@@ -1,0 +1,41 @@
+{
+  "approved": true,
+  "axes": {
+    "implementation": {
+      "blocking": 0,
+      "issues": [],
+      "non_blocking": 0,
+      "verdict": "PREREG_REVIEW_PASS"
+    },
+    "specification": {
+      "blocking": 0,
+      "issues": [],
+      "non_blocking": 0,
+      "verdict": "PREREG_REVIEW_PASS"
+    }
+  },
+  "blocking": 0,
+  "date": "2026-12-01",
+  "doc": "docs/B-5_预注册草案_G5b完整描述长度曲线_2026-12-01.md",
+  "frozen_spec": {
+    "path": "logs/automation/b_5_frozen_spec.md",
+    "sha256": "3972b4166dc36df010d6d40720d5d7638772c007ede8d02a21e5aceeb5248a13"
+  },
+  "implementation_approved": true,
+  "manifest": {
+    "path": "results/B_5_g5b_curve_preregistration_manifest_v2.json",
+    "sha256": "7cd43aecbbcf14f85d4861290c6144146f127d69b02a3fca66f7c2dc9635b317",
+    "version": 2
+  },
+  "non_blocking": 0,
+  "predicted_verdict": "G5b_GATE_FAIL_SCOPED",
+  "reviewer": {
+    "path": "logs/automation/b_5_prereg_review_v2.py",
+    "sha256": "0a29fa6b3c621064b14e295d3cf6a24cb1620064c75664f25cd25ff022ad58c7"
+  },
+  "reviewers": 2,
+  "schema": "causal-rsi-B-5-g5b-curve-preregistration-review-v1",
+  "scope": "B-5 v2 装置更正清单：规格自 v1 逐字保留（changed_fields=[]）；臂 P 副本分派旗标引用＋候选类身份两处装置缺陷更正；owner 一并预授权；PC 执行；v1 产物保留为证据；不判 G5a、不回填 A、不重判 B-2；门级判词待独立复审。",
+  "unit": "B-5",
+  "verdict": "PREREG_REVIEW_PASS"
+}

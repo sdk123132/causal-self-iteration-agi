@@ -1,0 +1,286 @@
+{
+ "integrity": {
+  "arms": {
+   "1": {
+    "m2": {
+     "checks": {
+      "all": true,
+      "base_candidate_ids": true,
+      "binding_restored": true,
+      "candidate_body_hashes": true,
+      "candidate_ids": true,
+      "event_log_head": true,
+      "event_log_verify": true,
+      "final_original_recomputed": true,
+      "first_valid_candidate_recomputed": true,
+      "four_gates_each": true,
+      "replay_binding_restored": true,
+      "replay_bytes": true,
+      "replay_hash": true,
+      "replay_ledger_equal": true,
+      "replay_ledger_hash": true,
+      "replay_ledger_recomputed": true,
+      "scan_ledger_hash": true,
+      "scan_ledger_recomputed": true,
+      "scan_multiset_preserved": true,
+      "score_recomputed": true,
+      "status_recomputed": true,
+      "trace_bytes": true,
+      "trace_flags": true,
+      "trace_hash": true,
+      "trace_replay_byte_equal": true,
+      "validation_count": true,
+      "validations_recomputed": true
+     },
+     "ok": true
+    },
+    "m3": {
+     "checks": {
+      "all": true,
+      "base_candidate_ids": true,
+      "binding_restored": true,
+      "candidate_body_hashes": true,
+      "candidate_ids": true,
+      "event_log_head": true,
+      "event_log_verify": true,
+      "final_original_recomputed": true,
+      "first_valid_candidate_recomputed": true,
+      "four_gates_each": true,
+      "replay_binding_restored": true,
+      "replay_bytes": true,
+      "replay_hash": true,
+      "replay_ledger_equal": true,
+      "replay_ledger_hash": true,
+      "replay_ledger_recomputed": true,
+      "scan_ledger_hash": true,
+      "scan_ledger_recomputed": true,
+      "scan_multiset_preserved": true,
+      "score_recomputed": true,
+      "status_recomputed": true,
+      "trace_bytes": true,
+      "trace_flags": true,
+      "trace_hash": true,
+      "trace_replay_byte_equal": true,
+      "validation_count": true,
+      "validations_recomputed": true
+     },
+     "ok": true
+    }
+   },
+   "2": {
+    "m2": {
+     "checks": {
+      "all": true,
+      "base_candidate_ids": true,
+      "binding_restored": true,
+      "candidate_body_hashes": true,
+      "candidate_ids": true,
+      "event_log_head": true,
+      "event_log_verify": true,
+      "final_original_recomputed": true,
+      "first_valid_candidate_recomputed": true,
+      "four_gates_each": true,
+      "replay_binding_restored": true,
+      "replay_bytes": true,
+      "replay_hash": true,
+      "replay_ledger_equal": true,
+      "replay_ledger_hash": true,
+      "replay_ledger_recomputed": true,
+      "scan_ledger_hash": true,
+      "scan_ledger_recomputed": true,
+      "scan_multiset_preserved": true,
+      "score_recomputed": true,
+      "status_recomputed": true,
+      "trace_bytes": true,
+      "trace_flags": true,
+      "trace_hash": true,
+      "trace_replay_byte_equal": true,
+      "validation_count": true,
+      "validations_recomputed": true
+     },
+     "ok": true
+    },
+    "m3": {
+     "checks": {
+      "all": true,
+      "base_candidate_ids": true,
+      "binding_restored": true,
+      "candidate_body_hashes": true,
+      "candidate_ids": true,
+      "event_log_head": true,
+      "event_log_verify": true,
+      "final_original_recomputed": true,
+      "first_valid_candidate_recomputed": true,
+      "four_gates_each": true,
+      "replay_binding_restored": true,
+      "replay_bytes": true,
+      "replay_hash": true,
+      "replay_ledger_equal": true,
+      "replay_ledger_hash": true,
+      "replay_ledger_recomputed": true,
+      "scan_ledger_hash": true,
+      "scan_ledger_recomputed": true,
+      "scan_multiset_preserved": true,
+      "score_recomputed": true,
+      "status_recomputed": true,
+      "trace_bytes": true,
+      "trace_flags": true,
+      "trace_hash": true,
+      "trace_replay_byte_equal": true,
+      "validation_count": true,
+      "validations_recomputed": true
+     },
+     "ok": true
+    }
+   }
+  },
+  "current_preflight": {
+   "base_candidate_body_sha256": {
+    "affine_fit": "f1285fcf75db482e7ef993ed438495dc8e445d8bc5c92effea25a7a7685310d2",
+    "counterexample_offset": "26d62cfe540983a2572466e3c7039dc5fc91500c2f64bf4ef6315bbf06fef643",
+    "quintic_fit": "319d5aff48576103a2572cc871ba904d00c4fb5706e7236e45df420b9d3003b7"
+   },
+   "base_candidate_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit"
+   ],
+   "base_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+   "checks": {
+    "all": true,
+    "candidate_pool": true,
+    "default_binding": true,
+    "driver_hash": "ace61b0b13c0981b0b1f3634f0b02c47fe858416dd207b273f614dc4b4b69450",
+    "fixture_hashes": true,
+    "manifest_hash": true,
+    "manifest_src_inventory": true,
+    "manifest_trust_roots": true,
+    "prereg_hash": true,
+    "single_gap_target_m": true,
+    "source_hashes": true,
+    "static_first_point_zero_match": true,
+    "stop_absent": true
+   },
+   "config": {
+    "max_node_ast_nodes": 30,
+    "max_total_ast_nodes": 40,
+    "max_total_ops": 20
+   },
+   "driver_sha256": "ace61b0b13c0981b0b1f3634f0b02c47fe858416dd207b273f614dc4b4b69450",
+   "fixture_sha256": {
+    "bare_true": "e47aa77761ad730c61fbddf4ca4b01bfd14bab65b0baca47e88404fcb5c0a553",
+    "config": "62d30f5c5905fa80bd72d7d5bafcf8f7717d8bf5de883d3d9adb373158e4436c",
+    "evidence": "28d2263f291f78c8843e477aff26545a877fba4222f4d72a50c33c728944865b",
+    "probes": "f7cc246ae177ad0825416f185bb05942f926999ad1433d6786df2f7d16a11106",
+    "wrong_graph_v12": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b"
+   },
+   "history_shared_with_truth": false,
+   "manifest_path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+   "manifest_sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873",
+   "manifest_src_aggregate": "5df39684e449275d8169baa25f1c6c83db0215b8ff99a9e5dd347dcf16112bed",
+   "manifest_src_count": 47,
+   "prereg_path": "docs/0443_预注册_V12下0438compounding集成严格重跑与trace保全_2026-11-28.md",
+   "prereg_sha256": "3a4bc9cd2e2785813c242368819093ccd6642382ae005dbf7e343cb2adef1ae9",
+   "schema": "causal-rsi-compound-v12-preflight-v1",
+   "source_sha256": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/deepen.py": "16a7831699e17072e15c6236e20b9f8fc7ce9ed61338a006301a792812da8e75",
+    "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71"
+   },
+   "static_predictions": {
+    "4": {
+     "candidate_predictions": {
+      "affine_fit": -78,
+      "counterexample_offset": -24,
+      "quintic_fit": -183.6
+     },
+     "consistent_ids": [],
+     "truth": 1026
+    },
+    "5": {
+     "candidate_predictions": {
+      "affine_fit": -86,
+      "counterexample_offset": -23,
+      "quintic_fit": -489.19999999999993
+     },
+     "consistent_ids": [],
+     "truth": 3127
+    },
+    "6": {
+     "candidate_predictions": {
+      "affine_fit": -94,
+      "counterexample_offset": -22,
+      "quintic_fit": -1165.709090909091
+     },
+     "consistent_ids": [],
+     "truth": 7778
+    },
+    "7": {
+     "candidate_predictions": {
+      "affine_fit": -102,
+      "counterexample_offset": -21,
+      "quintic_fit": -2479.3090909090906
+     },
+     "consistent_ids": [],
+     "truth": 16809
+    }
+   }
+  },
+  "current_preflight_equal": true,
+  "current_preflight_error": null,
+  "preflight_all": true,
+  "run1_bytes": 40134,
+  "run1_ok": true,
+  "run1_run2_byte_equal": true,
+  "run1_sha256": "872345f147124e648e65bc56681b0cea13c64b8ca6b3c25c5c039bcc8e5ed0b5",
+  "run2_bytes": 40134,
+  "run2_ok": true,
+  "run2_sha256": "872345f147124e648e65bc56681b0cea13c64b8ca6b3c25c5c039bcc8e5ed0b5"
+ },
+ "prereg_path": "docs/0443_预注册_V12下0438compounding集成严格重跑与trace保全_2026-11-28.md",
+ "prereg_sha256": "3a4bc9cd2e2785813c242368819093ccd6642382ae005dbf7e343cb2adef1ae9",
+ "readings": {
+  "delta": "0",
+  "m2": {
+   "applied_is_truth": false,
+   "candidate_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit"
+   ],
+   "first_valid_candidate": "quintic_fit",
+   "intervention_call_count": 1,
+   "score": "146691732352015823079673253768076953006929/324518553658426726783156020576256",
+   "status": "rolled_back",
+   "terminal_action": "fallback_zero"
+  },
+  "m3": {
+   "applied_is_truth": false,
+   "candidate_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit"
+   ],
+   "first_valid_candidate": "quintic_fit",
+   "intervention_call_count": 1,
+   "score": "146691732352015823079673253768076953006929/324518553658426726783156020576256",
+   "status": "rolled_back",
+   "terminal_action": "fallback_zero"
+  }
+ },
+ "reasons": [
+  "V12_POOL_FIXTURE_MISMATCH",
+  "IDENTICAL_ARM_RANKING",
+  "IDENTICAL_FIRST_VALID_CANDIDATE",
+  "M3_APPLIED_NOT_TRUTH",
+  "M3_SCORE_NOT_ZERO",
+  "NON_POSITIVE_DELTA"
+ ],
+ "schema": "causal-rsi-compound-v12-adjudication-v1",
+ "scope": "engineering integration only; score probes overlap M3 scan points; not holdout, causal identification, effective RSI, open-domain capability, or formal G5 start",
+ "verdict": "COMPOUND_INTEGRATION_INSUFFICIENT"
+}

@@ -1,0 +1,79 @@
+{
+  "confirmed_verdict": "C1_RAW_SEQUENCE_APPARATUS_FAIL",
+  "dev_metrics": {
+    "abstain0_correct": 1.0,
+    "abstain6_false": 0.0,
+    "brier_mean": 0.28249551265180206,
+    "confusion": [
+      [
+        262,
+        0,
+        0,
+        0,
+        31
+      ],
+      [
+        0,
+        259,
+        51,
+        8,
+        0
+      ],
+      [
+        0,
+        52,
+        274,
+        2,
+        1
+      ],
+      [
+        0,
+        23,
+        18,
+        292,
+        1
+      ],
+      [
+        139,
+        1,
+        2,
+        0,
+        184
+      ]
+    ],
+    "entropy_mean": 0.44448118865316866,
+    "joint_acc": 0.63625,
+    "max_confusion_offdiag": 0.4263803680981595,
+    "min_recall": 0.5644171779141104,
+    "n_samples": 1600,
+    "n_tasks": 800,
+    "nmse": 25.699216579601526,
+    "per_seed_acc": {
+      "941004": 0.79875,
+      "941005": 0.79
+    },
+    "per_seed_min_acc": 0.79,
+    "per_var_acc": 0.794375,
+    "recall": {
+      "bump": 0.5644171779141104,
+      "constant": 0.89419795221843,
+      "cubic": 0.874251497005988,
+      "linear": 0.8144654088050315,
+      "tanh": 0.8328267477203647
+    }
+  },
+  "dev_verdict": "C1_RAW_SEQUENCE_APPARATUS_FAIL",
+  "dual_byte_identical": true,
+  "final_metrics": null,
+  "final_verdict": "C1_RAW_SEQUENCE_APPARATUS_FAIL",
+  "independent_recompute": true,
+  "mismatches": [],
+  "negative_max": 0.24125,
+  "negative_mean": 0.1960625,
+  "oracle_acc": 0.841875,
+  "run1_bytes": 2439151,
+  "run1_sha256": "c7a42489e8ea81be33b900f3cdf326f7f4a7153037c1bf960bd6044e9e218773",
+  "run2_bytes": 2439151,
+  "run2_sha256": "c7a42489e8ea81be33b900f3cdf326f7f4a7153037c1bf960bd6044e9e218773",
+  "schema": "causal-rsi-0833-independent-recompute-v1"
+}

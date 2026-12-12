@@ -1,0 +1,94 @@
+{
+ "evidence_sha256": {
+  "docs/0432_预注册_G5域compounding_M3扩展扫描策略_2026-11-28.md": "d4839dd4537503798eacbcbd77dfa39d9d6b918fdd53bca988c5bd7109f7d4e9",
+  "docs/0434_预注册_compounding正式电池_5次差E系族M2M3双臂_2026-11-28.md": "b665ca179e70ba509ac1b7c284b64c2994220803c13146788cd0a790571ee733",
+  "docs/0438_结果_G5域compounding集成探针_2026-11-28.md": "a26fbb6109c6c244e0f411fa503dcd4e6edc47c9e4ea6f89bdec36706014d7e5",
+  "docs/0442_结果_V12reduced_quintic集成_2026-11-28.md": "5b1a5ebd617514a34576daf19ac8b69e902ccc5f6cb137f6dac251fd477379b5",
+  "docs/0443_预注册_V12下0438compounding集成严格重跑与trace保全_2026-11-28.md": "3a4bc9cd2e2785813c242368819093ccd6642382ae005dbf7e343cb2adef1ae9",
+  "docs/0444_结果_V12下0438compounding集成重跑_2026-11-28.md": "45f197d994e61b2b79b0e3ebc997314b0c63116c7b8684492d2f33de8a16849c",
+  "logs/automation/m7_4i_55_compound_verify.py": "ee9f7bdc99e5e2c1496f2df80c3581480bcb6dc7e3a02cc95204a6083aa3fced",
+  "logs/automation/m7_4i_57_compound_integration.py": "af9f559910bcd5d50b6c849d3482f56ea1813b8c348c233f575e70364b0ebbba",
+  "logs/automation/m7_4i_63_compound_v12_rerun.py": "ace61b0b13c0981b0b1f3634f0b02c47fe858416dd207b273f614dc4b4b69450",
+  "results/0434_compound_verify.json": "dff087846521f6d9a49be92efa7585d6fc9796dc060d05efc2b0e1b0e7c9819d",
+  "results/0444_compound_v12_adjudication.json": "8bf6a6b52a4a9347ccc71c09c3f5f5d815241651da901099f260ff4e49078e22",
+  "src/causal_rsi/modify/deepen.py": "16a7831699e17072e15c6236e20b9f8fc7ce9ed61338a006301a792812da8e75",
+  "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+  "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+  "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71"
+ },
+ "exact_truth_search_expanded": {
+  "cases": 79092,
+  "first_violation": {
+   "counterexample_x": 5,
+   "counterexample_y": -4,
+   "history_x": 4,
+   "history_y": -6,
+   "m2_index": 0,
+   "m3_index": 2,
+   "truth_index": 2
+  },
+  "violations": 288
+ },
+ "exact_truth_search_small": {
+  "cases": 17496,
+  "first_violation": null,
+  "violations": 0
+ },
+ "manual_S_Q5": {
+  "S_derivative_at_0": "-120t",
+  "delta": "2369088",
+  "slope_anchor_matches": false,
+  "wrong_slope": "-24t"
+ },
+ "partial_score_search": {
+  "first_candidate_mismatches": 2592,
+  "first_positive": {
+   "counterexample_x": -3,
+   "counterexample_y": -4,
+   "delta": "19",
+   "history_x": -4,
+   "history_y": -4,
+   "m2_index": 0,
+   "m2_score": "100",
+   "m3_index": 1,
+   "m3_score": "81",
+   "outcomes": {
+    "4": "-4",
+    "5": "-4",
+    "6": "-4",
+    "7": "6"
+   }
+  },
+  "outcome_patterns": 1191778,
+  "partial_score_positive_patterns": 1944,
+  "source_parameter_sets": 5832
+ },
+ "reviewer_affine_counterexample": {
+  "counterexample": {
+   "m": 8,
+   "r": 4
+  },
+  "history": {
+   "m": 10,
+   "r": 5
+  },
+  "m2_index": 0,
+  "m2_score": "2901556800/4414201",
+  "m3_index": 2,
+  "m3_score": "0",
+  "nonscan_score_points": [
+   -3,
+   8
+  ],
+  "truth": "2r",
+  "wrong": "r+5"
+ },
+ "schema": "causal-rsi-compound-route-audit-v1",
+ "scope": "pure arithmetic and static source checks only; no self_modify_once, pytest, or project experiment entry point",
+ "static_checks": {
+  "0434_m2_label_derived_from_score": true,
+  "0434_m3_label_derived_from_score": true,
+  "deepening_zero_consistent_returns_original": true
+ },
+ "verdict": "COMPOUNDING_ROUTE_STOP_REQUIRED"
+}

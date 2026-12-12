@@ -1,0 +1,40 @@
+{
+ "approved": true,
+ "blocking": 0,
+ "draft_manifests": [
+  {
+   "bytes": 7045,
+   "path": "results/0460_adaptive_lockfix_preregistration_manifest.json",
+   "sha256": "200d25402b9fc753e9e09b1e4774858625914a44949d167e812f9e7fb35fc822"
+  },
+  {
+   "bytes": 0,
+   "path": "results/0460_adaptive_lockfix_preregistration_manifest_v2.json",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ],
+ "final_manifest": {
+  "bytes": 9879,
+  "path": "results/0460_adaptive_lockfix_preregistration_manifest_v3.json",
+  "sha256": "bd95867fbffd28296cb06d594f2fa12d52c684549c5012d3c6563e59f5ea51dc"
+ },
+ "first_round": {
+  "mechanics_blocking": 1,
+  "mechanics_non_blocking": 0,
+  "resolution": "R12c改为要求保留M752_LOCK_TOKEN与round.guard负向守卫，仅将两个正向复合字符串常量改为M758",
+  "spec_blocking": 1,
+  "spec_non_blocking": 1,
+  "spec_resolution": "v3嵌套preflight新增精确整数expected_boolean_keys=65，并冻结完整旧工件清单"
+ },
+ "non_blocking": 0,
+ "prereg_doc": {
+  "bytes": 18228,
+  "path": "docs/0460_更正预注册_preflight锁绑定精确常量与R12口径_2026-11-29.md",
+  "sha256": "670d1f030433584e8ff8862bae1cad5614cc9f41ebae627eb7f732bc105fa88e"
+ },
+ "prereg_doc_sha256": "670d1f030433584e8ff8862bae1cad5614cc9f41ebae627eb7f732bc105fa88e",
+ "prereg_manifest_sha256": "bd95867fbffd28296cb06d594f2fa12d52c684549c5012d3c6563e59f5ea51dc",
+ "reviewers": 2,
+ "schema": "causal-rsi-0460-lockfix-preregistration-review-v1",
+ "verdict": "PREREGISTERED_NOT_EXECUTED"
+}

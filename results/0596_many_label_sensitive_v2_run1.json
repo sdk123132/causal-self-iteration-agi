@@ -1,0 +1,102 @@
+{
+  "schema": "causal-rsi-0596-many-label-sensitive-v2-v1",
+  "unit": "M7-5a.G5A-SCOPED-TO-FORMAL-05",
+  "doc": "0596",
+  "eval_set": "O1_six_base_plus_MANY_two_v2",
+  "n_eval": 8,
+  "many_witness": {
+    "MANY-1": {
+      "pt3": [
+        "Q4"
+      ],
+      "pt4": [],
+      "pt5": [
+        "S"
+      ],
+      "sse3": "575572/9",
+      "sse4": "25528057/4",
+      "sse5": "5116192/9"
+    },
+    "MANY-2": {
+      "pt3": [
+        "Q4"
+      ],
+      "pt4": [],
+      "pt5": [
+        "S"
+      ],
+      "sse3": "2302288/9",
+      "sse4": "25528057",
+      "sse5": "20464768/9"
+    }
+  },
+  "g0_frozen_sse": "585919362783578/4761",
+  "g0_reopt_sse": "35788303161794/4761",
+  "g1_sse": "30274066342082/4761",
+  "g2_sse": "25392554691266/4761",
+  "g3_sse": "25380544751366/4761",
+  "g2_tree": "{\"feature\": 0, \"left\": {\"feature\": 0, \"left\": {\"leaf\": 3}, \"right\": {\"leaf\": 4}, \"threshold\": \"-17437769/8437760002\"}, \"right\": {\"leaf\": 5}, \"threshold\": \"-36052/64803627\"}",
+  "g3_tree": "{\"feature\": 0, \"left\": {\"feature\": 0, \"left\": {\"leaf\": 3}, \"right\": {\"leaf\": 4}, \"threshold\": \"-17437769/8437760002\"}, \"right\": {\"feature\": 0, \"left\": {\"leaf\": 3}, \"right\": {\"leaf\": 5}, \"threshold\": \"2961543/2815051796\"}, \"threshold\": \"-36052/64803627\"}",
+  "g2_leaf_members": {
+    "('L', 'L')": [
+      "O-P3-24",
+      "O-P3-30"
+    ],
+    "('L', 'R')": [
+      "O-P4-23",
+      "O-P4-25"
+    ],
+    "('R',)": [
+      "O-P5-80",
+      "O-P5-90",
+      "MANY-1",
+      "MANY-2"
+    ]
+  },
+  "equal_budget_sse": "35788303161794/4761",
+  "final_hits": 6,
+  "picks": {
+    "O-P3-24": 3,
+    "O-P3-30": 3,
+    "O-P4-23": 4,
+    "O-P4-25": 4,
+    "O-P5-80": 5,
+    "O-P5-90": 5,
+    "MANY-1": 3,
+    "MANY-2": 3
+  },
+  "split_history": [
+    {
+      "fi": 0,
+      "thr": "-36052/64803627",
+      "Lm": 4,
+      "Rm": 5,
+      "gain": "1158209792",
+      "path": []
+    },
+    {
+      "fi": 0,
+      "thr": "-17437769/8437760002",
+      "Lm": 3,
+      "Rm": 4,
+      "gain": "1025312256",
+      "path": [
+        "L"
+      ]
+    },
+    {
+      "fi": 0,
+      "thr": "2961543/2815051796",
+      "Lm": 3,
+      "Rm": 5,
+      "gain": "7567700/3",
+      "path": [
+        "R"
+      ]
+    }
+  ],
+  "env_calls": 104,
+  "modify_calls": 48,
+  "replay_calls": 48,
+  "byte_identical": true
+}

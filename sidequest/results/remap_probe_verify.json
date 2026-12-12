@@ -1,0 +1,15 @@
+{
+  "mismatch_count": 0,
+  "mismatches": [],
+  "recomputed": {
+    "PEAKED-A|class-A-native": "251/800",
+    "PEAKED-A|class-oracle": "51/160",
+    "PEAKED-A|skel-A-native": "189/800",
+    "PEAKED-A|skel-base": "157/800",
+    "UNIFORM|class-A-native": "61/200",
+    "UNIFORM|class-oracle": "5/16",
+    "UNIFORM|skel-A-native": "201/800",
+    "UNIFORM|skel-base": "31/160"
+  },
+  "schema": "sidequest-remap-verify-v1"
+}

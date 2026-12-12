@@ -1,0 +1,159 @@
+{
+ "schema": "causal-rsi-0487-option-a-implementation-prereg-review-v2",
+ "unit": "M7-4i.104",
+ "pipeline_shift": 81,
+ "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "verdict": "PREREG_REVIEW_BLOCKED",
+ "approved": false,
+ "implementation_approved": false,
+ "blocking": 2,
+ "non_blocking": 1,
+ "reviewers": 2,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "doc": {
+  "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29_v2.md",
+  "bytes": 13673,
+  "sha256": "62a501992f51e2cdb9e5002cc87e73f7909f5cf3676ed806db310d39ee1c6b2e"
+ },
+ "manifest": {
+  "path": "results/0487_option_a_implementation_preregistration_manifest_v2.json",
+  "bytes": 45542,
+  "sha256": "ebd330e9a7336db59abd1636c5dd5854f29c0a5a97367e1c3c26190af381b367"
+ },
+ "prior_0485_binding": {
+  "doc": {
+   "path": "docs/0485_更正预注册_方案A远程新鲜见证_2026-11-29.md",
+   "bytes": 17011,
+   "sha256": "77f5464c7f47bb7f7dc509a643a73f2a9fba742e321481e59e7f6227c1a3e4f1"
+  },
+  "manifest": {
+   "path": "results/0485_option_a_preregistration_manifest_v4.json",
+   "bytes": 31453,
+   "sha256": "8ffbc384a7cbef381cf8cf4ae1374162ae6def423869f1ab40242b3844161748"
+  },
+  "review": {
+   "path": "results/0485_option_a_preregistration_review_v3.json",
+   "bytes": 1148,
+   "sha256": "0c417e3c14668a315d97f0f389b158bc7e9feb0051b1c99439e7a4dc7da82674"
+  },
+  "review_schema": "causal-rsi-0485-option-a-prereg-review-v3",
+  "review_verdict": "PREREG_REVIEW_PASS",
+  "review_approved": true,
+  "review_blocking": 0,
+  "review_non_blocking": 0,
+  "review_reviewers": 2,
+  "review_doc_matches_actual": true,
+  "review_manifest_matches_actual": true
+ },
+ "preserved_v1": {
+  "doc": {
+   "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29.md",
+   "bytes": 9201,
+   "sha256": "8ec3204947ab9c600ef07dbda832dbc3f988be0d8335cb847a2adde486549c98"
+  },
+  "manifest": {
+   "path": "results/0487_option_a_implementation_preregistration_manifest.json",
+   "bytes": 32840,
+   "sha256": "8c3a59f5f960dc5b54f23ebced3e266232dc9506c0472c4406c3ad7caf61ccd5"
+  },
+  "builder": {
+   "path": "logs/automation/m7_4i_103_build_option_a_numbering_manifest.py",
+   "bytes": 12851,
+   "sha256": "0467fa89ecf6ce961e296f8e39dff28bb384ffc44d1722bc20d8d64f0c3ea8f3"
+  },
+  "review": {
+   "path": "results/0487_option_a_implementation_preregistration_review_blocked_v1.json",
+   "bytes": 5497,
+   "sha256": "c88fafccb4fb03b1352c4390a20074db51745a18d2538d1168694796a8c2e9c3"
+  },
+  "preserved_0486_artifacts": [
+   {
+    "path": "docs/0486_更正预注册_方案A函数面与锚点冲突闭合_2026-11-29.md",
+    "bytes": 15850,
+    "sha256": "0540f42a1471df893ff3f943c41a77b1c9d7b1cb4e17050fb7a54153b2a6f5ec"
+   },
+   {
+    "path": "results/0486_option_a_preregistration_manifest.json",
+    "bytes": 58025,
+    "sha256": "78b341083208f11f07d885047a76d30b5242a790e72afff92c33ee3773c08d9e"
+   },
+   {
+    "path": "results/0486_option_a_preregistration_review_blocked_drift.json",
+    "bytes": 5042,
+    "sha256": "96592d9088ce82b5c0f79a8f18462e99fd2bc52b409ee1fc0794576e4b0c4d01"
+   },
+   {
+    "path": "logs/automation/m7_4i_101_build_option_a_correction_manifest.py",
+    "bytes": 26645,
+    "sha256": "78b38b03f7131cab212a478534153d4f8a79ab74942c11e9aed1b340fc5b8d1b"
+   }
+  ],
+  "preserved_0486_artifact_count": 4
+ },
+ "mechanical_verification": {
+  "verify_passed": true,
+  "anchor_count": 132,
+  "anchor_aggregate_sha256": "b9396cb0da2b0c74edc9a53daacadf5b995b87753b3d3977c7e522b1bc97942e",
+  "prior_0485_anchor_count": 119,
+  "future_exact_paths_absent": 16,
+  "future_globs_absent": 6,
+  "src_count": 47,
+  "trust_root_count": 9,
+  "preserved_0486_artifact_count": 4,
+  "preserved_0487_v1_artifact_count": 4,
+  "state_reconciliation_verified": true,
+  "review_schema_validated": true
+ },
+ "axes": {
+  "implementation": {
+   "blocking": 1,
+   "non_blocking": 1,
+   "approved": false,
+   "findings": [
+    {
+     "id": "I-B1",
+     "severity": "blocking",
+     "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29_v2.md",
+     "finding": "§3第6项把正式review字段误写为corre_prereg_manifest_sha256，与0485及manifest/builder的correction_prereg_manifest_sha256冲突，28字段链不能按正文机械闭合。",
+     "action": "另立v3更正字段名，保留v2原文/清单/review并重建锚点后复审。"
+    },
+    {
+     "id": "I-N1",
+     "severity": "non_blocking",
+     "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29_v2.md",
+     "finding": "§7称六个新实现模块，但16条未来路径仅含五个代码模块；状态侧档是运行时文件。",
+     "action": "v3改为五个代码模块并单列状态侧档。"
+    }
+   ]
+  },
+  "specification": {
+   "blocking": 1,
+   "non_blocking": 0,
+   "approved": false,
+   "findings": [
+    {
+     "id": "S-B1",
+     "severity": "blocking",
+     "path": "docs/0487_更正预注册_方案A实现编号顺延0487_2026-11-29_v2.md",
+     "finding": "0487更正预注册与后续静态实现共用0487/M7-4i.104，违背0486§1/§2将预注册、实现、正式review、动态执行分离的要求。",
+     "action": "v3保留0487为更正预注册，静态实现顺延0488/M7-4i.105，正式review顺延0489，动态执行顺延0490，并同步schema/路径/unit/状态。"
+    }
+   ]
+  }
+ },
+ "implementation_artifacts_created": 0,
+ "pytest_runs": 0,
+ "full_pytest_runs": 0,
+ "dry_runs": 0,
+ "dynamic_formal_calls": 0,
+ "self_modify_once_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "g5_started": false,
+ "git_add_commit_push_allowed": false,
+ "hard_boundaries_touched": false,
+ "next_unit": "另立0487 v3：修正正式review字段名与五模块计数，保留0487为更正预注册，静态实现顺延0488/M7-4i.105、正式review 0489、动态执行0490；保留v1/v2/0486，双轴0/0/2/true后才实现。"
+}

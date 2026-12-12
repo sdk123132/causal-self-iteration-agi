@@ -1,0 +1,146 @@
+{
+ "caliber": "second-level decomposition, all-constant 3-segment world; no source change",
+ "rows": [
+  {
+   "baseline_err": 58,
+   "l1": [
+    {
+     "ast": 12,
+     "candidate": "decompose_at_2",
+     "err": 15,
+     "passed": true
+    },
+    {
+     "ast": 10,
+     "candidate": "decompose_at_4",
+     "err": 4,
+     "passed": true
+    },
+    {
+     "ast": 10,
+     "candidate": "decompose_at_6",
+     "err": 11,
+     "passed": true
+    }
+   ],
+   "l2": [
+    {
+     "ast": 17,
+     "candidate": "l2_2_4",
+     "covers_evidence": true,
+     "err": 0,
+     "fails": [
+      "resource_budget_exceeded"
+     ],
+     "max_node_ast": 17,
+     "passed": false
+    },
+    {
+     "ast": 19,
+     "candidate": "l2_2_6",
+     "covers_evidence": true,
+     "err": 10,
+     "fails": [
+      "resource_budget_exceeded"
+     ],
+     "max_node_ast": 19,
+     "passed": false
+    },
+    {
+     "ast": 17,
+     "candidate": "l2_4_6",
+     "covers_evidence": true,
+     "err": 4,
+     "fails": [
+      "resource_budget_exceeded"
+     ],
+     "max_node_ast": 17,
+     "passed": false
+    }
+   ],
+   "seed": 101,
+   "world_c": [
+    4,
+    12,
+    23
+   ]
+  },
+  {
+   "baseline_err": 58,
+   "l1": [
+    {
+     "ast": 12,
+     "candidate": "decompose_at_2",
+     "err": 12,
+     "passed": true
+    },
+    {
+     "ast": 12,
+     "candidate": "decompose_at_4",
+     "err": 4,
+     "passed": true
+    },
+    {
+     "ast": 12,
+     "candidate": "decompose_at_6",
+     "err": 8,
+     "passed": true
+    }
+   ],
+   "l2": [
+    {
+     "ast": 17,
+     "candidate": "l2_2_4",
+     "covers_evidence": true,
+     "err": 0,
+     "fails": [
+      "resource_budget_exceeded"
+     ],
+     "max_node_ast": 17,
+     "passed": false
+    },
+    {
+     "ast": 19,
+     "candidate": "l2_2_6",
+     "covers_evidence": true,
+     "err": 8,
+     "fails": [
+      "resource_budget_exceeded"
+     ],
+     "max_node_ast": 19,
+     "passed": false
+    },
+    {
+     "ast": 19,
+     "candidate": "l2_4_6",
+     "covers_evidence": true,
+     "err": 4,
+     "fails": [
+      "resource_budget_exceeded"
+     ],
+     "max_node_ast": 19,
+     "passed": false
+    }
+   ],
+   "seed": 103,
+   "world_c": [
+    6,
+    14,
+    22
+   ]
+  }
+ ],
+ "summary": {
+  "baseline_err_total": 116,
+  "l1_best_err_total": 8,
+  "l2_all_cover_evidence": true,
+  "l2_ast_values": [
+   17,
+   19
+  ],
+  "l2_best_err_total": 0,
+  "l2_candidates": 6,
+  "l2_passed": 0,
+  "seeds": 2
+ }
+}

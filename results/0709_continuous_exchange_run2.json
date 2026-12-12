@@ -1,0 +1,156 @@
+{
+ "C1_offspring_covered_diff": 3,
+ "C2_four_gates": true,
+ "C3_replay_identical": true,
+ "T": 0.35,
+ "mut_affine_only": {
+  "applied_eval": null,
+  "arm": "M_new_mut_affine_only",
+  "candidates": [
+   "affine_only"
+  ],
+  "gates": [
+   {
+    "cand": "affine_only",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      false,
+      "history_coverage_regressed"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": false
+   }
+  ],
+  "status": "no_valid_candidate"
+ },
+ "mut_status": "no_valid_candidate",
+ "new": {
+  "applied_eval": {
+   "covered": 3,
+   "mae": 5.921189464667501e-16,
+   "n": 3
+  },
+  "arm": "M_new_piecewise",
+  "candidates": [
+   "piecewise_fit"
+  ],
+  "gates": [
+   {
+    "cand": "piecewise_fit",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      true,
+      "ok"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": true
+   }
+  ],
+  "status": "applied"
+ },
+ "new_eval": {
+  "covered": 3,
+  "mae": 5.921189464667501e-16,
+  "n": 3
+ },
+ "old": {
+  "applied_eval": null,
+  "arm": "M_old_propose",
+  "candidates": [
+   "counterexample_offset",
+   "affine_fit"
+  ],
+  "gates": [
+   {
+    "cand": "counterexample_offset",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      false,
+      "counterexample_not_explained"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": false
+   },
+   {
+    "cand": "affine_fit",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      false,
+      "counterexample_not_explained"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": false
+   }
+  ],
+  "status": "no_valid_candidate"
+ },
+ "old_eval": null,
+ "schema": "causal-rsi-0709-continuous-exchange-v1",
+ "tolerance": 0.02,
+ "trace_sha": "076ff46e2b0f308905142329265908b207640c3fcec86b41d8e40849d49712a9",
+ "verdict": "SRC_MODIFIER_EXCHANGE_CONTINUOUS_SCOPED"
+}

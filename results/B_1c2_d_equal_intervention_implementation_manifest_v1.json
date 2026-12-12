@@ -1,0 +1,25 @@
+{
+  "artifact_paths": {
+    "contract": "logs/automation/b_1c2_contract_checks.py",
+    "driver": "logs/automation/b_1c2_d_equal_intervention_driver.py",
+    "remote": "logs/automation/b_1c2_remote_run.sh"
+  },
+  "artifacts": {
+    "contract": "d3db9ee36d016f733fee49b0018a2594b7dbc91ce4ccdc4ec8d4003080a9b9a2",
+    "driver": "647edd50352a1e13d763f3dc24745257c35e1e25d2455f0c2632cce916e554a5",
+    "remote": "cc537519ebdd5a48e3b972eb3657fd7cb3088824bbd8d96050781b7a8fb0def1"
+  },
+  "contract_green_log": "logs/automation/remote_runs/20261129_231438_8391973d.log",
+  "contract_red_log": "logs/automation/remote_runs/20261129_214636_0fcb7e29.log",
+  "created": "2026-11-29T23:14:51+08:00",
+  "disclosures": [
+    "DEADLINE_SECONDS=300 (prereg does not freeze a time limit); independent subprocess replay x24 plus fresh full-state restore need the wider safety cap",
+    "independent replay runs as a fresh -I subprocess with fresh family/evidence/ledger (verification helper, same precedent as contract-check subprocess); formal experiment remains single-process",
+    "S100 round.lock mirror is a B-1c-2b-only owner exception (2026-11-29); runner never writes the automation state file",
+    "mutations use isolated fresh targets/ledgers/budgets; restore re-runs full baseline on another fresh state"
+  ],
+  "prereg_manifest": "results/B_1c2_d_equal_intervention_preregistration_manifest_v2.json",
+  "prereg_manifest_sha256": "ddbfb0c4d7bfdf16ee3ce2a6e4ea207a25070f3ad51e64f050582df53dd7a177",
+  "schema": "causal-rsi-B-1c-2b-implementation-manifest-v1",
+  "unit": "B-1c-2b"
+}

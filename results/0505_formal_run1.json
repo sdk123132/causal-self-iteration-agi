@@ -1,0 +1,49 @@
+{
+ "negf0_all_miss": true,
+ "negf0_g2_hits": {
+  "N-P5X-1": 0,
+  "N-P5X-2": 0,
+  "O-P5X-2": 0
+ },
+ "posctrl_all_hit": true,
+ "posctrl_g2_hits": {
+  "C-P5-pos-1": 1,
+  "C-P5-pos-2": 1
+ },
+ "predicted_verdict": "EXTRAPOLATION_NEGF0_CLASS_FAIL_SCOPED",
+ "run_index": 1,
+ "status": "STATIC_CHECK_PASS",
+ "total_sse": {
+  "G0_frozen": "12981721428",
+  "G1": "12981721428",
+  "G2": "7433716878"
+ },
+ "tree_walk_witness": {
+  "C-P5-pos-1": {
+   "f0": "17278894150774351/10000000000000000000",
+   "family": "C-P5-pos-1",
+   "g2_pred": 5,
+   "label": 5,
+   "root_threshold": "721857420401237/20000000000000000000",
+   "went_right_to_leaf5": true
+  },
+  "N-P5X-1": {
+   "f0": "-3199795213106361/10000000000000000000",
+   "family": "N-P5X-1",
+   "g2_pred": 4,
+   "label": 5,
+   "root_threshold": "721857420401237/20000000000000000000",
+   "went_right_to_leaf5": false
+  },
+  "N-P5X-2": {
+   "f0": "-115192627671829/200000000000000000",
+   "family": "N-P5X-2",
+   "g2_pred": 4,
+   "label": 5,
+   "root_threshold": "721857420401237/20000000000000000000",
+   "went_right_to_leaf5": false
+  }
+ },
+ "trees_bound": true,
+ "verdict": "EXTRAPOLATION_NEGF0_CLASS_FAIL_SCOPED"
+}

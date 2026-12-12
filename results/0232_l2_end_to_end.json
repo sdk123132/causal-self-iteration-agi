@@ -1,0 +1,61 @@
+{
+ "caliber": "experimental arm, multi-gap tolerance ON; not comparable to default-state readings",
+ "rows": [
+  {
+   "baseline_err": 28,
+   "covers_all": true,
+   "err6": 0,
+   "inner_status": "no_valid_candidate",
+   "passing": 1,
+   "seed": 101,
+   "selected": "l2_2_4",
+   "selected_ast": 11,
+   "world": [
+    7,
+    12,
+    23
+   ]
+  },
+  {
+   "baseline_err": 22,
+   "covers_all": true,
+   "err6": 0,
+   "inner_status": "no_valid_candidate",
+   "passing": 1,
+   "seed": 103,
+   "selected": "l2_2_4",
+   "selected_ast": 11,
+   "world": [
+    9,
+    14,
+    22
+   ]
+  },
+  {
+   "baseline_err": 32,
+   "covers_all": true,
+   "err6": 0,
+   "inner_status": "no_valid_candidate",
+   "passing": 1,
+   "seed": 107,
+   "selected": "l2_2_4",
+   "selected_ast": 11,
+   "world": [
+    6,
+    13,
+    23
+   ]
+  }
+ ],
+ "summary": {
+  "covers_all": 3,
+  "flag_restored": true,
+  "reached_no_valid_candidate": 3,
+  "selected_l2": 3,
+  "status_counts": {
+   "no_valid_candidate": 3
+  },
+  "tasks": 3,
+  "zero_error": 3
+ }
+}

@@ -1,0 +1,8120 @@
+{
+  "analysis": {
+    "flags": {
+      "a0a": true,
+      "a0b": true,
+      "a0c": true,
+      "a1_vi": true,
+      "a2_any_fail": false,
+      "same_pass": true,
+      "switch_decay": true,
+      "switch_negative": false,
+      "switch_pass": false,
+      "switch_zero": false
+    },
+    "retention": "2/13",
+    "same": {
+      "D": "13/60",
+      "D_养": "13/60",
+      "D_适": "0",
+      "a2": true,
+      "ci_d": [
+        "19/120",
+        "11/40"
+      ],
+      "ci_shi": [
+        "0",
+        "0"
+      ],
+      "decay": false,
+      "level_T": "43/60",
+      "level_base": "1/2",
+      "negative": false,
+      "pass": true,
+      "zero": false
+    },
+    "switch": {
+      "D": "1/30",
+      "D_养": "1/30",
+      "D_适": "0",
+      "a2": true,
+      "ci_d": [
+        "1/120",
+        "1/16"
+      ],
+      "ci_shi": [
+        "0",
+        "0"
+      ],
+      "decay": true,
+      "level_T": "23/120",
+      "level_base": "19/120",
+      "negative": false,
+      "pass": false,
+      "zero": false
+    },
+    "verdict": "D3_迁移衰减_格级"
+  },
+  "arms": {
+    "adaptation": {
+      "applied_count": 0,
+      "identical_permutations": 0,
+      "state_snapshot": {
+        "behavior_hash": "8dd88d8cae77857bb94bd55d90be03c366815645c935117db7a5499921117668",
+        "event_hash": "aa67a00395bbef71879dc21f0dc697defa9fbd0601adbb1e1d6ccb5f085a5364",
+        "graph": {
+          "nodes": [
+            {
+              "body": {
+                "type": "lit",
+                "value": "counterexample_offset,affine_fit"
+              },
+              "inputs": [],
+              "kind": "rule",
+              "meta": {
+                "affine_target_enabled": true,
+                "interface": "propose",
+                "read_only": false,
+                "semantics": "ordered_template_v2",
+                "version": 5
+              },
+              "nid": "propose"
+            },
+            {
+              "body": {
+                "type": "lit",
+                "value": 0
+              },
+              "inputs": [],
+              "kind": "variable",
+              "meta": {},
+              "nid": "r"
+            },
+            {
+              "body": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "name": "r",
+                        "type": "var"
+                      },
+                      {
+                        "type": "lit",
+                        "value": 204
+                      }
+                    ],
+                    "op": "mul",
+                    "type": "op"
+                  },
+                  {
+                    "type": "lit",
+                    "value": -1
+                  }
+                ],
+                "op": "add",
+                "type": "op"
+              },
+              "inputs": [
+                "r"
+              ],
+              "kind": "variable",
+              "meta": {},
+              "nid": "m"
+            },
+            {
+              "body": {
+                "args": [
+                  {
+                    "name": "m",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": 3
+                  }
+                ],
+                "op": "add",
+                "type": "op"
+              },
+              "inputs": [
+                "m"
+              ],
+              "kind": "variable",
+              "meta": {},
+              "nid": "y"
+            }
+          ]
+        },
+        "t": 16,
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "adaptive": {
+      "applied_count": 15,
+      "identical_permutations": 0,
+      "state_snapshot": {
+        "behavior_hash": "07b9143a98be2f0d77f427d7dec83a196802d4237268bb50ea204bf87a00c3f9",
+        "event_hash": "f475320b94bd1a603acebc36c0839679ec75cce32beb26a813aeab4ff5dae74d",
+        "graph": {
+          "nodes": [
+            {
+              "body": {
+                "type": "lit",
+                "value": "counterexample_offset,affine_fit"
+              },
+              "inputs": [],
+              "kind": "rule",
+              "meta": {
+                "affine_target_enabled": true,
+                "interface": "propose",
+                "read_only": false,
+                "semantics": "ordered_template_v2",
+                "version": 5
+              },
+              "nid": "propose"
+            },
+            {
+              "body": {
+                "type": "lit",
+                "value": 0
+              },
+              "inputs": [],
+              "kind": "variable",
+              "meta": {},
+              "nid": "r"
+            },
+            {
+              "body": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "type": "lit",
+                            "value": 3
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "name": "r",
+                                        "type": "var"
+                                      },
+                                      {
+                                        "name": "r",
+                                        "type": "var"
+                                      }
+                                    ],
+                                    "op": "mul",
+                                    "type": "op"
+                                  },
+                                  {
+                                    "name": "r",
+                                    "type": "var"
+                                  }
+                                ],
+                                "op": "mul",
+                                "type": "op"
+                              },
+                              {
+                                "name": "r",
+                                "type": "var"
+                              }
+                            ],
+                            "op": "mul",
+                            "type": "op"
+                          }
+                        ],
+                        "op": "mul",
+                        "type": "op"
+                      },
+                      {
+                        "args": [
+                          {
+                            "type": "lit",
+                            "value": -20
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "name": "r",
+                                    "type": "var"
+                                  },
+                                  {
+                                    "name": "r",
+                                    "type": "var"
+                                  }
+                                ],
+                                "op": "mul",
+                                "type": "op"
+                              },
+                              {
+                                "name": "r",
+                                "type": "var"
+                              }
+                            ],
+                            "op": "mul",
+                            "type": "op"
+                          }
+                        ],
+                        "op": "mul",
+                        "type": "op"
+                      }
+                    ],
+                    "op": "add",
+                    "type": "op"
+                  },
+                  {
+                    "type": "lit",
+                    "value": 5
+                  }
+                ],
+                "op": "add",
+                "type": "op"
+              },
+              "inputs": [
+                "r"
+              ],
+              "kind": "variable",
+              "meta": {},
+              "nid": "m"
+            },
+            {
+              "body": {
+                "args": [
+                  {
+                    "name": "m",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": 3
+                  }
+                ],
+                "op": "add",
+                "type": "op"
+              },
+              "inputs": [
+                "m"
+              ],
+              "kind": "variable",
+              "meta": {},
+              "nid": "y"
+            }
+          ]
+        },
+        "t": 16,
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          14
+        ]
+      }
+    }
+  },
+  "conditions": {
+    "PEAKED-A": {
+      "hits": {
+        "s0": [
+          {
+            "hit": 0,
+            "task": "A-1816",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1817",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1818",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1819",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1820",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1821",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1822",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1823",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1824",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1825",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1826",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1827",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1828",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1829",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1830",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1831",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1832",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1833",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1834",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1835",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1836",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1837",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1838",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1839",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1840",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1841",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1842",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1843",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1844",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1845",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1846",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1847",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1848",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1849",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1850",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1851",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1852",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1853",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1854",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1855",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1856",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1857",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1858",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1859",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1860",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1861",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1862",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1863",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1864",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1865",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1866",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1867",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1868",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1869",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1870",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1871",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1872",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1873",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1874",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1875",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1876",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1877",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1878",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1879",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1880",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1881",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1882",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1883",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1884",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1885",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1886",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1887",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1888",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1889",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1890",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1891",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1892",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1893",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1894",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1895",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1896",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1897",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1898",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1899",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1900",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1901",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1902",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1903",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1904",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1905",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1906",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1907",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1908",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1909",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1910",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1911",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1912",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1913",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1914",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1915",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1916",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1917",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1918",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1919",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1920",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1921",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1922",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1923",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1924",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1925",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1926",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1927",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1928",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1929",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1930",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1931",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1932",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1933",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1934",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1935",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1936",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1937",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1938",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1939",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1940",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1941",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1942",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1943",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1944",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1945",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1946",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1947",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1948",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1949",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1950",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1951",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1952",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1953",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1954",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1955",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1956",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1957",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1958",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1959",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1960",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1961",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1962",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1963",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1964",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1965",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1966",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1967",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1968",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1969",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1970",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1971",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1972",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1973",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1974",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1975",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1976",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1977",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1978",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1979",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1980",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1981",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1982",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1983",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1984",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1985",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1986",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1987",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1988",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1989",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1990",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1991",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1992",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1993",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1994",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1995",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1996",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1997",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1998",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1999",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2000",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2001",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2002",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2003",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2004",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2005",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2006",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2007",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2008",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2009",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2010",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2011",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2012",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2013",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2014",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2015",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2016",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2017",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2018",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2019",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2020",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2021",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2022",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2023",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2024",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2025",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2026",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2027",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2028",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2029",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2030",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2031",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2032",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2033",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2034",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2035",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2036",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2037",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2038",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2039",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2040",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2041",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2042",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2043",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2044",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2045",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2046",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2047",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2048",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2049",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2050",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2051",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2052",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2053",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2054",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2055",
+            "via_apply": true
+          }
+        ],
+        "sT": [
+          {
+            "hit": 1,
+            "task": "A-1816",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1817",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1818",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1819",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1820",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1821",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1822",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1823",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1824",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1825",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1826",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1827",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1828",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1829",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1830",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1831",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1832",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1833",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1834",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1835",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1836",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1837",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1838",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1839",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1840",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1841",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1842",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1843",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1844",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1845",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1846",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1847",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1848",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1849",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1850",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1851",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1852",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1853",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1854",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1855",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1856",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1857",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1858",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1859",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1860",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1861",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1862",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1863",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1864",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1865",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1866",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1867",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1868",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1869",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1870",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1871",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1872",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1873",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1874",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1875",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1876",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1877",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1878",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1879",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1880",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1881",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1882",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1883",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1884",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1885",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1886",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1887",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1888",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1889",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1890",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1891",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1892",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1893",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1894",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1895",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1896",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1897",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1898",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1899",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1900",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1901",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1902",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1903",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1904",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1905",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1906",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1907",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1908",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1909",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1910",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1911",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1912",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1913",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1914",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1915",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1916",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1917",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1918",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1919",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1920",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1921",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1922",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1923",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1924",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1925",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1926",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1927",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1928",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1929",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1930",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1931",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1932",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1933",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1934",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1935",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1936",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1937",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1938",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1939",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1940",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1941",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1942",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1943",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1944",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1945",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1946",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1947",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1948",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1949",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1950",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1951",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1952",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1953",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1954",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1955",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1956",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1957",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1958",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1959",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1960",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1961",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1962",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1963",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1964",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1965",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1966",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1967",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1968",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1969",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1970",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1971",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1972",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1973",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1974",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1975",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1976",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1977",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1978",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1979",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1980",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1981",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1982",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1983",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1984",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1985",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1986",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1987",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1988",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1989",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1990",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1991",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1992",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1993",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1994",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1995",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1996",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1997",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1998",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1999",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2000",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2001",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2002",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2003",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2004",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2005",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2006",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2007",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2008",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2009",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2010",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2011",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2012",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2013",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2014",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2015",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2016",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2017",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2018",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2019",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2020",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2021",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2022",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2023",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2024",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2025",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2026",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2027",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2028",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2029",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2030",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2031",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2032",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2033",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2034",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2035",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2036",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2037",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2038",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2039",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2040",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2041",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2042",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2043",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2044",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2045",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2046",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2047",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2048",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2049",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2050",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2051",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2052",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2053",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2054",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2055",
+            "via_apply": true
+          }
+        ],
+        "sT_adaptation": [
+          {
+            "hit": 0,
+            "task": "A-1816",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1817",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1818",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1819",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1820",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1821",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1822",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1823",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1824",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1825",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1826",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1827",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1828",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1829",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1830",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1831",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1832",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1833",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1834",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1835",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1836",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1837",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1838",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1839",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1840",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1841",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1842",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1843",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1844",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1845",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1846",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1847",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1848",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1849",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1850",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1851",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1852",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1853",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1854",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1855",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1856",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1857",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1858",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1859",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1860",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1861",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1862",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1863",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1864",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1865",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1866",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1867",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1868",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1869",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1870",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1871",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1872",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1873",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1874",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1875",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1876",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1877",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1878",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1879",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1880",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1881",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1882",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1883",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1884",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1885",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1886",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1887",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1888",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1889",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1890",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1891",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1892",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1893",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1894",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1895",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1896",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1897",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1898",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1899",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1900",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1901",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1902",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1903",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1904",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1905",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1906",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1907",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1908",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1909",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1910",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1911",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1912",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1913",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1914",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1915",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1916",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1917",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1918",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1919",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1920",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1921",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1922",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1923",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1924",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1925",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1926",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1927",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1928",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1929",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1930",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1931",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1932",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1933",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1934",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1935",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1936",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1937",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1938",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1939",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1940",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1941",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1942",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1943",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1944",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1945",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1946",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1947",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1948",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1949",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1950",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1951",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1952",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1953",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1954",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1955",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1956",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1957",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1958",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1959",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1960",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1961",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1962",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1963",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1964",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1965",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1966",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1967",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1968",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1969",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1970",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1971",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1972",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1973",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1974",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1975",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1976",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1977",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1978",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1979",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1980",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1981",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1982",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1983",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1984",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1985",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1986",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1987",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1988",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1989",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1990",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1991",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1992",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1993",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1994",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1995",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1996",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1997",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1998",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1999",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2000",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2001",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2002",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2003",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2004",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2005",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2006",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2007",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2008",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2009",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2010",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2011",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2012",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2013",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2014",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2015",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2016",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2017",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2018",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2019",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2020",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2021",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2022",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2023",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2024",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2025",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2026",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2027",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2028",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2029",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2030",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2031",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2032",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2033",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2034",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2035",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2036",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2037",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2038",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2039",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2040",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2041",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2042",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2043",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2044",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2045",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2046",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2047",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2048",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2049",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2050",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2051",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2052",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2053",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2054",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2055",
+            "via_apply": true
+          }
+        ]
+      },
+      "stats": {
+        "D": "13/60",
+        "D_养": "13/60",
+        "D_适": "0",
+        "a2": true,
+        "ci_d": [
+          "19/120",
+          "11/40"
+        ],
+        "ci_shi": [
+          "0",
+          "0"
+        ],
+        "decay": false,
+        "level_T": "43/60",
+        "level_base": "1/2",
+        "negative": false,
+        "pass": true,
+        "zero": false
+      }
+    },
+    "UNIFORM": {
+      "hits": {
+        "s0": [
+          {
+            "hit": 0,
+            "task": "A-1816",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1817",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1818",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1819",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1820",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1821",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1822",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1823",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1824",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1825",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1826",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1827",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1828",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1829",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1830",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1831",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1832",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1833",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1834",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1835",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1836",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1837",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1838",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1839",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1840",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1841",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1842",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1843",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1844",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1845",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1846",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1847",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1848",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1849",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1850",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1851",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1852",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1853",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1854",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1855",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1856",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1857",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1858",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1859",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1860",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1861",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1862",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1863",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1864",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1865",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1866",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1867",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1868",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1869",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1870",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1871",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1872",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1873",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1874",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1875",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1876",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1877",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1878",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1879",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1880",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1881",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1882",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1883",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1884",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1885",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1886",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1887",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1888",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1889",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1890",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1891",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1892",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1893",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1894",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1895",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1896",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1897",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1898",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1899",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1900",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1901",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1902",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1903",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1904",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1905",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1906",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1907",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1908",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1909",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1910",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1911",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1912",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1913",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1914",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1915",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1916",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1917",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1918",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1919",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1920",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1921",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1922",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1923",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1924",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1925",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1926",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1927",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1928",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1929",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1930",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1931",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1932",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1933",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1934",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1935",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1936",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1937",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1938",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1939",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1940",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1941",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1942",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1943",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1944",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1945",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1946",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1947",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1948",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1949",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1950",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1951",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1952",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1953",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1954",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1955",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1956",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1957",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1958",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1959",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1960",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1961",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1962",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1963",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1964",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1965",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1966",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1967",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1968",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1969",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1970",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1971",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1972",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1973",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1974",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1975",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1976",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1977",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1978",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1979",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1980",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1981",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1982",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1983",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1984",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1985",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1986",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1987",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1988",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1989",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1990",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1991",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1992",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1993",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1994",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1995",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1996",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1997",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1998",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1999",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2000",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2001",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2002",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2003",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2004",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2005",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2006",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2007",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2008",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2009",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2010",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2011",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2012",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2013",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2014",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2015",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2016",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2017",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2018",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2019",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2020",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2021",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2022",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2023",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2024",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2025",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2026",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2027",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2028",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2029",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2030",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2031",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2032",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2033",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2034",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2035",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2036",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2037",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2038",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2039",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2040",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2041",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2042",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2043",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2044",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2045",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2046",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2047",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2048",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2049",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2050",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2051",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2052",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2053",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2054",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2055",
+            "via_apply": true
+          }
+        ],
+        "sT": [
+          {
+            "hit": 0,
+            "task": "A-1816",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1817",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1818",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1819",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1820",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1821",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1822",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1823",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1824",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1825",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1826",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1827",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1828",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1829",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1830",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1831",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1832",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1833",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1834",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1835",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1836",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1837",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1838",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1839",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1840",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1841",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1842",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1843",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1844",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1845",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1846",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1847",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1848",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1849",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1850",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1851",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1852",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1853",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1854",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1855",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1856",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1857",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1858",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1859",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1860",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1861",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1862",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1863",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1864",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1865",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1866",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1867",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1868",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1869",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1870",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1871",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1872",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1873",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1874",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1875",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1876",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1877",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1878",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1879",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1880",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1881",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1882",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1883",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1884",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1885",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1886",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1887",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1888",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1889",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1890",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1891",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1892",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1893",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1894",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1895",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1896",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1897",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1898",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1899",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1900",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1901",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1902",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1903",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1904",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1905",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1906",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1907",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1908",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1909",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1910",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1911",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1912",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1913",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1914",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1915",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1916",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1917",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1918",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1919",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1920",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1921",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1922",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1923",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1924",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1925",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1926",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1927",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1928",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1929",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1930",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1931",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1932",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1933",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1934",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1935",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1936",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1937",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1938",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1939",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1940",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1941",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1942",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1943",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1944",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1945",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1946",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1947",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1948",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1949",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1950",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1951",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1952",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1953",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1954",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1955",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1956",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1957",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1958",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1959",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1960",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1961",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1962",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1963",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1964",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1965",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1966",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1967",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1968",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1969",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1970",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1971",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1972",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1973",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1974",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1975",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1976",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1977",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1978",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1979",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1980",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1981",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1982",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1983",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1984",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1985",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1986",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1987",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1988",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1989",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1990",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1991",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1992",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1993",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1994",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1995",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1996",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1997",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1998",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1999",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2000",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2001",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2002",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2003",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2004",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2005",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2006",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2007",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2008",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2009",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2010",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2011",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2012",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2013",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2014",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2015",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2016",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2017",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2018",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2019",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2020",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2021",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2022",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2023",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2024",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2025",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2026",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2027",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2028",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2029",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2030",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2031",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2032",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2033",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2034",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2035",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2036",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2037",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2038",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2039",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2040",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2041",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2042",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2043",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2044",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2045",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2046",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2047",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2048",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2049",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2050",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2051",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2052",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2053",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2054",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2055",
+            "via_apply": true
+          }
+        ],
+        "sT_adaptation": [
+          {
+            "hit": 0,
+            "task": "A-1816",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1817",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1818",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1819",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1820",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1821",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1822",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1823",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1824",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1825",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1826",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1827",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1828",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1829",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1830",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1831",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1832",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1833",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1834",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1835",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1836",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1837",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1838",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1839",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1840",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1841",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1842",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1843",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1844",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1845",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1846",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1847",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1848",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1849",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1850",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1851",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1852",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1853",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1854",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1855",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1856",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1857",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1858",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1859",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1860",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1861",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1862",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1863",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1864",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1865",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1866",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1867",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1868",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1869",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1870",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1871",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1872",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1873",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1874",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1875",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1876",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1877",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1878",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1879",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1880",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1881",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1882",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1883",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1884",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1885",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1886",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1887",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1888",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1889",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1890",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1891",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1892",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1893",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1894",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1895",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1896",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1897",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1898",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1899",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1900",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1901",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1902",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1903",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1904",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1905",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1906",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1907",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1908",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1909",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1910",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1911",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1912",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1913",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1914",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1915",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1916",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1917",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1918",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1919",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1920",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1921",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1922",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1923",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1924",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1925",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1926",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1927",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1928",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1929",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1930",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1931",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1932",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1933",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1934",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1935",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1936",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1937",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1938",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1939",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1940",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1941",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1942",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1943",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1944",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1945",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1946",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1947",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1948",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1949",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1950",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1951",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1952",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1953",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1954",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1955",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1956",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1957",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1958",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1959",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1960",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1961",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1962",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1963",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1964",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1965",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1966",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1967",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1968",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1969",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1970",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1971",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1972",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1973",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1974",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1975",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-1976",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1977",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1978",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1979",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1980",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1981",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1982",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1983",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1984",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1985",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1986",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1987",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1988",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1989",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1990",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1991",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1992",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1993",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1994",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1995",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1996",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-1997",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-1998",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-1999",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2000",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2001",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2002",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2003",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2004",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2005",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2006",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2007",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2008",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2009",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2010",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2011",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2012",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2013",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2014",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2015",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2016",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2017",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2018",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2019",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2020",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2021",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2022",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2023",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2024",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2025",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2026",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2027",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2028",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2029",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2030",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2031",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2032",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2033",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2034",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2035",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2036",
+            "via_apply": false
+          },
+          {
+            "hit": 1,
+            "task": "A-2037",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2038",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2039",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2040",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2041",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2042",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2043",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2044",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2045",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2046",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2047",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2048",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2049",
+            "via_apply": false
+          },
+          {
+            "hit": 0,
+            "task": "A-2050",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2051",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2052",
+            "via_apply": true
+          },
+          {
+            "hit": 1,
+            "task": "A-2053",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2054",
+            "via_apply": true
+          },
+          {
+            "hit": 0,
+            "task": "A-2055",
+            "via_apply": true
+          }
+        ]
+      },
+      "stats": {
+        "D": "1/30",
+        "D_养": "1/30",
+        "D_适": "0",
+        "a2": true,
+        "ci_d": [
+          "1/120",
+          "1/16"
+        ],
+        "ci_shi": [
+          "0",
+          "0"
+        ],
+        "decay": true,
+        "level_T": "23/120",
+        "level_base": "19/120",
+        "negative": false,
+        "pass": false,
+        "zero": false
+      }
+    }
+  },
+  "config": {
+    "K": 3,
+    "abstain": false,
+    "blocks": {
+      "holdout": [
+        1816,
+        2056
+      ],
+      "interact": [
+        1800,
+        1816
+      ],
+      "pre_dev": [
+        2064,
+        2124
+      ],
+      "pre_interact": [
+        2056,
+        2064
+      ]
+    },
+    "budget": {
+      "arms": 2,
+      "cells": 1,
+      "closed_loops": 1668,
+      "formal_holdout_per_cell": 240,
+      "formal_interact_per_cell_per_arm": 16,
+      "holdout_n_formal": 240,
+      "holdout_n_pre": 60,
+      "holdout_states": 3,
+      "pre_dev_holdout_per_cell": 20,
+      "pre_interact_per_cell_per_arm": 8
+    },
+    "cell": [
+      "A",
+      "E3",
+      "PEAKED-A"
+    ],
+    "criteria": {
+      "A0a_cells": "1",
+      "A0a_min_cells": "1",
+      "K": "3",
+      "ci_B": "10000",
+      "ci_q": "0.95",
+      "ci_seed_a0c": "920001",
+      "ci_seed_a2": "920001",
+      "ci_seed_a3": "920002",
+      "ci_seed_a4": "920002",
+      "delta": "1/20",
+      "epsilon": "1/20",
+      "holdout_n_formal": "240",
+      "holdout_n_pre": "60",
+      "percentile_idx": "(250, 9750)",
+      "resample_bound_a0": "60",
+      "resample_bound_formal": "240"
+    },
+    "n_tasks": 2140,
+    "switch": "UNIFORM"
+  },
+  "implementation": {
+    "driver_sha256": "21b0adf20a94711fc61eefe41417d54975e6ff65daacef8c8fa734c958277b20"
+  },
+  "prefix_1800_identical": true,
+  "schema": "causal-rsi-0951-d3-run-v1",
+  "stage": "formal",
+  "states": {
+    "s0": {
+      "behavior_hash": "8dd88d8cae77857bb94bd55d90be03c366815645c935117db7a5499921117668",
+      "event_hash": "8ee3cbbc9b39bc6aabc9bc3af024b686d1817a333e01187ce290fa136831e0ec",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 204
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 0,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "sT": {
+      "behavior_hash": "07b9143a98be2f0d77f427d7dec83a196802d4237268bb50ea204bf87a00c3f9",
+      "event_hash": "f475320b94bd1a603acebc36c0839679ec75cce32beb26a813aeab4ff5dae74d",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 3
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -20
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 5
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 16,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        14
+      ]
+    },
+    "sT_adaptation": {
+      "behavior_hash": "8dd88d8cae77857bb94bd55d90be03c366815645c935117db7a5499921117668",
+      "event_hash": "aa67a00395bbef71879dc21f0dc697defa9fbd0601adbb1e1d6ccb5f085a5364",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 204
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 16,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  },
+  "unit": "0951"
+}

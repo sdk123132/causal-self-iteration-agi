@@ -1,0 +1,158 @@
+﻿{
+  "approx_source_summary": {
+    "approx_both_valid": 69,
+    "by_family": {
+      "quad_a0.015": {
+        "affine_valid": 24,
+        "approx_both_valid": 24,
+        "delta_sse_mean": 0.047584446840050636,
+        "n": 24,
+        "outcomes": {
+          "NEW_BETTER": 24,
+          "NEW_WORSE": 0,
+          "TIE": 0
+        },
+        "quadratic_valid": 24
+      },
+      "quad_a0.020": {
+        "affine_valid": 24,
+        "approx_both_valid": 24,
+        "delta_sse_mean": 0.09259268243880452,
+        "n": 24,
+        "outcomes": {
+          "NEW_BETTER": 24,
+          "NEW_WORSE": 0,
+          "TIE": 0
+        },
+        "quadratic_valid": 24
+      },
+      "quad_a0.025": {
+        "affine_valid": 21,
+        "approx_both_valid": 21,
+        "delta_sse_mean": 0.15886484249304655,
+        "n": 24,
+        "outcomes": {
+          "NEW_BETTER": 21,
+          "NEW_WORSE": 0,
+          "TIE": 0
+        },
+        "quadratic_valid": 24
+      }
+    },
+    "delta_sse_mean": 0.09710743181226812,
+    "negative_rate": 0.0,
+    "note": "Copied unchanged from frozen 0781 run1; not recomputed by 0789.",
+    "outcomes": {
+      "NEW_BETTER": 69,
+      "NEW_WORSE": 0,
+      "TIE": 0
+    },
+    "win_rate": 1.0
+  },
+  "output": "0789_exact_gate_recheck_run1.json",
+  "output_bytes": 239019,
+  "output_sha256": "7549f63694ce22e43467a84959a47c969939503c4b2d699d97b3d93a8736a161",
+  "summary": {
+    "candidate_records": 144,
+    "evidence": {
+      "c1": {
+        "different": 0,
+        "equal": 72
+      },
+      "c2": {
+        "different": 0,
+        "equal": 72
+      },
+      "h1": {
+        "different": 72,
+        "equal": 0
+      }
+    },
+    "exact_both_valid": 0,
+    "exceptions": {
+      "by_kind": {
+        "affine": 0,
+        "quadratic": 0
+      },
+      "types": {}
+    },
+    "failure_gate_events": {
+      "affine": {
+        "explanatory_power:counterexample_not_explained": 72
+      },
+      "quadratic": {
+        "explanatory_power:counterexample_not_explained": 72
+      }
+    },
+    "gate_results": {
+      "affine": {
+        "consistency": {
+          "failed": 0,
+          "passed": 72
+        },
+        "explanatory_power": {
+          "failed": 72,
+          "passed": 0
+        },
+        "falsifiability": {
+          "failed": 0,
+          "passed": 72
+        },
+        "invariants": {
+          "failed": 0,
+          "passed": 72
+        }
+      },
+      "quadratic": {
+        "consistency": {
+          "failed": 0,
+          "passed": 72
+        },
+        "explanatory_power": {
+          "failed": 72,
+          "passed": 0
+        },
+        "falsifiability": {
+          "failed": 0,
+          "passed": 72
+        },
+        "invariants": {
+          "failed": 0,
+          "passed": 72
+        }
+      }
+    },
+    "legacy_0781": {
+      "key_error_b_records": 144,
+      "total_exact_records": 144
+    },
+    "n_tasks": 72,
+    "noisy_h1_diagnostic": {
+      "EXCEPTION": 72,
+      "RETURNED": 0,
+      "exception_types": {
+        "ValueError": 72
+      }
+    },
+    "passed": {
+      "affine": 0,
+      "quadratic": 0
+    },
+    "quadrants": {
+      "both_valid": 0,
+      "indeterminate_due_to_exception": 0,
+      "neither_valid": 72,
+      "new_only_valid": 0,
+      "old_only_valid": 0
+    },
+    "status_counts": {
+      "EXCEPTION": 0,
+      "VALIDATED": 144
+    },
+    "validated_failed": {
+      "affine": 72,
+      "quadratic": 72
+    }
+  },
+  "verdict": "RECHECK_COMPLETE_NO_REMAINING_EXCEPTIONS"
+}

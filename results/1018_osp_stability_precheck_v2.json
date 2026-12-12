@@ -1,0 +1,135 @@
+{
+  "apparatus_anchors": {
+    "denominator": 230,
+    "matches_1013_v4": true,
+    "per_family": {
+      "N13-T-0": {
+        "pool_best_sse": 150,
+        "reachable_count": 9
+      },
+      "N13-T-1": {
+        "pool_best_sse": 542,
+        "reachable_count": 4
+      },
+      "N13-T-2": {
+        "pool_best_sse": 1260,
+        "reachable_count": 8
+      },
+      "N13-T-3": {
+        "pool_best_sse": 543,
+        "reachable_count": 2
+      },
+      "N13-T-4": {
+        "pool_best_sse": 751,
+        "reachable_count": 7
+      },
+      "N13-T-5": {
+        "pool_best_sse": 1542,
+        "reachable_count": 5
+      },
+      "N13-T-6": {
+        "pool_best_sse": 1110,
+        "reachable_count": 7
+      },
+      "N13-T-7": {
+        "pool_best_sse": 958,
+        "reachable_count": 7
+      },
+      "N13-T-8": {
+        "pool_best_sse": 776,
+        "reachable_count": 5
+      }
+    },
+    "union_ratio_pct": 7.3913,
+    "union_reachable_count": 17
+  },
+  "config": {
+    "arms": [
+      "osp",
+      "c2"
+    ],
+    "boot_B": 10000,
+    "boot_base_pinned": 921101,
+    "imports_driver": false,
+    "k_seeds": 3,
+    "m_seeds": 300,
+    "mc_ranges": [
+      932001,
+      931001
+    ],
+    "n_templates": 400,
+    "r_replicates": 100,
+    "s1_threshold": 2,
+    "s2_definition": "3 个 Δ_s 的均值>0 且 95% t 区间下界>0（n=3、df=2、样本标准差 ddof=1）",
+    "t_crit_df2_975": 4.30265273
+  },
+  "cross_check_vs_verified_recompute": {
+    "checked": 20,
+    "mismatches": 0,
+    "note": "与已验证重算器 a_1013_osp_verify（其本身不 import 驱动）交叉核对"
+  },
+  "cross_range_disclosure": {
+    "931001": {
+      "disclosure_record_level_pooled": {
+        "ci_2p5_mean": 0.275,
+        "delta_pooled_max": 7,
+        "delta_pooled_mean": 2.58,
+        "delta_pooled_min": -3,
+        "note": "记录级合并读数仅披露，不入判据；bootstrap rng base 钉死为 921101",
+        "p_delta_pooled_gt_0": 0.8
+      },
+      "leaf_reachability": {
+        "leaf2_s1_and_s2": 0.2,
+        "leaf3_s1_and_not_s2": 0.71,
+        "leaf4_not_s1": 0.09,
+        "s2_and_not_s1": 0.0
+      },
+      "mc_base_seed": 931001,
+      "p_s1": 0.91,
+      "p_s1_and_s2": 0.2,
+      "p_s2": 0.2,
+      "per_seed_delta": {
+        "max": 8,
+        "mean": 2.21,
+        "min": -4,
+        "p_gt_0": 0.8167
+      }
+    }
+  },
+  "frozen_inputs": {
+    "path": "results/1013_osp_frozen_inputs_v5.json",
+    "sha256": "9887639d5b7c107785bde83a1a89dfdcf5fce9af72c9ff74c605d114ef899089"
+  },
+  "frozen_range": {
+    "disclosure_record_level_pooled": {
+      "ci_2p5_mean": 0.0988,
+      "delta_pooled_max": 8,
+      "delta_pooled_mean": 2.51,
+      "delta_pooled_min": -3,
+      "note": "记录级合并读数仅披露，不入判据；bootstrap rng base 钉死为 921101",
+      "p_delta_pooled_gt_0": 0.81
+    },
+    "leaf_reachability": {
+      "leaf2_s1_and_s2": 0.19,
+      "leaf3_s1_and_not_s2": 0.66,
+      "leaf4_not_s1": 0.15,
+      "s2_and_not_s1": 0.0
+    },
+    "mc_base_seed": 932001,
+    "p_s1": 0.85,
+    "p_s1_and_s2": 0.19,
+    "p_s2": 0.19,
+    "per_seed_delta": {
+      "max": 7,
+      "mean": 1.9533,
+      "min": -4,
+      "p_gt_0": 0.7467
+    }
+  },
+  "hard_gate": {
+    "rule": "判词通过概率 P(S1)、P(S2)、P(S1∧S2) 均既非 0 也非 1；装置锚点与 1013 v4 一致；交叉核对 0 mismatch",
+    "verdict": "DISCRIMINATION_GATE_PASS"
+  },
+  "schema": "a_1018_osp_stability_precheck_v2",
+  "unit": "1018 A-OSP D2 稳定性预注册（C-38）"
+}

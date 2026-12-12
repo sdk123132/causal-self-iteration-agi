@@ -1,0 +1,18 @@
+{
+ "chain": [
+  {
+   "eval": {
+    "covered": 1,
+    "mae": 6.25,
+    "n": 4
+   },
+   "gen": 0,
+   "status": "no_valid_candidate"
+  }
+ ],
+ "covered_series": [
+  1
+ ],
+ "schema": "causal-rsi-0715-multikink-v1",
+ "verdict": "COMPOUNDING_NO_GAIN_SINGLE_STEP"
+}

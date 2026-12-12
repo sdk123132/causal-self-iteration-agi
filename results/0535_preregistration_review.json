@@ -1,0 +1,136 @@
+{
+  "doc": "0535",
+  "doc_sha256_16": "6f39ea0d5f97f62d",
+  "doc_bytes": 9373,
+  "n_checks": 21,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "9373 B"
+    },
+    {
+      "check": "freezes_driver_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_adjudicator_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_baseline_control_arm",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_combined_scale_kept",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_residual_block_kept",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_stop_conditions",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "spec_orig_strict",
+      "pass": true,
+      "note": "ORIG G0=75146551788508/529 G1=75080557743516/529 G2=5968301462266/529 G3=5200735733818/529"
+    },
+    {
+      "check": "spec_orig_g3_matches_0534",
+      "pass": true,
+      "note": "ORIG G3=5200735733818/529 (want Fraction(5200735733818,529); 0534 table reports G3=5,200,735,734 = numerator//1000)"
+    },
+    {
+      "check": "spec_yi_g3_eq_g2",
+      "pass": true,
+      "note": "YI G2=5200735733818/529 G3=5200735733818/529"
+    },
+    {
+      "check": "spec_yi_two_generation_strict",
+      "pass": true,
+      "note": "YI G0=75146551788508/529 G1=74312992015068/529 G2=5200735733818/529"
+    },
+    {
+      "check": "spec_bing_g3_eq_g2",
+      "pass": true,
+      "note": "BING G2=5200735733818/529 G3=5200735733818/529"
+    },
+    {
+      "check": "spec_bing_two_generation_strict",
+      "pass": true,
+      "note": "BING G0=75146551788508/529 G1=74312992015068/529 G2=5200735733818/529"
+    },
+    {
+      "check": "spec_prediction_matches_bing",
+      "pass": true,
+      "note": "prediction G5A_FEATURE_AXIS_SENSITIVE_SCOPED externally observed on BING"
+    }
+  ],
+  "external_recompute": {
+    "ORIG": {
+      "G0": "75146551788508/529",
+      "G1": "75080557743516/529",
+      "G2": "5968301462266/529",
+      "G3": "5200735733818/529"
+    },
+    "YI": {
+      "G0": "75146551788508/529",
+      "G1": "74312992015068/529",
+      "G2": "5200735733818/529",
+      "G3": "5200735733818/529"
+    },
+    "BING": {
+      "G0": "75146551788508/529",
+      "G1": "74312992015068/529",
+      "G2": "5200735733818/529",
+      "G3": "5200735733818/529"
+    }
+  }
+}

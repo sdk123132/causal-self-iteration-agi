@@ -1,0 +1,19 @@
+{
+  "unit": "M6-1",
+  "baseline_commit": "4870d4068ba8ce9ea92e2e93fd63cd529c381d97",
+  "started_at": "2026-11-25T20:43:36+08:00",
+  "corrections": ["docs/0334"],
+  "commands": [
+    "python logs/automation/m6_causal_identification.py --out results/0329_causal_identification.run3.json",
+    "python logs/automation/m6_causal_identification.py --out results/0329_causal_identification.run4.json"
+  ],
+  "production_source_changes": false,
+  "status": "completed",
+  "verdict": "CAUSAL_INFRASTRUCTURE_LIMITED",
+  "result_doc": "docs/0330",
+  "final_runs": [
+    {"path": "results/0329_causal_identification.run3.json", "bytes": 7423, "sha256": "B5DAA023B4644BA9D759F3FD47B9BA93526DA3CCF38230017750A95B5E7EE756"},
+    {"path": "results/0329_causal_identification.run4.json", "bytes": 7423, "sha256": "B5DAA023B4644BA9D759F3FD47B9BA93526DA3CCF38230017750A95B5E7EE756"}
+  ],
+  "superseded_runs_preserved": ["run1", "run2"]
+}

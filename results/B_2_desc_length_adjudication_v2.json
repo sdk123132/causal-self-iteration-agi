@@ -1,0 +1,30 @@
+{
+  "double_run_normalized_identical": true,
+  "execution_node": "PC",
+  "manifest_sha256": "0b269d546f948b67beaaf5f1760e22640bce92a3b8358db1459280fe86a1fd9a",
+  "mutations": {
+    "M1": {
+      "detected": true,
+      "tamper": "heldout_residual+1"
+    },
+    "M2": {
+      "detected": true,
+      "tamper": "delta_bytes+1"
+    },
+    "M3": {
+      "detected": true,
+      "tamper": "propose_meta.version=99"
+    },
+    "M4": {
+      "detected": true,
+      "tamper": "control F1 covered=False"
+    }
+  },
+  "predicted_verdict": "ENUMERATION_CONFIRMED_SCOPED",
+  "prediction_hit": true,
+  "run1_sha256": "de2cd427aecbe240215fa4704abb750f2001a1eccd478ab6f185b0597d472309",
+  "run2_sha256": "de2cd427aecbe240215fa4704abb750f2001a1eccd478ab6f185b0597d472309",
+  "scope": "限定当前 propose 链；不判 G5a；G5b 最终须完整曲线＋独立复审；阶段B为人工工程非自改；不回填 A 线。",
+  "unit": "B-2",
+  "verdict": "ENUMERATION_CONFIRMED_SCOPED"
+}

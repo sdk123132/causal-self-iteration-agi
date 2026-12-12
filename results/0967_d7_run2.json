@@ -1,0 +1,1672 @@
+{
+  "conditions": {
+    "cross": {
+      "D": "1/25",
+      "base_replication_ok": true,
+      "ci": [
+        "1/80",
+        "27/400"
+      ],
+      "ci_excludes_zero": true,
+      "level_arm": "189/800",
+      "level_base": "157/800",
+      "pass": false,
+      "pool_truth_rate_arm": "1",
+      "pool_truth_rate_base": "797/800"
+    },
+    "same": {
+      "D": "11/50",
+      "base_replication_ok": true,
+      "ci": [
+        "37/200",
+        "41/160"
+      ],
+      "ci_excludes_zero": true,
+      "level_arm": "581/800",
+      "level_base": "81/160",
+      "pass": true,
+      "pool_truth_rate_arm": "1",
+      "pool_truth_rate_base": "399/400"
+    },
+    "switch": {
+      "D": "303/800",
+      "base_replication_ok": true,
+      "ci": [
+        "271/800",
+        "167/400"
+      ],
+      "ci_excludes_zero": true,
+      "level_arm": "449/800",
+      "level_base": "73/400",
+      "pass": true,
+      "pool_truth_rate_arm": "561/800",
+      "pool_truth_rate_base": "13/100"
+    }
+  },
+  "config": {
+    "K": 3,
+    "a2": "N/A",
+    "abstain": false,
+    "base_levels": {
+      "cross": "157/800",
+      "same": "81/160",
+      "switch": "73/400"
+    },
+    "blocks": {
+      "b_holdout": [
+        800,
+        1600
+      ],
+      "interact": [
+        6800,
+        6816
+      ],
+      "same_holdout": [
+        6816,
+        7616
+      ],
+      "sep_interact": [
+        6800,
+        6816
+      ]
+    },
+    "budget": {
+      "closed_loops_formal": 6432,
+      "closed_loops_precheck": 5600,
+      "conditions": 3,
+      "holdout_per_condition": 800,
+      "interact_steps": 16,
+      "pool_size": 3,
+      "precheck_arms": 7,
+      "separation_loops": 1616,
+      "states_per_condition": 2
+    },
+    "carrier": "skeleton_counts_23",
+    "criteria": {
+      "A0a_cells": "8",
+      "A0a_min_cells": "6",
+      "K": "3",
+      "ci_B": "10000",
+      "ci_q": "0.95",
+      "ci_seed_a0c": "920001",
+      "ci_seed_a2": "920001",
+      "ci_seed_a3": "920002",
+      "ci_seed_a4": "920005",
+      "ci_seed_pc_12": "920003",
+      "ci_seed_pc_13": "920004",
+      "delta": "1/20",
+      "epsilon": "1/20",
+      "holdout_n_formal": "800",
+      "holdout_n_pre": "160",
+      "lambda": "1",
+      "percentile_idx": "(250, 9750)",
+      "resample_bound_a0": "160",
+      "resample_bound_formal": "800"
+    },
+    "lambda": 1,
+    "neg_skeleton": [
+      0
+    ],
+    "oracle_count": 16,
+    "tasks": {
+      "A": 8420,
+      "B": 1600
+    }
+  },
+  "flags": {
+    "a0a": true,
+    "a0b": true,
+    "a1_vi": true,
+    "a4_ok": true,
+    "apparatus_ok": true,
+    "cross_pass": false,
+    "decay": true,
+    "negative": false,
+    "same_pass": true,
+    "switch_pass": true,
+    "zero": false
+  },
+  "implementation": {
+    "driver_sha256": "112117956a1a5b23435b8bfc54dd7c2dea54dacd710cc429eb083340b9e84a79"
+  },
+  "ledger": [
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6800,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "skeleton": [
+        3,
+        2
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 1,
+      "chosen": 3,
+      "index": 6801,
+      "passed": [
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "skeleton": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 2,
+      "chosen": 3,
+      "index": 6802,
+      "passed": [
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6803,
+      "passed": [
+        0,
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6804,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6805,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6806,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 1,
+      "chosen": 3,
+      "index": 6807,
+      "passed": [
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "skeleton": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": false,
+      "applied_index": null,
+      "chosen": 3,
+      "index": 6808,
+      "passed": [],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "skeleton": null
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6809,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6810,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6811,
+      "passed": [
+        0,
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6812,
+      "passed": [
+        0,
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6813,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          4
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6814,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6815,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    }
+  ],
+  "schema": "causal-rsi-0967-d7-run-v1",
+  "separation": {
+    "diff_samp_minus_rank": {
+      "ci": [
+        "131/400",
+        "81/200"
+      ],
+      "mean": "293/800"
+    },
+    "pool_truth_rate_rank": "13/100",
+    "pool_truth_rate_samp": "561/800",
+    "rank": {
+      "D": "1/80",
+      "ci": [
+        "1/400",
+        "19/800"
+      ],
+      "level_arm": "39/200",
+      "level_base": "73/400",
+      "pass": false
+    },
+    "samp": {
+      "D": "303/800",
+      "ci": [
+        "271/800",
+        "167/400"
+      ],
+      "level_arm": "449/800",
+      "level_base": "73/400",
+      "pass": true
+    }
+  },
+  "separation_ledger": [
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6800,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "skeleton": [
+        3,
+        2
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 1,
+      "chosen": 3,
+      "index": 6801,
+      "passed": [
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "skeleton": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 2,
+      "chosen": 3,
+      "index": 6802,
+      "passed": [
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6803,
+      "passed": [
+        0,
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6804,
+      "passed": [
+        0,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6805,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6806,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 1,
+      "chosen": 3,
+      "index": 6807,
+      "passed": [
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "skeleton": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": false,
+      "applied_index": null,
+      "chosen": 3,
+      "index": 6808,
+      "passed": [],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "skeleton": null
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6809,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6810,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6811,
+      "passed": [
+        0,
+        1,
+        2
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6812,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6813,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          4
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6814,
+      "passed": [
+        0
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "abstain": false,
+      "applied": true,
+      "applied_index": 0,
+      "chosen": 3,
+      "index": 6815,
+      "passed": [
+        0,
+        1
+      ],
+      "pool": 3,
+      "pool_skels": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      "skeleton": [
+        4,
+        3,
+        0
+      ]
+    }
+  ],
+  "stage": "formal",
+  "states": {
+    "s0": {
+      "behavior_hash": "bfb0984870ae69e831869acabfb4365da3dd0dd2bd88ea5499251d6cab87c96d",
+      "event_hash": "3d1ec6a790342fbe1eee20c33012179fa284cec78935521d7969e466dcf0e5c1",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": -4
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 0
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 0,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "sT": {
+      "behavior_hash": "a54637777d6d0f1bd31477a68d7df25af7146a00209813116ea05edca286cb6c",
+      "event_hash": "e3ad9fde86cc3e07944af309239c1aaa50578b330654753635778daf9a63569e",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 143
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -4
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 16,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    },
+    "sT_sep_lambda0": {
+      "behavior_hash": "a54637777d6d0f1bd31477a68d7df25af7146a00209813116ea05edca286cb6c",
+      "event_hash": "e3ad9fde86cc3e07944af309239c1aaa50578b330654753635778daf9a63569e",
+      "graph": {
+        "nodes": [
+          {
+            "body": {
+              "type": "lit",
+              "value": "counterexample_offset,affine_fit"
+            },
+            "inputs": [],
+            "kind": "rule",
+            "meta": {
+              "affine_target_enabled": true,
+              "interface": "propose",
+              "read_only": false,
+              "semantics": "ordered_template_v2",
+              "version": 5
+            },
+            "nid": "propose"
+          },
+          {
+            "body": {
+              "type": "lit",
+              "value": 0
+            },
+            "inputs": [],
+            "kind": "variable",
+            "meta": {},
+            "nid": "r"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 143
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    },
+                                    {
+                                      "name": "r",
+                                      "type": "var"
+                                    }
+                                  ],
+                                  "op": "mul",
+                                  "type": "op"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": -4
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "r"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "m"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "m",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 3
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "inputs": [
+              "m"
+            ],
+            "kind": "variable",
+            "meta": {},
+            "nid": "y"
+          }
+        ]
+      },
+      "t": 16,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    }
+  },
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  },
+  "unit": "0967",
+  "verdict": "D7_采样迁移_仅换出题器"
+}

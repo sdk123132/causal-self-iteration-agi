@@ -1,0 +1,86 @@
+task=B-800 truths={6: 289, 7: 442}
+  (2, 1, 0) status=unique co=[1, 2, 1]
+  (3, 2, 0) status=unique co=[1, 2, 1]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=unique co=[1, 2, 1]
+  passed_idx=[0, 1, 3] applied_skel=(2, 1, 0)
+  quality=0
+task=B-801 truths={6: -12828, 7: -23842}
+  (2, 1, 0) status=unique co=[-28, 30, 0]
+  (3, 2, 0) status=unique co=[15, -13, 0]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1] applied_skel=(2, 1, 0)
+  quality=0
+task=B-802 truths={6: -1913, 7: -2994}
+  (2, 1, 0) status=unique co=[3, -16, -5]
+  (3, 2, 0) status=unique co=[-8, -5, -5]
+  (4, 1, 0) status=unique co=[1, -14, -5]
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1, 2] applied_skel=(2, 1, 0)
+  quality=0
+task=B-803 truths={6: -10770, 7: -17205}
+  (2, 1, 0) status=unique co=[65, -104, -6]
+  (3, 2, 0) status=unique co=[-52, 13, -6]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1] applied_skel=(2, 1, 0)
+  quality=0
+task=B-804 truths={6: -41469, 7: -65902}
+  (2, 1, 0) status=unique co=[199, -386, 3]
+  (3, 2, 0) status=unique co=[-193, 6, 3]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=unique co=[3, -190, 3]
+  passed_idx=[0, 1, 3] applied_skel=(2, 1, 0)
+  quality=0
+task=B-805 truths={6: 12782, 7: 20337}
+  (2, 1, 0) status=unique co=[-65, 120, 2]
+  (3, 2, 0) status=unique co=[60, -5, 2]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1] applied_skel=(2, 1, 0)
+  quality=0
+task=B-806 truths={6: -1614, 7: -2542}
+  (2, 1, 0) status=unique co=[4, -14, 6]
+  (3, 2, 0) status=unique co=[-7, -3, 6]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1] applied_skel=(2, 1, 0)
+  quality=0
+task=B-807 truths={6: -1524, 7: -2415}
+  (2, 1, 0) status=unique co=[7, -16, 0]
+  (3, 2, 0) status=unique co=[-8, -1, 0]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1] applied_skel=(2, 1, 0)
+  quality=0
+task=B-808 truths={6: -107796, 7: -171171}
+  (2, 1, 0) status=unique co=[499, -1000, 0]
+  (3, 2, 0) status=unique co=[-500, -1, 0]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1] applied_skel=(2, 1, 0)
+  quality=0
+task=B-809 truths={6: -1188, 7: -2254}
+  (2, 1, 0) status=unique co=[0, 2, 0]
+  (3, 2, 0) status=unique co=[1, 1, 0]
+  (4, 1, 0) status=unique co=[0, 2, 0]
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1, 2] applied_skel=(2, 1, 0)
+  quality=0
+task=B-810 truths={6: -3641, 7: -5836}
+  (2, 1, 0) status=unique co=[25, -36, -5]
+  (3, 2, 0) status=unique co=[-18, 7, -5]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1] applied_skel=(2, 1, 0)
+  quality=0
+task=B-811 truths={6: -456153, 7: -845100}
+  (2, 1, 0) status=unique co=[-1055, 704, 3]
+  (3, 2, 0) status=unique co=[352, -703, 3]
+  (4, 1, 0) status=inconsistent co=None
+  (4, 3, 0) status=inconsistent co=None
+  passed_idx=[0, 1] applied_skel=(2, 1, 0)
+  quality=0
+{"abort_reason": null, "elapsed_seconds": 241.985, "event": "end", "fan_pwm": 255, "fan_rpm": 9660, "max_temp_c": 35.162, "pid": 54530, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 34.052, "pvt_cmn_pvtc1_t1": 35.162, "pvt_cmn_pvtc1_t2": 34.612, "pvt_mcu_pvtc1_t1": 32.771, "pvt_mcu_pvtc1_t2": 32.401}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261208_193527_532ed441.log", "remote_trace": "logs/automation/remote_thermal/20261208_193527_532ed441.jsonl", "returncode": 0, "run_id": "20261208_193527_532ed441"}

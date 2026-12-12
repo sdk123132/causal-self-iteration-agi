@@ -1,0 +1,235 @@
+{
+  "doc": "0537",
+  "doc_sha256_16": "48b2f98ee96a5b90",
+  "doc_bytes": 9894,
+  "n_checks": 38,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "9894 B"
+    },
+    {
+      "check": "freezes_driver_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_adjudicator_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_tree_binding",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_open_family_table",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_orig_layout",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_stop_conditions",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "param_disjoint_O-P3-24",
+      "pass": true,
+      "note": "P3 t=24"
+    },
+    {
+      "check": "param_disjoint_O-P3-30",
+      "pass": true,
+      "note": "P3 t=30"
+    },
+    {
+      "check": "param_disjoint_O-P4-23",
+      "pass": true,
+      "note": "P4 t=23"
+    },
+    {
+      "check": "param_disjoint_O-P4-25",
+      "pass": true,
+      "note": "P4 t=25"
+    },
+    {
+      "check": "param_disjoint_O-P5-80",
+      "pass": true,
+      "note": "P5 t=80"
+    },
+    {
+      "check": "param_disjoint_O-P5-90",
+      "pass": true,
+      "note": "P5 t=90"
+    },
+    {
+      "check": "param_disjoint_O-P6-6",
+      "pass": true,
+      "note": "P6 t=6"
+    },
+    {
+      "check": "param_disjoint_O-P6-8",
+      "pass": true,
+      "note": "P6 t=8"
+    },
+    {
+      "check": "informative_unique_O-P3-24",
+      "pass": true,
+      "note": "matches={3: ['a'], 4: [], 5: []}"
+    },
+    {
+      "check": "informative_unique_O-P3-30",
+      "pass": true,
+      "note": "matches={3: ['a'], 4: [], 5: []}"
+    },
+    {
+      "check": "informative_unique_O-P4-23",
+      "pass": true,
+      "note": "matches={3: [], 4: ['a'], 5: []}"
+    },
+    {
+      "check": "informative_unique_O-P4-25",
+      "pass": true,
+      "note": "matches={3: [], 4: ['a'], 5: []}"
+    },
+    {
+      "check": "informative_unique_O-P5-80",
+      "pass": true,
+      "note": "matches={3: [], 4: [], 5: ['S']}"
+    },
+    {
+      "check": "informative_unique_O-P5-90",
+      "pass": true,
+      "note": "matches={3: [], 4: [], 5: ['S']}"
+    },
+    {
+      "check": "informative_unique_O-P6-6",
+      "pass": true,
+      "note": "matches={3: ['q'], 4: [], 5: []}"
+    },
+    {
+      "check": "informative_unique_O-P6-8",
+      "pass": true,
+      "note": "matches={3: ['q'], 4: [], 5: []}"
+    },
+    {
+      "check": "spec_g0_gt_g1_fail",
+      "pass": true,
+      "note": "G0=66035525070982/529 G1=67294943623814/529 (want G0<=G1, P6 drives G1 worse)"
+    },
+    {
+      "check": "spec_g1_gt_g2",
+      "pass": true,
+      "note": "G1=67294943623814/529 G2=5625545711314/529"
+    },
+    {
+      "check": "spec_g2_gt_g3",
+      "pass": true,
+      "note": "G2=5625545711314/529 G3=3753434178514/529"
+    },
+    {
+      "check": "spec_chain_g1g2g3",
+      "pass": true,
+      "note": "chain G1>G2>G3"
+    },
+    {
+      "check": "spec_full_chain_fail",
+      "pass": true,
+      "note": "G0>G1>G2>G3 = False (want False)"
+    },
+    {
+      "check": "spec_p6_g1_wrong",
+      "pass": true,
+      "note": "P6 G1 misroute: [('O-P6-6', 4, 3), ('O-P6-8', 4, 3)]"
+    },
+    {
+      "check": "spec_p6_g3_rescues",
+      "pass": true,
+      "note": "P6 G3 rescue: [('O-P6-6', 5, 3, 3), ('O-P6-8', 5, 3, 3)]"
+    },
+    {
+      "check": "spec_prediction_matches",
+      "pass": true,
+      "note": "prediction G5A_OPEN_THREE_GEN_P6_BEARING_SCOPED externally observed"
+    }
+  ],
+  "external_recompute": {
+    "totals": {
+      "G0": "66035525070982/529",
+      "G1": "67294943623814/529",
+      "G2": "5625545711314/529",
+      "G3": "3753434178514/529"
+    },
+    "p6_g1_wrong": [
+      [
+        "O-P6-6",
+        4,
+        3
+      ],
+      [
+        "O-P6-8",
+        4,
+        3
+      ]
+    ],
+    "p6_g3_rescues": [
+      [
+        "O-P6-6",
+        5,
+        3,
+        3
+      ],
+      [
+        "O-P6-8",
+        5,
+        3,
+        3
+      ]
+    ]
+  }
+}

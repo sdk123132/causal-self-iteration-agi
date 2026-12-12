@@ -1,0 +1,35 @@
+{
+ "mixed_c1": {
+  "ceq_items": 2,
+  "inner_failed_reasons": [
+   "history_coverage_regressed"
+  ],
+  "outer_status": "applied",
+  "outer_type": "ModificationTrace",
+  "precondition": true,
+  "status": "applied"
+ },
+ "mixed_c2": {
+  "candidates": [
+   "decompose_at_2",
+   "decompose_at_4"
+  ],
+  "ceq_items": 2,
+  "inner_failed_reasons": [
+   "counterexample_not_explained",
+   "history_coverage_regressed"
+  ],
+  "outer_status": "decomposed_rejected",
+  "outer_type": "ComposedTrace",
+  "precondition": true,
+  "reject_reasons": [
+   "resource_budget_exceeded"
+  ],
+  "replay_ok": true,
+  "split_points": [
+   2,
+   4
+  ],
+  "status": "no_valid_candidate"
+ }
+}

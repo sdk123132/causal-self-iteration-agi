@@ -1,0 +1,54 @@
+{
+ "design_proof": true,
+ "fixture": {
+  "agreement_set": [
+   -2,
+   0,
+   3,
+   4,
+   5
+  ],
+  "diff": "r(r+2)(r-3)(r-4)(r-5)",
+  "disagreement_start": 6,
+  "rival_S": "Q5 + r(r+2)(r-3)(r-4)(r-5) (slope-anchored 5th degree)",
+  "roots": [
+   0,
+   -2,
+   3,
+   4,
+   5
+  ],
+  "truth": "r^5 + 2 (5th degree reduced)"
+ },
+ "m2_scan": {
+  "points": [
+   5,
+   4
+  ],
+  "result": "no_separation_fallback_picks_S_wrong"
+ },
+ "m3_scan": {
+  "points": [
+   5,
+   4,
+   6,
+   7,
+   -3,
+   -1
+  ],
+  "result": "separates_at_6_picks_Q5_truth"
+ },
+ "note": "M2 falls back at (5,4) (agreement set covers scan); M3 deepens to (6,7) and separates",
+ "schema": "causal-rsi-compound-design-v1",
+ "score_probes": {
+  "6": {
+   "Q5_err": 0,
+   "S_err": 288
+  },
+  "7": {
+   "Q5_err": 0,
+   "S_err": 1512
+  }
+ },
+ "verdict": "COMPOUNDING_DESIGN_PROOF_TRUE"
+}

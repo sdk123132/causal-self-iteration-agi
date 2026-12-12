@@ -1,0 +1,390 @@
+{
+  "dual_byte_identical": true,
+  "final_evaluated": false,
+  "gate_pass_arms": [],
+  "independent_recompute": true,
+  "manifest_sha256": "470e6b89605ae06177336f6e361920607af756b9746d22e10ceca39c411c6b16",
+  "mismatches": [],
+  "run1_bytes": 7842178,
+  "run1_recompute": {
+    "candidate_verdict": "C1_LEGAL_RECORD_AFFINE_SUBGATE_FAIL",
+    "checks": {
+      "abstain0_ge_0.95": true,
+      "abstain6_false_le_0.05": true,
+      "brier_le_0.70": true,
+      "bump_response_nmse_le_0.50": false,
+      "entropy_in_0.20_1.50": true,
+      "family_nmse_finite": true,
+      "joint_in_0.35_0.95": true,
+      "legacy_parity_exact": true,
+      "max_offdiag_le_0.80": true,
+      "metrics_finite": true,
+      "min_family_recall_ge_0.35": true,
+      "negative_control_complete": true,
+      "negative_control_le_0.30": true,
+      "nmse_le_0.50": false,
+      "oracle_acc_ge_0.90": false,
+      "oracle_bump_recall_ge_0.75": false,
+      "per_var_acc_ge_0.65": true,
+      "reload_exact": true,
+      "zero_input_rejected": true
+    },
+    "family_response": {
+      "bump": {
+        "n": 309,
+        "nmse": 1.3447360088010674
+      },
+      "constant": {
+        "n": 323,
+        "nmse": 40.42669858192289
+      },
+      "cubic": {
+        "n": 335,
+        "nmse": 0.5187152435148512
+      },
+      "linear": {
+        "n": 309,
+        "nmse": 0.21337940236919836
+      },
+      "tanh": {
+        "n": 324,
+        "nmse": 0.23653217242072905
+      }
+    },
+    "mismatches": [],
+    "negative": {
+      "accs": [
+        0.21,
+        0.1975,
+        0.201875,
+        0.119375,
+        0.204375,
+        0.206875,
+        0.215625,
+        0.271875,
+        0.211875,
+        0.2075
+      ],
+      "max_acc": 0.271875,
+      "mean_acc": 0.2046875,
+      "n_perm": 10,
+      "perm_seeds": [
+        858000,
+        858001,
+        858002,
+        858003,
+        858004,
+        858005,
+        858006,
+        858007,
+        858008,
+        858009
+      ]
+    },
+    "oracle": {
+      "confusion": [
+        [
+          323,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          267,
+          41,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          318,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          331,
+          0
+        ],
+        [
+          174,
+          0,
+          2,
+          0,
+          133
+        ]
+      ],
+      "per_var_acc": 0.8575,
+      "recall": {
+        "bump": 0.43042071197411,
+        "constant": 1.0,
+        "cubic": 0.9880597014925373,
+        "linear": 0.8640776699029126,
+        "tanh": 0.9814814814814815
+      }
+    },
+    "raw_response_nmse": 7.957256121845542,
+    "selection_metrics": {
+      "abstain0_correct": 1.0,
+      "abstain6_false": 0.0,
+      "brier_mean": 0.2789895935796654,
+      "confusion": [
+        [
+          285,
+          0,
+          0,
+          0,
+          38
+        ],
+        [
+          0,
+          180,
+          111,
+          18,
+          0
+        ],
+        [
+          0,
+          19,
+          297,
+          5,
+          3
+        ],
+        [
+          0,
+          7,
+          4,
+          323,
+          1
+        ],
+        [
+          125,
+          0,
+          1,
+          1,
+          182
+        ]
+      ],
+      "entropy_mean": 0.4129961217061748,
+      "joint_acc": 0.62375,
+      "max_confusion_offdiag": 0.4045307443365696,
+      "min_recall": 0.5825242718446602,
+      "n_samples": 1600,
+      "n_tasks": 800,
+      "nmse": 8.618554584034062,
+      "per_seed_acc": {
+        "971004": 0.78125,
+        "971005": 0.8025
+      },
+      "per_seed_min_acc": 0.78125,
+      "per_var_acc": 0.791875,
+      "recall": {
+        "bump": 0.5889967637540453,
+        "constant": 0.8823529411764706,
+        "cubic": 0.9641791044776119,
+        "linear": 0.5825242718446602,
+        "tanh": 0.9166666666666666
+      }
+    }
+  },
+  "run1_sha256": "24249e2410f941fff32b77838ebf9621de30c4b326b5bc81ba2634ba1d4ba058",
+  "run2_bytes": 7842178,
+  "run2_recompute": {
+    "candidate_verdict": "C1_LEGAL_RECORD_AFFINE_SUBGATE_FAIL",
+    "checks": {
+      "abstain0_ge_0.95": true,
+      "abstain6_false_le_0.05": true,
+      "brier_le_0.70": true,
+      "bump_response_nmse_le_0.50": false,
+      "entropy_in_0.20_1.50": true,
+      "family_nmse_finite": true,
+      "joint_in_0.35_0.95": true,
+      "legacy_parity_exact": true,
+      "max_offdiag_le_0.80": true,
+      "metrics_finite": true,
+      "min_family_recall_ge_0.35": true,
+      "negative_control_complete": true,
+      "negative_control_le_0.30": true,
+      "nmse_le_0.50": false,
+      "oracle_acc_ge_0.90": false,
+      "oracle_bump_recall_ge_0.75": false,
+      "per_var_acc_ge_0.65": true,
+      "reload_exact": true,
+      "zero_input_rejected": true
+    },
+    "family_response": {
+      "bump": {
+        "n": 309,
+        "nmse": 1.3447360088010674
+      },
+      "constant": {
+        "n": 323,
+        "nmse": 40.42669858192289
+      },
+      "cubic": {
+        "n": 335,
+        "nmse": 0.5187152435148512
+      },
+      "linear": {
+        "n": 309,
+        "nmse": 0.21337940236919836
+      },
+      "tanh": {
+        "n": 324,
+        "nmse": 0.23653217242072905
+      }
+    },
+    "mismatches": [],
+    "negative": {
+      "accs": [
+        0.21,
+        0.1975,
+        0.201875,
+        0.119375,
+        0.204375,
+        0.206875,
+        0.215625,
+        0.271875,
+        0.211875,
+        0.2075
+      ],
+      "max_acc": 0.271875,
+      "mean_acc": 0.2046875,
+      "n_perm": 10,
+      "perm_seeds": [
+        858000,
+        858001,
+        858002,
+        858003,
+        858004,
+        858005,
+        858006,
+        858007,
+        858008,
+        858009
+      ]
+    },
+    "oracle": {
+      "confusion": [
+        [
+          323,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          267,
+          41,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          318,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          331,
+          0
+        ],
+        [
+          174,
+          0,
+          2,
+          0,
+          133
+        ]
+      ],
+      "per_var_acc": 0.8575,
+      "recall": {
+        "bump": 0.43042071197411,
+        "constant": 1.0,
+        "cubic": 0.9880597014925373,
+        "linear": 0.8640776699029126,
+        "tanh": 0.9814814814814815
+      }
+    },
+    "raw_response_nmse": 7.957256121845542,
+    "selection_metrics": {
+      "abstain0_correct": 1.0,
+      "abstain6_false": 0.0,
+      "brier_mean": 0.2789895935796654,
+      "confusion": [
+        [
+          285,
+          0,
+          0,
+          0,
+          38
+        ],
+        [
+          0,
+          180,
+          111,
+          18,
+          0
+        ],
+        [
+          0,
+          19,
+          297,
+          5,
+          3
+        ],
+        [
+          0,
+          7,
+          4,
+          323,
+          1
+        ],
+        [
+          125,
+          0,
+          1,
+          1,
+          182
+        ]
+      ],
+      "entropy_mean": 0.4129961217061748,
+      "joint_acc": 0.62375,
+      "max_confusion_offdiag": 0.4045307443365696,
+      "min_recall": 0.5825242718446602,
+      "n_samples": 1600,
+      "n_tasks": 800,
+      "nmse": 8.618554584034062,
+      "per_seed_acc": {
+        "971004": 0.78125,
+        "971005": 0.8025
+      },
+      "per_seed_min_acc": 0.78125,
+      "per_var_acc": 0.791875,
+      "recall": {
+        "bump": 0.5889967637540453,
+        "constant": 0.8823529411764706,
+        "cubic": 0.9641791044776119,
+        "linear": 0.5825242718446602,
+        "tanh": 0.9166666666666666
+      }
+    }
+  },
+  "run2_sha256": "24249e2410f941fff32b77838ebf9621de30c4b326b5bc81ba2634ba1d4ba058",
+  "schema": "causal-rsi-0858-independent-recompute-v1",
+  "scope": "fresh train/selection teacher-supervised C1 subgate only; no final or complete-C1/C2/RSI claim",
+  "selected_mechanism": null,
+  "spec_sha256": "fd25143fa5f1f09ce2cd8861cc9798f969d109d05d1b5558e19aadca5cb2166a",
+  "technical_status": "PASS",
+  "verdict": "C1_LEGAL_RECORD_AFFINE_SUBGATE_FAIL"
+}

@@ -1,0 +1,159 @@
+{
+  "schema": "causal-rsi-0574-prereg-review-v2",
+  "doc": "0574_v2",
+  "doc_sha256": "677551d3feadcb9c675d9f342f1708bc153b333a44b852bd89274b5e3cc82b54",
+  "doc_size_bytes": 17316,
+  "spec_axis": {
+    "n_checks": 12,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "S1_cand_p3_table_present",
+        "pass": true,
+        "detail": "frozen CAND-P3-A/B in doc"
+      },
+      {
+        "name": "S2_CAND-P3-A_a_unique_at_r3",
+        "pass": true,
+        "detail": "matches=['a']"
+      },
+      {
+        "name": "S2_CAND-P3-B_a_unique_at_r3",
+        "pass": true,
+        "detail": "matches=['a']"
+      },
+      {
+        "name": "S3_CAND-P3-A_construction_formula",
+        "pass": true,
+        "detail": "u=-1400/exp-7*200=-1400 k=-21600/exp-108*200=-21600 B=900/exp9*200/2=1800/2"
+      },
+      {
+        "name": "S3_CAND-P3-B_construction_formula",
+        "pass": true,
+        "detail": "u=-1470/exp-7*210=-1470 k=-22680/exp-108*210=-22680 B=945/exp9*210/2=1890/2"
+      },
+      {
+        "name": "S4_param_slot_isolation",
+        "pass": true,
+        "detail": "overlap=set() cand_slots=[('P3', 200), ('P3', 210)]"
+      },
+      {
+        "name": "S5_o4_six_families_preserved",
+        "pass": true,
+        "detail": "all six O4 family tags present=True"
+      },
+      {
+        "name": "S6_verdict_tree_present",
+        "pass": true,
+        "detail": "verdict leaves in doc"
+      },
+      {
+        "name": "S7_prediction_is_geometry",
+        "pass": true,
+        "detail": "prediction = GEOMETRY_SCOPED"
+      },
+      {
+        "name": "S8_feature_diagnosis_declared",
+        "pass": true,
+        "detail": "diagnosis field declared"
+      },
+      {
+        "name": "S9_no_driver_implemented",
+        "pass": true,
+        "detail": "driver_exists=False"
+      },
+      {
+        "name": "S10_no_test_implemented",
+        "pass": true,
+        "detail": "test_exists=False"
+      }
+    ]
+  },
+  "impl_axis": {
+    "n_checks": 10,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "I1_doc_exists",
+        "pass": true,
+        "detail": "size=17316 B sha=677551d3feadcb9c…"
+      },
+      {
+        "name": "I2_doc_contains_unit",
+        "pass": true,
+        "detail": "unit tag"
+      },
+      {
+        "name": "I3_doc_contains_qcoord",
+        "pass": true,
+        "detail": "纲领坐标"
+      },
+      {
+        "name": "I4_no_src_drift",
+        "pass": true,
+        "detail": "zero src/tests change this unit (whitelist)"
+      },
+      {
+        "name": "I5_whitelist_declared",
+        "pass": true,
+        "detail": "whitelist"
+      },
+      {
+        "name": "I6_dual_review_required",
+        "pass": true,
+        "detail": "dual review gate"
+      },
+      {
+        "name": "I7_dual_run_required",
+        "pass": true,
+        "detail": "dual run byte-identical"
+      },
+      {
+        "name": "I8_independent_adjudicator",
+        "pass": true,
+        "detail": "independent adjudicator"
+      },
+      {
+        "name": "I9_budget_declared",
+        "pass": true,
+        "detail": "budget"
+      },
+      {
+        "name": "I10_no_backfill_declared",
+        "pass": true,
+        "detail": "no-backfill clause"
+      }
+    ]
+  },
+  "approved": true,
+  "independent_spec_derivation": {
+    "CAND-P3-A": {
+      "t": 200,
+      "u": -1400,
+      "k": -21600,
+      "B": 900,
+      "info": 3,
+      "matches_at_r3": [
+        "a"
+      ],
+      "truth_at_r3": "-21599",
+      "u_matches_construction": true,
+      "k_matches_construction": true,
+      "B_matches_construction": true
+    },
+    "CAND-P3-B": {
+      "t": 210,
+      "u": -1470,
+      "k": -22680,
+      "B": 945,
+      "info": 3,
+      "matches_at_r3": [
+        "a"
+      ],
+      "truth_at_r3": "-22679",
+      "u_matches_construction": true,
+      "k_matches_construction": true,
+      "B_matches_construction": true
+    }
+  }
+}

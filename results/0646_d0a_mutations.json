@@ -1,0 +1,27 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "mask_removed",
+   "target_output": "1 failed in 0.35s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "ridge_zero",
+   "target_output": "1 failed in 0.40s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "design_obs_broken",
+   "target_output": "1 failed in 0.37s"
+  }
+ ],
+ "original_sha256": "fcbb4cd61d4cad1a735782fbefe74b625b6ca7b76e4c2498ccf40859085293e1",
+ "restored_sha256": "fcbb4cd61d4cad1a735782fbefe74b625b6ca7b76e4c2498ccf40859085293e1",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "5 passed in 0.29s",
+ "schema": "causal-rsi-0646-d0a-mutations-v1"
+}

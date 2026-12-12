@@ -1,0 +1,69 @@
+{
+ "argmin_ratio": 1.0,
+ "n": 5,
+ "n_argmin": 5,
+ "rows": [
+  {
+   "best": 3,
+   "chosen": 3,
+   "is_argmin": true,
+   "name": "NEW-P7-30",
+   "sse_by_point": {
+    "3": "57153600",
+    "4": "740332800",
+    "5": "740332800",
+    "NONE": "740332800"
+   }
+  },
+  {
+   "best": 3,
+   "chosen": 3,
+   "is_argmin": true,
+   "name": "NEW-P7-32",
+   "sse_by_point": {
+    "3": "65028096",
+    "4": "842334208",
+    "5": "842334208",
+    "NONE": "842334208"
+   }
+  },
+  {
+   "best": 3,
+   "chosen": 3,
+   "is_argmin": true,
+   "name": "NEW-P8-33",
+   "sse_by_point": {
+    "3": "69155856",
+    "4": "895802688",
+    "5": "895802688",
+    "NONE": "895802688"
+   }
+  },
+  {
+   "best": 3,
+   "chosen": 3,
+   "is_argmin": true,
+   "name": "NEW-PN2-15",
+   "sse_by_point": {
+    "3": "2363994000",
+    "4": "2363994000",
+    "5": "2363994000",
+    "NONE": "2363994000"
+   }
+  },
+  {
+   "best": 3,
+   "chosen": 3,
+   "is_argmin": true,
+   "name": "NEW-PN2-17",
+   "sse_by_point": {
+    "3": "3036418960",
+    "4": "3036418960",
+    "5": "3036418960",
+    "NONE": "3036418960"
+   }
+  }
+ ],
+ "schema": "causal-rsi-0719-transfer-attribution-v1",
+ "verdict": "G5_TRANSFER_CAPABILITY_IDENTIFIED"
+}

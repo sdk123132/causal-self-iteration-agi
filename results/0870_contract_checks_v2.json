@@ -1,0 +1,272 @@
+{
+  "A3_prior": {
+    "draws": 4600,
+    "evidence_invariant": true,
+    "first_sample": [
+      [
+        "prior_0",
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 371
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -16
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 8
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        }
+      ],
+      [
+        "prior_1",
+        {
+          "args": [
+            {
+              "type": "lit",
+              "value": 369
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "name": "r",
+                  "type": "var"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            }
+          ],
+          "op": "mul",
+          "type": "op"
+        }
+      ],
+      [
+        "prior_2",
+        {
+          "args": [
+            {
+              "type": "lit",
+              "value": -940
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "name": "r",
+                  "type": "var"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            }
+          ],
+          "op": "mul",
+          "type": "op"
+        }
+      ]
+    ],
+    "max_uniform_deviation": 0.0054347826086956555,
+    "seed": 10352510110141339708,
+    "status": "PASS",
+    "uniform_tolerance": 0.02
+  },
+  "T3_perturbation": {
+    "family_label_perturbed": true,
+    "interpretation": "族标签指 manifest 的 family 元数据字段；task_id 作为 §4.3 采样种子常量保持不变",
+    "score_original": [
+      6,
+      7
+    ],
+    "score_perturbed": [
+      101,
+      103
+    ],
+    "status": "PASS",
+    "test_sampling_invariant": true,
+    "training_pairs_weights_invariant": true
+  },
+  "T4_T4b": {
+    "T4_bad_candidate_passed_counts": {
+      "non_target": 0,
+      "over_budget": 0,
+      "two_point_fake": 0
+    },
+    "T4_each_class_rejected": true,
+    "T4b_ok": true,
+    "T4b_true_structure_pass": {
+      "Q3-F1-T1": true,
+      "Q3-F1-T2": true,
+      "Q3-F2-T1": true,
+      "Q3-F2-T2": true,
+      "Q3-F3-T1": true,
+      "Q3-F3-T2": true,
+      "Q3-F4-T1": true,
+      "Q3-F4-T2": true,
+      "Q3-F5-T1": true,
+      "Q3-F5-T2": true,
+      "Q3-F6-T1": true,
+      "Q3-F6-T2": true
+    },
+    "status": "PASS"
+  },
+  "T7_disjoint": {
+    "by_split": {
+      "dev": {
+        "hash_overlap": 0,
+        "lead_abs_excluded_hit": [],
+        "n": 300,
+        "spec_overlap": 0,
+        "unique_specs": 300
+      },
+      "train": {
+        "hash_overlap": 0,
+        "lead_abs_excluded_hit": [],
+        "n": 4000,
+        "spec_overlap": 0,
+        "unique_specs": 3927
+      }
+    },
+    "excluded_lead_abs": [
+      367,
+      373,
+      379,
+      383,
+      389,
+      397
+    ],
+    "status": "PASS",
+    "v1_correction": "v1 误把训练内规格重复当违规；v2 仅按 §5 三类禁止相交判定，重复数如实登记"
+  },
+  "implementation": {
+    "contract_sha256": "e5a762430bddced976aa8b6465ef61f819a6689ed8ac74a7ce2941ee3ac178b3",
+    "nn_propose_sha256": "62f905529b7ddba58f10636f2901b805ba58c0f5317491389d29c24fe6227ae1"
+  },
+  "schema": "causal-rsi-0870-contract-checks-v1",
+  "static_leak": {
+    "banned_identifiers": [],
+    "features_signature": [
+      "evidence",
+      "mode"
+    ],
+    "features_signature_ok": true,
+    "network_imports": {
+      "nn_propose": [],
+      "trainer": []
+    },
+    "no_score_family_truth_identifiers": true,
+    "status": "PASS",
+    "v1_correction": "v1 用全文字符串匹配，把 docstring 的 SCORE 误判为代码引用；v2 改为 AST 标识符检查"
+  },
+  "status": "CONTRACT_PASS",
+  "unit": "0870"
+}

@@ -1,0 +1,667 @@
+{
+  "band_eval": {
+    "band_pct": [
+      1.0,
+      20.0
+    ],
+    "per_family_below_band": [
+      "N13-T-3"
+    ],
+    "per_family_min_family": "N13-T-3",
+    "per_family_min_ratio_pct": 0.8696,
+    "union_in_band": true
+  },
+  "bootstrap_d2": {
+    "B": 10000,
+    "delta_mean": 2.06,
+    "p_d2_holds": 0.1667,
+    "seeds": 150
+  },
+  "denominator_pool_outside_generatable": 230,
+  "frozen_inputs": {
+    "path": "results/1013_osp_frozen_inputs_v4.json",
+    "sha256": "67c92aefc7b3f05963c6d514bad6cff9a468821b2729db0e5db66c65be8062e3"
+  },
+  "gate_kill_counts": {
+    "consequence": "四关中仅 G2 具判别力；U_arm 实为「池外 ∧ G1 ∧ G2」的去重结构数",
+    "g1_singular_total": 18,
+    "g3_killed_total": 0,
+    "g4": "构造性恒真（同输入二次求值哈希逐字相等）",
+    "h3_killed_total": 0
+  },
+  "hard_gate": {
+    "p_d2": 0.1667,
+    "p_not_d1_registered": 0.0,
+    "per_family_below_band_registered": [
+      "N13-T-3"
+    ],
+    "rule": "① 并集比例落在 1%–20% 示例区间；② 判别性判据 D2 的通过概率既非 0 也非 1；③ 各叶可达性逐条登记",
+    "union_ratio_pct": 7.3913,
+    "verdict": "DISCRIMINATION_GATE_PASS"
+  },
+  "leaf_reachability": {
+    "leaf1_apparatus_fail": "控制叶（装置层失败），不依赖采样",
+    "leaf2_d1_and_d2": {
+      "p": 0.1667,
+      "reachable": true
+    },
+    "leaf3_d1_and_not_d2": {
+      "p": 0.8333,
+      "reachable": true
+    },
+    "leaf4_not_d1": {
+      "note": "近不可达：九族可达集交集为 (4,3,2,1)；实测 300 种子 P(D1)=1.0",
+      "p": 0.0,
+      "reachable": false
+    }
+  },
+  "mc": {
+    "c2": {
+      "max": 9,
+      "mean": 5.48,
+      "min": 2
+    },
+    "delta_osp_minus_c2": {
+      "max": 8,
+      "mean": 2.21,
+      "min": -4,
+      "p_gt_0": 0.8167
+    },
+    "osp": {
+      "max": 13,
+      "mean": 7.69,
+      "min": 4
+    },
+    "p_d1": 1.0,
+    "p_not_d1": 0.0,
+    "rejection_attempts_mean": {
+      "c2": 400.0,
+      "osp": 744.92
+    },
+    "rejection_overflow_templates": {
+      "c2": 0,
+      "osp": 0
+    }
+  },
+  "per_family": {
+    "N13-T-0": {
+      "g1_singular": 2,
+      "g1g2_count": 9,
+      "g3_killed": 0,
+      "h3_killed": 0,
+      "pool_best_sse": 150,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 25,
+      "reachable_count": 9,
+      "reachable_ratio_pct": 3.913,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          5,
+          3,
+          2
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ],
+        [
+          8,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-1": {
+      "g1_singular": 2,
+      "g1g2_count": 4,
+      "g3_killed": 0,
+      "h3_killed": 0,
+      "pool_best_sse": 542,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 25,
+      "reachable_count": 4,
+      "reachable_ratio_pct": 1.7391,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3,
+          0
+        ],
+        [
+          7,
+          4,
+          3,
+          0
+        ],
+        [
+          8,
+          7,
+          4,
+          3
+        ]
+      ]
+    },
+    "N13-T-2": {
+      "g1_singular": 2,
+      "g1g2_count": 8,
+      "g3_killed": 0,
+      "h3_killed": 0,
+      "pool_best_sse": 1260,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 25,
+      "reachable_count": 8,
+      "reachable_ratio_pct": 3.4783,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          1,
+          0
+        ],
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          4,
+          3,
+          2
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ],
+        [
+          8,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-3": {
+      "g1_singular": 2,
+      "g1g2_count": 2,
+      "g3_killed": 0,
+      "h3_killed": 0,
+      "pool_best_sse": 543,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 25,
+      "reachable_count": 2,
+      "reachable_ratio_pct": 0.8696,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    "N13-T-4": {
+      "g1_singular": 2,
+      "g1g2_count": 7,
+      "g3_killed": 0,
+      "h3_killed": 0,
+      "pool_best_sse": 751,
+      "pool_best_structure": [
+        4,
+        3
+      ],
+      "pool_fittable": 25,
+      "reachable_count": 7,
+      "reachable_ratio_pct": 3.0435,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          6,
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          5,
+          3,
+          1
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ],
+        [
+          8,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-5": {
+      "g1_singular": 2,
+      "g1g2_count": 5,
+      "g3_killed": 0,
+      "h3_killed": 0,
+      "pool_best_sse": 1542,
+      "pool_best_structure": [
+        4,
+        3
+      ],
+      "pool_fittable": 25,
+      "reachable_count": 5,
+      "reachable_ratio_pct": 2.1739,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    "N13-T-6": {
+      "g1_singular": 2,
+      "g1g2_count": 7,
+      "g3_killed": 0,
+      "h3_killed": 0,
+      "pool_best_sse": 1110,
+      "pool_best_structure": [
+        4,
+        3
+      ],
+      "pool_fittable": 25,
+      "reachable_count": 7,
+      "reachable_ratio_pct": 3.0435,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3,
+          0
+        ],
+        [
+          6,
+          5,
+          4,
+          3
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-7": {
+      "g1_singular": 2,
+      "g1g2_count": 7,
+      "g3_killed": 0,
+      "h3_killed": 0,
+      "pool_best_sse": 958,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 25,
+      "reachable_count": 7,
+      "reachable_ratio_pct": 3.0435,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          6,
+          5,
+          4,
+          3
+        ],
+        [
+          7,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "N13-T-8": {
+      "g1_singular": 2,
+      "g1g2_count": 5,
+      "g3_killed": 0,
+      "h3_killed": 0,
+      "pool_best_sse": 776,
+      "pool_best_structure": [
+        4,
+        3,
+        0
+      ],
+      "pool_fittable": 25,
+      "reachable_count": 5,
+      "reachable_ratio_pct": 2.1739,
+      "reachable_structures": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          5,
+          4,
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "protocol_used": {
+    "arm_seed_rule": "seed_arm = base_seed*10 + arm_offset",
+    "bootstrap_B": 10000,
+    "bootstrap_ci": "np.percentile(delta_star, [2.5, 97.5])",
+    "bootstrap_rng": "两臂独立：default_rng(base*10+0) / default_rng(base*10+2)",
+    "d2_seeds": 150,
+    "mc_seeds": 300,
+    "pool_fittable_includes_zero": true,
+    "precheck_mc_base_seed": 931001,
+    "reject_cap": 64
+  },
+  "schema": "a_1013_osp_discrimination_precheck_v4",
+  "union_reachable_count": 17,
+  "union_reachable_ratio_pct": 7.3913,
+  "union_reachable_structures": [
+    [
+      4,
+      3,
+      1
+    ],
+    [
+      4,
+      3,
+      1,
+      0
+    ],
+    [
+      4,
+      3,
+      2
+    ],
+    [
+      4,
+      3,
+      2,
+      0
+    ],
+    [
+      4,
+      3,
+      2,
+      1
+    ],
+    [
+      5,
+      2,
+      1,
+      0
+    ],
+    [
+      5,
+      4,
+      3
+    ],
+    [
+      5,
+      4,
+      3,
+      0
+    ],
+    [
+      5,
+      4,
+      3,
+      2
+    ],
+    [
+      6,
+      4,
+      3,
+      2
+    ],
+    [
+      6,
+      5,
+      3,
+      1
+    ],
+    [
+      6,
+      5,
+      3,
+      2
+    ],
+    [
+      6,
+      5,
+      4,
+      3
+    ],
+    [
+      7,
+      4,
+      3,
+      0
+    ],
+    [
+      7,
+      4,
+      3,
+      2
+    ],
+    [
+      8,
+      4,
+      3,
+      2
+    ],
+    [
+      8,
+      7,
+      4,
+      3
+    ]
+  ],
+  "unit": "1013 A-OSP P0 判别力探针重设计（C-37）"
+}

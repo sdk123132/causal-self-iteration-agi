@@ -1,0 +1,62 @@
+{
+  "schema": "causal-rsi-0582-adjudication-v1",
+  "doc": "0582",
+  "run1_sha256": "dcab81825284b752f3674826906b23fc3e20b07dfe37d106a3e738ef1ae6d742",
+  "run2_sha256": "dcab81825284b752f3674826906b23fc3e20b07dfe37d106a3e738ef1ae6d742",
+  "n_witnesses": 10,
+  "n_pass": 10,
+  "n_fail": 0,
+  "all_pass": true,
+  "witnesses": [
+    {
+      "name": "W1_byte_identical",
+      "pass": true,
+      "detail": "sha1=dcab81825284b752… sha2=dcab81825284b752…"
+    },
+    {
+      "name": "W2_N100_hit8",
+      "pass": true,
+      "detail": "N-100 hit_count=8"
+    },
+    {
+      "name": "W3_N200_hit6",
+      "pass": true,
+      "detail": "N-200 hit_count=6"
+    },
+    {
+      "name": "W4_other_six_hit6",
+      "pass": true,
+      "detail": "others={'N-050': 6, 'N-075': 6, 'N-090': 6, 'N-110': 6, 'N-125': 6, 'N-150': 6}"
+    },
+    {
+      "name": "W5_N100_signature_q",
+      "pass": true,
+      "detail": "N-P6-6=['q'] N-P6-8=['q']"
+    },
+    {
+      "name": "W6_other_signature_empty",
+      "pass": true,
+      "detail": "signature_match all [] for non-N-100 arms"
+    },
+    {
+      "name": "W7_g1_lt_g0",
+      "pass": true,
+      "detail": "G1 < G0_frozen for all 8 arms"
+    },
+    {
+      "name": "W8_B_m_scaled",
+      "pass": true,
+      "detail": "P6 B = m*B_orig per arm"
+    },
+    {
+      "name": "W9_verdict_isolated_point",
+      "pass": true,
+      "detail": "verdict=CONSTRUCTION_BOUNDARY_ISOLATED_POINT_SCOPED"
+    },
+    {
+      "name": "W10_other_six_preserved",
+      "pass": true,
+      "detail": "other six families B unchanged"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+ "contract": {
+  "bytes": 35195,
+  "path": "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "b8c2b3fecf1d140f219bc335e4fb83a3a00c379fd48e883c44e63ad70eaf0466"
+ },
+ "creation_order": [
+  "contract_final",
+  "preseal_green",
+  "contract_seal_xb",
+  "implementation_manifest_xb",
+  "static_preflight_xb",
+  "full_contract_and_mutation",
+  "independent_review"
+ ],
+ "driver": {
+  "bytes": 72073,
+  "path": "logs/automation/m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "d4434d90af4ae3e72d92010a4e8d4a5502c3813d0f193d846ffff8db61bd346b"
+ },
+ "formal_outputs_absent": true,
+ "implementation_manifest_absent": true,
+ "prereg_doc_sha256": "a214214f603598b295b82f57ca02123bcde55490039660f526542459f8cbfdd2",
+ "prereg_manifest_sha256": "1f56eac3eb89e88f70cff2353004f89abf96b8bc81daec9034ffdec15d98d051",
+ "preseal_command": [
+  "C:/Users/MR/anaconda3/python.exe",
+  "-m",
+  "pytest",
+  "-p",
+  "no:cacheprovider",
+  "-q",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r1_derived_driver_exists",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r2_baseline_and_only_allowed_ast_changes",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r3_writer_and_verifier_agree",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r4_old_run1_is_only_a_read_only_byte_witness",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r5_surrounding_whitespace_rejected",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r6_exact_single_lf_required",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r7_noncanonical_serialization_rejected",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r8_strict_json_rejected_with_specific_reason",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r9_raw_and_object_are_bound_even_for_unchecked_field",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r10_independent_recompute_rejects_canonical_tampering",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r11_verify_run_never_calls_preflight",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r12a_zero_dynamic",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r12c_lock_binding",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_o1_preseal_contract_is_finalizable"
+ ],
+ "preseal_exit_code": 0,
+ "preseal_failed_cases": 0,
+ "preseal_log": {
+  "bytes": 102,
+  "path": "logs/automation/m7_4i_80_ordered_preseal_green.log",
+  "sha256": "94828eff69b0748fd0a60ee6d47a8b1e8ad3f43291612401c7f2120275d77a6c"
+ },
+ "preseal_node_ids": [
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r1_derived_driver_exists",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r2_baseline_and_only_allowed_ast_changes",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r3_writer_and_verifier_agree",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r4_old_run1_is_only_a_read_only_byte_witness",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r5_surrounding_whitespace_rejected",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r6_exact_single_lf_required",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r7_noncanonical_serialization_rejected",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r8_strict_json_rejected_with_specific_reason",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r9_raw_and_object_are_bound_even_for_unchecked_field",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r10_independent_recompute_rejects_canonical_tampering",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r11_verify_run_never_calls_preflight",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r12a_zero_dynamic",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r12c_lock_binding",
+  "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_o1_preseal_contract_is_finalizable"
+ ],
+ "preseal_passed_cases": 35,
+ "red_missing_exit_code": 2,
+ "red_missing_log": {
+  "bytes": 937,
+  "path": "logs/automation/m7_4i_80_ordered_red_missing.log",
+  "sha256": "a2f1790e2f751e46366e10b9aeef738c18f79fa01c24d2cdcf81bee5519424b4"
+ },
+ "schema": "causal-rsi-0462-ordered-contract-seal-v1",
+ "static_preflight_absent": true
+}

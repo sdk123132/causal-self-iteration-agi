@@ -1,0 +1,183 @@
+{
+ "allowed_constant_updates": [
+  "FORMAL_MANIFEST_PATH",
+  "FORMAL_MANIFEST_SHA256",
+  "FORMAL_CONTRACT_PATH",
+  "FORMAL_EXECUTION_PREFLIGHT_PATH",
+  "FORMAL_REVIEW_PATH",
+  "FORMAL_STATIC_PREFLIGHT_PATH",
+  "ARTIFACT_PREFIX"
+ ],
+ "ast_diff": {
+  "changed_nodes": "18 exact str Constant replacements and seven top-level constant values only",
+  "classes_zero_diff_after_allowed_changes": true,
+  "functions_zero_diff_after_allowed_changes": true
+ },
+ "baseline_contract": {
+  "bytes": 28571,
+  "path": "logs/automation/test_m7_4i_78_newline_lockfix_adaptive_committee.py",
+  "sha256": "e4116c53f3e33dbcd74196059c83f6a39ff1efed0dcc5143ea836c68db571f60"
+ },
+ "baseline_driver": {
+  "bytes": 72073,
+  "path": "logs/automation/m7_4i_78_newline_lockfix_adaptive_committee.py",
+  "sha256": "2385ba127a43c9bff83d833369daa11fb44ada53a9df3bd5cde10538bff54cb8"
+ },
+ "contract": {
+  "bytes": 35195,
+  "path": "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "b8c2b3fecf1d140f219bc335e4fb83a3a00c379fd48e883c44e63ad70eaf0466"
+ },
+ "contract_seal_sha256": "ebe317301769b705a0414a4e2a51048951dfa22df372630bf3dc2b41ba0bf8c2",
+ "driver": {
+  "bytes": 72073,
+  "path": "logs/automation/m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "d4434d90af4ae3e72d92010a4e8d4a5502c3813d0f193d846ffff8db61bd346b"
+ },
+ "expected_boolean_keys": [
+  "N1_all_typed_int",
+  "N1_coefficients",
+  "N1_corrected_score",
+  "N1_correction_ledger",
+  "N1_four_gates_static",
+  "N1_query",
+  "N1_single_gap",
+  "N2_all_typed_int",
+  "N2_coefficients",
+  "N2_corrected_score",
+  "N2_correction_ledger",
+  "N2_four_gates_static",
+  "N2_query",
+  "N2_single_gap",
+  "N3_all_typed_int",
+  "N3_coefficients",
+  "N3_corrected_score",
+  "N3_correction_ledger",
+  "N3_four_gates_static",
+  "N3_query",
+  "N3_single_gap",
+  "N4_all_typed_int",
+  "N4_coefficients",
+  "N4_corrected_score",
+  "N4_correction_ledger",
+  "N4_four_gates_static",
+  "N4_query",
+  "N4_single_gap",
+  "all",
+  "config",
+  "correction_doc_hash",
+  "correction_ledger_contract",
+  "correction_ledger_hash",
+  "current_prereg_hash",
+  "default_binding",
+  "failure_artifact_aggregate",
+  "failure_artifact_bytes",
+  "failure_artifact_count",
+  "failure_doc_hash",
+  "failure_has_no_ledger_or_replay",
+  "failure_verdict_preserved",
+  "formal_0454_doc_hash",
+  "formal_0454_manifest_hash",
+  "formal_entrypoints_enabled",
+  "formal_lock_binding",
+  "formal_prefix_exclusive",
+  "formal_run_payload_no_run_index",
+  "frozen_0447_artifacts",
+  "frozen_0449_contract",
+  "frozen_0449_driver",
+  "frozen_0453_contract_hash",
+  "frozen_0453_driver_hash",
+  "frozen_0453_preflight_hash",
+  "frozen_algorithm_ast",
+  "frozen_constants",
+  "frozen_function_set",
+  "manifest_hash",
+  "manifest_src_inventory",
+  "pool_wiring_source",
+  "prereg_hash",
+  "query_grid",
+  "recorder_ast",
+  "source_hashes",
+  "stop_absent",
+  "trust_roots"
+ ],
+ "forbidden_dynamic_calls": 0,
+ "formal_outputs_allowed": false,
+ "literal_replacements_applied": [
+  {
+   "new": "results/0462_adaptive_ordered_preregistration_manifest_v4.json",
+   "old": "results/0460_adaptive_lockfix_preregistration_manifest_v3.json"
+  },
+  {
+   "new": "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py",
+   "old": "logs/automation/test_m7_4i_78_newline_lockfix_adaptive_committee.py"
+  },
+  {
+   "new": "results/0462_adaptive_ordered_preflight_execution.json",
+   "old": "results/0460_adaptive_lockfix_preflight_execution.json"
+  },
+  {
+   "new": "results/0462_adaptive_ordered_review.json",
+   "old": "results/0460_adaptive_lockfix_review.json"
+  },
+  {
+   "new": "results/0462_adaptive_ordered_preflight_static.json",
+   "old": "results/0460_adaptive_lockfix_preflight_static.json"
+  },
+  {
+   "new": "0462_adaptive_ordered",
+   "old": "0460_adaptive_lockfix"
+  },
+  {
+   "new": "logs/automation/m7_4i_80_ordered_lockfix_adaptive_committee.py",
+   "old": "logs/automation/m7_4i_78_newline_lockfix_adaptive_committee.py"
+  },
+  {
+   "new": "0462_adaptive_ordered_preflight_execution.json",
+   "old": "0460_adaptive_lockfix_preflight_execution.json"
+  },
+  {
+   "new": "0462_adaptive_ordered_preflight_static.json",
+   "old": "0460_adaptive_lockfix_preflight_static.json"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-preregistration-manifest-v1",
+   "old": "causal-rsi-0460-lockfix-preregistration-manifest-v1"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-preflight-v1",
+   "old": "causal-rsi-0460-lockfix-preflight-v1"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-run-v1",
+   "old": "causal-rsi-0460-lockfix-run-v1"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-review-v1",
+   "old": "causal-rsi-0460-lockfix-review-v1"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-adjudication-v1",
+   "old": "causal-rsi-0460-lockfix-adjudication-v1"
+  },
+  {
+   "new": "缺少 M760_LOCK_TOKEN",
+   "old": "缺少 M758_LOCK_TOKEN"
+  },
+  {
+   "new": "os.environ.get('M760_LOCK_TOKEN')",
+   "old": "os.environ.get('M758_LOCK_TOKEN')"
+  },
+  {
+   "new": "os.environ.get(\"M760_LOCK_TOKEN\")",
+   "old": "os.environ.get(\"M758_LOCK_TOKEN\")"
+  },
+  {
+   "new": "M760_LOCK_TOKEN",
+   "old": "M758_LOCK_TOKEN"
+  }
+ ],
+ "prereg_doc_sha256": "a214214f603598b295b82f57ca02123bcde55490039660f526542459f8cbfdd2",
+ "prereg_manifest_sha256": "1f56eac3eb89e88f70cff2353004f89abf96b8bc81daec9034ffdec15d98d051",
+ "schema": "causal-rsi-0462-ordered-implementation-manifest-v1"
+}

@@ -1,0 +1,244 @@
+{
+  "schema": "causal-rsi-0578-adjudication-v1",
+  "n_checks": 29,
+  "n_failed": 0,
+  "checks": [
+    {
+      "name": "byte_identical_run1_run2",
+      "pass": true,
+      "detail": "sha1=c9810a82547ce4ef sha2=c9810a82547ce4ef"
+    },
+    {
+      "name": "BRK-O1_g0_frozen_match",
+      "pass": true,
+      "detail": "driver=66577915254406/529 spec=66577915254406/529"
+    },
+    {
+      "name": "BRK-O1_final_sse_match",
+      "pass": true,
+      "detail": "driver=4295824361938/529 spec=4295824361938/529"
+    },
+    {
+      "name": "BRK-O1_hit_count_match",
+      "pass": true,
+      "detail": "driver=6 spec=6"
+    },
+    {
+      "name": "BRK-O1_picks_match",
+      "pass": true,
+      "detail": "driver={'BRK-O1-A': 5, 'BRK-O1-B': 4, 'O-P4-23': 4, 'O-P4-25': 4, 'O-P5-80': 5, 'O-P5-90': 5, 'O-P6-6': 3, 'O-P6-8': 3} spec={'BRK-O1-A': 5, 'BRK-O1-B': 4, 'O-P4-23': 4, 'O-P4-25': 4, 'O-P5-80': 5, 'O-P5-90': 5, 'O-P6-6': 3, 'O-P6-8': 3}"
+    },
+    {
+      "name": "BRK-O1_g1_lt_g0_frozen",
+      "pass": true,
+      "detail": "G1=4908517341906/529 G0_frozen=66577915254406/529"
+    },
+    {
+      "name": "BRK-O2_g0_frozen_match",
+      "pass": true,
+      "detail": "driver=102510766571062/529 spec=102510766571062/529"
+    },
+    {
+      "name": "BRK-O2_final_sse_match",
+      "pass": true,
+      "detail": "driver=7429691954962/529 spec=7429691954962/529"
+    },
+    {
+      "name": "BRK-O2_hit_count_match",
+      "pass": true,
+      "detail": "driver=6 spec=6"
+    },
+    {
+      "name": "BRK-O2_picks_match",
+      "pass": true,
+      "detail": "driver={'BRK-O2-A': 5, 'BRK-O2-B': 4, 'O2-P4-31': 4, 'O2-P4-33': 4, 'O2-P5-100': 5, 'O2-P5-110': 5, 'O2-P6-10': 3, 'O2-P6-12': 3} spec={'BRK-O2-A': 5, 'BRK-O2-B': 4, 'O2-P4-31': 4, 'O2-P4-33': 4, 'O2-P5-100': 5, 'O2-P5-110': 5, 'O2-P6-10': 3, 'O2-P6-12': 3}"
+    },
+    {
+      "name": "BRK-O2_g1_lt_g0_frozen",
+      "pass": true,
+      "detail": "G1=8518098028562/529 G0_frozen=102510766571062/529"
+    },
+    {
+      "name": "BRK-O3_g0_frozen_match",
+      "pass": true,
+      "detail": "driver=174977487944862/529 spec=174977487944862/529"
+    },
+    {
+      "name": "BRK-O3_final_sse_match",
+      "pass": true,
+      "detail": "driver=16828496942042/529 spec=16828496942042/529"
+    },
+    {
+      "name": "BRK-O3_hit_count_match",
+      "pass": true,
+      "detail": "driver=6 spec=6"
+    },
+    {
+      "name": "BRK-O3_picks_match",
+      "pass": true,
+      "detail": "driver={'BRK-O3-A': 5, 'BRK-O3-B': 4, 'O3-P4-41': 4, 'O3-P4-43': 4, 'O3-P5-130': 5, 'O3-P5-140': 5, 'O3-P6-20': 3, 'O3-P6-22': 3} spec={'BRK-O3-A': 5, 'BRK-O3-B': 4, 'O3-P4-41': 4, 'O3-P4-43': 4, 'O3-P5-130': 5, 'O3-P5-140': 5, 'O3-P6-20': 3, 'O3-P6-22': 3}"
+    },
+    {
+      "name": "BRK-O3_g1_lt_g0_frozen",
+      "pass": true,
+      "detail": "G1=19740727682362/529 G0_frozen=174977487944862/529"
+    },
+    {
+      "name": "brko1_hit_6",
+      "pass": true,
+      "detail": "BRK-O1 hits=6"
+    },
+    {
+      "name": "brko2_hit_6",
+      "pass": true,
+      "detail": "BRK-O2 hits=6"
+    },
+    {
+      "name": "brko3_hit_6",
+      "pass": true,
+      "detail": "BRK-O3 hits=6"
+    },
+    {
+      "name": "BRK-O1-A_a_not_match",
+      "pass": true,
+      "detail": "matches=[]"
+    },
+    {
+      "name": "BRK-O1-B_a_not_match",
+      "pass": true,
+      "detail": "matches=[]"
+    },
+    {
+      "name": "BRK-O2-A_a_not_match",
+      "pass": true,
+      "detail": "matches=[]"
+    },
+    {
+      "name": "BRK-O2-B_a_not_match",
+      "pass": true,
+      "detail": "matches=[]"
+    },
+    {
+      "name": "BRK-O3-A_a_not_match",
+      "pass": true,
+      "detail": "matches=[]"
+    },
+    {
+      "name": "BRK-O3-B_a_not_match",
+      "pass": true,
+      "detail": "matches=[]"
+    },
+    {
+      "name": "o1_regression_ok",
+      "pass": true,
+      "detail": "observed=8"
+    },
+    {
+      "name": "o2_regression_ok",
+      "pass": true,
+      "detail": "observed=8"
+    },
+    {
+      "name": "o3_regression_ok",
+      "pass": true,
+      "detail": "observed=8"
+    },
+    {
+      "name": "verdict_is_necessary_universal",
+      "pass": true,
+      "detail": "verdict=P3_CONSTRUCTION_NECESSARY_UNIVERSAL_SCOPED"
+    }
+  ],
+  "independent_rederivation": {
+    "BRK-O1": {
+      "g0_frozen_sse": "66577915254406/529",
+      "final_sse": "4295824361938/529",
+      "hit_count": 6,
+      "picks": {
+        "BRK-O1-A": 5,
+        "BRK-O1-B": 4,
+        "O-P4-23": 4,
+        "O-P4-25": 4,
+        "O-P5-80": 5,
+        "O-P5-90": 5,
+        "O-P6-6": 3,
+        "O-P6-8": 3
+      },
+      "g1_sse": "4908517341906/529",
+      "a_match_at_r3": {
+        "BRK-O1-A": [],
+        "BRK-O1-B": [],
+        "O-P4-23": [],
+        "O-P4-25": [],
+        "O-P5-80": [],
+        "O-P5-90": [],
+        "O-P6-6": [
+          "q"
+        ],
+        "O-P6-8": [
+          "q"
+        ]
+      }
+    },
+    "BRK-O2": {
+      "g0_frozen_sse": "102510766571062/529",
+      "final_sse": "7429691954962/529",
+      "hit_count": 6,
+      "picks": {
+        "BRK-O2-A": 5,
+        "BRK-O2-B": 4,
+        "O2-P4-31": 4,
+        "O2-P4-33": 4,
+        "O2-P5-100": 5,
+        "O2-P5-110": 5,
+        "O2-P6-10": 3,
+        "O2-P6-12": 3
+      },
+      "g1_sse": "8518098028562/529",
+      "a_match_at_r3": {
+        "BRK-O2-A": [],
+        "BRK-O2-B": [],
+        "O2-P4-31": [],
+        "O2-P4-33": [],
+        "O2-P5-100": [],
+        "O2-P5-110": [],
+        "O2-P6-10": [
+          "q"
+        ],
+        "O2-P6-12": [
+          "q"
+        ]
+      }
+    },
+    "BRK-O3": {
+      "g0_frozen_sse": "174977487944862/529",
+      "final_sse": "16828496942042/529",
+      "hit_count": 6,
+      "picks": {
+        "BRK-O3-A": 5,
+        "BRK-O3-B": 4,
+        "O3-P4-41": 4,
+        "O3-P4-43": 4,
+        "O3-P5-130": 5,
+        "O3-P5-140": 5,
+        "O3-P6-20": 3,
+        "O3-P6-22": 3
+      },
+      "g1_sse": "19740727682362/529",
+      "a_match_at_r3": {
+        "BRK-O3-A": [],
+        "BRK-O3-B": [],
+        "O3-P4-41": [],
+        "O3-P4-43": [],
+        "O3-P5-130": [],
+        "O3-P5-140": [],
+        "O3-P6-20": [
+          "q"
+        ],
+        "O3-P6-22": [
+          "q"
+        ]
+      }
+    }
+  }
+}

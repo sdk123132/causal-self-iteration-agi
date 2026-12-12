@@ -1,0 +1,124 @@
+{
+  "ctrl_rows": [
+    {
+      "family": "O-P5X-2",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "family": "N-P5X-1",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "family": "N-P5X-2",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    }
+  ],
+  "g2_ctrl_root": {
+    "feature": 0,
+    "threshold": "3.6092871020061896e-05"
+  },
+  "loo_rows": [
+    {
+      "held_out": "O-P5X-2",
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "train": [
+        "N-P5X-1",
+        "N-P5X-2"
+      ]
+    },
+    {
+      "held_out": "N-P5X-1",
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "train": [
+        "O-P5X-2",
+        "N-P5X-2"
+      ]
+    },
+    {
+      "held_out": "N-P5X-2",
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "train": [
+        "O-P5X-2",
+        "N-P5X-1"
+      ]
+    }
+  ],
+  "pos_rows": [
+    {
+      "family": "C-P5-pos-1",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "family": "C-P5-pos-2",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    }
+  ],
+  "summary": {
+    "ctrl_misses": 3,
+    "loo_hits": 3,
+    "pos_hits": 2,
+    "to1_hits": 6,
+    "to1_total": 6
+  },
+  "to1_rows": [
+    {
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "test": "N-P5X-1",
+      "train": "O-P5X-2"
+    },
+    {
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "test": "N-P5X-2",
+      "train": "O-P5X-2"
+    },
+    {
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "test": "O-P5X-2",
+      "train": "N-P5X-1"
+    },
+    {
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "test": "N-P5X-2",
+      "train": "N-P5X-1"
+    },
+    {
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "test": "O-P5X-2",
+      "train": "N-P5X-2"
+    },
+    {
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "test": "N-P5X-1",
+      "train": "N-P5X-2"
+    }
+  ],
+  "verdict": "EXTRAPOLATION_BOUNDARY_LEARNT_SCOPED"
+}

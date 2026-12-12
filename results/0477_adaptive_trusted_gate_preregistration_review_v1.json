@@ -1,0 +1,58 @@
+{
+ "approved": false,
+ "axis_results": {
+  "implementation": {
+   "approved": false,
+   "blocking": 2,
+   "non_blocking": 1
+  },
+  "specification": {
+   "approved": false,
+   "blocking": 2,
+   "non_blocking": 0
+  }
+ },
+ "blocking": 2,
+ "decision": "v1 preserved; revise to 28-field formal review, trusted formal-review root for 0479 artifacts, pre/post-call drift separation, read-only lock inspection.",
+ "doc": {
+  "bytes": 17592,
+  "path": "docs/0477_更正预注册_外置受信执行门与终态后复审协议_2026-11-29_v1.md",
+  "sha256": "bb698a83302d683ba58a99d3ab37533fa594dd5f3407c9f6a358f120680c6826"
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "findings": [
+  {
+   "id": "B1",
+   "issue": "Formal review did not bind gate/contract/static review; gate self hash lacked external expectation.",
+   "severity": "blocking"
+  },
+  {
+   "id": "B2",
+   "issue": "Post-call hash recheck cannot imply zero dynamic calls; direct CLI prohibition was not mechanically scoped.",
+   "severity": "blocking"
+  },
+  {
+   "id": "N1",
+   "issue": "Dry-run status --token heartbeat writes lock and transient temp file.",
+   "severity": "non_blocking"
+  }
+ ],
+ "formal_runs": 0,
+ "g5_started": false,
+ "manifest": {
+  "bytes": 14663,
+  "path": "results/0477_adaptive_trusted_gate_preregistration_manifest.json",
+  "sha256": "18e57efeed07edc2efa2ebc7f5ee5a8277c21dafc2f2149cdc9eefce06583bba"
+ },
+ "non_blocking": 1,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "revision": "v1",
+ "schema": "causal-rsi-0477-trusted-gate-preregistration-review-v1",
+ "self_modify_once_calls": 0,
+ "verdict": "PREREG_REVIEW_BLOCKED"
+}

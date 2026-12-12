@@ -1,0 +1,35 @@
+{
+  "G": {
+    "BASE_INTERP": 1.0,
+    "BASE_NN": 0.75,
+    "FB_NN": 1.0,
+    "FB_SCRAMBLE_NN": 0.4166666666666667,
+    "PRIOR": 0.25,
+    "SHARP_NN": 0.75,
+    "TOP3_NN": 1.0
+  },
+  "H": {
+    "BASE_INTERP": 12,
+    "BASE_NN": 9,
+    "FB_NN": 12,
+    "FB_SCRAMBLE_NN": 5,
+    "PRIOR": 3,
+    "SHARP_NN": 9,
+    "TOP3_NN": 12
+  },
+  "adj_sha256": "58c65156e518b7f5",
+  "adjudication_verdict": "FB_GAIN_SCOPED",
+  "checks": {
+    "T1_hashes": true,
+    "T1_same_start": true,
+    "T6_feedback_recompute": true,
+    "T7_recompute_match": true
+  },
+  "diff": [],
+  "diff_count": 0,
+  "feedback_queries_run1": 72,
+  "schema": "causal-rsi-0900-verify-v1",
+  "status": "CONFIRM",
+  "unit": "0900",
+  "verify_sha256_self": "951c1fe045bf8b1e"
+}

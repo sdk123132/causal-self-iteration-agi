@@ -1,0 +1,16 @@
+{
+  "doc": "0545",
+  "passed": true,
+  "witnesses": {
+    "byte_identical": true,
+    "g0_leaf3": true,
+    "g3_lt_g0": true,
+    "g1_lt_g0": true,
+    "driver_g0_match": true,
+    "driver_g3_match": true,
+    "verdict_match": true
+  },
+  "n_witnesses": 7,
+  "ext_g0": "75146551788508/529",
+  "ext_g3": "5968301462266/529"
+}

@@ -1,0 +1,49 @@
+{
+ "schema": "causal-rsi-0482-trusted-gate-candidate-manifest-v1",
+ "unit": "M7-4i.98",
+ "prereg_doc": {
+  "path": "docs/0480_更正预注册_外置受信门阻断闭合与静态复验协议_2026-11-29_v3.md",
+  "bytes": 23607,
+  "sha256": "b2d49d8c23dae8be028d638ec1c06ac8d3ad5e50d3ef69c4ec9997f3d7be3a27"
+ },
+ "prereg_manifest": {
+  "path": "results/0480_adaptive_trusted_gate_correction_manifest_v3.json",
+  "bytes": 47480,
+  "sha256": "e5118442eca70b6027edfdb3814e8cf766817e3f52515b91a273ff1ca29c7ecf"
+ },
+ "prereg_review": {
+  "path": "results/0480_adaptive_trusted_gate_correction_review.json",
+  "bytes": 1042,
+  "sha256": "85dbc29db49354a4b3d80b3540cd5b4dc8fd2d5fe980040d2444422e91bcbed3"
+ },
+ "gate": {
+  "path": "logs/automation/m7_4i_98_trusted_execution_gate.py",
+  "bytes": 48914,
+  "sha256": "e9ee157c7ef1306df741afdb0d3144c3d979605b5449ca8daba38a7be78a8ea8"
+ },
+ "contract": {
+  "path": "logs/automation/test_m7_4i_98_trusted_execution_gate.py",
+  "bytes": 39663,
+  "sha256": "7f81f5a92b84513d0a582c6f0d7cb76063a1320a0f154a879c611bef6ae2ab82"
+ },
+ "red_log": {
+  "path": "logs/automation/m7_4i_98_trusted_gate_red_missing.log",
+  "bytes": 1538,
+  "sha256": "773e3bb5c8aa4cb20362430d7d12f5081da4159fdabb6036fc0f1a089e08afb9"
+ },
+ "green_log": {
+  "path": "logs/automation/m7_4i_98_trusted_gate_green_final.log",
+  "bytes": 992,
+  "sha256": "ba853b94ff5a6077037358d310ed6d76ccdf1940ecf0410dc1f9eca151ad3d9a"
+ },
+ "contract_result": "55 passed, 1 skipped in 4.56s; S100 exit 0",
+ "resource_before": {
+  "available_physical_bytes": 9078636544,
+  "jobs_running": []
+ },
+ "dynamic_formal_calls": 0,
+ "self_modify_once_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "g5_started": false
+}

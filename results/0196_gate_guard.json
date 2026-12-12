@@ -1,0 +1,364 @@
+{
+ "caliber": "gate-guard probe on N family; no source change",
+ "rows": [
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_2",
+   "candidate_heldout_err": 1.0,
+   "delta": 1,
+   "gates": {
+    "P1_original": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P2_with_heldout": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P3_heldout_only": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P4_far": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   },
+   "seed": 257,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_4",
+   "candidate_heldout_err": 2,
+   "delta": 1,
+   "gates": {
+    "P1_original": {
+     "failures": [],
+     "passed": true
+    },
+    "P2_with_heldout": {
+     "failures": [],
+     "passed": true
+    },
+    "P3_heldout_only": {
+     "failures": [],
+     "passed": true
+    },
+    "P4_far": {
+     "failures": [],
+     "passed": true
+    }
+   },
+   "seed": 257,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_2",
+   "candidate_heldout_err": 2,
+   "delta": 2,
+   "gates": {
+    "P1_original": {
+     "failures": [],
+     "passed": true
+    },
+    "P2_with_heldout": {
+     "failures": [],
+     "passed": true
+    },
+    "P3_heldout_only": {
+     "failures": [],
+     "passed": true
+    },
+    "P4_far": {
+     "failures": [],
+     "passed": true
+    }
+   },
+   "seed": 257,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_4",
+   "candidate_heldout_err": 3,
+   "delta": 2,
+   "gates": {
+    "P1_original": {
+     "failures": [],
+     "passed": true
+    },
+    "P2_with_heldout": {
+     "failures": [],
+     "passed": true
+    },
+    "P3_heldout_only": {
+     "failures": [],
+     "passed": true
+    },
+    "P4_far": {
+     "failures": [],
+     "passed": true
+    }
+   },
+   "seed": 257,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_2",
+   "candidate_heldout_err": 3.0,
+   "delta": 3,
+   "gates": {
+    "P1_original": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P2_with_heldout": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P3_heldout_only": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P4_far": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   },
+   "seed": 257,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_4",
+   "candidate_heldout_err": 4,
+   "delta": 3,
+   "gates": {
+    "P1_original": {
+     "failures": [],
+     "passed": true
+    },
+    "P2_with_heldout": {
+     "failures": [],
+     "passed": true
+    },
+    "P3_heldout_only": {
+     "failures": [],
+     "passed": true
+    },
+    "P4_far": {
+     "failures": [
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    }
+   },
+   "seed": 257,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_2",
+   "candidate_heldout_err": 1.0,
+   "delta": 1,
+   "gates": {
+    "P1_original": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P2_with_heldout": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P3_heldout_only": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P4_far": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   },
+   "seed": 263,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_4",
+   "candidate_heldout_err": 2,
+   "delta": 1,
+   "gates": {
+    "P1_original": {
+     "failures": [],
+     "passed": true
+    },
+    "P2_with_heldout": {
+     "failures": [],
+     "passed": true
+    },
+    "P3_heldout_only": {
+     "failures": [],
+     "passed": true
+    },
+    "P4_far": {
+     "failures": [],
+     "passed": true
+    }
+   },
+   "seed": 263,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_2",
+   "candidate_heldout_err": 2,
+   "delta": 2,
+   "gates": {
+    "P1_original": {
+     "failures": [],
+     "passed": true
+    },
+    "P2_with_heldout": {
+     "failures": [],
+     "passed": true
+    },
+    "P3_heldout_only": {
+     "failures": [],
+     "passed": true
+    },
+    "P4_far": {
+     "failures": [],
+     "passed": true
+    }
+   },
+   "seed": 263,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_4",
+   "candidate_heldout_err": 3,
+   "delta": 2,
+   "gates": {
+    "P1_original": {
+     "failures": [],
+     "passed": true
+    },
+    "P2_with_heldout": {
+     "failures": [],
+     "passed": true
+    },
+    "P3_heldout_only": {
+     "failures": [],
+     "passed": true
+    },
+    "P4_far": {
+     "failures": [],
+     "passed": true
+    }
+   },
+   "seed": 263,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_2",
+   "candidate_heldout_err": 3.0,
+   "delta": 3,
+   "gates": {
+    "P1_original": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P2_with_heldout": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P3_heldout_only": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    },
+    "P4_far": {
+     "failures": [
+      "counterexample_not_explained"
+     ],
+     "passed": false
+    }
+   },
+   "seed": 263,
+   "worse_than_baseline": true
+  },
+  {
+   "baseline_heldout_err": 0,
+   "candidate": "decompose_at_4",
+   "candidate_heldout_err": 4,
+   "delta": 3,
+   "gates": {
+    "P1_original": {
+     "failures": [],
+     "passed": true
+    },
+    "P2_with_heldout": {
+     "failures": [],
+     "passed": true
+    },
+    "P3_heldout_only": {
+     "failures": [],
+     "passed": true
+    },
+    "P4_far": {
+     "failures": [
+      "no_new_probe_prediction"
+     ],
+     "passed": false
+    }
+   },
+   "seed": 263,
+   "worse_than_baseline": true
+  }
+ ],
+ "summary": {
+  "by_probe_set": {
+   "P1_original": 8,
+   "P2_with_heldout": 8,
+   "P3_heldout_only": 8,
+   "P4_far": 6
+  },
+  "candidates": 12,
+  "passed_all_probe_sets": 6,
+  "worse_than_baseline": 12
+ }
+}

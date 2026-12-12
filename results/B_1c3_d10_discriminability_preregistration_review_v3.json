@@ -1,0 +1,87 @@
+{
+  "schema": "causal-rsi-B-1c-3-d10-discriminability-prereg-review-v3",
+  "unit": "B-1c-3",
+  "version": 3,
+  "date": "2026-11-30",
+  "verdict": "PREREG_REVIEW_PASS",
+  "approved": true,
+  "implementation_approved": true,
+  "reviewers": 2,
+  "reviewer_axes": ["specification", "implementation"],
+  "blocking": 0,
+  "non_blocking": 0,
+  "doc": {
+    "path": "docs/B-1c-3_预注册更正_v3_A3失败域与空族聚合_2026-11-30.md",
+    "bytes": 2341,
+    "sha256": "f523499bf7010ef3854faf77075e9d2b85791397ac44573cd8fe0c079cab9035"
+  },
+  "manifest": {
+    "path": "results/B_1c3_d10_discriminability_preregistration_manifest_v3.json",
+    "bytes": 16002,
+    "sha256": "407370faf364067e043696bc695897cf57012a8441b4c0884d5b8d34b3acd79f"
+  },
+  "builder": {
+    "path": "logs/automation/b_1c3_build_preregistration_manifest.py",
+    "bytes": 24476,
+    "sha256": "e4492b79b69f4f55771c0a82fe65d2c58138cfbf17e580c95adeb9a06c717e7e"
+  },
+  "supersedes": {
+    "v1_manifest": "results/B_1c3_d10_discriminability_preregistration_manifest_v1.json",
+    "v2_manifest": "results/B_1c3_d10_discriminability_preregistration_manifest_v2.json",
+    "v1_review": "results/B_1c3_d10_discriminability_preregistration_review_v1.json",
+    "v2_review": "results/B_1c3_d10_discriminability_preregistration_review_v2.json",
+    "retained": true
+  },
+  "mechanical_verification": {
+    "builder_verify_passed": true,
+    "anchor_count": 19,
+    "future_paths_absent": 6,
+    "exact_score_arm_ast": true,
+    "score_probes_5_6": true,
+    "arm_residual_score_reconstructions": 12,
+    "atomic_fixtures": 3,
+    "aggregate_fixtures": 3,
+    "family_readbacks": 4,
+    "synthetic_cases": 4,
+    "empty_aggregate_returns_none": true,
+    "nonempty_local_reevaluations": 3,
+    "budget_zero": true,
+    "exclusive_xb_creation": true,
+    "byte_reproducible": true
+  },
+  "specification_findings": {
+    "blocking": 0,
+    "non_blocking": 0,
+    "reviewed": [
+      "actual global-L1 failure and undetected A3 negative control have distinct verdicts",
+      "empty local remainder withholds a verdict and cannot mimic NOT_IDENTIFIABLE",
+      "complete aggregate fixtures freeze scores, deltas, classes, members and prediction_match",
+      "R-family failures alone permit localized exclusion; global C/A/A3/setup failures forbid rescue",
+      "C-WORSE compares M1 with M0+ while preserving M0=M1 anti-equality",
+      "G4 negative-direction addendum is conditional on D10/global validity",
+      "scope remains apparatus meta-validation, not capability evidence"
+    ]
+  },
+  "implementation_findings": {
+    "blocking": 0,
+    "non_blocking": 0,
+    "reviewed": [
+      "whole-function AST equivalence and SCORE_PROBES=(5,6) reject scaling and post-processing",
+      "19 anchors and six future paths verified; v1/v2 and blocked reviews retained",
+      "all frozen arm residuals/scores and decomposition identities reconstruct exactly",
+      "all synthetic, aggregate, family-readback and nonempty local fixtures independently recompute",
+      "empty aggregate is an explicit negative control",
+      "zero budget/counters, exclusive xb creation and byte-reproducible --verify",
+      "no remaining vacuous pass path found"
+    ]
+  },
+  "counters": {
+    "implementation_artifacts_created": 0,
+    "pytest_runs": 0,
+    "dry_runs": 0,
+    "dynamic_calls": 0,
+    "formal_runs": 0,
+    "g5_started": false
+  },
+  "next_unit": "B-1c-3 execution: first run the contract on S100 with the audit driver absent and retain exit 2/0 tests red state; then implement, green-check, dual-run and adjudicate. No src/tests or 0411 baseline changes; no S100 round.lock mirror; no G5a/G5b."
+}

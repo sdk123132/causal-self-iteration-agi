@@ -1,0 +1,45 @@
+{
+ "aggregates": {
+  "observational_baseline_mae": 0.4588300154814958,
+  "positive_structures_mae": 1.6121565172549892e-06,
+  "zero_effect_structures_mae": 2.3697004219789972e-07
+ },
+ "boundary": "仅限三变量投影记录、do(X)→Y总效应、direct/chain/fork/collider固定结构类；不判图发现、多变量联合干预、中介分解或RSI。",
+ "checks": {
+  "C1c1_positive_mae_le_0_03": true,
+  "C1c2_zero_effect_mae_le_0_05": true,
+  "C1c3_observational_baseline": true,
+  "C1c4_abstention": true,
+  "C1c5_reload_and_identical": true,
+  "C1c6_mutations_and_restore": true
+ },
+ "metrics": {
+  "chain": {
+   "false_abstention": 0.0,
+   "mae": 1.6483308120593384e-06,
+   "observational_mae": 0.0196402466034412
+  },
+  "collider": {
+   "false_abstention": 0.0,
+   "mae": 2.388797084024809e-07,
+   "observational_mae": 0.4122274700125355
+  },
+  "direct": {
+   "false_abstention": 0.0,
+   "mae": 1.57598222245064e-06,
+   "observational_mae": 0.014302907323391697
+  },
+  "fork": {
+   "false_abstention": 0.0,
+   "mae": 2.3506037599331853e-07,
+   "observational_mae": 0.5054325609504561
+  }
+ },
+ "mutation_sha256": "a4077c90557b15d2b18263231a6c3e835913f6ba426ee34add2d8f5bcb95c855",
+ "run_sha256": [
+  "b8c765cd7d2a9a69a923535fce55743abebd006c80c41501c64202b9f0138e23",
+  "a764da0e155145944fd2159e68f9191e18782a2c2c77a06669989824e146bc84"
+ ],
+ "schema": "causal-rsi-0618-multivariable-independent-adjudication-v1",
+ "verdict": "MULTIVARIABLE_STRUCTURE_TRANSFER_PASS_SCOPED"
+}

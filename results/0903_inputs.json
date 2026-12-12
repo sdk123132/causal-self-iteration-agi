@@ -1,0 +1,155 @@
+{
+  "charter_b_sha256": "a3ee6230881ade764c5b79f916fabf8fec69430862dac5c8b14d68ae11d72196",
+  "count": 14,
+  "drift": [],
+  "inputs": {
+    "0349": {
+      "evidence_sources": [
+        "docs/0349_结果_M7-4b_只读经验驱动候选重排_2026-11-26.md"
+      ],
+      "polarity": "NEG",
+      "primary_source": "docs/0349_结果_M7-4b_只读经验驱动候选重排_2026-11-26.md",
+      "sha256": "6118c093eea4867ad444c0e17eab1fbe0dece43dda2d2cb2f47e758ee5673115",
+      "verdict_ok": true,
+      "verdict_token": "NO_PRODUCT_GAIN"
+    },
+    "0364": {
+      "evidence_sources": [
+        "docs/0364_结果_M7-4h_证据数值语义修复与增益装置复验_2026-11-26.md"
+      ],
+      "polarity": "NEG",
+      "primary_source": "docs/0364_结果_M7-4h_证据数值语义修复与增益装置复验_2026-11-26.md",
+      "sha256": "2978917324cc391e5734f78d5812a32aaad02cd4f298ad390e018e6b2b89e476",
+      "verdict_ok": true,
+      "verdict_token": "MODIFIER_GAIN_NEGATIVE_OR_MIXED"
+    },
+    "0394": {
+      "evidence_sources": [
+        "docs/0394_结果_受信经验准入下游修改链能力负结果_2026-11-27.md"
+      ],
+      "polarity": "NEG",
+      "primary_source": "docs/0394_结果_受信经验准入下游修改链能力负结果_2026-11-27.md",
+      "sha256": "ab34252c6adb3492958f3a270cd6332753f9a58d769fe70a05b4868a3e62ca02",
+      "verdict_ok": true,
+      "verdict_token": "CAPABILITY_CHAIN_FAIL"
+    },
+    "0400": {
+      "evidence_sources": [
+        "docs/0400_结果_G3.5经验迁移判别装置执行_迁移负或混合_2026-11-28.md"
+      ],
+      "polarity": "NEG",
+      "primary_source": "docs/0400_结果_G3.5经验迁移判别装置执行_迁移负或混合_2026-11-28.md",
+      "sha256": "c1825eb959ccc7f7c8dc45bc2e36f4d631909654cc9590bca3c3deac9b413c87",
+      "verdict_ok": true,
+      "verdict_token": "TRANSFER_NEGATIVE_OR_MIXED"
+    },
+    "0403": {
+      "evidence_sources": [
+        "docs/0403_结果_主动判别修改器六族留出对照_修改器增益限定通过_2026-11-28.md"
+      ],
+      "polarity": "POS",
+      "primary_source": "docs/0403_结果_主动判别修改器六族留出对照_修改器增益限定通过_2026-11-28.md",
+      "sha256": "5565c3667355d68d4714c3402ef15eaaba32f56c8d69abb71d5f95dc2269ac73",
+      "verdict_ok": true,
+      "verdict_token": "ACTIVE_DISCRIMINATION_MODIFIER_PASS_SCOPED"
+    },
+    "0407": {
+      "evidence_sources": [
+        "docs/0407_结果_主动判别修改器第二电池_G4前置留出对照限定通过_2026-11-28.md"
+      ],
+      "polarity": "POS",
+      "primary_source": "docs/0407_结果_主动判别修改器第二电池_G4前置留出对照限定通过_2026-11-28.md",
+      "sha256": "817cb9b2d0425c8ff82ff70761b72c56f37fff7738a627abc706a261084c9dcd",
+      "verdict_ok": true,
+      "verdict_token": "ACTIVE_DISCRIMINATION_MODIFIER_HOLDOUT_PASS_SCOPED"
+    },
+    "0409": {
+      "evidence_sources": [
+        "docs/0409_结果_扩域装置探针_reduced族饱和定理推广_2026-11-28.md"
+      ],
+      "polarity": "NEG",
+      "primary_source": "docs/0409_结果_扩域装置探针_reduced族饱和定理推广_2026-11-28.md",
+      "sha256": "ed2952f1e1adaa699c0ac425a70bae30550657c459e3106f46408fd3fc0bc492",
+      "verdict_ok": true,
+      "verdict_token": "REDUCED_FAMILY_SATURATION_NEGATIVE"
+    },
+    "0431": {
+      "evidence_sources": [
+        "docs/0431_审计_G4完整达成评估复审_2026-11-28.md"
+      ],
+      "polarity": "POS",
+      "primary_source": "docs/0431_审计_G4完整达成评估复审_2026-11-28.md",
+      "sha256": "8fa7001b2eadb6d9e96e54872625e95306a53850214b8f1690b00d08e22b2e37",
+      "verdict_ok": true,
+      "verdict_token": "G4 六判据全部满足"
+    },
+    "0444": {
+      "evidence_sources": [
+        "results/0444_compound_v12_adjudication.json",
+        "docs/0444_结果_V12下0438compounding集成重跑_2026-11-28.md"
+      ],
+      "polarity": "NEG",
+      "primary_source": "results/0444_compound_v12_adjudication.json",
+      "sha256": "8bf6a6b52a4a9347ccc71c09c3f5f5d815241651da901099f260ff4e49078e22",
+      "verdict_ok": true,
+      "verdict_token": "COMPOUND_INTEGRATION_INSUFFICIENT"
+    },
+    "0870": {
+      "evidence_sources": [
+        "results/0870_adjudication_v2.json",
+        "docs/0891_结果与审计_0870本地小模型提议器同起点等预算留出对照_2026-12-05.md"
+      ],
+      "polarity": "POS",
+      "primary_source": "results/0870_adjudication_v2.json",
+      "sha256": "d8b488dc022c91f4868d5351cc55f5216d647df20f5b1ac209a4ac72466fcc16",
+      "verdict_ok": true,
+      "verdict_token": "NN_PROP_EXPERIENCE_GAIN_SCOPED"
+    },
+    "0892": {
+      "evidence_sources": [
+        "results/0892_attribution.json",
+        "docs/0894_结果与审计_0870提议器增益机制归因_2026-12-05.md"
+      ],
+      "polarity": "NEG",
+      "primary_source": "results/0892_attribution.json",
+      "sha256": "b47895a20e13fd1b162c80e94740e8e15ce89032bcbd8992b5688235c7481c3d",
+      "verdict_ok": true,
+      "verdict_token": "NN_GAIN_SAMPLING_ONLY"
+    },
+    "0895": {
+      "evidence_sources": [
+        "results/0895_adjudication.json",
+        "docs/0896_结果与审计_同起点等预算采样分配对照_2026-12-05.md"
+      ],
+      "polarity": "NEG",
+      "primary_source": "results/0895_adjudication.json",
+      "sha256": "5d4b6e2f6cbb6881acd00505f500798e2d388d6b1297490b3dc32813a28d1554",
+      "verdict_ok": true,
+      "verdict_token": "SHARPENING_NO_GAIN_TOP3_MECHANICAL"
+    },
+    "0898": {
+      "evidence_sources": [
+        "results/0898_adjudication.json",
+        "docs/0899_结果与审计_序贯依赖采样分配对照_2026-12-05.md"
+      ],
+      "polarity": "NEG",
+      "primary_source": "results/0898_adjudication.json",
+      "sha256": "81f373b6d0ab7735bb930818d0357e885731f99480e2eb26f5c54533350ec948",
+      "verdict_ok": true,
+      "verdict_token": "SEQUENTIAL_SIGNAL_INERT"
+    },
+    "0900": {
+      "evidence_sources": [
+        "results/0900_adjudication.json",
+        "docs/0901_结果与审计_四关反馈序贯采样分配对照_2026-12-05.md"
+      ],
+      "polarity": "POS",
+      "primary_source": "results/0900_adjudication.json",
+      "sha256": "58c65156e518b7f58b2e96d85cf257a67bcfa1195451f8fffd2a9e17d088dcd9",
+      "verdict_ok": true,
+      "verdict_token": "FB_GAIN_SCOPED"
+    }
+  },
+  "prereg_sha256": "f6e7d63b591993b15a37ab2a3a1c9efea202d4c87e2ade0b6cbbecb5a8bac07e",
+  "schema": "causal-rsi-0903-inputs-v1"
+}

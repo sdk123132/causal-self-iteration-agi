@@ -1,0 +1,22 @@
+{
+  "schema": "causal-rsi-0500-g5a-adjudication-v1",
+  "unit": "0500/M7-5a.G5A-MIN-02",
+  "verdict": "G5A_TWO_GENERATION_GAIN_SCOPED",
+  "predicted_verdict": "G5A_TWO_GENERATION_GAIN_SCOPED",
+  "byte_identical": true,
+  "external_recompute_ok": true,
+  "trees_bound_ok": true,
+  "ablation_witness": true,
+  "two_generation_strict": true,
+  "total_sse": {
+    "G0_frozen": "126146382507",
+    "G1": "126124554987",
+    "G2": "8759999862",
+    "equal_budget_no_update": "126146382507",
+    "shuffled_experience": "126124554987",
+    "random_point": "54808619382"
+  },
+  "run_sha256": "9a41000c23d277cc7c735ba844f2b1418a742b741e36d24130afbb4b7368ae06",
+  "prediction_match": true,
+  "passed": true
+}

@@ -1,0 +1,38 @@
+{
+ "schema": "causal-rsi-0480-trusted-gate-correction-prereg-review-v1",
+ "unit": "M7-4i.95",
+ "pipeline_shift": 72,
+ "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "verdict": "PREREG_REVIEW_BLOCKED",
+ "approved": false,
+ "blocking": 1,
+ "non_blocking": 2,
+ "reviewers": 2,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "doc": {
+  "path": "docs/0480_更正预注册_外置受信门阻断闭合与静态复验协议_2026-11-29_v2.md",
+  "bytes": 23356,
+  "sha256": "feb2f0aec849b3ba887b8402d6248b3a6267d436cdd98217af5b79ddbd9cdbae"
+ },
+ "manifest": {
+  "path": "results/0480_adaptive_trusted_gate_correction_manifest_v2.json",
+  "bytes": 46649,
+  "sha256": "954fdcce53c5ee11d614ab60df7eac462026bbbc37e7217a0a1f0962081e5e5e"
+ },
+ "base_anchor_count": 89,
+ "base_anchor_aggregate_sha256": "2ec8d3d30e4c5dc790d2db3d20c8d8de5eec082788309f3bc1a380f84c937d33",
+ "future_paths_absent": true,
+ "dynamic_formal_calls": 0,
+ "self_modify_once_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "g5_started": false,
+ "findings": [
+  "两轴阻断：101执行基础下，adjudicate输入/run2终态/adjudication终态/post-review应为167/167/168/169，v2误写155/155/156/157",
+  "规格非阻断：review路径列入future且build_manifest实时要求缺席，review创建后no-write确定性重建会失败",
+  "规格非阻断：formal_outputs_absent产生于0481实现清单，应定义为各工件创建时点快照而非预注册时点"
+ ]
+}

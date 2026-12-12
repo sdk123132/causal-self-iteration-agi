@@ -1,0 +1,49 @@
+{
+ "approved": false,
+ "axis_results": {
+  "implementation": {
+   "approved": true,
+   "blocking": 0,
+   "non_blocking": 0
+  },
+  "specification": {
+   "approved": false,
+   "blocking": 1,
+   "non_blocking": 0
+  }
+ },
+ "blocking": 1,
+ "decision": "v4 preserved; v5 removes stale duplicate sentence only.",
+ "doc": {
+  "bytes": 21516,
+  "path": "docs/0477_更正预注册_外置受信执行门与终态后复审协议_2026-11-29_v4.md",
+  "sha256": "39bf5036fc77425f5172613a0d8b0002814061a06f838927cb98ccbd007fce78"
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "findings": [
+  {
+   "axis": "specification",
+   "id": "S1",
+   "issue": "Line 56 still says gate only calls preflight/run_command/adjudicate, contradicting line 47 check->main().",
+   "severity": "blocking"
+  }
+ ],
+ "formal_runs": 0,
+ "g5_started": false,
+ "manifest": {
+  "bytes": 17550,
+  "path": "results/0477_adaptive_trusted_gate_preregistration_manifest_v4.json",
+  "sha256": "cfd6ab1b1dd92afb96bb1cf1db530690b0822c5b4458c5add05e5646a4548d04"
+ },
+ "non_blocking": 0,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "revision": "v4",
+ "schema": "causal-rsi-0477-trusted-gate-preregistration-review-v1",
+ "self_modify_once_calls": 0,
+ "verdict": "PREREG_REVIEW_BLOCKED"
+}

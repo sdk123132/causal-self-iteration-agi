@@ -1,0 +1,61 @@
+{
+  "files": {
+    "base_0768_driver": {
+      "bytes": 41450,
+      "path": "logs/automation/m8_rsi_both_valid_swap.py",
+      "sha256": "6ddfd7186b03ae1e287ccf60fe7f85befe4828ac3bc7cde3c178e1e101a816dd"
+    },
+    "driver": {
+      "bytes": 17074,
+      "path": "logs/automation/m8_q_overlap_d8.py",
+      "sha256": "2a696088fe0f91dca1b05da077d34d7c79f56745cc040652734b09c840df5339"
+    },
+    "history_0768_run1": {
+      "bytes": 1051833,
+      "path": "results/0768_rsi_both_valid_run1.json",
+      "sha256": "9e565f94cad035a64eb7cf283384d0f7f65bcb0c34ed8fc643d197359f831a94"
+    },
+    "history_0768_run2": {
+      "bytes": 1051833,
+      "path": "results/0768_rsi_both_valid_run2.json",
+      "sha256": "9e565f94cad035a64eb7cf283384d0f7f65bcb0c34ed8fc643d197359f831a94"
+    },
+    "independent": {
+      "bytes": 29065,
+      "path": "logs/automation/m8_q_overlap_d8_independent.py",
+      "sha256": "81d9401a7fcbeeccb8e33d7e6cff418f83f46294c11fec31f83c533b7b7ded26"
+    },
+    "learned_module": {
+      "bytes": 10244,
+      "path": "src/causal_rsi/modify/learned_order.py",
+      "sha256": "22b6184e2786cb8a05138ca8953aa39747ef0ca6bca6f7aa0940796a465283b5"
+    },
+    "loop_0817_run1": {
+      "bytes": 3647040,
+      "path": "results/0814_real_loop_run1.json",
+      "sha256": "40810256778628410f9c0c8ddf2696f087670cd7211a74f1654ac9916f74b633"
+    },
+    "loop_0817_run2": {
+      "bytes": 3647040,
+      "path": "results/0814_real_loop_run2.json",
+      "sha256": "40810256778628410f9c0c8ddf2696f087670cd7211a74f1654ac9916f74b633"
+    },
+    "rule_artifact": {
+      "bytes": 388,
+      "path": "src/causal_rsi/modify/learned_order_pure_q2.json",
+      "sha256": "5a205b69a01dde2eb68de4b96973b95b1597d967bfad2a86bc918a57ea85c523"
+    },
+    "source_0810_run1": {
+      "bytes": 1481849,
+      "path": "results/0810_learned_order_run1.json",
+      "sha256": "24cfc3f4d71c1337780425337b3977358a8d726cb55b6808fc540e97bec76ccc"
+    },
+    "source_0810_run2": {
+      "bytes": 1481849,
+      "path": "results/0810_learned_order_run2.json",
+      "sha256": "24cfc3f4d71c1337780425337b3977358a8d726cb55b6808fc540e97bec76ccc"
+    }
+  },
+  "note": "External pre-run binding; no self-hash. D8/UNIQUE_ONLY scope as preregistered.",
+  "schema": "causal-rsi-0819-frozen-manifest-v1"
+}

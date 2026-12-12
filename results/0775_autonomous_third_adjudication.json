@@ -1,0 +1,7 @@
+{
+ "n_task_strategy_rows": 624,
+ "run_bytes_identical": true,
+ "sha256": "787908478db4101b1e08e58988aa471c23ac01ab24818c0c6050107635515b0c",
+ "status": "INDEPENDENT_RECALC_CONFIRMED",
+ "verdict": "AUTONOMOUS_QUERY_NO_GAIN"
+}

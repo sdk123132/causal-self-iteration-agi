@@ -1,0 +1,136 @@
+{
+  "schema": "causal-rsi-0524-g5a-t2-p5-manifest-v1",
+  "unit": "M7-5a.G5A-MIN-08",
+  "families": {
+    "T2-P5-25": {
+      "name": "T2-P5-25",
+      "class": "P5",
+      "t": 25,
+      "u": 97,
+      "k": -1200,
+      "B": 50,
+      "y1": 1,
+      "y2": -375,
+      "truths": {
+        "6": 53353,
+        "7": 93297
+      },
+      "observations": {
+        "-3": -593,
+        "-1": -71,
+        "1": 123,
+        "2": 1177
+      },
+      "consistent": {
+        "3": [],
+        "4": [],
+        "5": [
+          "S"
+        ]
+      },
+      "informative_point": 5,
+      "applied_at_informative": "S",
+      "fixed_scores": {
+        "F3": null,
+        "F4": null,
+        "F5": 130728420
+      },
+      "feature_0": "122/1177",
+      "g2_tree_prediction": "NONE",
+      "discrimination_pass": true,
+      "split": "T2_train"
+    },
+    "T2-P5-35": {
+      "name": "T2-P5-35",
+      "class": "P5",
+      "t": 35,
+      "u": 47,
+      "k": -1200,
+      "B": 50,
+      "y1": 1,
+      "y2": 185,
+      "truths": {
+        "6": 55513,
+        "7": 100157
+      },
+      "observations": {
+        "-3": 1567,
+        "-1": -11,
+        "1": 83,
+        "2": 937
+      },
+      "consistent": {
+        "3": [],
+        "4": [],
+        "5": [
+          "S"
+        ]
+      },
+      "informative_point": 5,
+      "applied_at_informative": "S",
+      "fixed_scores": {
+        "F3": null,
+        "F4": null,
+        "F5": 346757380
+      },
+      "feature_0": "82/1567",
+      "g2_tree_prediction": "NONE",
+      "discrimination_pass": true,
+      "split": "T2_train"
+    },
+    "T2-P5-45": {
+      "name": "T2-P5-45",
+      "class": "P5",
+      "t": 45,
+      "u": -3,
+      "k": -1200,
+      "B": 50,
+      "y1": 1,
+      "y2": 745,
+      "truths": {
+        "6": 57673,
+        "7": 107017
+      },
+      "observations": {
+        "-3": 3727,
+        "-1": 49,
+        "1": 43,
+        "2": 697
+      },
+      "consistent": {
+        "3": [],
+        "4": [],
+        "5": [
+          "S"
+        ]
+      },
+      "informative_point": 5,
+      "applied_at_informative": "S",
+      "fixed_scores": {
+        "F3": null,
+        "F4": null,
+        "F5": 666236740
+      },
+      "feature_0": "42/3727",
+      "g2_tree_prediction": "NONE",
+      "discrimination_pass": true,
+      "split": "T2_train"
+    }
+  },
+  "family_sets": {
+    "T2_train": [
+      "T2-P5-25",
+      "T2-P5-35",
+      "T2-P5-45"
+    ],
+    "T2_count": 3,
+    "pairwise_disjoint": true,
+    "disjoint_from_b3": true,
+    "disjoint_from_n": true,
+    "disjoint_from_h3": true
+  },
+  "discrimination_probe": {
+    "t2_all_pass": true
+  },
+  "boundary": "scoped to 0524 T2 P5 family domain; H3 from 0520 manifest"
+}

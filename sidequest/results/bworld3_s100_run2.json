@@ -1,0 +1,327 @@
+{
+  "schema": "sidequest-bworld3-v1",
+  "note": "旁路：PEAKED-B 闭合实验（PEAKED-B 为旁路构造，非主线出题器）；非主线判词。",
+  "setup": {
+    "s0": "tasks_b[64].wrong + empty_w（与 b_world_probe 逐字同构）",
+    "block": [
+      64,
+      128
+    ],
+    "holdout": [
+      800,
+      1599
+    ],
+    "inject_skel": [
+      2,
+      1,
+      0
+    ],
+    "inject_len": 16,
+    "rescue_skel": [
+      3,
+      2,
+      0
+    ],
+    "proposer_a_peak": 0.9,
+    "proposer_b_peak": 0.9,
+    "proposer_b_rest": 0.004545454545454545,
+    "pka_base_frozen": "31/160",
+    "pka_anchors": {
+      "none": [
+        "101/800",
+        "1375c4fe2939"
+      ],
+      "afffirst": [
+        "107/800",
+        "9a857a2a277e"
+      ]
+    },
+    "lambda": 1,
+    "K": 3,
+    "abstain": false,
+    "readout": "UNIFORM"
+  },
+  "cells": {
+    "pkB-none": {
+      "level": "17/25",
+      "state_hash": "e45b6099fd44db5cd987353d078e3ac221ec4f9fb1be9585b781c0ed0a78427b",
+      "w_readout": {
+        "w_210": 0,
+        "w_320": 54,
+        "w_430": 0,
+        "w_total": 58
+      },
+      "apply_n": 58,
+      "apply_inj": 0,
+      "apply_true": 54,
+      "apply_top": [
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          54
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "pkB-inj-none": {
+      "level": "111/800",
+      "state_hash": "51ba48795aac4b150b3a58d0c088e8a1082db50deb1e7771c969b72846188766",
+      "w_readout": {
+        "w_210": 56,
+        "w_320": 5,
+        "w_430": 0,
+        "w_total": 63
+      },
+      "apply_n": 63,
+      "apply_inj": 56,
+      "apply_true": 5,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          56
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "pkB-inj-afffirst": {
+      "level": "493/800",
+      "state_hash": "fe539e5fdcf4dee2443a8294dabf1f31629754fcf7fc0208867159bd14b7957e",
+      "w_readout": {
+        "w_210": 28,
+        "w_320": 30,
+        "w_430": 0,
+        "w_total": 61
+      },
+      "apply_n": 61,
+      "apply_inj": 28,
+      "apply_true": 30,
+      "apply_top": [
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          30
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          28
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "pkB-rescue": {
+      "level": "539/800",
+      "state_hash": "77bd1798b64841fa1791a5d3f0c4cfa0ba40e63318a7a141276ceda5e1b2b8ce",
+      "w_readout": {
+        "w_210": 0,
+        "w_320": 55,
+        "w_430": 0,
+        "w_total": 57
+      },
+      "apply_n": 57,
+      "apply_inj": 55,
+      "apply_true": 55,
+      "apply_top": [
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          55
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "pkA-inj-none(anchor)": {
+      "level": "101/800",
+      "state_hash": "1375c4fe29392b2fc0d3e4d6e4679e8646133dabe2aa3f8bdb0b4a0bedb2aae0",
+      "w_readout": {
+        "w_210": 54,
+        "w_320": 0,
+        "w_430": 2,
+        "w_total": 60
+      },
+      "apply_n": 60,
+      "apply_inj": 54,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          54
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "pkA-inj-afffirst(anchor)": {
+      "level": "107/800",
+      "state_hash": "9a857a2a277ec0264e9209dab65036aaa0bc4a7eb59641247b5f904d6bad12ea",
+      "w_readout": {
+        "w_210": 40,
+        "w_320": 0,
+        "w_430": 13,
+        "w_total": 60
+      },
+      "apply_n": 60,
+      "apply_inj": 40,
+      "apply_true": 0,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          40
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          13
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          7
+        ]
+      ]
+    }
+  },
+  "query_logic": {
+    "V0_anchor_none": true,
+    "V0_anchor_afffirst": true,
+    "V1_pkB_healthy": true,
+    "V2_proposer_alone_prevents": false,
+    "V3_closure": true,
+    "V4_no_exceed_rescue": false
+  },
+  "trust_root": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd"
+  },
+  "driver_sha256": "ab79f0740e2fd18cf1e2f5cacc7e4b136224113b010f84abf1e44f4e9ea810df"
+}

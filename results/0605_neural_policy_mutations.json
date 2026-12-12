@@ -1,0 +1,33 @@
+{
+ "cases": [
+  {
+   "all_red": false,
+   "exit_code": 0,
+   "name": "random_action_path_to_intrinsic",
+   "target_output": "1 passed in 0.28s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "fixed_cycle_phase_flip",
+   "target_output": "1 failed in 0.40s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "fixed_importance_forced_one",
+   "target_output": "1 failed in 0.36s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "world_prediction_writes_hidden",
+   "target_output": "1 failed in 0.39s"
+  }
+ ],
+ "original_sha256": "dfd11277a3e208701664e5aaf86f74e3a0abb10406a305d2ec91793a7af91bf4",
+ "restored_sha256": "dfd11277a3e208701664e5aaf86f74e3a0abb10406a305d2ec91793a7af91bf4",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "15 passed in 0.58s",
+ "schema": "causal-rsi-0605-neural-policy-mutations-v1"
+}

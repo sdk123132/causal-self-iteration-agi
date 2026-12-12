@@ -1,0 +1,27 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "disagreement_sign_flipped",
+   "target_output": "1 failed in 0.36s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "add_intervention_noop",
+   "target_output": "1 failed in 0.31s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "posterior_ignores_observations",
+   "target_output": "1 failed in 0.36s"
+  }
+ ],
+ "original_sha256": "65f5bf0e659ae588ebbf64a364fa3b74b06c6afa66091e51f7469acb41d6ac73",
+ "restored_sha256": "65f5bf0e659ae588ebbf64a364fa3b74b06c6afa66091e51f7469acb41d6ac73",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "6 passed in 0.24s",
+ "schema": "causal-rsi-0640-c2prime-h-mutations-v1"
+}

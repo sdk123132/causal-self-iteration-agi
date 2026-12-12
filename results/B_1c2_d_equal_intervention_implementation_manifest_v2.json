@@ -1,0 +1,35 @@
+{
+  "artifact_paths": {
+    "contract": "logs/automation/b_1c2_contract_checks.py",
+    "driver": "logs/automation/b_1c2_d_equal_intervention_driver.py",
+    "remote": "logs/automation/b_1c2_remote_run.sh"
+  },
+  "artifacts": {
+    "contract": "9eeda3000aeacce37513ddf583f4ca3dfb9d54c0cb20c91e8e694e016d734883",
+    "driver": "251523e921ff1f27ff47f960b3c590b2adc3561d4f5436286831492f3ed81535",
+    "remote": "7709500e45e634bec6cafbb32a127b4b4e791dc9ae94547d12113c125c64f177"
+  },
+  "correction": {
+    "changed_constants": [
+      "IMPLEMENTATION_MANIFEST -> v2",
+      "OUTPUTS/FAILURE_OUTPUTS adjudication -> _v2"
+    ],
+    "defect": "valid_run used type(value.get(mutations_executed)) is not True, which is always True because type(True) is bool; the independent adjudication validator therefore rejected every run (adjudication v1 recorded UNCLASSIFIED_APPARATUS_FAILURE despite byte-identical all-green runs).",
+    "fix": "value.get(mutations_executed) is not True (value identity check).",
+    "regression_contract": "test_mutations_executed_validator_is_value_check_not_type_bug",
+    "scope": "adjudication-side validator only; execute()/build_targets/evaluate_baseline/evaluate_mutations scientific path unchanged. run1/run2 produced under v1 remain valid evidence; re-adjudicated under v2 into adjudication_v2.json. v1 manifest, v1 adjudication and all v1 runs preserved."
+  },
+  "created": "2026-11-29T23:17:41+08:00",
+  "disclosures": [
+    "DEADLINE_SECONDS=300 (prereg does not freeze a time limit); independent subprocess replay x24 plus fresh full-state restore need the wider safety cap",
+    "independent replay runs as a fresh -I subprocess with fresh family/evidence/ledger (verification helper, same precedent as contract-check subprocess); formal experiment remains single-process",
+    "S100 round.lock mirror is a B-1c-2b-only owner exception (2026-11-29); runner never writes the automation state file",
+    "mutations use isolated fresh targets/ledgers/budgets; restore re-runs full baseline on another fresh state"
+  ],
+  "prereg_manifest": "results/B_1c2_d_equal_intervention_preregistration_manifest_v2.json",
+  "prereg_manifest_sha256": "ddbfb0c4d7bfdf16ee3ce2a6e4ea207a25070f3ad51e64f050582df53dd7a177",
+  "schema": "causal-rsi-B-1c-2b-implementation-manifest-v1",
+  "supersedes": "results/B_1c2_d_equal_intervention_implementation_manifest_v1.json",
+  "unit": "B-1c-2b",
+  "version": "v2"
+}

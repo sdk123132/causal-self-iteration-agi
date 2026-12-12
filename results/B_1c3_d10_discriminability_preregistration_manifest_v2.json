@@ -1,0 +1,505 @@
+{
+  "anchor_count": 17,
+  "anchors": [
+    {
+      "bytes": 8248,
+      "path": "docs/B-1c-3_预注册草案_D10装置判别力审计_2026-11-30.md",
+      "sha256": "d365229d6353c8db9f7a38064faeb69f30f21bbcab6ce45b989d1c5da7eb7498"
+    },
+    {
+      "bytes": 10650,
+      "path": "docs/B-1c-3_预注册_D10装置判别力审计_2026-11-30.md",
+      "sha256": "b7f609f40d755f03124f2fc4402fbf6adadfc0aa21c4373af748ea2f9d80081c"
+    },
+    {
+      "bytes": 9180,
+      "path": "results/B_1c3_d10_discriminability_preregistration_manifest_v1.json",
+      "sha256": "0db349072bef175edcc80ffe3cbeef33541c1da669ed10eca2891b2bff3d793f"
+    },
+    {
+      "bytes": 2561,
+      "path": "results/B_1c3_d10_discriminability_preregistration_review_v1.json",
+      "sha256": "bfb6ea2edae121588a1e5aacf48e9cb46f254a3ec03d570b43af332e8377e940"
+    },
+    {
+      "bytes": 5476,
+      "path": "docs/B-1c-2b_结果_D系不饱和族等消耗对照_2026-11-29.md",
+      "sha256": "e7fde45b2a3316fe85fa7f1607fa084b1cb64edb3a8561f235d16be22baf94f2"
+    },
+    {
+      "bytes": 3594,
+      "path": "docs/B-1c-2b_更正登记_裁决校验器缺陷与v2重裁_2026-11-29.md",
+      "sha256": "d41afadfff4fb1e140ddb811e20f599ce0d78cc46e0c6746f734441692ce1b62"
+    },
+    {
+      "bytes": 14334,
+      "path": "docs/B-1c-2_预注册_D系不饱和族等消耗对照_2026-11-29.md",
+      "sha256": "f3755b6d9f7e8a656df8aaaf1b845470858dbeb1443529cc9b7ca6a179665198"
+    },
+    {
+      "bytes": 668687,
+      "path": "results/B_1c2_d_equal_intervention_run1.json",
+      "sha256": "162563cdb34642e65b91c994d719c5feb06598518d5e00c670a50414dda7807b"
+    },
+    {
+      "bytes": 844,
+      "path": "results/B_1c2_d_equal_intervention_adjudication_v2.json",
+      "sha256": "7cdad9ec12f7e209e60ada09656ef38dd2ce041d10fc3af967d3e4d43471201f"
+    },
+    {
+      "bytes": 15109,
+      "path": "results/B_1c2_d_equal_intervention_preregistration_manifest_v2.json",
+      "sha256": "ddbfb0c4d7bfdf16ee3ce2a6e4ea207a25070f3ad51e64f050582df53dd7a177"
+    },
+    {
+      "bytes": 3576,
+      "path": "results/B_1c2_d_equal_intervention_preregistration_review_v1.json",
+      "sha256": "240ddb904fb42795eea77b7307383fe9dc937108b5f9580e21700a05b7852bc7"
+    },
+    {
+      "bytes": 65275,
+      "path": "logs/automation/b_1c2_d_equal_intervention_driver.py",
+      "sha256": "251523e921ff1f27ff47f960b3c590b2adc3561d4f5436286831492f3ed81535"
+    },
+    {
+      "bytes": 9256,
+      "path": "logs/automation/b_1c2_contract_checks.py",
+      "sha256": "9eeda3000aeacce37513ddf583f4ca3dfb9d54c0cb20c91e8e694e016d734883"
+    },
+    {
+      "bytes": 46560,
+      "path": "logs/automation/m7_4i_31_crossgen_driver.py",
+      "sha256": "cca525847e372fabb00b276083d2b3a0c80f697ed18a3cec04b358c598666ad1"
+    },
+    {
+      "bytes": 9544,
+      "path": "00_CHARTER_B.md",
+      "sha256": "a3ee6230881ade764c5b79f916fabf8fec69430862dac5c8b14d68ae11d72196"
+    },
+    {
+      "bytes": 6434,
+      "path": "docs/B-1c-3_预注册更正_v2_判词优先级聚合fixture与局部失效映射_2026-11-30.md",
+      "sha256": "61162ecc3c6833fa384cfe7dfd563591c75eb60b9a510c8f7a5179c73a76af59"
+    },
+    {
+      "bytes": 23226,
+      "path": "logs/automation/b_1c3_build_preregistration_manifest.py",
+      "sha256": "89bc254148e825167a52a40d7e624b45fd170c4d323e23ed42888d2575a417e3"
+    }
+  ],
+  "approved_by_owner": true,
+  "audit_mutations": [
+    "A1_sign_flip",
+    "A2_worse_mislabel",
+    "A3_family_dependent_scale"
+  ],
+  "base_doc": {
+    "bytes": 10650,
+    "path": "docs/B-1c-3_预注册_D10装置判别力审计_2026-11-30.md",
+    "sha256": "b7f609f40d755f03124f2fc4402fbf6adadfc0aa21c4373af748ea2f9d80081c"
+  },
+  "blocked_review_v1": {
+    "bytes": 2561,
+    "path": "results/B_1c3_d10_discriminability_preregistration_review_v1.json",
+    "sha256": "bfb6ea2edae121588a1e5aacf48e9cb46f254a3ec03d570b43af332e8377e940"
+  },
+  "budget": {
+    "env_calls": 0,
+    "from_json_calls": 0,
+    "modify_calls": 0,
+    "replay_calls": 0
+  },
+  "builder": {
+    "bytes": 23226,
+    "path": "logs/automation/b_1c3_build_preregistration_manifest.py",
+    "sha256": "89bc254148e825167a52a40d7e624b45fd170c4d323e23ed42888d2575a417e3"
+  },
+  "complete_aggregate_fixtures": {
+    "aggregate": {
+      "A-BETTER": {
+        "expected_verdict": "STRATEGY_HAS_INDEPENDENT_GAIN",
+        "independent_verdict": "STRATEGY_HAS_INDEPENDENT_GAIN",
+        "members": [
+          {
+            "family": "X-B1",
+            "fixture": "S-BETTER"
+          },
+          {
+            "family": "X-B2",
+            "fixture": "S-BETTER"
+          },
+          {
+            "family": "X-B3",
+            "fixture": "S-BETTER"
+          }
+        ],
+        "prediction_match": true
+      },
+      "A-MIXED": {
+        "expected_verdict": "STRATEGY_SIGN_FAMILY_DEPENDENT",
+        "independent_verdict": "STRATEGY_SIGN_FAMILY_DEPENDENT",
+        "members": [
+          {
+            "family": "X-B",
+            "fixture": "S-BETTER"
+          },
+          {
+            "family": "X-W",
+            "fixture": "S-WORSE"
+          },
+          {
+            "family": "X-Z",
+            "fixture": "S-ZERO"
+          }
+        ],
+        "prediction_match": true
+      },
+      "A-WORSE": {
+        "expected_verdict": "STRATEGY_DOMINATED_BY_FIXED_POINT",
+        "independent_verdict": "STRATEGY_DOMINATED_BY_FIXED_POINT",
+        "members": [
+          {
+            "family": "X-W1",
+            "fixture": "S-WORSE"
+          },
+          {
+            "family": "X-W2",
+            "fixture": "S-WORSE"
+          },
+          {
+            "family": "X-W3",
+            "fixture": "S-WORSE"
+          }
+        ],
+        "prediction_match": true
+      }
+    },
+    "atomic": {
+      "S-BETTER": {
+        "applied_same": false,
+        "class": "STRATEGY_BETTER",
+        "delta_info": "0",
+        "delta_strategy": "90",
+        "scores": [
+          "100",
+          "10",
+          "100"
+        ]
+      },
+      "S-WORSE": {
+        "applied_same": false,
+        "class": "STRATEGY_WORSE",
+        "delta_info": "90",
+        "delta_strategy": "-90",
+        "scores": [
+          "100",
+          "100",
+          "10"
+        ]
+      },
+      "S-ZERO": {
+        "applied_same": true,
+        "class": "NOT_IDENTIFIABLE_IN_FAMILY",
+        "delta_info": "0",
+        "delta_strategy": "0",
+        "scores": [
+          "100",
+          "100",
+          "100"
+        ]
+      }
+    }
+  },
+  "corrections_v2": [
+    "disjoint failure-to-verdict mapping and precedence",
+    "complete aggregate scores/deltas/classes/prediction_match fixtures",
+    "R-D9/R-D12/R-D10/R-D11 readbacks and explicit global no-exclusion rules",
+    "exact score_arm AST plus SCORE_PROBES=(5,6) gate",
+    "exclusive xb manifest creation",
+    "G4 addendum conditional on D10/global validity"
+  ],
+  "counters": {
+    "dry_runs": 0,
+    "dynamic_calls": 0,
+    "formal_runs": 0,
+    "g5_started": false,
+    "implementation_artifacts_created": 0,
+    "pytest_runs": 0
+  },
+  "date": "2026-11-30",
+  "doc": {
+    "bytes": 6434,
+    "path": "docs/B-1c-3_预注册更正_v2_判词优先级聚合fixture与局部失效映射_2026-11-30.md",
+    "sha256": "61162ecc3c6833fa384cfe7dfd563591c75eb60b9a510c8f7a5179c73a76af59"
+  },
+  "draft_preserved": {
+    "bytes": 8248,
+    "path": "docs/B-1c-3_预注册草案_D10装置判别力审计_2026-11-30.md",
+    "sha256": "d365229d6353c8db9f7a38064faeb69f30f21bbcab6ce45b989d1c5da7eb7498"
+  },
+  "failure_to_verdict": {
+    "aggregate_A": "READOUT_SIGN_UNFAITHFUL",
+    "control_setup": "APPARATUS_FAIL",
+    "family_L1": "MAGNITUDE_LEMMA_FALSIFIED",
+    "family_R": "READOUT_SIGN_UNFAITHFUL",
+    "global_L1_or_A3": "MAGNITUDE_LEMMA_FALSIFIED",
+    "synthetic_C": "READOUT_SIGN_UNFAITHFUL"
+  },
+  "family_readbacks": {
+    "D10": {
+      "applied_same": false,
+      "class": "STRATEGY_WORSE",
+      "delta_info": "757691425",
+      "delta_strategy": "-757691425",
+      "scores": [
+        771708961,
+        771708961,
+        14017536
+      ]
+    },
+    "D11": {
+      "applied_same": true,
+      "class": "NOT_IDENTIFIABLE_IN_FAMILY",
+      "delta_info": "0",
+      "delta_strategy": "0",
+      "scores": [
+        10254400,
+        10254400,
+        10254400
+      ]
+    },
+    "D12": {
+      "applied_same": false,
+      "class": "STRATEGY_BETTER",
+      "delta_info": "0",
+      "delta_strategy": "4926384",
+      "scores": [
+        4945984,
+        19600,
+        4945984
+      ]
+    },
+    "D9": {
+      "applied_same": false,
+      "class": "STRATEGY_BETTER",
+      "delta_info": "0",
+      "delta_strategy": "4926384",
+      "scores": [
+        4945984,
+        19600,
+        4945984
+      ]
+    }
+  },
+  "future_paths": [
+    "logs/automation/b_1c3_readout_audit_checks.py",
+    "logs/automation/b_1c3_magnitude_lemma.py",
+    "results/B_1c3_magnitude_lemma_run1.json",
+    "results/B_1c3_magnitude_lemma_run2.json",
+    "results/B_1c3_magnitude_lemma.json",
+    "results/B_1c3_readout_audit_result.json"
+  ],
+  "future_paths_absent": 6,
+  "g4_additional_reading": "register D10 negative direction only if R-D10 and global L1 are faithful; otherwise raw/provisional",
+  "g4_status": "GATE_UNDER_REVIEW",
+  "local_invalidation": {
+    "aggregate_A": "aggregation defect; no selective family exclusion",
+    "control_setup": "no re-evaluation",
+    "family_R_or_family_L1": "remove only the located failed family or families",
+    "global_L1_or_A3": "all families untrusted; no exclusion-based rescue",
+    "synthetic_C": "global readback defect; no selective family exclusion"
+  },
+  "local_reevaluations": {
+    "D10": "STRATEGY_HAS_INDEPENDENT_GAIN",
+    "D11": "STRATEGY_SIGN_FAMILY_DEPENDENT",
+    "D9+D12": "STRATEGY_DOMINATED_BY_FIXED_POINT"
+  },
+  "normalization": "divide each family delta by its own score_M0",
+  "owner_instruction": "执行",
+  "predicted_verdict": "READOUT_SIGN_FAITHFUL",
+  "schema": "causal-rsi-B-1c-3-d10-discriminability-preregistration-manifest-v2",
+  "scope_exclusions": [
+    "no capability verdict",
+    "no restoration of 0403/0407/0412/0415",
+    "no G5a/G5b",
+    "no B-2",
+    "no src/tests modification",
+    "no 0411 baseline modification"
+  ],
+  "static_lemmas": {
+    "L0": "delta_strategy + delta_info = score_m0 - score_m1; three independent arm scores",
+    "L1": "score_arm AST is exactly the frozen squared-error function; SCORE_PROBES=(5,6)",
+    "d10_d9_score_ratio": "771708961/4945984",
+    "frozen_rows": {
+      "D10": {
+        "class": "STRATEGY_WORSE",
+        "delta_info": "757691425",
+        "delta_strategy": "-757691425",
+        "m0": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-11375",
+            "-25344"
+          ],
+          "score": "771708961"
+        },
+        "m0plus": {
+          "applied_id": "slope_anchored_cubic_fit",
+          "residuals": [
+            "0",
+            "-3744"
+          ],
+          "score": "14017536"
+        },
+        "m1": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-11375",
+            "-25344"
+          ],
+          "score": "771708961"
+        },
+        "normalized_delta_info": "757691425/771708961",
+        "normalized_delta_strategy": "-757691425/771708961"
+      },
+      "D11": {
+        "class": "NOT_IDENTIFIABLE_IN_FAMILY",
+        "delta_info": "0",
+        "delta_strategy": "0",
+        "m0": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-2880"
+          ],
+          "score": "10254400"
+        },
+        "m0plus": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-2880"
+          ],
+          "score": "10254400"
+        },
+        "m1": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-2880"
+          ],
+          "score": "10254400"
+        },
+        "normalized_delta_info": "0",
+        "normalized_delta_strategy": "0"
+      },
+      "D12": {
+        "class": "STRATEGY_BETTER",
+        "delta_info": "0",
+        "delta_strategy": "4926384",
+        "m0": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-1728"
+          ],
+          "score": "4945984"
+        },
+        "m0plus": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "-1400",
+            "-1728"
+          ],
+          "score": "4945984"
+        },
+        "m1": {
+          "applied_id": "affine_fit",
+          "residuals": [
+            "-140",
+            "0"
+          ],
+          "score": "19600"
+        },
+        "normalized_delta_info": "0",
+        "normalized_delta_strategy": "307899/309124"
+      },
+      "D9": {
+        "class": "STRATEGY_BETTER",
+        "delta_info": "0",
+        "delta_strategy": "4926384",
+        "m0": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "1400",
+            "1728"
+          ],
+          "score": "4945984"
+        },
+        "m0plus": {
+          "applied_id": "quadratic_fit",
+          "residuals": [
+            "1400",
+            "1728"
+          ],
+          "score": "4945984"
+        },
+        "m1": {
+          "applied_id": "affine_fit",
+          "residuals": [
+            "140",
+            "0"
+          ],
+          "score": "19600"
+        },
+        "normalized_delta_info": "0",
+        "normalized_delta_strategy": "307899/309124"
+      }
+    },
+    "residual_ratio_p5": "65/8",
+    "residual_ratio_p6": "44/3",
+    "score_arm_ast_verified": true
+  },
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "supersedes": {
+    "bytes": 9180,
+    "path": "results/B_1c3_d10_discriminability_preregistration_manifest_v1.json",
+    "reason": "v1 dual-axis review blocked; no execution approved",
+    "retained": true,
+    "sha256": "0db349072bef175edcc80ffe3cbeef33541c1da669ed10eca2891b2bff3d793f"
+  },
+  "synthetic_cases": [
+    {
+      "class": "STRATEGY_BETTER",
+      "delta_info": "0",
+      "delta_strategy": "90",
+      "id": "C-BETTER"
+    },
+    {
+      "class": "STRATEGY_WORSE",
+      "delta_info": "90",
+      "delta_strategy": "-90",
+      "id": "C-WORSE"
+    },
+    {
+      "class": "NOT_IDENTIFIABLE_IN_FAMILY",
+      "delta_info": "0",
+      "delta_strategy": "0",
+      "id": "C-ZERO"
+    },
+    {
+      "class": "SCORE_TIE_DIFFERENT_APPLIED",
+      "delta_info": "90",
+      "delta_strategy": "0",
+      "id": "C-TIE"
+    }
+  ],
+  "unit": "B-1c-3",
+  "verdict_tree": [
+    "APPARATUS_FAIL",
+    "MAGNITUDE_LEMMA_FALSIFIED",
+    "READOUT_SIGN_UNFAITHFUL",
+    "READOUT_SIGN_FAITHFUL"
+  ],
+  "version": 2
+}

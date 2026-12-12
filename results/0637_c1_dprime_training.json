@@ -1,0 +1,16 @@
+{
+ "epochs": 80,
+ "families": [
+  "linear",
+  "quadratic",
+  "cubic",
+  "constant"
+ ],
+ "loss_first": 0.22715047445406442,
+ "loss_last": 0.002021468239319812,
+ "n_train": 12000,
+ "prediction_mode": "attention",
+ "schema": "causal-rsi-0637-c1-dprime-training-v1",
+ "weights_bytes": 109922,
+ "weights_sha256": "3cea0003ebb5784f2e770fa51823b48d8549c8190556fd941d52f0f0d3869789"
+}

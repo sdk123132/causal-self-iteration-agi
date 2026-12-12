@@ -1,0 +1,59 @@
+{
+  "schema": "causal-rsi-0596-adjudication-v1",
+  "unit": "M7-5a.G5A-SCOPED-TO-FORMAL-05",
+  "doc": "0596",
+  "checks": [
+    {
+      "name": "A1_byte_identical",
+      "pass": true,
+      "detail": "sha1=d49e1641808f6cc3 sha2=d49e1641808f6cc3"
+    },
+    {
+      "name": "A2_witness_pt3_Q4",
+      "pass": true,
+      "detail": "pt3=['Q4']"
+    },
+    {
+      "name": "A3_witness_pt5_S",
+      "pass": true,
+      "detail": "pt5=['S']"
+    },
+    {
+      "name": "A4_witness_pt4_none",
+      "pass": true,
+      "detail": "pt4=[]"
+    },
+    {
+      "name": "A5_SSE3_lt_SSE4",
+      "pass": true,
+      "detail": "SSE@3=575572/9 @4=25528057/4"
+    },
+    {
+      "name": "A6_picks_match",
+      "pass": true,
+      "detail": "picks={'O-P3-24': 3, 'O-P3-30': 3, 'O-P4-23': 4, 'O-P4-25': 4, 'O-P5-80': 5, 'O-P5-90': 5, 'MANY-1': 3, 'MANY-2': 3}"
+    },
+    {
+      "name": "A7_final_hits_6",
+      "pass": true,
+      "detail": "hits=6"
+    },
+    {
+      "name": "A8_mixed_leaf",
+      "pass": true,
+      "detail": "g2_members={\"('L', 'L')\": ['O-P3-24', 'O-P3-30'], \"('L', 'R')\": ['O-P4-23', 'O-P4-25'], \"('R',)\": ['O-P5-80', 'O-P5-90', 'MANY-1', 'MANY-2']}"
+    },
+    {
+      "name": "A9_G3_lt_G2",
+      "pass": true,
+      "detail": "G2=25392554691266/4761 G3=25380544751366/4761"
+    },
+    {
+      "name": "A10_MANY_misclassified_3",
+      "pass": true,
+      "detail": "MANY picks=3,3"
+    }
+  ],
+  "all_pass": true,
+  "verdict": "ESCAPE_FEASIBLE_BUT_MISCLASSIFIED_SCOPED"
+}

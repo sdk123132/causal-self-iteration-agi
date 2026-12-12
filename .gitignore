@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 自动研究运行时互斥与陈旧锁：不是研究证据
+logs/automation/round.lock
+logs/automation/round.guard
+logs/automation/round.lock.stale.*
+
+# 运维日志：不进入研究检查点
+logs/automation/gitcode_*

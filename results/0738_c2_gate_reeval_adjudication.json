@@ -1,0 +1,23 @@
+{
+ "schema": "causal-rsi-0738-c2-gate-reeval-adjudication-v1",
+ "recomputed": {
+  "N3prime": true,
+  "N5": false,
+  "Ht": true,
+  "abstention": true,
+  "n_pass": 3,
+  "verdict": "C2_GATE_N3PRIME_PARTIAL_3OF4"
+ },
+ "witnesses": {
+  "byte_identical_run1_run2": true,
+  "N3prime_match": true,
+  "N5_match": true,
+  "Ht_match": true,
+  "abst_match": true,
+  "n_pass_match": true,
+  "verdict_match": true,
+  "N5_is_the_blocker": true,
+  "mutation_all_red": true
+ },
+ "all_true": true
+}

@@ -1,0 +1,21 @@
+{
+ "schema": "causal-rsi-0684-c1-ident-budget-mutations-v1",
+ "cases": [
+  {
+   "name": "posterior_uniform",
+   "base_fixed_acc8": 0.7916666666666666,
+   "mut_fixed_acc8": 0.375,
+   "mut_mean_maxp": 0.20000000000000007,
+   "red": true
+  },
+  {
+   "name": "active_pick_reversed",
+   "kind": "diagnostic",
+   "base_active_acc8": 0.7083333333333334,
+   "mut_active_acc8": 0.7083333333333334,
+   "changed": false,
+   "note": "反向选点；结果不变即主动选点对族识别无因果影响"
+  }
+ ],
+ "all_red": true
+}

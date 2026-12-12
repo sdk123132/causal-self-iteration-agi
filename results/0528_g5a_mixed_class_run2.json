@@ -1,0 +1,236 @@
+{
+  "schema": "causal-rsi-0528-g5a-mixed-class-v1",
+  "unit": "M7-5a.G5A-MIN-10",
+  "g1_tree": {
+    "feature": 0,
+    "threshold": "-707793/33084128",
+    "left": {
+      "leaf": "3"
+    },
+    "right": {
+      "leaf": "4"
+    }
+  },
+  "g2_tree": {
+    "feature": 0,
+    "threshold": "-707793/33084128",
+    "left": {
+      "leaf": "3"
+    },
+    "right": {
+      "feature": 0,
+      "threshold": "-1189891/84350648",
+      "left": {
+        "leaf": "4"
+      },
+      "right": {
+        "leaf": "5"
+      }
+    }
+  },
+  "g3_tree": {
+    "feature": 0,
+    "threshold": "-707793/33084128",
+    "left": {
+      "leaf": "3"
+    },
+    "right": {
+      "feature": 0,
+      "threshold": "-1189891/84350648",
+      "left": {
+        "leaf": "4"
+      },
+      "right": {
+        "feature": 0,
+        "threshold": "17824/959581",
+        "left": {
+          "leaf": "5"
+        },
+        "right": {
+          "leaf": "NONE"
+        }
+      }
+    }
+  },
+  "arm_scores": {
+    "G0_frozen": {
+      "H-P3-26": {
+        "point": 3,
+        "sse": "512516160",
+        "label": "3"
+      },
+      "H-P3-28": {
+        "point": 3,
+        "sse": "594397440",
+        "label": "3"
+      },
+      "H-P4-27": {
+        "point": 3,
+        "sse": "992898729",
+        "label": "4"
+      },
+      "H-P4-29": {
+        "point": 3,
+        "sse": "1145442841",
+        "label": "4"
+      },
+      "H-P5-85": {
+        "point": 3,
+        "sse": "25811850880",
+        "label": "5"
+      },
+      "H-P5-95": {
+        "point": 3,
+        "sse": "28141132240",
+        "label": "5"
+      },
+      "H-PN-11": {
+        "point": 3,
+        "sse": "1271303440",
+        "label": "NONE"
+      },
+      "H-PN-13": {
+        "point": 3,
+        "sse": "1775622160",
+        "label": "NONE"
+      }
+    },
+    "G1": {
+      "H-P3-26": {
+        "point": 3,
+        "sse": "512516160",
+        "label": "3"
+      },
+      "H-P3-28": {
+        "point": 3,
+        "sse": "594397440",
+        "label": "3"
+      },
+      "H-P4-27": {
+        "point": 4,
+        "sse": "261239337",
+        "label": "4"
+      },
+      "H-P4-29": {
+        "point": 4,
+        "sse": "301374873",
+        "label": "4"
+      },
+      "H-P5-85": {
+        "point": 4,
+        "sse": "25811850880",
+        "label": "4"
+      },
+      "H-P5-95": {
+        "point": 4,
+        "sse": "28141132240",
+        "label": "4"
+      },
+      "H-PN-11": {
+        "point": 4,
+        "sse": "1271303440",
+        "label": "4"
+      },
+      "H-PN-13": {
+        "point": 4,
+        "sse": "1775622160",
+        "label": "4"
+      }
+    },
+    "G2": {
+      "H-P3-26": {
+        "point": 3,
+        "sse": "512516160",
+        "label": "3"
+      },
+      "H-P3-28": {
+        "point": 3,
+        "sse": "594397440",
+        "label": "3"
+      },
+      "H-P4-27": {
+        "point": 4,
+        "sse": "261239337",
+        "label": "4"
+      },
+      "H-P4-29": {
+        "point": 4,
+        "sse": "301374873",
+        "label": "4"
+      },
+      "H-P5-85": {
+        "point": 5,
+        "sse": "2978658180",
+        "label": "5"
+      },
+      "H-P5-95": {
+        "point": 5,
+        "sse": "3815389540",
+        "label": "5"
+      },
+      "H-PN-11": {
+        "point": 5,
+        "sse": "1271303440",
+        "label": "5"
+      },
+      "H-PN-13": {
+        "point": 5,
+        "sse": "1775622160",
+        "label": "5"
+      }
+    },
+    "G3": {
+      "H-P3-26": {
+        "point": 3,
+        "sse": "512516160",
+        "label": "3"
+      },
+      "H-P3-28": {
+        "point": 3,
+        "sse": "594397440",
+        "label": "3"
+      },
+      "H-P4-27": {
+        "point": 4,
+        "sse": "261239337",
+        "label": "4"
+      },
+      "H-P4-29": {
+        "point": 4,
+        "sse": "301374873",
+        "label": "4"
+      },
+      "H-P5-85": {
+        "point": 5,
+        "sse": "2978658180",
+        "label": "5"
+      },
+      "H-P5-95": {
+        "point": 5,
+        "sse": "3815389540",
+        "label": "5"
+      },
+      "H-PN-11": {
+        "point": 3,
+        "sse": "1271303440",
+        "label": "NONE"
+      },
+      "H-PN-13": {
+        "point": 3,
+        "sse": "1775622160",
+        "label": "NONE"
+      }
+    }
+  },
+  "totals": {
+    "G0_frozen": "60245163890",
+    "G1": "58669436530",
+    "G2": "11510501130",
+    "G3": "11510501130"
+  },
+  "checks": {
+    "two_generation_strict": true,
+    "three_generation_gain": false
+  },
+  "verdict": "G5A_TWO_GENERATION_ONLY_G3_NO_GAIN"
+}

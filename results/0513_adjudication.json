@@ -1,0 +1,48 @@
+{
+  "adjudicator": "0513",
+  "passed": true,
+  "n_checks": 8,
+  "checks": [
+    {
+      "check": "byte_identical",
+      "pass": true,
+      "note": "sha=d71b48bb87f43802"
+    },
+    {
+      "check": "ctrl_misses_external",
+      "pass": true,
+      "note": "external=16 driver=16"
+    },
+    {
+      "check": "treat_hits_external",
+      "pass": true,
+      "note": "external=8 driver=8"
+    },
+    {
+      "check": "b50_external",
+      "pass": true,
+      "note": "external=5 driver=5"
+    },
+    {
+      "check": "b25_tail_external",
+      "pass": true,
+      "note": "external=8 driver=8"
+    },
+    {
+      "check": "sat_external",
+      "pass": true,
+      "note": "external=16 driver=16"
+    },
+    {
+      "check": "pos_external",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "prediction_match",
+      "pass": true,
+      "note": ""
+    }
+  ],
+  "verdict": "EXTRAPOLATION_BOUNDARY_LEARNT_WINDOW_SCOPED"
+}

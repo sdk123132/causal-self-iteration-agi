@@ -1,0 +1,48 @@
+{
+  "schema": "causal-rsi-0563-impl-static-check-v1",
+  "unit": "M7-5a.G5A-SCOPED-DEMOTION-01",
+  "doc": "0563",
+  "n_pass": 7,
+  "n_total": 7,
+  "blocking": 0,
+  "blocking_checks": [],
+  "checks": [
+    {
+      "check": "I1_no_src_tests_drift",
+      "pass": true,
+      "detail": "src=[] tests=[]"
+    },
+    {
+      "check": "I2_whitelist_compliance",
+      "pass": true,
+      "detail": "docs=1 logs=4 results=4"
+    },
+    {
+      "check": "I3_no_driver_import",
+      "pass": true,
+      "detail": "bad_import=False"
+    },
+    {
+      "check": "I4_budget_zero",
+      "pass": true,
+      "detail": "read-only inventory"
+    },
+    {
+      "check": "I5_inventory_single_artifact",
+      "pass": true,
+      "detail": "artifacts=['0563_scoped_demotion.json']"
+    },
+    {
+      "check": "I6_prereg_review_approved",
+      "pass": true,
+      "detail": "spec=14/14 impl=7/7"
+    },
+    {
+      "check": "I7_adjudicator_all_pass",
+      "pass": true,
+      "detail": "7/7"
+    }
+  ],
+  "status": "STATIC_PASS",
+  "ts": "2026-12-02T03:15:45+0800"
+}

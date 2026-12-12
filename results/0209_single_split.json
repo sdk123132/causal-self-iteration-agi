@@ -1,0 +1,207 @@
+{
+ "caliber": "single self-derived split point; no source change",
+ "rows": [
+  {
+   "delta": 1,
+   "family": "P",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 257,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 2,
+   "family": "P",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 257,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 3,
+   "family": "P",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 257,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 1,
+   "family": "N",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 257,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 2,
+   "family": "N",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 257,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 3,
+   "family": "N",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 257,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 1,
+   "family": "P",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 263,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 2,
+   "family": "P",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 263,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 3,
+   "family": "P",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 263,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 1,
+   "family": "N",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 263,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 2,
+   "family": "N",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 263,
+   "splits": [
+    2,
+    4
+   ]
+  },
+  {
+   "delta": 3,
+   "family": "N",
+   "latest_ceq": 5,
+   "picks": {
+    "A_nearest_ceq": 4,
+    "B_smallest": 2
+   },
+   "seed": 263,
+   "splits": [
+    2,
+    4
+   ]
+  }
+ ],
+ "summary": {
+  "A_nearest_ceq": {
+   "N_act": 0,
+   "N_err6": 0,
+   "P_act": 4,
+   "P_err6": 6,
+   "points": [
+    4
+   ],
+   "queries_total": 12
+  },
+  "B_smallest": {
+   "N_act": 0,
+   "N_err6": 0,
+   "P_act": 0,
+   "P_err6": 12,
+   "points": [
+    2
+   ],
+   "queries_total": 12
+  },
+  "reference": {
+   "all_splits": {
+    "N_err6": 0,
+    "P_err6": 6,
+    "queries": 24
+   },
+   "fixed4_single_query": {
+    "N_err6": 0,
+    "P_err6": 6,
+    "queries": 12
+   }
+  }
+ }
+}

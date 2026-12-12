@@ -1,0 +1,138 @@
+{
+ "F1_all": true,
+ "four_affine_C": [
+  "l3_2_4_6",
+  0
+ ],
+ "rows": [
+  {
+   "A_first": [
+    "l2_2_4",
+    0
+   ],
+   "B_min_ast": [
+    "l2_2_4",
+    0
+   ],
+   "C_max_ast": [
+    "l2_2_4",
+    0
+   ],
+   "passing": [
+    "l2_2_4"
+   ],
+   "world": "const101"
+  },
+  {
+   "A_first": [
+    "decompose_at_4",
+    6
+   ],
+   "B_min_ast": [
+    "l2_2_4",
+    0
+   ],
+   "C_max_ast": [
+    "decompose_at_4",
+    6
+   ],
+   "passing": [
+    "decompose_at_4",
+    "l2_2_4"
+   ],
+   "world": "const103"
+  },
+  {
+   "A_first": [
+    "l2_2_4",
+    0
+   ],
+   "B_min_ast": [
+    "l2_2_4",
+    0
+   ],
+   "C_max_ast": [
+    "l2_2_4",
+    0
+   ],
+   "passing": [
+    "l2_2_4"
+   ],
+   "world": "const107"
+  },
+  {
+   "A_first": [
+    "decompose_at_6",
+    10
+   ],
+   "B_min_ast": [
+    "decompose_at_6",
+    10
+   ],
+   "C_max_ast": [
+    "l3_2_4_6",
+    0
+   ],
+   "passing": [
+    "decompose_at_6",
+    "decompose_at_8",
+    "l2_2_6",
+    "l2_2_8",
+    "l2_4_6",
+    "l2_6_8",
+    "l3_2_4_6"
+   ],
+   "world": "four_affine"
+  },
+  {
+   "A_first": [
+    "l3_2_4_6",
+    0
+   ],
+   "B_min_ast": [
+    "l3_2_4_6",
+    0
+   ],
+   "C_max_ast": [
+    "l3_2_4_6",
+    0
+   ],
+   "passing": [
+    "l3_2_4_6"
+   ],
+   "world": "four_nonaffine"
+  },
+  {
+   "A_first": [
+    "decompose_at_2",
+    0
+   ],
+   "B_min_ast": [
+    "decompose_at_2",
+    0
+   ],
+   "C_max_ast": [
+    "decompose_at_2",
+    0
+   ],
+   "passing": [
+    "decompose_at_2"
+   ],
+   "world": "two_seg"
+  }
+ ],
+ "three_control_C": {
+  "const101": [
+   "l2_2_4",
+   0
+  ],
+  "const103": [
+   "decompose_at_4",
+   6
+  ],
+  "const107": [
+   "l2_2_4",
+   0
+  ]
+ }
+}

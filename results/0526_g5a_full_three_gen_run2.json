@@ -1,0 +1,91 @@
+{
+  "schema": "causal-rsi-0526-g5a-full-three-gen-v1",
+  "unit": "M7-5a.G5A-MIN-09",
+  "g1_tree": {
+    "leaf": "5"
+  },
+  "g2_tree": {
+    "leaf": "5"
+  },
+  "g3_tree": {
+    "leaf": "5"
+  },
+  "arm_scores": {
+    "G0_frozen": {
+      "H-P5-95": {
+        "point": 3,
+        "sse": "28141132240"
+      },
+      "H-P5-100": {
+        "point": 3,
+        "sse": "29344566820"
+      },
+      "H-P5-105": {
+        "point": 3,
+        "sse": "30573864000"
+      }
+    },
+    "G1": {
+      "H-P5-95": {
+        "point": 5,
+        "sse": "3815389540",
+        "label": "5"
+      },
+      "H-P5-100": {
+        "point": 5,
+        "sse": "4272549120",
+        "label": "5"
+      },
+      "H-P5-105": {
+        "point": 5,
+        "sse": "4755571300",
+        "label": "5"
+      }
+    },
+    "G2": {
+      "H-P5-95": {
+        "point": 5,
+        "sse": "3815389540",
+        "label": "5"
+      },
+      "H-P5-100": {
+        "point": 5,
+        "sse": "4272549120",
+        "label": "5"
+      },
+      "H-P5-105": {
+        "point": 5,
+        "sse": "4755571300",
+        "label": "5"
+      }
+    },
+    "G3": {
+      "H-P5-95": {
+        "point": 5,
+        "sse": "3815389540",
+        "label": "5"
+      },
+      "H-P5-100": {
+        "point": 5,
+        "sse": "4272549120",
+        "label": "5"
+      },
+      "H-P5-105": {
+        "point": 5,
+        "sse": "4755571300",
+        "label": "5"
+      }
+    }
+  },
+  "totals": {
+    "G0_frozen": "88059563060",
+    "G1": "12843509960",
+    "G2": "12843509960",
+    "G3": "12843509960"
+  },
+  "checks": {
+    "two_generation_strict": false,
+    "three_generation_gain": false
+  },
+  "verdict": "APPARATUS_FAIL"
+}

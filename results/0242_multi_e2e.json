@@ -1,0 +1,64 @@
+{
+ "caliber": "end-to-end on multi-candidate worlds; experimental arm; no source change",
+ "summary": {
+  "covers_all": 3,
+  "detail": [
+   {
+    "baseline_err": 13,
+    "covers_all": true,
+    "err6": 0,
+    "inner_status": "no_valid_candidate",
+    "passing": [
+     "decompose_at_4",
+     "l2_2_4"
+    ],
+    "selected": "l2_2_4",
+    "selected_ast": 11,
+    "world": [
+     4,
+     2,
+     3
+    ]
+   },
+   {
+    "baseline_err": 11,
+    "covers_all": true,
+    "err6": 0,
+    "inner_status": "no_valid_candidate",
+    "passing": [
+     "decompose_at_4",
+     "l2_2_4"
+    ],
+    "selected": "l2_2_4",
+    "selected_ast": 11,
+    "world": [
+     4,
+     2,
+     4
+    ]
+   },
+   {
+    "baseline_err": 9,
+    "covers_all": true,
+    "err6": 0,
+    "inner_status": "no_valid_candidate",
+    "passing": [
+     "decompose_at_4",
+     "l2_2_4"
+    ],
+    "selected": "l2_2_4",
+    "selected_ast": 11,
+    "world": [
+     4,
+     2,
+     5
+    ]
+   }
+  ],
+  "flag_restored": true,
+  "multi_candidate": 3,
+  "reached_no_valid_candidate": 3,
+  "worlds": 3,
+  "zero_error": 3
+ }
+}

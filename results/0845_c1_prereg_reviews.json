@@ -1,0 +1,35 @@
+{
+  "schema": "causal-rsi-0845-prereg-reviews-v1",
+  "created_on": "2026-12-04",
+  "specification": {
+    "path": "docs/0845_预注册_冻结响应末层OLS零神经训练归因_2026-12-04.md",
+    "sha256": "cb369a6b6502f1717e26618fe9ab008224add942ce178fc342541ba598912af8",
+    "verdict": "SPEC_PASS",
+    "blocking": 0,
+    "nonblocking": 2,
+    "closure": "Independent recompute uses exact comparisons; gate_pass_arms is the fixed-order list with OLS NMSE <= 0.50 and is not a C1 selection list."
+  },
+  "implementation_initial": {
+    "verdict": "IMPLEMENTATION_FAIL",
+    "blocking": 3,
+    "nonblocking": 1,
+    "blockers": [
+      "Set numerical threads before NumPy import in independent recompute.",
+      "Enforce the 6 GiB per-process memory limit with Windows Job Objects.",
+      "Add nonfinite input, frozen non-readout/normalization, and saved-prediction tamper tests."
+    ]
+  },
+  "implementation_final": {
+    "verdict": "IMPLEMENTATION_PASS",
+    "blocking": 0,
+    "nonblocking": 0,
+    "targeted_tests": "17 passed in 0.41s",
+    "driver_sha256": "da372194e939ca848c97fd8845e6a00d83899a7d8dec40f684d52bf27f914676",
+    "runner_sha256": "3d506a288d14a98c5c21d90534a1c418c5b02ba8481441ddbedf543807c203de",
+    "independent_recompute_sha256": "f0703918433fbe76405c6d492af64da926838c781b2402f8301c81332b32e076",
+    "tests_sha256": "f63a7df610c467c70c6d0dfd328c0c790a9f512f6ce695844acb5ace8d5a88c2"
+  },
+  "execution_authorized": true,
+  "formal_0845_outputs_seen_before_freeze": false,
+  "final_evaluated": false
+}

@@ -1,0 +1,152 @@
+{
+  "cond_status": {
+    "N-BUDGET": {
+      "discriminative": false,
+      "neg_sat": 0,
+      "neg_vio": 2,
+      "pos_sat": 0,
+      "pos_vio": 4
+    },
+    "N-DEPTH": {
+      "discriminative": true,
+      "neg_sat": 0,
+      "neg_vio": 1,
+      "pos_sat": 1,
+      "pos_vio": 1
+    },
+    "N-GEN": {
+      "discriminative": true,
+      "neg_sat": 1,
+      "neg_vio": 1,
+      "pos_sat": 0,
+      "pos_vio": 1
+    },
+    "N-INT": {
+      "discriminative": true,
+      "neg_sat": 1,
+      "neg_vio": 1,
+      "pos_sat": 4,
+      "pos_vio": 0
+    },
+    "N-RANK": {
+      "discriminative": true,
+      "neg_sat": 1,
+      "neg_vio": 3,
+      "pos_sat": 2,
+      "pos_vio": 0
+    },
+    "N-REP": {
+      "discriminative": false,
+      "neg_sat": 2,
+      "neg_vio": 2,
+      "pos_sat": 0,
+      "pos_vio": 0
+    }
+  },
+  "evidence_miss": [
+    {
+      "case": "0870",
+      "cond": "N-GEN",
+      "evidence": "从过四关经历学习"
+    },
+    {
+      "case": "0400",
+      "cond": "N-INT",
+      "evidence": "源世界统计经验"
+    },
+    {
+      "case": "0444",
+      "cond": "N-DEPTH",
+      "evidence": "compounding 集成不足"
+    },
+    {
+      "case": "0898",
+      "cond": "N-RANK",
+      "evidence": "序贯确实把更多预算投到高置信区"
+    }
+  ],
+  "n_cases": 14,
+  "n_neg": 9,
+  "n_pos": 5,
+  "prereg_sha256": "f6e7d63b591993b15a37ab2a3a1c9efea202d4c87e2ade0b6cbbecb5a8bac07e",
+  "rules": {
+    "NA": "无明确陈述，不计判别力",
+    "SAT": "正例增益来自该机制 / 负例失败由该机制缺失导致",
+    "VIOL": "判词明确否定该机制为增益来源"
+  },
+  "schema": "causal-rsi-0903-attribution-v1",
+  "synthesized_set": [
+    "N-GEN",
+    "N-RANK",
+    "N-INT",
+    "N-DEPTH"
+  ],
+  "uncovered": [
+    "0870",
+    "0400"
+  ],
+  "unit": "0903",
+  "valid_marks": {
+    "0349": {
+      "N-RANK": "VIOL"
+    },
+    "0364": {
+      "N-BUDGET": "VIOL",
+      "N-RANK": "VIOL"
+    },
+    "0394": {
+      "N-INT": "SAT",
+      "N-REP": "VIOL"
+    },
+    "0400": {
+      "N-INT": "NA",
+      "N-REP": "SAT"
+    },
+    "0403": {
+      "N-BUDGET": "VIOL",
+      "N-GEN": "VIOL",
+      "N-INT": "SAT",
+      "N-RANK": "SAT"
+    },
+    "0407": {
+      "N-BUDGET": "VIOL",
+      "N-INT": "SAT"
+    },
+    "0409": {
+      "N-GEN": "SAT",
+      "N-REP": "SAT"
+    },
+    "0431": {
+      "N-BUDGET": "VIOL",
+      "N-DEPTH": "SAT",
+      "N-INT": "SAT"
+    },
+    "0444": {
+      "N-DEPTH": "NA",
+      "N-GEN": "VIOL"
+    },
+    "0870": {
+      "N-BUDGET": "VIOL",
+      "N-GEN": "NA"
+    },
+    "0892": {
+      "N-RANK": "SAT",
+      "N-REP": "VIOL"
+    },
+    "0895": {
+      "N-BUDGET": "VIOL",
+      "N-DEPTH": "VIOL",
+      "N-RANK": "VIOL"
+    },
+    "0898": {
+      "N-INT": "VIOL",
+      "N-RANK": "NA"
+    },
+    "0900": {
+      "N-DEPTH": "VIOL",
+      "N-INT": "SAT",
+      "N-RANK": "SAT"
+    }
+  },
+  "verdict": "ATTRIBUTION_UNREACHABLE"
+}

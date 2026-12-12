@@ -1,0 +1,108 @@
+{
+  "schema": "causal-rsi-0524-g5a-third-generation-v2-run-v1",
+  "unit": "M7-5a.G5A-MIN-08",
+  "g3_tree": {
+    "leaf": "5"
+  },
+  "g3_tree_sha256": "db554fed7d55d7611e5c62c072b04a7a73712d6407a5769dc6770ce67707e139",
+  "arm_scores": {
+    "G0_frozen": {
+      "H3-P5-30": {
+        "point": 3,
+        "sse": "14849979300",
+        "label": "3"
+      },
+      "H3-P5-40": {
+        "point": 3,
+        "sse": "16610283460",
+        "label": "3"
+      },
+      "H3-P5-50": {
+        "point": 3,
+        "sse": "18474038020",
+        "label": "3"
+      }
+    },
+    "G1": {
+      "H3-P5-30": {
+        "point": 3,
+        "sse": "14849979300",
+        "label": "NONE"
+      },
+      "H3-P5-40": {
+        "point": 3,
+        "sse": "16610283460",
+        "label": "NONE"
+      },
+      "H3-P5-50": {
+        "point": 3,
+        "sse": "18474038020",
+        "label": "NONE"
+      }
+    },
+    "G2": {
+      "H3-P5-30": {
+        "point": 3,
+        "sse": "14849979300",
+        "label": "NONE"
+      },
+      "H3-P5-40": {
+        "point": 3,
+        "sse": "16610283460",
+        "label": "NONE"
+      },
+      "H3-P5-50": {
+        "point": 3,
+        "sse": "18474038020",
+        "label": "NONE"
+      }
+    },
+    "G3": {
+      "H3-P5-30": {
+        "point": 5,
+        "sse": "225811600",
+        "label": "5"
+      },
+      "H3-P5-40": {
+        "point": 5,
+        "sse": "493565760",
+        "label": "5"
+      },
+      "H3-P5-50": {
+        "point": 5,
+        "sse": "864770320",
+        "label": "5"
+      }
+    },
+    "g3_fallback_ablation": {
+      "H3-P5-30": {
+        "point": 3,
+        "sse": "14849979300",
+        "label": "NONE"
+      },
+      "H3-P5-40": {
+        "point": 3,
+        "sse": "16610283460",
+        "label": "NONE"
+      },
+      "H3-P5-50": {
+        "point": 3,
+        "sse": "18474038020",
+        "label": "NONE"
+      }
+    }
+  },
+  "totals": {
+    "G0_frozen": "49934300780",
+    "G1": "49934300780",
+    "G2": "49934300780",
+    "G3": "1584147680",
+    "g3_fallback_ablation": "49934300780"
+  },
+  "checks": {
+    "two_generation_strict": false,
+    "three_generation_gain": true,
+    "g3_tree_grown": true
+  },
+  "verdict": "APPARATUS_FAIL"
+}

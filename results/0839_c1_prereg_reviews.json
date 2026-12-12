@@ -1,0 +1,38 @@
+{
+  "schema": "causal-rsi-0839-prereg-reviews-v1",
+  "date": "2026-12-04",
+  "specification_review": {
+    "status": "SPEC_PASS",
+    "blocking_open": 0,
+    "nonblocking_open": 0,
+    "prior_nonblocking_closed": 3,
+    "reviewer": "cbe5867c-f863-479b-892d-51d864f2d43f",
+    "scope": "four frozen arms, fresh seeds, original complete gates, fixed priority/stop rule, descriptive contrasts, b0/b6 contracts and no-final boundary"
+  },
+  "implementation_review": {
+    "status": "IMPLEMENTATION_PASS",
+    "blocking_open": 0,
+    "nonblocking_open": 0,
+    "initial_blocking_closed": 3,
+    "initial_nonblocking_closed": 2,
+    "reviewer": "c705461a-9c29-4b8c-a588-ab5e090c4ffe",
+    "direct_tests": {
+      "capacity_anchor": "18 passed in 0.54s",
+      "legacy": "12 passed in 0.36s",
+      "combined_log": "30 passed in 0.72s"
+    },
+    "formal_training_run_by_reviewer": false
+  },
+  "sha256": {
+    "docs/0839_预注册_只读归因与C1容量响应锚点四臂诊断_2026-12-04.md": "90CDC088A84E5DF96F5FF6799CBFDBB911A67E9174042B54B1FBDAF6A8B6EAA3",
+    "logs/automation/m8_0839_readonly_attribution.py": "26A814F71463DEF74FDB8570515FD1102EF60A46F53A5C4EA517C4F7DF38FAFA",
+    "results/0839_c1_readonly_attribution.json": "186A33179FB7861B287849A8F3126C3982BFD7EF377765169326F67BCAB21787",
+    "logs/automation/m8_0839_capacity_anchor_diagnostic.py": "7BEED37E81938A4EE5F80E937DA2B61907A28E33D8BAC0757E2583C32469964D",
+    "logs/automation/m8_0839_independent_recompute.py": "A921D3DF84D156B0611DA3ED70B6B100600A1460CCEAA873C6DCAEAC805613A7",
+    "tests/realdata/test_m8_0839_capacity_anchor.py": "17564436906F7D4ABA0695771C02574AEF22BCBB216C3E621E5C14D858B68760",
+    "logs/automation/m8_0839_targeted_tests.log": "08DC2F8F170D30F1A2E38729C91C8DEFBFE1F58F4DF53F74B3CB6BA44442C7EE"
+  },
+  "execution_authorized": true,
+  "new_training_executed_before_this_authorization": false,
+  "selection_scope": "diagnostic only; no final evaluation, full-C1, C2 or RSI claim"
+}

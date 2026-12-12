@@ -1,0 +1,139 @@
+{
+  "doc": "0553",
+  "doc_sha256_16": "e737b8b1af5b3fc7",
+  "doc_bytes": 9987,
+  "n_checks": 22,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "verdict": "PREREG_REVIEW_PASS",
+  "axis": "specification+implementation_dual",
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "9987 B"
+    },
+    {
+      "check": "freezes_driver_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_adjudicator_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_two_arm_design",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_tree_binding",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_feature_layout",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_stop_conditions",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": "doc 冻结 §1 纪律行 不改 src//tests/"
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_no_p6_definition",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "spec_with_p6_reproduces_0531_strict",
+      "pass": true,
+      "note": "WITH_P6 G0=75146551788508/529 G1=75080557743516/529 G2=5968301462266/529 G3=5200735733818/529"
+    },
+    {
+      "check": "spec_with_p6_delta_g3_minus_g2_lt0",
+      "pass": true,
+      "note": "ΔG3-G2=-1450974912"
+    },
+    {
+      "check": "spec_no_p6_g0_gt_g1_gt_g2",
+      "pass": true,
+      "note": "NO_P6 G0=74763799238540/529 G1=73930239465100/529 G2=4817983183850/529"
+    },
+    {
+      "check": "spec_no_p6_g3_equals_g2_exact",
+      "pass": true,
+      "note": "NO_P6 G3=4817983183850/529 G2=4817983183850/529 Δ=0"
+    },
+    {
+      "check": "spec_no_p6_g2_not_gt_g3",
+      "pass": true,
+      "note": "NO_P6 arm: G2>G3 must NOT hold (third-gen increment absent)"
+    },
+    {
+      "check": "spec_no_p6_g3_tree_byte_identical_to_g2",
+      "pass": true,
+      "note": "NO_P6 G3 tree must be byte-identical to G2 tree (T2=[] => same sample set)"
+    },
+    {
+      "check": "spec_with_p6_g3_tree_differs_from_g2",
+      "pass": true,
+      "note": "WITH_P6 G3 tree must differ from G2 tree (P6 introduced)"
+    }
+  ],
+  "external_recompute": {
+    "WITH_P6": {
+      "G0": "75146551788508/529",
+      "G1": "75080557743516/529",
+      "G2": "5968301462266/529",
+      "G3": "5200735733818/529"
+    },
+    "NO_P6": {
+      "G0": "74763799238540/529",
+      "G1": "73930239465100/529",
+      "G2": "4817983183850/529",
+      "G3": "4817983183850/529"
+    },
+    "with_p6_delta_g3_minus_g2": "-1450974912",
+    "no_p6_delta_g3_minus_g2": "0"
+  }
+}

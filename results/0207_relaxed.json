@@ -1,0 +1,527 @@
+{
+ "caliber": "relaxed explanatory-power probe (driver-only); src untouched",
+ "rows": [
+  {
+   "acts": true,
+   "candidates": 5,
+   "competing": true,
+   "delta": 1,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "P",
+   "kept": 3,
+   "seed": 257
+  },
+  {
+   "acts": true,
+   "candidates": 5,
+   "competing": true,
+   "delta": 2,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "P",
+   "kept": 4,
+   "seed": 257
+  },
+  {
+   "acts": true,
+   "candidates": 5,
+   "competing": true,
+   "delta": 3,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "P",
+   "kept": 4,
+   "seed": 257
+  },
+  {
+   "acts": false,
+   "candidates": 5,
+   "competing": true,
+   "delta": 1,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "N",
+   "kept": 3,
+   "seed": 257
+  },
+  {
+   "acts": false,
+   "candidates": 5,
+   "competing": true,
+   "delta": 2,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "N",
+   "kept": 4,
+   "seed": 257
+  },
+  {
+   "acts": false,
+   "candidates": 5,
+   "competing": true,
+   "delta": 3,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "N",
+   "kept": 4,
+   "seed": 257
+  },
+  {
+   "acts": true,
+   "candidates": 5,
+   "competing": true,
+   "delta": 1,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "P",
+   "kept": 3,
+   "seed": 263
+  },
+  {
+   "acts": true,
+   "candidates": 5,
+   "competing": true,
+   "delta": 2,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "P",
+   "kept": 4,
+   "seed": 263
+  },
+  {
+   "acts": true,
+   "candidates": 5,
+   "competing": true,
+   "delta": 3,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "P",
+   "kept": 4,
+   "seed": 263
+  },
+  {
+   "acts": false,
+   "candidates": 5,
+   "competing": true,
+   "delta": 1,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "N",
+   "kept": 3,
+   "seed": 263
+  },
+  {
+   "acts": false,
+   "candidates": 5,
+   "competing": true,
+   "delta": 2,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "N",
+   "kept": 4,
+   "seed": 263
+  },
+  {
+   "acts": false,
+   "candidates": 5,
+   "competing": true,
+   "delta": 3,
+   "detail": [
+    {
+     "candidate": "decompose_at_2",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "decompose_at_4",
+     "coverage": 3,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_01",
+     "coverage": 2,
+     "kept": false,
+     "others_ok": false
+    },
+    {
+     "candidate": "subset_02",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    },
+    {
+     "candidate": "subset_12",
+     "coverage": 2,
+     "kept": true,
+     "others_ok": true
+    }
+   ],
+   "err6": 0,
+   "family": "N",
+   "kept": 4,
+   "seed": 263
+  }
+ ],
+ "summary": {
+  "actions": {
+   "N": 0,
+   "P": 6
+  },
+  "err6": {
+   "N": 0,
+   "P": 0
+  },
+  "r1_pass": true,
+  "r2_pass": true,
+  "reference_0200": {
+   "N_err6": 0,
+   "P_err6": 6
+  },
+  "tasks": 12,
+  "tasks_with_two_plus_kept": 12
+ }
+}

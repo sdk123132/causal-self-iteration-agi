@@ -1,0 +1,19 @@
+{
+ "L3_restored": true,
+ "rows": [
+  {
+   "budget": null,
+   "candidate": "decompose_at_6",
+   "covers": true,
+   "err": 10,
+   "status": "decomposed_applied"
+  },
+  {
+   "budget": 16,
+   "candidate": "decompose_at_6",
+   "covers": true,
+   "err": 10,
+   "status": "decomposed_applied"
+  }
+ ]
+}

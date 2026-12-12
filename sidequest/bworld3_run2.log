@@ -1,0 +1,9 @@
+pkB-none level= 17/25
+pkB-inj-none level= 111/800
+pkB-inj-afffirst level= 493/800
+pkB-rescue level= 539/800
+pkA-inj-none(anchor) level= 101/800
+pkA-inj-afffirst(anchor) level= 107/800
+WRITTEN sidequest/results/bworld3_s100_run2.json logic= {"V0_anchor_none": true, "V0_anchor_afffirst": true, "V1_pkB_healthy": true, "V2_proposer_alone_prevents": false, "V3_closure": true, "V4_no_exceed_rescue": false}
+{"abort_reason": null, "elapsed_seconds": 753.489, "event": "end", "fan_pwm": 255, "fan_rpm": 9708, "max_temp_c": 30.935, "pid": 234083, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 29.64, "pvt_cmn_pvtc1_t1": 30.75, "pvt_cmn_pvtc1_t2": 30.935, "pvt_mcu_pvtc1_t1": 28.36, "pvt_mcu_pvtc1_t2": 27.99}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_151230_276c3a20.log", "remote_trace": "logs/automation/remote_thermal/20261209_151230_276c3a20.jsonl", "returncode": 0, "run_id": "20261209_151230_276c3a20"}

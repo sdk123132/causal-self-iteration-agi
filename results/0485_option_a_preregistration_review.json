@@ -1,0 +1,109 @@
+{
+ "schema": "causal-rsi-0485-option-a-prereg-review-v1",
+ "unit": "M7-4i.100",
+ "pipeline_shift": 78,
+ "prereg_pipeline_shift": 77,
+ "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "verdict": "PREREG_REVIEW_BLOCKED",
+ "approved": false,
+ "implementation_approved": false,
+ "blocking": 2,
+ "non_blocking": 6,
+ "unique_blocking": 1,
+ "unique_non_blocking": 4,
+ "reviewers": 2,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "doc": {
+  "path": "docs/0485_更正预注册_方案A远程新鲜见证_2026-11-29.md",
+  "bytes": 12260,
+  "sha256": "ed935b6fe61e159a5ae948df9599f4950ee7f8adfd4b502ee9ad7d171ff63bb8"
+ },
+ "manifest": {
+  "path": "results/0485_option_a_preregistration_manifest.json",
+  "bytes": 25372,
+  "sha256": "84d9c0082179ecb9f8900b44839ce04d5b578ef65c7aef0f5928cad3e16379b7"
+ },
+ "builder": {
+  "path": "logs/automation/m7_4i_100_build_option_a_manifest.py",
+  "bytes": 9687,
+  "sha256": "58ae0e6f3f60ef6eaf2483a888a60ac644f8c59d0176822475d51e9e49ed2d57"
+ },
+ "mechanical_verification": {
+  "verify": true,
+  "anchor_count": 110,
+  "anchor_aggregate_sha256": "6b1bb8d72dbbd112db373592aa9dd39e5fb259a0fbf4d55ce4630b914e070f9a",
+  "future_path_count": 12,
+  "future_paths_absent": true,
+  "src_count": 47,
+  "trust_root_count": 9,
+  "manifest_rebuilt_without_write": true
+ },
+ "owner_decision_record": {
+  "decision": "A_windows_managed_remote_fresh_witness",
+  "date": "2026-11-29",
+  "inherited_from_repository": true,
+  "current_automation_prompt_synchronized": false,
+  "note": "0485文档与清单均记录owner选A；当前自动提示仍停在0482/0483，按仓库最新决策记录继承A，但实现批准仍须本复审通过。"
+ },
+ "axes": [
+  {
+   "axis": "implementation",
+   "blocking": 1,
+   "non_blocking": 3,
+   "approved": false,
+   "summary": "允许修改面与继承的immutable_gate_functions直接冲突，沿用清单会锁死P1/P2/P3/P5；其余实现路径可行但需遵守局部派生与null计数语义。",
+   "findings": [
+    "B1：0485§5/§7要求修改available_physical_bytes、resource_snapshot、validate_lock、hold_read_only、validate_preflight等函数，但manifest immutable_gate_functions仍将这些函数列为不可变，且builder原样继承0483该字段；两者不可同时满足。",
+    "N1：require_lock可在函数体内局部导入或动态加载S100见证读取器，无需改顶层import或常量，基线封存驱动可保持不变。",
+    "N2：现有partial已为七字段、calls为四字段；trace不含干预call，不能由trace反推外部调用计数，应直接验证partial，不可推导字段置null。",
+    "N3：10秒见证刷新可由Windows独立刷新线程承担，只写见证，不干扰sync、温控守护器与S100单作业约束。"
+   ],
+   "recommendation": "另号0486更正预注册，明确区分基线不可变与新派生门可改函数集合，并重建清单；不得按0485直接实现。"
+  },
+  {
+   "axis": "specification",
+   "blocking": 1,
+   "non_blocking": 3,
+   "approved": false,
+   "summary": "同一B1构成规格阻断；owner A记录可继承，12项未来路径与见证时效语义总体自洽。",
+   "findings": [
+    "B1：文档§7允许修改的函数与manifest immutable_gate_functions冻结集合冲突，预注册在实现前即不可执行。",
+    "N1：0485文档与manifest均记录owner直接选A；当前自动提示未同步不构成对A的否决，按仓库最新决策记录继承。",
+    "N2：12项未来路径覆盖0486实现及0487复用0474路径；0488尚无预定工件，当前零执行缺席语义成立。",
+    "N3：10秒刷新、45秒过期、-5秒时钟偏差、660秒锁龄、terminal与断链失效语义一致；seq回退检测须保留同一run内前值。"
+   ],
+   "recommendation": "维持PREREG_REVIEW_BLOCKED；另号更正B1并再次双轴0阻断后，才允许实现0486。"
+  }
+ ],
+ "unique_findings": {
+  "blocking": [
+   "B1：0485可改函数面与manifest immutable_gate_functions冻结面冲突。"
+  ],
+  "non_blocking": [
+   "owner A决策记录可由仓库继承，自动提示需同步。",
+   "12项未来路径缺席语义足够。",
+   "require_lock可局部派生，见证刷新与现有架构兼容。",
+   "partial/calls计数须从partial验证，trace不可反推时置null；seq须保留run内前值。"
+  ]
+ },
+ "dynamic_formal_calls": 0,
+ "self_modify_once_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "dry_runs": 0,
+ "pytest_runs": 0,
+ "full_pytest_runs": 0,
+ "g5_started": false,
+ "git_add_commit_push_allowed": false,
+ "hard_boundaries_touched": false,
+ "process_deviation": {
+  "heartbeat_gap_seconds": 353,
+  "limit_seconds": 300,
+  "lock_taken_over": false,
+  "note": "前台双轴复核期间心跳间隔约353秒，超过5分钟上限；token未被接管，未造成并发写入。"
+ },
+ "next_unit": "领取0486另立方案A更正预注册：明确基线不可变与新门可改函数集合，修正manifest生成器并保留owner A记录、6GiB、JOBS/STOP、新鲜见证、封存与双轴判据；双轴0阻断后才可实现。不得按0485直接实现、dry-run、签正式review或启动G5。"
+}

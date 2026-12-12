@@ -1,0 +1,20 @@
+{
+ "checks": {
+  "byte_identical": true,
+  "current_preflight": true,
+  "run_integrity": true,
+  "run_verdicts": true,
+  "sha256_equal": true,
+  "summary_equal": true
+ },
+ "run_bytes": [
+  199321,
+  199321
+ ],
+ "run_sha256": [
+  "cba8425cdcc8e9f4c9b92f22524389e33ceeecb3aa1652c2fb1e598038a42048",
+  "cba8425cdcc8e9f4c9b92f22524389e33ceeecb3aa1652c2fb1e598038a42048"
+ ],
+ "schema": "causal-rsi-0474-unversioned-adjudication-v1",
+ "verdict": "ADAPTIVE_SCAN_COMPOUNDING_PASS_SCOPED"
+}

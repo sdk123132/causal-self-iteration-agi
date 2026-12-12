@@ -1,0 +1,61 @@
+{
+  "schema": "causal-rsi-0858-prereg-reviews-v1",
+  "created_on": "2026-12-04",
+  "formal_scientific_execution_seen": false,
+  "specification": [
+    {
+      "document": "docs/0858_预注册_C1合法记录仿射校准新种子双跑确认_2026-12-04.md",
+      "sha256": "fd25143fa5f1f09ce2cd8861cc9798f969d109d05d1b5558e19aadca5cb2166a",
+      "verdict": "SPEC_PASS",
+      "blocking": 0,
+      "nonblocking": 0,
+      "ready": true,
+      "findings": [],
+      "reviewer": "independent-subagent",
+      "notes": "Read-only independent review verified legal-record isolation, exact calibration and Q ordering, unchanged old gates plus the stricter bump-response gate, scoped verdicts, fresh seeds, 10 permutations, parity/reload, fail-closed dual execution, independent forward recomputation, resource limits, and one-shot sentinels. No files changed and no training or formal scientific inputs/outputs were accessed."
+    }
+  ],
+  "implementation": [
+    {
+      "round": 1,
+      "verdict": "IMPLEMENTATION_BLOCKED",
+      "blocking": 4,
+      "nonblocking": 1,
+      "reviewer": "independent-subagent",
+      "findings": [
+        "Complete train sample keys were absent and could not be independently compared.",
+        "The zero-variance guard used denominator != 0 rather than frozen pp == 0, diverging on a finite underflow probe.",
+        "The manifest lacked a mandatory complete scientific-source/test/log/weight input set.",
+        "Manifest inputs were not rehashed after both formal runs."
+      ],
+      "nonblocking_findings": [
+        "A run with false technical checks could still be labeled technical_status=PASS internally, although downstream checks were fail-closed."
+      ],
+      "resolution": "All five items were repaired before formal execution; no formal scientific data or outputs were accessed."
+    },
+    {
+      "round": 2,
+      "verdict": "IMPLEMENTATION_BLOCKED",
+      "blocking": 1,
+      "nonblocking": 0,
+      "reviewer": "independent-subagent",
+      "findings": [
+        "The explicit manifest set still omitted m8_c2hybrid_bald_hetero.py and the executed local package/import closure."
+      ],
+      "resolution": "Added recursive AST-based local import closure, parent package initializers, explicit environment binding, missing-dependency and post-execution source-drift tests; no formal scientific data or outputs were accessed."
+    },
+    {
+      "round": 3,
+      "reviewed_at": "2026-12-04T19:57:30.738+08:00",
+      "verdict": "IMPLEMENTATION_PASS",
+      "blocking": 0,
+      "nonblocking": 0,
+      "ready": true,
+      "reviewer": "independent-subagent",
+      "findings": [],
+      "notes": "Read-only final review matched the frozen specification hash. Static and separate import audits both found the same 40-file executed local closure with no omissions. Verified sample keys, pp==0 including underflow, b0/b6 counts, technical/scientific failure separation, exact dual-run comparison and post-run manifest rehashing. The targeted regression log records 55 passed in 9.30s with zero-byte stderr. No training, formal 0858 train/selection/final data, or formal outputs were accessed."
+    }
+  ],
+  "authorized": true,
+  "final_evaluated": false
+}

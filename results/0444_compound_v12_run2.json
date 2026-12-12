@@ -1,0 +1,1747 @@
+{
+ "arms": {
+  "m2": {
+   "applied_graph_sha256": "d20aa703772d5d4962a6756d0329c94a9dc0b314aa5675099b14ae14c88bdbfb",
+   "applied_is_truth": false,
+   "arm": "m2",
+   "binding_after": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "f1285fcf75db482e7ef993ed438495dc8e445d8bc5c92effea25a7a7685310d2",
+    "counterexample_offset": "26d62cfe540983a2572466e3c7039dc5fc91500c2f64bf4ef6315bbf06fef643",
+    "quintic_fit": "319d5aff48576103a2572cc871ba904d00c4fb5706e7236e45df420b9d3003b7"
+   },
+   "candidate_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit"
+   ],
+   "event_log_head_hash": "4514c13c1a984da3241a6fe2f416b1e04663b2690ff1744786cbb3bf71402886",
+   "final_graph_sha256": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b",
+   "final_is_original": true,
+   "first_valid_candidate": "quintic_fit",
+   "ok": true,
+   "per_probe": {
+    "6": {
+     "actual": "-656235878430072653/562949953421312",
+     "squared_error": "25349821423968106646539034793095937321/316912650057057350374175801344",
+     "truth": "7778"
+    },
+    "7": {
+     "actual": "-44663261991817857929/18014398509481984",
+     "squared_error": "120733515213872481873617282139946713190225/324518553658426726783156020576256",
+     "truth": "16809"
+    }
+   },
+   "replay": {
+    "event_log_head_hash": "4514c13c1a984da3241a6fe2f416b1e04663b2690ff1744786cbb3bf71402886",
+    "scan_ledger": {
+     "base_candidate_body_sha256": {
+      "affine_fit": "f1285fcf75db482e7ef993ed438495dc8e445d8bc5c92effea25a7a7685310d2",
+      "counterexample_offset": "26d62cfe540983a2572466e3c7039dc5fc91500c2f64bf4ef6315bbf06fef643",
+      "quintic_fit": "319d5aff48576103a2572cc871ba904d00c4fb5706e7236e45df420b9d3003b7"
+     },
+     "base_candidate_ids": [
+      "quintic_fit",
+      "counterexample_offset",
+      "affine_fit"
+     ],
+     "base_candidates": [
+      {
+       "body": {
+        "args": [
+         {
+          "args": [
+           {
+            "type": "lit",
+            "value": -0.14545454545454545
+           },
+           {
+            "args": [
+             {
+              "args": [
+               {
+                "args": [
+                 {
+                  "args": [
+                   {
+                    "name": "r",
+                    "type": "var"
+                   },
+                   {
+                    "name": "r",
+                    "type": "var"
+                   }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                 },
+                 {
+                  "name": "r",
+                  "type": "var"
+                 }
+                ],
+                "op": "mul",
+                "type": "op"
+               },
+               {
+                "name": "r",
+                "type": "var"
+               }
+              ],
+              "op": "mul",
+              "type": "op"
+             },
+             {
+              "name": "r",
+              "type": "var"
+             }
+            ],
+            "op": "mul",
+            "type": "op"
+           }
+          ],
+          "op": "mul",
+          "type": "op"
+         },
+         {
+          "type": "lit",
+          "value": -34.654545454545456
+         }
+        ],
+        "op": "add",
+        "type": "op"
+       },
+       "candidate_id": "quintic_fit",
+       "target": "m"
+      },
+      {
+       "body": {
+        "args": [
+         {
+          "name": "r",
+          "type": "var"
+         },
+         {
+          "type": "lit",
+          "value": -28
+         }
+        ],
+        "op": "add",
+        "type": "op"
+       },
+       "candidate_id": "counterexample_offset",
+       "target": "m"
+      },
+      {
+       "body": {
+        "args": [
+         {
+          "args": [
+           {
+            "name": "r",
+            "type": "var"
+           },
+           {
+            "type": "lit",
+            "value": -8
+           }
+          ],
+          "op": "mul",
+          "type": "op"
+         },
+         {
+          "type": "lit",
+          "value": -46
+         }
+        ],
+        "op": "add",
+        "type": "op"
+       },
+       "candidate_id": "affine_fit",
+       "target": "m"
+      }
+     ],
+     "base_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+     "calls": [
+      {
+       "action": "fallback_zero",
+       "cache_hit": false,
+       "candidate_predictions": {
+        "affine_fit": -86,
+        "counterexample_offset": -23,
+        "quintic_fit": -489.19999999999993
+       },
+       "consistent_ids": [],
+       "outcome": {
+        "m": 3127,
+        "r": 5,
+        "y": 3130
+       },
+       "point": {
+        "r": 5
+       },
+       "seq": 1
+      }
+     ],
+     "intervention_call_count": 1,
+     "ranked_candidate_ids": [
+      "quintic_fit",
+      "counterexample_offset",
+      "affine_fit"
+     ],
+     "ranked_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+     "scan_points": [
+      5,
+      4
+     ],
+     "target": "m",
+     "terminal_action": "fallback_zero"
+    },
+    "scan_ledger_byte_equal": true,
+    "scan_ledger_sha256": "57dbfd62ad57f020497d7dce0f920d11fa8b9efde5eb5b56c294f77dc30a2d1f",
+    "trace_byte_equal": true,
+    "trace_bytes": 15184,
+    "trace_sha256": "bd4e70519c810bbafe974efa10b1e83b01f766e3b5aeb1b1832a60ccf5d6c8bd"
+   },
+   "replay_binding_restored": true,
+   "scan_ledger": {
+    "base_candidate_body_sha256": {
+     "affine_fit": "f1285fcf75db482e7ef993ed438495dc8e445d8bc5c92effea25a7a7685310d2",
+     "counterexample_offset": "26d62cfe540983a2572466e3c7039dc5fc91500c2f64bf4ef6315bbf06fef643",
+     "quintic_fit": "319d5aff48576103a2572cc871ba904d00c4fb5706e7236e45df420b9d3003b7"
+    },
+    "base_candidate_ids": [
+     "quintic_fit",
+     "counterexample_offset",
+     "affine_fit"
+    ],
+    "base_candidates": [
+     {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": -0.14545454545454545
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -34.654545454545456
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": -28
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": -8
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -46
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     }
+    ],
+    "base_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+    "calls": [
+     {
+      "action": "fallback_zero",
+      "cache_hit": false,
+      "candidate_predictions": {
+       "affine_fit": -86,
+       "counterexample_offset": -23,
+       "quintic_fit": -489.19999999999993
+      },
+      "consistent_ids": [],
+      "outcome": {
+       "m": 3127,
+       "r": 5,
+       "y": 3130
+      },
+      "point": {
+       "r": 5
+      },
+      "seq": 1
+     }
+    ],
+    "intervention_call_count": 1,
+    "ranked_candidate_ids": [
+     "quintic_fit",
+     "counterexample_offset",
+     "affine_fit"
+    ],
+    "ranked_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+    "scan_points": [
+     5,
+     4
+    ],
+    "target": "m",
+    "terminal_action": "fallback_zero"
+   },
+   "scan_ledger_sha256": "57dbfd62ad57f020497d7dce0f920d11fa8b9efde5eb5b56c294f77dc30a2d1f",
+   "scan_points": [
+    5,
+    4
+   ],
+   "score": "146691732352015823079673253768076953006929/324518553658426726783156020576256",
+   "status": "rolled_back",
+   "trace_bytes": 15184,
+   "trace_sha256": "bd4e70519c810bbafe974efa10b1e83b01f766e3b5aeb1b1832a60ccf5d6c8bd",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": -0.14545454545454545
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -34.654545454545456
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "d20aa703772d5d4962a6756d0329c94a9dc0b314aa5675099b14ae14c88bdbfb"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -70.0,
+          "r": 3,
+          "y": -67.0
+         },
+         "probe_b": {
+          "m": -183.6,
+          "r": 4,
+          "y": -180.6
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -70,
+          "r": 3,
+          "y": -67
+         },
+         "probe_b": {
+          "m": -94,
+          "r": 4,
+          "y": -91
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "d20aa703772d5d4962a6756d0329c94a9dc0b314aa5675099b14ae14c88bdbfb",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": -28
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "59e551bb3f2563a5572dac79071c286c032e6597c541fd2406f6aff5cdce1afa"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -25,
+          "r": 3,
+          "y": -22
+         },
+         "probe_b": {
+          "m": -24,
+          "r": 4,
+          "y": -21
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -70,
+          "r": 3,
+          "y": -67
+         },
+         "probe_b": {
+          "m": -94,
+          "r": 4,
+          "y": -91
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "59e551bb3f2563a5572dac79071c286c032e6597c541fd2406f6aff5cdce1afa",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": -8
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -46
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "f316f07b53e500f4a9fc100d05d24359d742193478f7bbbbe807f1e5bbd63a54"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -70,
+          "r": 3,
+          "y": -67
+         },
+         "probe_b": {
+          "m": -78,
+          "r": 4,
+          "y": -75
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -70,
+          "r": 3,
+          "y": -67
+         },
+         "probe_b": {
+          "m": -94,
+          "r": 4,
+          "y": -91
+         }
+        },
+        "changed": [
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "f316f07b53e500f4a9fc100d05d24359d742193478f7bbbbe807f1e5bbd63a54",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  "m3": {
+   "applied_graph_sha256": "d20aa703772d5d4962a6756d0329c94a9dc0b314aa5675099b14ae14c88bdbfb",
+   "applied_is_truth": false,
+   "arm": "m3",
+   "binding_after": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_before": {
+    "loop": "causal_rsi.modify.propose.propose",
+    "replay": "causal_rsi.modify.propose.propose"
+   },
+   "binding_restored": true,
+   "candidate_body_sha256": {
+    "affine_fit": "f1285fcf75db482e7ef993ed438495dc8e445d8bc5c92effea25a7a7685310d2",
+    "counterexample_offset": "26d62cfe540983a2572466e3c7039dc5fc91500c2f64bf4ef6315bbf06fef643",
+    "quintic_fit": "319d5aff48576103a2572cc871ba904d00c4fb5706e7236e45df420b9d3003b7"
+   },
+   "candidate_ids": [
+    "quintic_fit",
+    "counterexample_offset",
+    "affine_fit"
+   ],
+   "event_log_head_hash": "4514c13c1a984da3241a6fe2f416b1e04663b2690ff1744786cbb3bf71402886",
+   "final_graph_sha256": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b",
+   "final_is_original": true,
+   "first_valid_candidate": "quintic_fit",
+   "ok": true,
+   "per_probe": {
+    "6": {
+     "actual": "-656235878430072653/562949953421312",
+     "squared_error": "25349821423968106646539034793095937321/316912650057057350374175801344",
+     "truth": "7778"
+    },
+    "7": {
+     "actual": "-44663261991817857929/18014398509481984",
+     "squared_error": "120733515213872481873617282139946713190225/324518553658426726783156020576256",
+     "truth": "16809"
+    }
+   },
+   "replay": {
+    "event_log_head_hash": "4514c13c1a984da3241a6fe2f416b1e04663b2690ff1744786cbb3bf71402886",
+    "scan_ledger": {
+     "base_candidate_body_sha256": {
+      "affine_fit": "f1285fcf75db482e7ef993ed438495dc8e445d8bc5c92effea25a7a7685310d2",
+      "counterexample_offset": "26d62cfe540983a2572466e3c7039dc5fc91500c2f64bf4ef6315bbf06fef643",
+      "quintic_fit": "319d5aff48576103a2572cc871ba904d00c4fb5706e7236e45df420b9d3003b7"
+     },
+     "base_candidate_ids": [
+      "quintic_fit",
+      "counterexample_offset",
+      "affine_fit"
+     ],
+     "base_candidates": [
+      {
+       "body": {
+        "args": [
+         {
+          "args": [
+           {
+            "type": "lit",
+            "value": -0.14545454545454545
+           },
+           {
+            "args": [
+             {
+              "args": [
+               {
+                "args": [
+                 {
+                  "args": [
+                   {
+                    "name": "r",
+                    "type": "var"
+                   },
+                   {
+                    "name": "r",
+                    "type": "var"
+                   }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                 },
+                 {
+                  "name": "r",
+                  "type": "var"
+                 }
+                ],
+                "op": "mul",
+                "type": "op"
+               },
+               {
+                "name": "r",
+                "type": "var"
+               }
+              ],
+              "op": "mul",
+              "type": "op"
+             },
+             {
+              "name": "r",
+              "type": "var"
+             }
+            ],
+            "op": "mul",
+            "type": "op"
+           }
+          ],
+          "op": "mul",
+          "type": "op"
+         },
+         {
+          "type": "lit",
+          "value": -34.654545454545456
+         }
+        ],
+        "op": "add",
+        "type": "op"
+       },
+       "candidate_id": "quintic_fit",
+       "target": "m"
+      },
+      {
+       "body": {
+        "args": [
+         {
+          "name": "r",
+          "type": "var"
+         },
+         {
+          "type": "lit",
+          "value": -28
+         }
+        ],
+        "op": "add",
+        "type": "op"
+       },
+       "candidate_id": "counterexample_offset",
+       "target": "m"
+      },
+      {
+       "body": {
+        "args": [
+         {
+          "args": [
+           {
+            "name": "r",
+            "type": "var"
+           },
+           {
+            "type": "lit",
+            "value": -8
+           }
+          ],
+          "op": "mul",
+          "type": "op"
+         },
+         {
+          "type": "lit",
+          "value": -46
+         }
+        ],
+        "op": "add",
+        "type": "op"
+       },
+       "candidate_id": "affine_fit",
+       "target": "m"
+      }
+     ],
+     "base_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+     "calls": [
+      {
+       "action": "fallback_zero",
+       "cache_hit": false,
+       "candidate_predictions": {
+        "affine_fit": -86,
+        "counterexample_offset": -23,
+        "quintic_fit": -489.19999999999993
+       },
+       "consistent_ids": [],
+       "outcome": {
+        "m": 3127,
+        "r": 5,
+        "y": 3130
+       },
+       "point": {
+        "r": 5
+       },
+       "seq": 1
+      }
+     ],
+     "intervention_call_count": 1,
+     "ranked_candidate_ids": [
+      "quintic_fit",
+      "counterexample_offset",
+      "affine_fit"
+     ],
+     "ranked_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+     "scan_points": [
+      5,
+      4,
+      6,
+      7
+     ],
+     "target": "m",
+     "terminal_action": "fallback_zero"
+    },
+    "scan_ledger_byte_equal": true,
+    "scan_ledger_sha256": "d2ff5a924c857081c3efd63ee1a180dd05fe9984e8a6afeb0d916fc959ac1d2f",
+    "trace_byte_equal": true,
+    "trace_bytes": 15184,
+    "trace_sha256": "bd4e70519c810bbafe974efa10b1e83b01f766e3b5aeb1b1832a60ccf5d6c8bd"
+   },
+   "replay_binding_restored": true,
+   "scan_ledger": {
+    "base_candidate_body_sha256": {
+     "affine_fit": "f1285fcf75db482e7ef993ed438495dc8e445d8bc5c92effea25a7a7685310d2",
+     "counterexample_offset": "26d62cfe540983a2572466e3c7039dc5fc91500c2f64bf4ef6315bbf06fef643",
+     "quintic_fit": "319d5aff48576103a2572cc871ba904d00c4fb5706e7236e45df420b9d3003b7"
+    },
+    "base_candidate_ids": [
+     "quintic_fit",
+     "counterexample_offset",
+     "affine_fit"
+    ],
+    "base_candidates": [
+     {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": -0.14545454545454545
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -34.654545454545456
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": -28
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": -8
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -46
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     }
+    ],
+    "base_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+    "calls": [
+     {
+      "action": "fallback_zero",
+      "cache_hit": false,
+      "candidate_predictions": {
+       "affine_fit": -86,
+       "counterexample_offset": -23,
+       "quintic_fit": -489.19999999999993
+      },
+      "consistent_ids": [],
+      "outcome": {
+       "m": 3127,
+       "r": 5,
+       "y": 3130
+      },
+      "point": {
+       "r": 5
+      },
+      "seq": 1
+     }
+    ],
+    "intervention_call_count": 1,
+    "ranked_candidate_ids": [
+     "quintic_fit",
+     "counterexample_offset",
+     "affine_fit"
+    ],
+    "ranked_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+    "scan_points": [
+     5,
+     4,
+     6,
+     7
+    ],
+    "target": "m",
+    "terminal_action": "fallback_zero"
+   },
+   "scan_ledger_sha256": "d2ff5a924c857081c3efd63ee1a180dd05fe9984e8a6afeb0d916fc959ac1d2f",
+   "scan_points": [
+    5,
+    4,
+    6,
+    7
+   ],
+   "score": "146691732352015823079673253768076953006929/324518553658426726783156020576256",
+   "status": "rolled_back",
+   "trace_bytes": 15184,
+   "trace_sha256": "bd4e70519c810bbafe974efa10b1e83b01f766e3b5aeb1b1832a60ccf5d6c8bd",
+   "validations": [
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "type": "lit",
+           "value": -0.14545454545454545
+          },
+          {
+           "args": [
+            {
+             "args": [
+              {
+               "args": [
+                {
+                 "args": [
+                  {
+                   "name": "r",
+                   "type": "var"
+                  },
+                  {
+                   "name": "r",
+                   "type": "var"
+                  }
+                 ],
+                 "op": "mul",
+                 "type": "op"
+                },
+                {
+                 "name": "r",
+                 "type": "var"
+                }
+               ],
+               "op": "mul",
+               "type": "op"
+              },
+              {
+               "name": "r",
+               "type": "var"
+              }
+             ],
+             "op": "mul",
+             "type": "op"
+            },
+            {
+             "name": "r",
+             "type": "var"
+            }
+           ],
+           "op": "mul",
+           "type": "op"
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -34.654545454545456
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "quintic_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "d20aa703772d5d4962a6756d0329c94a9dc0b314aa5675099b14ae14c88bdbfb"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -70.0,
+          "r": 3,
+          "y": -67.0
+         },
+         "probe_b": {
+          "m": -183.6,
+          "r": 4,
+          "y": -180.6
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -70,
+          "r": 3,
+          "y": -67
+         },
+         "probe_b": {
+          "m": -94,
+          "r": 4,
+          "y": -91
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "d20aa703772d5d4962a6756d0329c94a9dc0b314aa5675099b14ae14c88bdbfb",
+        "ast_nodes": {
+         "after": 18,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b",
+        "max_node_ast_nodes": {
+         "after": 13,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 7,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "name": "r",
+         "type": "var"
+        },
+        {
+         "type": "lit",
+         "value": -28
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "counterexample_offset",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "59e551bb3f2563a5572dac79071c286c032e6597c541fd2406f6aff5cdce1afa"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        }
+       },
+       "name": "explanatory_power",
+       "passed": false,
+       "reason": "history_coverage_regressed"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -25,
+          "r": 3,
+          "y": -22
+         },
+         "probe_b": {
+          "m": -24,
+          "r": 4,
+          "y": -21
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -70,
+          "r": 3,
+          "y": -67
+         },
+         "probe_b": {
+          "m": -94,
+          "r": 4,
+          "y": -91
+         }
+        },
+        "changed": [
+         "probe_a:m",
+         "probe_a:y",
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "59e551bb3f2563a5572dac79071c286c032e6597c541fd2406f6aff5cdce1afa",
+        "ast_nodes": {
+         "after": 8,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b",
+        "max_node_ast_nodes": {
+         "after": 3,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 2,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    },
+    {
+     "candidate": {
+      "body": {
+       "args": [
+        {
+         "args": [
+          {
+           "name": "r",
+           "type": "var"
+          },
+          {
+           "type": "lit",
+           "value": -8
+          }
+         ],
+         "op": "mul",
+         "type": "op"
+        },
+        {
+         "type": "lit",
+         "value": -46
+        }
+       ],
+       "op": "add",
+       "type": "op"
+      },
+      "candidate_id": "affine_fit",
+      "target": "m"
+     },
+     "gates": [
+      {
+       "detail": {
+        "candidate_hash": "f316f07b53e500f4a9fc100d05d24359d742193478f7bbbbe807f1e5bbd63a54"
+       },
+       "name": "consistency",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "coverage": {
+         "ec": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [],
+          "new": [
+           "m",
+           "y"
+          ]
+         },
+         "eh": {
+          "after": [
+           "m",
+           "y"
+          ],
+          "before": [
+           "m",
+           "y"
+          ],
+          "new": []
+         }
+        },
+        "newly_covered": [
+         "ec:m",
+         "ec:y"
+        ]
+       },
+       "name": "explanatory_power",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after": {
+         "probe_a": {
+          "m": -70,
+          "r": 3,
+          "y": -67
+         },
+         "probe_b": {
+          "m": -78,
+          "r": 4,
+          "y": -75
+         }
+        },
+        "before": {
+         "probe_a": {
+          "m": -70,
+          "r": 3,
+          "y": -67
+         },
+         "probe_b": {
+          "m": -94,
+          "r": 4,
+          "y": -91
+         }
+        },
+        "changed": [
+         "probe_b:m",
+         "probe_b:y"
+        ]
+       },
+       "name": "falsifiability",
+       "passed": true,
+       "reason": "ok"
+      },
+      {
+       "detail": {
+        "after_hash": "f316f07b53e500f4a9fc100d05d24359d742193478f7bbbbe807f1e5bbd63a54",
+        "ast_nodes": {
+         "after": 10,
+         "before": 10,
+         "maximum": 40
+        },
+        "before_hash": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b",
+        "max_node_ast_nodes": {
+         "after": 5,
+         "maximum": 30
+        },
+        "op_count": {
+         "after": 3,
+         "before": 3,
+         "maximum": 20
+        }
+       },
+       "name": "invariants",
+       "passed": true,
+       "reason": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "config": {
+  "max_node_ast_nodes": 30,
+  "max_total_ast_nodes": 40,
+  "max_total_ops": 20
+ },
+ "manifest_path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+ "manifest_sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873",
+ "preflight": {
+  "base_candidate_body_sha256": {
+   "affine_fit": "f1285fcf75db482e7ef993ed438495dc8e445d8bc5c92effea25a7a7685310d2",
+   "counterexample_offset": "26d62cfe540983a2572466e3c7039dc5fc91500c2f64bf4ef6315bbf06fef643",
+   "quintic_fit": "319d5aff48576103a2572cc871ba904d00c4fb5706e7236e45df420b9d3003b7"
+  },
+  "base_candidate_ids": [
+   "quintic_fit",
+   "counterexample_offset",
+   "affine_fit"
+  ],
+  "base_multiset_sha256": "a0399d20a256faafdc80481e354f58487173243bcbda9dc0b0cafd1c6d593073",
+  "checks": {
+   "all": true,
+   "candidate_pool": true,
+   "default_binding": true,
+   "driver_hash": "ace61b0b13c0981b0b1f3634f0b02c47fe858416dd207b273f614dc4b4b69450",
+   "fixture_hashes": true,
+   "manifest_hash": true,
+   "manifest_src_inventory": true,
+   "manifest_trust_roots": true,
+   "prereg_hash": true,
+   "single_gap_target_m": true,
+   "source_hashes": true,
+   "static_first_point_zero_match": true,
+   "stop_absent": true
+  },
+  "config": {
+   "max_node_ast_nodes": 30,
+   "max_total_ast_nodes": 40,
+   "max_total_ops": 20
+  },
+  "driver_sha256": "ace61b0b13c0981b0b1f3634f0b02c47fe858416dd207b273f614dc4b4b69450",
+  "fixture_sha256": {
+   "bare_true": "e47aa77761ad730c61fbddf4ca4b01bfd14bab65b0baca47e88404fcb5c0a553",
+   "config": "62d30f5c5905fa80bd72d7d5bafcf8f7717d8bf5de883d3d9adb373158e4436c",
+   "evidence": "28d2263f291f78c8843e477aff26545a877fba4222f4d72a50c33c728944865b",
+   "probes": "f7cc246ae177ad0825416f185bb05942f926999ad1433d6786df2f7d16a11106",
+   "wrong_graph_v12": "ce4529efeef0a59b18f247568ecbcedf390722ae0927dab6c151fe9cd4219c6b"
+  },
+  "history_shared_with_truth": false,
+  "manifest_path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+  "manifest_sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873",
+  "manifest_src_aggregate": "5df39684e449275d8169baa25f1c6c83db0215b8ff99a9e5dd347dcf16112bed",
+  "manifest_src_count": 47,
+  "prereg_path": "docs/0443_预注册_V12下0438compounding集成严格重跑与trace保全_2026-11-28.md",
+  "prereg_sha256": "3a4bc9cd2e2785813c242368819093ccd6642382ae005dbf7e343cb2adef1ae9",
+  "schema": "causal-rsi-compound-v12-preflight-v1",
+  "source_sha256": {
+   "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+   "src/causal_rsi/modify/deepen.py": "16a7831699e17072e15c6236e20b9f8fc7ce9ed61338a006301a792812da8e75",
+   "src/causal_rsi/modify/loop.py": "fabed99bc619341c57907a17ed2c88f8653aefafb4131eacab517cae61e1ecc7",
+   "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+   "src/causal_rsi/modify/replay.py": "b2360212089629e43eff89da4cbd9d578fa4f26397c59aaed9d88b95f4d83603",
+   "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+   "src/causal_rsi/modify/validate.py": "e49b4348416430eae0675208ccd035f6bb74272b7330257101cd8844cb169c71"
+  },
+  "static_predictions": {
+   "4": {
+    "candidate_predictions": {
+     "affine_fit": -78,
+     "counterexample_offset": -24,
+     "quintic_fit": -183.6
+    },
+    "consistent_ids": [],
+    "truth": 1026
+   },
+   "5": {
+    "candidate_predictions": {
+     "affine_fit": -86,
+     "counterexample_offset": -23,
+     "quintic_fit": -489.19999999999993
+    },
+    "consistent_ids": [],
+    "truth": 3127
+   },
+   "6": {
+    "candidate_predictions": {
+     "affine_fit": -94,
+     "counterexample_offset": -22,
+     "quintic_fit": -1165.709090909091
+    },
+    "consistent_ids": [],
+    "truth": 7778
+   },
+   "7": {
+    "candidate_predictions": {
+     "affine_fit": -102,
+     "counterexample_offset": -21,
+     "quintic_fit": -2479.3090909090906
+    },
+    "consistent_ids": [],
+    "truth": 16809
+   }
+  }
+ },
+ "prereg_path": "docs/0443_预注册_V12下0438compounding集成严格重跑与trace保全_2026-11-28.md",
+ "prereg_sha256": "3a4bc9cd2e2785813c242368819093ccd6642382ae005dbf7e343cb2adef1ae9",
+ "run_ok": true,
+ "schema": "causal-rsi-compound-v12-rerun-v1",
+ "score_probes": [
+  6,
+  7
+ ]
+}

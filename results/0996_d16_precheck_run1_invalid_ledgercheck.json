@@ -1,0 +1,95 @@
+{
+  "config": {
+    "arms_prechecked": [
+      "T1",
+      "seg210",
+      "seg310"
+    ],
+    "budget": {
+      "base": 800,
+      "formal_per_run": 6856,
+      "formal_two_runs": 13712,
+      "holdout_measure": 5600,
+      "independent_full_recompute": 6856,
+      "nf": 8,
+      "planned_total_with_recompute": 22272,
+      "precheck": 1704,
+      "train": 448
+    }
+  },
+  "flags": {
+    "anchors": {
+      "a16h_inject": true,
+      "a16s_inject": true,
+      "t1_level": true,
+      "t1_state": true
+    },
+    "anchors_ok": true,
+    "base_level_ok": true,
+    "budget_ok": true,
+    "hashes_ok": true,
+    "ledger_ok": false,
+    "nf_control": {
+      "applied": 7,
+      "changed": 7,
+      "ok": true
+    },
+    "nf_control_ok": true,
+    "nondegenerate_ok": true,
+    "ok": false
+  },
+  "hashes": {
+    "T1": "87ee21676550cf46eeaba95966e70fd42085efa2709397c3a100f64df2f3dbf2",
+    "s0": "0600253ecb209bb3a696cae97ae4ced2d1d7dd2229a2e1ee2a4cefee447f097c",
+    "seg210": "650d6dcbfd351f70693becec7baf52300a5355c3a0fe6818dde8be350ca55926",
+    "seg310": "c8b5fc71b5faba3a40c577ca6430ce83b72ede9a6f5448179b20df9e39732c18"
+  },
+  "implementation": {
+    "driver_sha256": "37238776abe4513bcd35b2a49ba54299399a79e5dc5691f37efb8bb740b23bc2"
+  },
+  "ledger_T1": {
+    "inject_rows": 16,
+    "rows": 64
+  },
+  "loop_account": {
+    "categories": {
+      "T1": 800,
+      "base": 800,
+      "nf": 8,
+      "precheck:injseg": 32,
+      "train:T1": 64
+    },
+    "total": 1704
+  },
+  "nf_control": {
+    "applied": 7,
+    "changed": 7,
+    "ok": true
+  },
+  "schema": "causal-rsi-0996-d16-precheck-v1",
+  "stage": "precheck",
+  "stats_T1": {
+    "D": "-17/800",
+    "ci": [
+      "-41/800",
+      "1/100"
+    ],
+    "level_arm": "29/200",
+    "level_base": "133/800"
+  },
+  "status": "D16_PRECHECK_FAIL",
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  },
+  "unit": "0996",
+  "verdict": "D16_PRECHECK_FAIL"
+}

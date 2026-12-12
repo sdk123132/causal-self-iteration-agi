@@ -1,0 +1,4 @@
+{"scenario":"F1","verdict":{"checks":{"s2_affine_body":false,"s3_heldout_supported":true,"s4_affine_reachable":false},"details":{"polynomial_witness":{"coefficients":[0,0,1],"max_degree":2,"variable":"x"}},"verdict":"not_invention_polynomial_explanation"}}
+{"scenario":"F2","verdict":{"checks":{"s2_affine_body":false,"s3_heldout_supported":true,"s4_affine_reachable":false},"details":{"max_degree":2,"s4b_polynomial_reachable":false},"verdict":"concept_candidate_restricted"}}
+{"scenario":"F3","verdict":{"checks":{"s2_affine_body":false,"s3_heldout_supported":true,"s4_affine_reachable":false},"details":{"max_degree":2,"s4b_polynomial_reachable":false},"verdict":"concept_candidate_restricted"}}
+{"scenario":"F4","verdict":{"checks":{"s2_affine_body":false,"s3_heldout_supported":true,"s4_affine_reachable":false},"details":{"max_degree":2,"s4b_polynomial_reachable":false},"verdict":"concept_candidate_restricted"}}

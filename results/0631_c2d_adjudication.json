@@ -1,0 +1,70 @@
+{
+ "boundary": "仅2变量、线性+双线性交互、9点网格、等记录预算；不判一般非线性交互/图发现/开放域/RSI。",
+ "byte_identical": true,
+ "checks": {
+  "Q1_equal_start_budget_12": true,
+  "Q2_selection_witness": true,
+  "Q3_interaction_Q12_joint_le_half_sequential": true,
+  "Q4_zero_Q12_joint_le_12_sequential": true,
+  "Q5_single_targets_joint_le_12_sequential": true,
+  "Q6_joint_better_random_075": true,
+  "Q7_posterior_consistency": true,
+  "Q8_mutations_restore": true,
+  "runs_byte_identical": true
+ },
+ "global_mse": {
+  "joint": 0.004243141625756183,
+  "random_joint": 0.01686008738748857,
+  "sequential": 0.019382340516563564
+ },
+ "key_ratios": {
+  "Q1_joint_over_sequential": 0.2999190713743989,
+  "Q2_joint_over_sequential": 0.3059008886848629,
+  "global_joint_over_random": 0.25166783114688407,
+  "interaction_Q12_joint_over_sequential": 0.1356736649216254,
+  "zero_Q12_joint_over_sequential": 0.16538557095632553
+ },
+ "mutation_sha256": "ea47f47371966700feaf9c7b0c26be055468c84c5f39355bbf5698f240e9ee4c",
+ "per_group": {
+  "interaction": {
+   "joint": {
+    "Q1": 0.004088362601880985,
+    "Q12": 0.00484417681615077,
+    "Q2": 0.0038885769854729146
+   },
+   "random_joint": {
+    "Q1": 0.012115247145708382,
+    "Q12": 0.02902670768080028,
+    "Q2": 0.012532338836936725
+   },
+   "sequential": {
+    "Q1": 0.013140016462685531,
+    "Q12": 0.03570462122438504,
+    "Q2": 0.011969981354634354
+   }
+  },
+  "zero": {
+   "joint": {
+    "Q1": 0.00401048228680793,
+    "Q12": 0.004562229455238306,
+    "Q2": 0.004065021608986192
+   },
+   "random_joint": {
+    "Q1": 0.012986437114889764,
+    "Q12": 0.022585733165575324,
+    "Q2": 0.011914060381020938
+   },
+   "sequential": {
+    "Q1": 0.013863417668980128,
+    "Q12": 0.02758541406519124,
+    "Q2": 0.014030592323505073
+   }
+  }
+ },
+ "run_sha256": [
+  "bfb3a03e4ac3f2668a37ddca07125eb9a3f6d8245a4285480961c12903eff5a9",
+  "bfb3a03e4ac3f2668a37ddca07125eb9a3f6d8245a4285480961c12903eff5a9"
+ ],
+ "schema": "causal-rsi-0631-c2d-independent-adjudication-v1",
+ "verdict": "JOINT_INTERVENTION_INTERACTION_PASS_SCOPED"
+}

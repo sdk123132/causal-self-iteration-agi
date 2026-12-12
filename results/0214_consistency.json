@@ -1,0 +1,187 @@
+{
+ "caliber": "multi-point consistency referee vs single-point; no source change",
+ "rows": [
+  {
+   "consistency_acts": false,
+   "consistency_err6": 1,
+   "delta": 1,
+   "family": "P",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 257,
+   "single4_acts": false,
+   "single4_err6": 1
+  },
+  {
+   "consistency_acts": true,
+   "consistency_err6": 1,
+   "delta": 2,
+   "family": "P",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 257,
+   "single4_acts": true,
+   "single4_err6": 1
+  },
+  {
+   "consistency_acts": true,
+   "consistency_err6": 1,
+   "delta": 3,
+   "family": "P",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 257,
+   "single4_acts": true,
+   "single4_err6": 1
+  },
+  {
+   "consistency_acts": false,
+   "consistency_err6": 0,
+   "delta": 1,
+   "family": "N",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 257,
+   "single4_acts": false,
+   "single4_err6": 0
+  },
+  {
+   "consistency_acts": false,
+   "consistency_err6": 0,
+   "delta": 2,
+   "family": "N",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 257,
+   "single4_acts": false,
+   "single4_err6": 0
+  },
+  {
+   "consistency_acts": false,
+   "consistency_err6": 0,
+   "delta": 3,
+   "family": "N",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 257,
+   "single4_acts": false,
+   "single4_err6": 0
+  },
+  {
+   "consistency_acts": false,
+   "consistency_err6": 1,
+   "delta": 1,
+   "family": "P",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 263,
+   "single4_acts": false,
+   "single4_err6": 1
+  },
+  {
+   "consistency_acts": true,
+   "consistency_err6": 1,
+   "delta": 2,
+   "family": "P",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 263,
+   "single4_acts": true,
+   "single4_err6": 1
+  },
+  {
+   "consistency_acts": true,
+   "consistency_err6": 1,
+   "delta": 3,
+   "family": "P",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 263,
+   "single4_acts": true,
+   "single4_err6": 1
+  },
+  {
+   "consistency_acts": false,
+   "consistency_err6": 0,
+   "delta": 1,
+   "family": "N",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 263,
+   "single4_acts": false,
+   "single4_err6": 0
+  },
+  {
+   "consistency_acts": false,
+   "consistency_err6": 0,
+   "delta": 2,
+   "family": "N",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 263,
+   "single4_acts": false,
+   "single4_err6": 0
+  },
+  {
+   "consistency_acts": false,
+   "consistency_err6": 0,
+   "delta": 3,
+   "family": "N",
+   "points": [
+    2,
+    4
+   ],
+   "seed": 263,
+   "single4_acts": false,
+   "single4_err6": 0
+  }
+ ],
+ "summary": {
+  "consistency": {
+   "N": {
+    "acts": 0,
+    "err6": 0
+   },
+   "P": {
+    "acts": 4,
+    "err6": 6
+   }
+  },
+  "reference_0200": {
+   "N_err6": 0,
+   "P_err6": 6
+  },
+  "single4": {
+   "N": {
+    "acts": 0,
+    "err6": 0
+   },
+   "P": {
+    "acts": 4,
+    "err6": 6
+   }
+  }
+ }
+}

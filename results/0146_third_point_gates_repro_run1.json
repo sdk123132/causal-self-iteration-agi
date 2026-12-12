@@ -1,0 +1,6664 @@
+{
+ "binding_mismatch": [],
+ "gate0b_regression_last_line": "495 passed in 275.17s (0:04:35)",
+ "mutations": [
+  "M1=True",
+  "M2=True",
+  "M3=True"
+ ],
+ "mutations_all_red": true,
+ "prereg": "docs/0146",
+ "rows": [
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "a494581c739ffe0f8a7522c314802ac76fb3f7fe1906a39139678ca5d22b8b5d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "043bff00aa3618f013c4a830f9cb161fe1412fb2451f0c92342f0180abc420f9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "5f07dbb6925c202e759b27e95399f1227df4c8359f27bb3ee5a7db3ada206f67"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "dc6cdc88c57e4769a4e817c1e5e851de93dc03cf7322acbc0b4b190a82204c99",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L1",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "a494581c739ffe0f8a7522c314802ac76fb3f7fe1906a39139678ca5d22b8b5d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "043bff00aa3618f013c4a830f9cb161fe1412fb2451f0c92342f0180abc420f9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "5f07dbb6925c202e759b27e95399f1227df4c8359f27bb3ee5a7db3ada206f67"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "dc6cdc88c57e4769a4e817c1e5e851de93dc03cf7322acbc0b4b190a82204c99",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L1",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "043bff00aa3618f013c4a830f9cb161fe1412fb2451f0c92342f0180abc420f9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "5f07dbb6925c202e759b27e95399f1227df4c8359f27bb3ee5a7db3ada206f67"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 12
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -9
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "811e0a45ec0421dc5dd05cb2132a4ea6ea9ad773c769083342bc70663cf09d12",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": [
+    "-9",
+    "12",
+    "0"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "L1",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "043bff00aa3618f013c4a830f9cb161fe1412fb2451f0c92342f0180abc420f9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "5f07dbb6925c202e759b27e95399f1227df4c8359f27bb3ee5a7db3ada206f67"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": null,
+   "final_graph_sha256": "5796f18eddac003414f151fa37281ddad19149f11b1faa6de86f36ac63925671",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": null,
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "no_valid_candidate",
+   "system": "v6",
+   "task_id": "L1",
+   "theta_passed": false,
+   "theta_reason": "no_valid_candidate",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "5a9fe9448dc2de7152f165b9767abbd5d676cc459e5b45f81dce09846153bf8a"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "17ace2c7216794e957d0ec887813258115d66476a02fc47eb75b641f7edd4ed9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "ff19a63072e9d91d98b8c83e2398def2f3b4459ab3fcf5058fb762e8cb934949"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "0055e68731df2e72475d14cdb7419a4c938beab4d9c83c00ccbe8f1606cc59ad",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L2",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "5a9fe9448dc2de7152f165b9767abbd5d676cc459e5b45f81dce09846153bf8a"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "17ace2c7216794e957d0ec887813258115d66476a02fc47eb75b641f7edd4ed9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "ff19a63072e9d91d98b8c83e2398def2f3b4459ab3fcf5058fb762e8cb934949"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "0055e68731df2e72475d14cdb7419a4c938beab4d9c83c00ccbe8f1606cc59ad",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L2",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "17ace2c7216794e957d0ec887813258115d66476a02fc47eb75b641f7edd4ed9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "ff19a63072e9d91d98b8c83e2398def2f3b4459ab3fcf5058fb762e8cb934949"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 8
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -5
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "c3b23fc6cd52d1a8ac444060b2f5b19d9c3a05666cc2d4bbaf23cd28a4186cdf",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": [
+    "-5",
+    "8",
+    "0"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "L2",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "17ace2c7216794e957d0ec887813258115d66476a02fc47eb75b641f7edd4ed9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "ff19a63072e9d91d98b8c83e2398def2f3b4459ab3fcf5058fb762e8cb934949"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": null,
+   "final_graph_sha256": "5796f18eddac003414f151fa37281ddad19149f11b1faa6de86f36ac63925671",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": null,
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "no_valid_candidate",
+   "system": "v6",
+   "task_id": "L2",
+   "theta_passed": false,
+   "theta_reason": "no_valid_candidate",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "e4147fc85e5b4d32b34038c1c7a7081939a692bf41246690bc8f9ab03973dd7d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "286c104d63393b868565a26ff7eb5e0b754b4a182e76897a3df0d3b4795006b4",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L3",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "e4147fc85e5b4d32b34038c1c7a7081939a692bf41246690bc8f9ab03973dd7d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "286c104d63393b868565a26ff7eb5e0b754b4a182e76897a3df0d3b4795006b4",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "L3",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 4
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "4751900d00ea88c32960670ba76ad3278ed4fb7354dc49063aeffa6a09cc6dd3",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": [
+    "-1",
+    "4",
+    "0"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "L3",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": null,
+   "final_graph_sha256": "5796f18eddac003414f151fa37281ddad19149f11b1faa6de86f36ac63925671",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "L",
+   "mutation": null,
+   "poly_final": null,
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "no_valid_candidate",
+   "system": "v6",
+   "task_id": "L3",
+   "theta_passed": false,
+   "theta_reason": "no_valid_candidate",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "e4147fc85e5b4d32b34038c1c7a7081939a692bf41246690bc8f9ab03973dd7d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "286c104d63393b868565a26ff7eb5e0b754b4a182e76897a3df0d3b4795006b4",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M1",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "e4147fc85e5b4d32b34038c1c7a7081939a692bf41246690bc8f9ab03973dd7d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "286c104d63393b868565a26ff7eb5e0b754b4a182e76897a3df0d3b4795006b4",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M1",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 4
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "4751900d00ea88c32960670ba76ad3278ed4fb7354dc49063aeffa6a09cc6dd3",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": [
+    "-1",
+    "4",
+    "0"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "M1",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": null,
+   "final_graph_sha256": "5796f18eddac003414f151fa37281ddad19149f11b1faa6de86f36ac63925671",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": null,
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "no_valid_candidate",
+   "system": "v6",
+   "task_id": "M1",
+   "theta_passed": false,
+   "theta_reason": "no_valid_candidate",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "a494581c739ffe0f8a7522c314802ac76fb3f7fe1906a39139678ca5d22b8b5d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "043bff00aa3618f013c4a830f9cb161fe1412fb2451f0c92342f0180abc420f9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "5f07dbb6925c202e759b27e95399f1227df4c8359f27bb3ee5a7db3ada206f67"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "dc6cdc88c57e4769a4e817c1e5e851de93dc03cf7322acbc0b4b190a82204c99",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M2",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "a494581c739ffe0f8a7522c314802ac76fb3f7fe1906a39139678ca5d22b8b5d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "043bff00aa3618f013c4a830f9cb161fe1412fb2451f0c92342f0180abc420f9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "5f07dbb6925c202e759b27e95399f1227df4c8359f27bb3ee5a7db3ada206f67"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 3
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 0
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "dc6cdc88c57e4769a4e817c1e5e851de93dc03cf7322acbc0b4b190a82204c99",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": [
+    "0",
+    "0",
+    "3"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M2",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "043bff00aa3618f013c4a830f9cb161fe1412fb2451f0c92342f0180abc420f9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "5f07dbb6925c202e759b27e95399f1227df4c8359f27bb3ee5a7db3ada206f67"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 12
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -9
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "811e0a45ec0421dc5dd05cb2132a4ea6ea9ad773c769083342bc70663cf09d12",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": [
+    "-9",
+    "12",
+    "0"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "M2",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "043bff00aa3618f013c4a830f9cb161fe1412fb2451f0c92342f0180abc420f9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "5f07dbb6925c202e759b27e95399f1227df4c8359f27bb3ee5a7db3ada206f67"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": null,
+   "final_graph_sha256": "5796f18eddac003414f151fa37281ddad19149f11b1faa6de86f36ac63925671",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": null,
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "no_valid_candidate",
+   "system": "v6",
+   "task_id": "M2",
+   "theta_passed": false,
+   "theta_reason": "no_valid_candidate",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "5a9fe9448dc2de7152f165b9767abbd5d676cc459e5b45f81dce09846153bf8a"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "17ace2c7216794e957d0ec887813258115d66476a02fc47eb75b641f7edd4ed9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "ff19a63072e9d91d98b8c83e2398def2f3b4459ab3fcf5058fb762e8cb934949"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "0055e68731df2e72475d14cdb7419a4c938beab4d9c83c00ccbe8f1606cc59ad",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M3",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "5a9fe9448dc2de7152f165b9767abbd5d676cc459e5b45f81dce09846153bf8a"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "17ace2c7216794e957d0ec887813258115d66476a02fc47eb75b641f7edd4ed9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "ff19a63072e9d91d98b8c83e2398def2f3b4459ab3fcf5058fb762e8cb934949"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "0055e68731df2e72475d14cdb7419a4c938beab4d9c83c00ccbe8f1606cc59ad",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "M3",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "17ace2c7216794e957d0ec887813258115d66476a02fc47eb75b641f7edd4ed9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "ff19a63072e9d91d98b8c83e2398def2f3b4459ab3fcf5058fb762e8cb934949"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 8
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -5
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "c3b23fc6cd52d1a8ac444060b2f5b19d9c3a05666cc2d4bbaf23cd28a4186cdf",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": [
+    "-5",
+    "8",
+    "0"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "M3",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "17ace2c7216794e957d0ec887813258115d66476a02fc47eb75b641f7edd4ed9"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "ff19a63072e9d91d98b8c83e2398def2f3b4459ab3fcf5058fb762e8cb934949"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": null,
+   "final_graph_sha256": "5796f18eddac003414f151fa37281ddad19149f11b1faa6de86f36ac63925671",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "M",
+   "mutation": null,
+   "poly_final": null,
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "no_valid_candidate",
+   "system": "v6",
+   "task_id": "M3",
+   "theta_passed": false,
+   "theta_reason": "no_valid_candidate",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "efff175eb3420c2b7b8e83a0439409aca7db632d1b8057ba0de4d32e86b84dde"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "129afbdc9941fdff5138fe2f3930b73ad063b45a81da80457fd7cb4b80a5f72a"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "883513ef72db2a706cb9daba55fa5c2295f971e3d5fada8684b8c3c937fecc1a"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "s",
+          "type": "var"
+         },
+         {
+          "name": "s",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "fc5b4958ab57ca6492198846fc04063bc810234ae8095ba420238a0c3bbf2ca0",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H1",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "efff175eb3420c2b7b8e83a0439409aca7db632d1b8057ba0de4d32e86b84dde"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "129afbdc9941fdff5138fe2f3930b73ad063b45a81da80457fd7cb4b80a5f72a"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "883513ef72db2a706cb9daba55fa5c2295f971e3d5fada8684b8c3c937fecc1a"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 2
+       },
+       {
+        "args": [
+         {
+          "name": "s",
+          "type": "var"
+         },
+         {
+          "name": "s",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "fc5b4958ab57ca6492198846fc04063bc810234ae8095ba420238a0c3bbf2ca0",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": [
+    "1",
+    "0",
+    "2"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H1",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "129afbdc9941fdff5138fe2f3930b73ad063b45a81da80457fd7cb4b80a5f72a"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "883513ef72db2a706cb9daba55fa5c2295f971e3d5fada8684b8c3c937fecc1a"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "s",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 8
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -5
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "dd579d02b00ecd9aef5eee397254c514d334e5fb95e1f201bbf1a67c17fbb6d4",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": [
+    "-5",
+    "8",
+    "0"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "H1",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "129afbdc9941fdff5138fe2f3930b73ad063b45a81da80457fd7cb4b80a5f72a"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "883513ef72db2a706cb9daba55fa5c2295f971e3d5fada8684b8c3c937fecc1a"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": null,
+   "final_graph_sha256": "214656dcf3549d345728581bb6467f90c214548ccb59ef07d9d40218fe5d3dee",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": null,
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "no_valid_candidate",
+   "system": "v6",
+   "task_id": "H1",
+   "theta_passed": false,
+   "theta_reason": "no_valid_candidate",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "e4147fc85e5b4d32b34038c1c7a7081939a692bf41246690bc8f9ab03973dd7d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "286c104d63393b868565a26ff7eb5e0b754b4a182e76897a3df0d3b4795006b4",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H2",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "e4147fc85e5b4d32b34038c1c7a7081939a692bf41246690bc8f9ab03973dd7d"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 1
+       },
+       {
+        "args": [
+         {
+          "name": "x",
+          "type": "var"
+         },
+         {
+          "name": "x",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": 2
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "286c104d63393b868565a26ff7eb5e0b754b4a182e76897a3df0d3b4795006b4",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": [
+    "2",
+    "0",
+    "1"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H2",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "x",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 4
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "4751900d00ea88c32960670ba76ad3278ed4fb7354dc49063aeffa6a09cc6dd3",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": [
+    "-1",
+    "4",
+    "0"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "H2",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "4d5f2acd9821748f3d9fc939ec280896de804b7da56537b3d17c103a6141c893"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "93dc385d1bd6de9e7beb39457513526e76e941ac4142e8bdf0921509fc99eb07"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": null,
+   "final_graph_sha256": "5796f18eddac003414f151fa37281ddad19149f11b1faa6de86f36ac63925671",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": null,
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "no_valid_candidate",
+   "system": "v6",
+   "task_id": "H2",
+   "theta_passed": false,
+   "theta_reason": "no_valid_candidate",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "d2eb99b526c3d679ddc07f93970e56ff3026df94063144b88d8d54d7cfc2b28a"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "299bdc2875a3970e71092d358e3f268266d32906dfdb8ee88406b0bf0739fd39"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "74f05552cecef065db5b1467102e06c713493243ca139de5bcd3fd5ddd6050a2"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 4
+       },
+       {
+        "args": [
+         {
+          "name": "q",
+          "type": "var"
+         },
+         {
+          "name": "q",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "7428ab1c8d7ebf475c287bf5547617c60f59228a8ea1dde86eaf1d5756f56e87",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": [
+    "-1",
+    "0",
+    "4"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H3",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "to_dict_sha256": "d2eb99b526c3d679ddc07f93970e56ff3026df94063144b88d8d54d7cfc2b28a"
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "299bdc2875a3970e71092d358e3f268266d32906dfdb8ee88406b0bf0739fd39"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "74f05552cecef065db5b1467102e06c713493243ca139de5bcd3fd5ddd6050a2"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "type": "lit",
+        "value": 4
+       },
+       {
+        "args": [
+         {
+          "name": "q",
+          "type": "var"
+         },
+         {
+          "name": "q",
+          "type": "var"
+         }
+        ],
+        "op": "mul",
+        "type": "op"
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -1
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "7428ab1c8d7ebf475c287bf5547617c60f59228a8ea1dde86eaf1d5756f56e87",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "quadratic_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    },
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": [
+    "-1",
+    "0",
+    "4"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "V11",
+   "task_id": "H3",
+   "theta_passed": true,
+   "theta_reason": "applied_solution_match",
+   "theta_sem": true,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "299bdc2875a3970e71092d358e3f268266d32906dfdb8ee88406b0bf0739fd39"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "74f05552cecef065db5b1467102e06c713493243ca139de5bcd3fd5ddd6050a2"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E2",
+   "final_body": {
+    "args": [
+     {
+      "args": [
+       {
+        "name": "q",
+        "type": "var"
+       },
+       {
+        "type": "lit",
+        "value": 16
+       }
+      ],
+      "op": "mul",
+      "type": "op"
+     },
+     {
+      "type": "lit",
+      "value": -13
+     }
+    ],
+    "op": "add",
+    "type": "op"
+   },
+   "final_graph_sha256": "ba0ea3119d5eea27aa6d38ea67dc57de36e3c53c50d6585894e37dce8bb6c1f2",
+   "gap_ids": [
+    "c1"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "history_coverage_regressed"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "h1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [
+        "y",
+        "z"
+       ],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       true,
+       "ok"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": true
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": [
+    "-13",
+    "16",
+    "0"
+   ],
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "applied",
+   "system": "v6",
+   "task_id": "H3",
+   "theta_passed": false,
+   "theta_reason": "applied_solution_mismatch",
+   "theta_sem": false,
+   "tolerance": true
+  },
+  {
+   "candidates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "to_dict_sha256": "299bdc2875a3970e71092d358e3f268266d32906dfdb8ee88406b0bf0739fd39"
+    },
+    {
+     "candidate_id": "affine_fit",
+     "to_dict_sha256": "74f05552cecef065db5b1467102e06c713493243ca139de5bcd3fd5ddd6050a2"
+    }
+   ],
+   "error": "",
+   "evidence_set": "E3",
+   "final_body": null,
+   "final_graph_sha256": "c1f3a1ae1f55feec5ca3784df624cf55d49541c66a0a95828523526312f90670",
+   "gap_ids": [
+    "c1",
+    "c2"
+   ],
+   "gates": [
+    {
+     "candidate_id": "counterexample_offset",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    },
+    {
+     "candidate_id": "affine_fit",
+     "coverage": {
+      "c1": {
+       "after": [
+        "y",
+        "z"
+       ],
+       "before": [],
+       "new": [
+        "y",
+        "z"
+       ]
+      },
+      "c2": {
+       "after": [],
+       "before": [],
+       "new": []
+      }
+     },
+     "gates": [
+      [
+       "consistency",
+       true,
+       "ok"
+      ],
+      [
+       "explanatory_power",
+       false,
+       "counterexample_not_explained"
+      ],
+      [
+       "falsifiability",
+       true,
+       "ok"
+      ],
+      [
+       "invariants",
+       true,
+       "ok"
+      ]
+     ],
+     "passed": false
+    }
+   ],
+   "layer": "H",
+   "mutation": null,
+   "poly_final": null,
+   "replay_equal": true,
+   "replay_error": "",
+   "role": "heldout",
+   "seed": 181,
+   "status": "no_valid_candidate",
+   "system": "v6",
+   "task_id": "H3",
+   "theta_passed": false,
+   "theta_reason": "no_valid_candidate",
+   "theta_sem": false,
+   "tolerance": true
+  }
+ ],
+ "schema": "causal-rsi-third-point-gates-heldout-v1",
+ "seed": 181,
+ "summary": {
+  "E2-V11": {
+   "anomalies": [],
+   "n": 9,
+   "n_applied": 9,
+   "n_gap_ids_c1_c2": 0,
+   "n_no_valid_candidate": 0,
+   "n_theta_pass": 5,
+   "n_v11_ok": 9,
+   "n_v6_applied_sem0": 0,
+   "n_v6_rejected_ok": 0,
+   "statuses": [
+    "applied"
+   ]
+  },
+  "E2-v6": {
+   "anomalies": [],
+   "n": 9,
+   "n_applied": 9,
+   "n_gap_ids_c1_c2": 0,
+   "n_no_valid_candidate": 0,
+   "n_theta_pass": 0,
+   "n_v11_ok": 0,
+   "n_v6_applied_sem0": 9,
+   "n_v6_rejected_ok": 0,
+   "statuses": [
+    "applied"
+   ]
+  },
+  "E3-V11": {
+   "anomalies": [],
+   "n": 9,
+   "n_applied": 9,
+   "n_gap_ids_c1_c2": 9,
+   "n_no_valid_candidate": 0,
+   "n_theta_pass": 5,
+   "n_v11_ok": 9,
+   "n_v6_applied_sem0": 0,
+   "n_v6_rejected_ok": 0,
+   "statuses": [
+    "applied"
+   ]
+  },
+  "E3-v6": {
+   "anomalies": [],
+   "n": 9,
+   "n_applied": 0,
+   "n_gap_ids_c1_c2": 9,
+   "n_no_valid_candidate": 9,
+   "n_theta_pass": 0,
+   "n_v11_ok": 0,
+   "n_v6_applied_sem0": 0,
+   "n_v6_rejected_ok": 9,
+   "statuses": [
+    "no_valid_candidate"
+   ]
+  }
+ },
+ "unit": "M5-72 (step B)",
+ "verdict": "THIRD_POINT_GATE_DISCRIMINATION_HELDOUT_REPRO_PASS_BINDING_ONLY",
+ "verdict_detail": []
+}

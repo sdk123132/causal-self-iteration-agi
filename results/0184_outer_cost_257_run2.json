@@ -1,0 +1,179 @@
+{
+ "caliber": "v1-outer (independent DWU replica; not comparable to v0-m1)",
+ "rows": [
+  {
+   "composed_cost": {
+    "apply": 0,
+    "loop_overhead": 345494,
+    "predict": 12310,
+    "propose": 324,
+    "replay": 0,
+    "total": 360782,
+    "validate": 2654
+   },
+   "composed_status": "decomposed_rejected",
+   "composed_type": "ComposedTrace",
+   "delta_costs": {
+    "apply": 0,
+    "loop_overhead": 160161,
+    "predict": 6180,
+    "propose": 86,
+    "replay": 0,
+    "total": 167857,
+    "validate": 1430
+   },
+   "inner_cost": {
+    "apply": 0,
+    "loop_overhead": 185333,
+    "predict": 6130,
+    "propose": 238,
+    "replay": 0,
+    "total": 192925,
+    "validate": 1224
+   },
+   "inner_status": "no_valid_candidate",
+   "replay_composed_cost": {
+    "apply": 0,
+    "loop_overhead": 0,
+    "predict": 0,
+    "propose": 0,
+    "replay": 358939,
+    "total": 358939,
+    "validate": 0
+   },
+   "replay_inner_cost": {
+    "apply": 0,
+    "loop_overhead": 0,
+    "predict": 0,
+    "propose": 0,
+    "replay": 272002,
+    "total": 272002,
+    "validate": 0
+   },
+   "replay_status": "no_valid_candidate",
+   "task": "s257_d1"
+  },
+  {
+   "composed_cost": {
+    "apply": 0,
+    "loop_overhead": 352721,
+    "predict": 12657,
+    "propose": 324,
+    "replay": 0,
+    "total": 368403,
+    "validate": 2701
+   },
+   "composed_status": "decomposed_rejected",
+   "composed_type": "ComposedTrace",
+   "delta_costs": {
+    "apply": 0,
+    "loop_overhead": 167388,
+    "predict": 6527,
+    "propose": 86,
+    "replay": 0,
+    "total": 175478,
+    "validate": 1477
+   },
+   "inner_cost": {
+    "apply": 0,
+    "loop_overhead": 185333,
+    "predict": 6130,
+    "propose": 238,
+    "replay": 0,
+    "total": 192925,
+    "validate": 1224
+   },
+   "inner_status": "no_valid_candidate",
+   "replay_composed_cost": {
+    "apply": 0,
+    "loop_overhead": 0,
+    "predict": 0,
+    "propose": 0,
+    "replay": 366560,
+    "total": 366560,
+    "validate": 0
+   },
+   "replay_inner_cost": {
+    "apply": 0,
+    "loop_overhead": 0,
+    "predict": 0,
+    "propose": 0,
+    "replay": 272002,
+    "total": 272002,
+    "validate": 0
+   },
+   "replay_status": "no_valid_candidate",
+   "task": "s257_d2"
+  },
+  {
+   "composed_cost": {
+    "apply": 0,
+    "loop_overhead": 345506,
+    "predict": 12310,
+    "propose": 324,
+    "replay": 0,
+    "total": 360796,
+    "validate": 2656
+   },
+   "composed_status": "decomposed_rejected",
+   "composed_type": "ComposedTrace",
+   "delta_costs": {
+    "apply": 0,
+    "loop_overhead": 160173,
+    "predict": 6180,
+    "propose": 86,
+    "replay": 0,
+    "total": 167871,
+    "validate": 1432
+   },
+   "inner_cost": {
+    "apply": 0,
+    "loop_overhead": 185333,
+    "predict": 6130,
+    "propose": 238,
+    "replay": 0,
+    "total": 192925,
+    "validate": 1224
+   },
+   "inner_status": "no_valid_candidate",
+   "replay_composed_cost": {
+    "apply": 0,
+    "loop_overhead": 0,
+    "predict": 0,
+    "propose": 0,
+    "replay": 358953,
+    "total": 358953,
+    "validate": 0
+   },
+   "replay_inner_cost": {
+    "apply": 0,
+    "loop_overhead": 0,
+    "predict": 0,
+    "propose": 0,
+    "replay": 272002,
+    "total": 272002,
+    "validate": 0
+   },
+   "replay_status": "no_valid_candidate",
+   "task": "s257_d3"
+  }
+ ],
+ "seed": 257,
+ "summary": {
+  "composed_total": 1089981,
+  "delta_total": 511206,
+  "inner_total": 578775,
+  "per_stage_delta": {
+   "apply": 0,
+   "loop_overhead": 487722,
+   "predict": 18887,
+   "propose": 258,
+   "replay": 0,
+   "total": 511206,
+   "validate": 4339
+  },
+  "replay_composed_total": 1084452,
+  "replay_inner_total": 816006
+ },
+ "tasks": 3
+}

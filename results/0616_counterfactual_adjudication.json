@@ -1,0 +1,25 @@
+{
+ "boundary": "仅限加法外生根、已知可恢复三次机制、可见/不可见信息边界；不判一般反事实、不可逆机制、多变量反事实或RSI。",
+ "checks": {
+  "R1_visible_mae_le_0_03": true,
+  "R2_hidden_abstain_and_no_false": true,
+  "R3_zero_root_mae_ge_0_10": true,
+  "R4_no_support_abstention": true,
+  "R5_reload_and_identical": true,
+  "R6_mutations_and_restore": true
+ },
+ "metrics": {
+  "hidden_abstention_accuracy": 1.0,
+  "no_support_abstention": 1.0,
+  "visible_false_abstention": 0.0,
+  "visible_mae": 0.0014364573188340524,
+  "zero_root_mae": 0.1563042971849707
+ },
+ "mutation_sha256": "c559c30eded0293e2dda276f62c9905e619a8a59de039b1343ffafd5662ce0ba",
+ "run_sha256": [
+  "1a950def4ca04314e05c8540da491ec87f8fb23c85b44ea2f2f9031b0430f033",
+  "cf4dc879b958c7c048e8311290b76c5cf5bf279459ba32b244a6eb4a59222601"
+ ],
+ "schema": "causal-rsi-0616-counterfactual-independent-adjudication-v1",
+ "verdict": "COUNTERFACTUAL_ROOT_BOUNDARY_PASS_SCOPED"
+}

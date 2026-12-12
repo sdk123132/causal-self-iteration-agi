@@ -1,0 +1,212 @@
+{
+  "evidence_budget_env_calls": 84,
+  "examples_N1": [
+    {
+      "body": {
+        "args": [
+          {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 3
+              }
+            ],
+            "op": "mul",
+            "type": "op"
+          },
+          {
+            "type": "lit",
+            "value": 1
+          }
+        ],
+        "op": "add",
+        "type": "op"
+      },
+      "body_sha256": "f02046e87767b41ffee7345bb51af93ab014c4539b5a3b580af0f93bada2ca1b",
+      "evidence": {
+        "counterexample": {
+          "m": 145,
+          "r": -2
+        },
+        "history": {
+          "m": 1,
+          "r": 0
+        }
+      },
+      "example_id": "T-P3-2"
+    },
+    {
+      "body": {
+        "args": [
+          {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 3
+              }
+            ],
+            "op": "mul",
+            "type": "op"
+          },
+          {
+            "type": "lit",
+            "value": 1
+          }
+        ],
+        "op": "add",
+        "type": "op"
+      },
+      "body_sha256": "f02046e87767b41ffee7345bb51af93ab014c4539b5a3b580af0f93bada2ca1b",
+      "evidence": {
+        "counterexample": {
+          "m": 129,
+          "r": -2
+        },
+        "history": {
+          "m": 1,
+          "r": 0
+        }
+      },
+      "example_id": "T-P4-2"
+    }
+  ],
+  "requests": {
+    "Q3-F1-T1": {
+      "request_sha256": "4cdd02c7f5fa37f4dd348107ea6c0c81589b7c27321df06f8693e171e003a5bb",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":5921,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":1,\"r\":0},\"observations\":{\"-1\":374,\"-3\":29890,\"1\":362,\"2\":5825}}}"
+    },
+    "Q3-F1-T2": {
+      "request_sha256": "4cdd02c7f5fa37f4dd348107ea6c0c81589b7c27321df06f8693e171e003a5bb",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":5921,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":1,\"r\":0},\"observations\":{\"-1\":374,\"-3\":29890,\"1\":362,\"2\":5825}}}"
+    },
+    "Q3-F2-T1": {
+      "request_sha256": "f9c47651e5e87a74e6404a2460b4e4f55fa39f2e460cd8f2516eb415e71ac91e",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6018,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":2,\"r\":0},\"observations\":{\"-1\":381,\"-3\":30377,\"1\":369,\"2\":5922}}}"
+    },
+    "Q3-F2-T2": {
+      "request_sha256": "f9c47651e5e87a74e6404a2460b4e4f55fa39f2e460cd8f2516eb415e71ac91e",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6018,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":2,\"r\":0},\"observations\":{\"-1\":381,\"-3\":30377,\"1\":369,\"2\":5922}}}"
+    },
+    "Q3-F3-T1": {
+      "request_sha256": "04160a46bdd1a421aae08a29a628cc209f7d19dd273caff56d2e1369585164b8",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6115,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":3,\"r\":0},\"observations\":{\"-1\":388,\"-3\":30864,\"1\":376,\"2\":6019}}}"
+    },
+    "Q3-F3-T2": {
+      "request_sha256": "04160a46bdd1a421aae08a29a628cc209f7d19dd273caff56d2e1369585164b8",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6115,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":3,\"r\":0},\"observations\":{\"-1\":388,\"-3\":30864,\"1\":376,\"2\":6019}}}"
+    },
+    "Q3-F4-T1": {
+      "request_sha256": "4bf546ce3790e446184c4b50681d8e46fc14926d9c036e2eced745ad712d6094",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6225,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":1,\"r\":0},\"observations\":{\"-1\":396,\"-3\":31348,\"1\":372,\"2\":6033}}}"
+    },
+    "Q3-F4-T2": {
+      "request_sha256": "4bf546ce3790e446184c4b50681d8e46fc14926d9c036e2eced745ad712d6094",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6225,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":1,\"r\":0},\"observations\":{\"-1\":396,\"-3\":31348,\"1\":372,\"2\":6033}}}"
+    },
+    "Q3-F5-T1": {
+      "request_sha256": "a2fc0d6c11b58c1be8e7081450e0aa328b18f4302f021de9402652f91b91c37a",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6322,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":2,\"r\":0},\"observations\":{\"-1\":403,\"-3\":31835,\"1\":379,\"2\":6130}}}"
+    },
+    "Q3-F5-T2": {
+      "request_sha256": "a2fc0d6c11b58c1be8e7081450e0aa328b18f4302f021de9402652f91b91c37a",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6322,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":2,\"r\":0},\"observations\":{\"-1\":403,\"-3\":31835,\"1\":379,\"2\":6130}}}"
+    },
+    "Q3-F6-T1": {
+      "request_sha256": "58f30fcc1b817085a816f5338a000061fb9c49da8a7fab86b7690a352a70f533",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6451,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":3,\"r\":0},\"observations\":{\"-1\":412,\"-3\":32484,\"1\":388,\"2\":6259}}}"
+    },
+    "Q3-F6-T2": {
+      "request_sha256": "58f30fcc1b817085a816f5338a000061fb9c49da8a7fab86b7690a352a70f533",
+      "request_text": "{\"examples\":[{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":145,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}},{\"body\":{\"args\":[{\"args\":[{\"name\":\"r\",\"type\":\"var\"},{\"type\":\"lit\",\"value\":3}],\"op\":\"mul\",\"type\":\"op\"},{\"type\":\"lit\",\"value\":1}],\"op\":\"add\",\"type\":\"op\"},\"evidence\":{\"counterexample\":{\"m\":129,\"r\":-2},\"history\":{\"m\":1,\"r\":0}}}],\"syntax_spec\":{\"body_format\":\"explicit_tag_json\",\"max_nodes\":19,\"ops\":{\"add\":2,\"and\":2,\"div\":2,\"eq\":2,\"ge\":2,\"gt\":2,\"le\":2,\"lt\":2,\"mul\":2,\"ne\":2,\"neg\":1,\"not\":1,\"or\":2,\"sub\":2}},\"task_evidence\":{\"counterexample\":{\"m\":6451,\"r\":-2},\"graph_description\":\"m = k*r + y1 (affine, wrong); y = m + 3\",\"history\":{\"m\":3,\"r\":0},\"observations\":{\"-1\":412,\"-3\":32484,\"1\":388,\"2\":6259}}}"
+    }
+  },
+  "schema": "causal-rsi-0864-appendix-C-prompt-freeze-v1",
+  "source_hashes": {
+    "driver": "06d64b9ae5fb1eaf2afd601306f11d2b23fef8dee4814c2234474cb85dd4be04",
+    "llm_client": "facd74a6e444980065fc85307d995e9375aba345ee9db3e8c60978c69e4c4481",
+    "llm_propose": "9d33500a7ae9eea2a7c9be6738346f1d41dc81980b2ebf1505000f80ed7ba3a7"
+  },
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "syntax_spec": {
+    "body_format": "explicit_tag_json",
+    "max_nodes": 19,
+    "ops": {
+      "add": 2,
+      "and": 2,
+      "div": 2,
+      "eq": 2,
+      "ge": 2,
+      "gt": 2,
+      "le": 2,
+      "lt": 2,
+      "mul": 2,
+      "ne": 2,
+      "neg": 1,
+      "not": 1,
+      "or": 2,
+      "sub": 2
+    }
+  },
+  "system_message": null,
+  "system_message_note": "本装置无独立 system 消息；全部指令在 user 文本（canonical JSON）内。",
+  "t3_leak_checks": [
+    {
+      "leak": false,
+      "task_id": "Q3-F1-T1"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F1-T2"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F2-T1"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F2-T2"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F3-T1"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F3-T2"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F4-T1"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F4-T2"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F5-T1"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F5-T2"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F6-T1"
+    },
+    {
+      "leak": false,
+      "task_id": "Q3-F6-T2"
+    }
+  ],
+  "unit": "0864",
+  "user_text_construction": "llm_propose.build_request(task_evidence, syntax_spec, examples) → _canonical_json"
+}

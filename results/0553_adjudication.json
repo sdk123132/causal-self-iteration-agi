@@ -1,0 +1,97 @@
+{
+  "doc": "0553",
+  "run_sha256_16": "5c13fe6d2654d93a",
+  "passed": true,
+  "n_witnesses": 15,
+  "witnesses": [
+    {
+      "check": "WITH_P6_totals_G0_frozen_match",
+      "pass": true,
+      "note": "driver=75146551788508/529 adjud=75146551788508/529"
+    },
+    {
+      "check": "WITH_P6_totals_G1_match",
+      "pass": true,
+      "note": "driver=75080557743516/529 adjud=75080557743516/529"
+    },
+    {
+      "check": "WITH_P6_totals_G2_match",
+      "pass": true,
+      "note": "driver=5968301462266/529 adjud=5968301462266/529"
+    },
+    {
+      "check": "WITH_P6_totals_G3_match",
+      "pass": true,
+      "note": "driver=5200735733818/529 adjud=5200735733818/529"
+    },
+    {
+      "check": "WITH_P6_strict_chain",
+      "pass": true,
+      "note": "75146551788508/529>75080557743516/529>5968301462266/529>5200735733818/529"
+    },
+    {
+      "check": "WITH_P6_delta_lt_0",
+      "pass": true,
+      "note": "delta=-1450974912"
+    },
+    {
+      "check": "WITH_P6_g3tree_neq_g2tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "NO_P6_totals_G0_frozen_match",
+      "pass": true,
+      "note": "driver=74763799238540/529 adjud=74763799238540/529"
+    },
+    {
+      "check": "NO_P6_totals_G1_match",
+      "pass": true,
+      "note": "driver=73930239465100/529 adjud=73930239465100/529"
+    },
+    {
+      "check": "NO_P6_totals_G2_match",
+      "pass": true,
+      "note": "driver=4817983183850/529 adjud=4817983183850/529"
+    },
+    {
+      "check": "NO_P6_totals_G3_match",
+      "pass": true,
+      "note": "driver=4817983183850/529 adjud=4817983183850/529"
+    },
+    {
+      "check": "NO_P6_chain_g0g1g2",
+      "pass": true,
+      "note": "74763799238540/529>73930239465100/529>4817983183850/529"
+    },
+    {
+      "check": "NO_P6_g3_equals_g2_totals",
+      "pass": true,
+      "note": "G3=4817983183850/529 G2=4817983183850/529 delta=0"
+    },
+    {
+      "check": "NO_P6_g3tree_equals_g2tree",
+      "pass": true,
+      "note": "deterministic CART on identical sample sets"
+    },
+    {
+      "check": "driver_verdict_match",
+      "pass": true,
+      "note": "driver=G5A_NO_P6_G3_EQUALS_G2_SCOPED"
+    }
+  ],
+  "with_p6_totals": {
+    "G0_frozen": "75146551788508/529",
+    "G1": "75080557743516/529",
+    "G2": "5968301462266/529",
+    "G3": "5200735733818/529"
+  },
+  "no_p6_totals": {
+    "G0_frozen": "74763799238540/529",
+    "G1": "73930239465100/529",
+    "G2": "4817983183850/529",
+    "G3": "4817983183850/529"
+  },
+  "no_p6_delta_g3_minus_g2": "0",
+  "verdict": "G5A_NO_P6_G3_EQUALS_G2_SCOPED"
+}

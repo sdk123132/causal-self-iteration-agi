@@ -1,0 +1,27 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "hidden_root_ignored",
+   "target_output": "1 failed in 0.36s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "counterfactual_ignores_root",
+   "target_output": "1 failed in 0.37s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "no_mechanism_support_answered",
+   "target_output": "1 failed in 0.34s"
+  }
+ ],
+ "original_sha256": "136a0e5fd929fd8a2dbd710e17a426bcd82663865a297439385faebdcb57b8a6",
+ "restored_sha256": "136a0e5fd929fd8a2dbd710e17a426bcd82663865a297439385faebdcb57b8a6",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "14 passed in 0.31s",
+ "schema": "causal-rsi-0616-counterfactual-mutations-v1"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "causal-rsi-0557-modifier-no-p6-third-gen-v1",
+  "unit": "M7-5a.MODIFIER-NO-P6-THIRD-GEN-01",
+  "doc": "0557",
+  "training_set": "T0_only",
+  "n_train": 6,
+  "eval_set": "H_NO_P6",
+  "n_eval": 8,
+  "g0_is_leaf3": true,
+  "g0_sse": "74763799238540/529",
+  "g1_sse": "74466750080140/529",
+  "g2_sse": "74763799238540/529",
+  "g3_sse": "74763799238540/529",
+  "delta_g1_minus_g0": "-561529600",
+  "delta_g2_minus_g1": "561529600",
+  "delta_g3_minus_g2": "0",
+  "g1_lt_g0": true,
+  "g2_ge_g1": true,
+  "g3_equals_g2": true,
+  "g3_tree_equals_g2_tree": true,
+  "g1_stump_self_cancelling": true,
+  "g1_tree": {
+    "feature": 0,
+    "threshold": "-4987600/2493850001",
+    "left": {
+      "leaf": 4
+    },
+    "right": {
+      "leaf": 4
+    }
+  },
+  "verdict": "MODIFIER_NO_P6_G3_EQUALS_G2_SCOPED"
+}

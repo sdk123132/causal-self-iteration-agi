@@ -1,0 +1,51 @@
+{
+ "accuracy": 0.55375,
+ "brier": 0.8616457163568569,
+ "checks": {
+  "accuracy_ge_0.80": false,
+  "brier_le_0.60": false,
+  "curve_finite": true,
+  "mean_H_le_2.2": true,
+  "pair_confusion_le_0.25": false,
+  "recall_all_ge_0.65": false
+ },
+ "confusion": [
+  [
+   125,
+   67,
+   8,
+   0
+  ],
+  [
+   0,
+   200,
+   0,
+   0
+  ],
+  [
+   0,
+   199,
+   1,
+   0
+  ],
+  [
+   17,
+   66,
+   0,
+   117
+  ]
+ ],
+ "max_pair_confusion": 0.995,
+ "mean_candidate_set": 1.38875,
+ "n_per_family": 200,
+ "probe_seed": 31001,
+ "recall": {
+  "constant": 0.585,
+  "cubic": 1.0,
+  "linear": 0.625,
+  "tanh": 0.005
+ },
+ "schema": "causal-rsi-0636-c1-prime-probe-v1",
+ "verdict": "C1_PRIME_SEPARABILITY_FAIL",
+ "weights_sha256": "d5c93c0e273ec17ee974d6c968d3a74af2dbf90c496ddfdb12c0b52950856048"
+}

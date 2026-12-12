@@ -1,0 +1,31 @@
+{
+ "boundary": "2变量加性岭回归基+bootstrap；不判多变量/端到端神经/开放域/RSI。",
+ "byte_identical": true,
+ "checks": {
+  "D1_budget_runs": true,
+  "D5_mutations": true,
+  "S1_risk_half": true,
+  "S2_uncertainty_informative": true,
+  "S3_aurc": true
+ },
+ "metrics": {
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "abst_minus_kept": 15.12427553108075,
+  "aurc": 0.4743150891213021,
+  "aurc_random": 1.9116408286669822,
+  "diff_kept_minus_abst_ci_low": -16.87132602601118,
+  "ratio_kept_all": 0.20762196952633086,
+  "risk_abstained": 15.916859816019787,
+  "risk_all": 3.8174393911551876,
+  "risk_kept": 0.7925842849390374
+ },
+ "mutation_sha256": "b8c9150b0c8feaf6b37b1101df8f4720619e8f7d3cd2e8e0f4c252da1af1869c",
+ "run_sha256": [
+  "e14cfedc84ecda48ebeda98f164b8aea98f46b5c246a87c8d472eebc8fee552d",
+  "e14cfedc84ecda48ebeda98f164b8aea98f46b5c246a87c8d472eebc8fee552d"
+ ],
+ "schema": "causal-rsi-0668-d0b-adjudication-v1",
+ "verdict": "D0B_SELECTIVE_RISK_PASS_SCOPED"
+}

@@ -1,0 +1,20 @@
+{
+ "config": {
+  "max_node": 40,
+  "max_ops": 25,
+  "max_total": 60
+ },
+ "delta": null,
+ "m2": {
+  "first": null,
+  "picks_s": false,
+  "score": "None"
+ },
+ "m3": {
+  "first": null,
+  "picks_q5": false,
+  "score": "None"
+ },
+ "schema": "causal-rsi-compound-integration-v1",
+ "verdict": "COMPOUND_INTEGRATION_INSUFFICIENT"
+}

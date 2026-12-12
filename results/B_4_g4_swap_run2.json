@@ -1,0 +1,1489 @@
+{
+  "budget": {
+    "env_calls": 50,
+    "from_json_calls": 0,
+    "modify_calls": 20,
+    "replay_calls": 20
+  },
+  "checks": {
+    "G10_derivation": true,
+    "G1_anchors": true,
+    "G2_families": true,
+    "G3_features": true,
+    "G4_tree": true,
+    "G5_point_policy": true,
+    "G6_replay": true,
+    "G7_budget": true,
+    "G8_isolation": true,
+    "G9_mutations": true
+  },
+  "details": {
+    "G-P3-12": {
+      "F5": {
+        "applied_hash": "ac86d29b8f4ff0ad4289a3d52820d457b26bed205e7984c0865c09318002f70b",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 216
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [
+          {
+            "graph_hash": "167536f8365ea6fc83562e8e12c4ee6bfffa90f8563070c027e032eea82e2b83",
+            "point": {
+              "r": 5
+            },
+            "values": {
+              "m": -2999,
+              "r": 5,
+              "y": -2996
+            }
+          }
+        ],
+        "point": 5,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "219516480",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "M0": {
+        "applied_hash": "ac86d29b8f4ff0ad4289a3d52820d457b26bed205e7984c0865c09318002f70b",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 216
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [],
+        "point": null,
+        "predicts": 72,
+        "replay_env_calls": 0,
+        "replay_ok": true,
+        "replay_points": 0,
+        "score": "219516480",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "NEW": {
+        "applied_hash": "4992164879b68b9a0d57082b00ed2d970db7175e175638fbbaebb5041fa47a49",
+        "applied_id": "affine_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "name": "r",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": -432
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "affine_fit",
+          "quadratic_fit",
+          "counterexample_offset",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "affine_fit",
+        "ledger": [
+          {
+            "graph_hash": "167536f8365ea6fc83562e8e12c4ee6bfffa90f8563070c027e032eea82e2b83",
+            "point": {
+              "r": 3
+            },
+            "values": {
+              "m": -1295,
+              "r": 3,
+              "y": -1292
+            }
+          }
+        ],
+        "point": 3,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "9144576",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "OLD": {
+        "applied_hash": "4992164879b68b9a0d57082b00ed2d970db7175e175638fbbaebb5041fa47a49",
+        "applied_id": "affine_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "name": "r",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": -432
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "affine_fit",
+          "quadratic_fit",
+          "counterexample_offset",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "affine_fit",
+        "ledger": [
+          {
+            "graph_hash": "167536f8365ea6fc83562e8e12c4ee6bfffa90f8563070c027e032eea82e2b83",
+            "point": {
+              "r": 3
+            },
+            "values": {
+              "m": -1295,
+              "r": 3,
+              "y": -1292
+            }
+          }
+        ],
+        "point": 3,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "9144576",
+        "status": "rolled_back",
+        "validations": 5
+      }
+    },
+    "G-P4-14": {
+      "F5": {
+        "applied_hash": "f3a9d5ae0ebc4452ff0cb7b8d647fedf5e95d7e747851afe06f72dc26d1facbd",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 224
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 2
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [
+          {
+            "graph_hash": "793b379af5279b40bbcfb70d3e15c590a45c73ee9dffd7e8fb673e644183abfc",
+            "point": {
+              "r": 5
+            },
+            "values": {
+              "m": -1748,
+              "r": 5,
+              "y": -1745
+            }
+          }
+        ],
+        "point": 5,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "103146372",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "M0": {
+        "applied_hash": "f3a9d5ae0ebc4452ff0cb7b8d647fedf5e95d7e747851afe06f72dc26d1facbd",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 224
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 2
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [],
+        "point": null,
+        "predicts": 72,
+        "replay_env_calls": 0,
+        "replay_ok": true,
+        "replay_points": 0,
+        "score": "103146372",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "NEW": {
+        "applied_hash": "21337dc4277d06221ea3f3c0875aa388185f59e96672a741e2816e5d3eb7b0fe",
+        "applied_id": "affine_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "name": "r",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": -448
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 2
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "affine_fit",
+          "quadratic_fit",
+          "counterexample_offset",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "affine_fit",
+        "ledger": [
+          {
+            "graph_hash": "793b379af5279b40bbcfb70d3e15c590a45c73ee9dffd7e8fb673e644183abfc",
+            "point": {
+              "r": 4
+            },
+            "values": {
+              "m": -1790,
+              "r": 4,
+              "y": -1787
+            }
+          }
+        ],
+        "point": 4,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "70237188",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "OLD": {
+        "applied_hash": "f3a9d5ae0ebc4452ff0cb7b8d647fedf5e95d7e747851afe06f72dc26d1facbd",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 224
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 2
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [
+          {
+            "graph_hash": "793b379af5279b40bbcfb70d3e15c590a45c73ee9dffd7e8fb673e644183abfc",
+            "point": {
+              "r": 3
+            },
+            "values": {
+              "m": -1132,
+              "r": 3,
+              "y": -1129
+            }
+          }
+        ],
+        "point": 3,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "103146372",
+        "status": "rolled_back",
+        "validations": 5
+      }
+    },
+    "G-P4-18": {
+      "F5": {
+        "applied_hash": "24af4659c2ec51ddce845e3d19759399ba04c78a6fd488f09c13df867316054a",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 288
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 3
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [
+          {
+            "graph_hash": "0eea34097d54189b16dc30f8093b128c36046091c0037c8eb004c5b9dd1d7ad6",
+            "point": {
+              "r": 5
+            },
+            "values": {
+              "m": -2247,
+              "r": 5,
+              "y": -2244
+            }
+          }
+        ],
+        "point": 5,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "170507268",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "M0": {
+        "applied_hash": "24af4659c2ec51ddce845e3d19759399ba04c78a6fd488f09c13df867316054a",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 288
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 3
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [],
+        "point": null,
+        "predicts": 72,
+        "replay_env_calls": 0,
+        "replay_ok": true,
+        "replay_points": 0,
+        "score": "170507268",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "NEW": {
+        "applied_hash": "0aa963aa1c9795bbe74846d03125979b2537ab47c64e4cc8e4a19a830759d333",
+        "applied_id": "affine_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "name": "r",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": -576
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 3
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "affine_fit",
+          "quadratic_fit",
+          "counterexample_offset",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "affine_fit",
+        "ledger": [
+          {
+            "graph_hash": "0eea34097d54189b16dc30f8093b128c36046091c0037c8eb004c5b9dd1d7ad6",
+            "point": {
+              "r": 4
+            },
+            "values": {
+              "m": -2301,
+              "r": 4,
+              "y": -2298
+            }
+          }
+        ],
+        "point": 4,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "116106372",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "OLD": {
+        "applied_hash": "24af4659c2ec51ddce845e3d19759399ba04c78a6fd488f09c13df867316054a",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 288
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 3
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [
+          {
+            "graph_hash": "0eea34097d54189b16dc30f8093b128c36046091c0037c8eb004c5b9dd1d7ad6",
+            "point": {
+              "r": 3
+            },
+            "values": {
+              "m": -1455,
+              "r": 3,
+              "y": -1452
+            }
+          }
+        ],
+        "point": 3,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "170507268",
+        "status": "rolled_back",
+        "validations": 5
+      }
+    },
+    "G-P5-138": {
+      "F5": {
+        "applied_hash": "9c9bef0ba437862b3ed5f71f618cdcb20ee35ef552a6b0439ad8c57cc89b5b2d",
+        "applied_id": "slope_anchored_cubic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 750
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 300
+                        },
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -3600
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "slope_anchored_cubic_fit",
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "slope_anchored_cubic_fit",
+        "ledger": [
+          {
+            "graph_hash": "97adabf555acfab35c48be12cc1cc7ce7f0f9fbd228ce1bdff0e4018c200e9cb",
+            "point": {
+              "r": 5
+            },
+            "values": {
+              "m": 83251,
+              "r": 5,
+              "y": 83254
+            }
+          }
+        ],
+        "point": 5,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "6334870032",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "M0": {
+        "applied_hash": "067c1b9f154d5239d8054c6ccc8f3812cc2874b736bde1f0c115f089d6665a17",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 600
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [],
+        "point": null,
+        "predicts": 72,
+        "replay_env_calls": 0,
+        "replay_ok": true,
+        "replay_points": 0,
+        "score": "109386674532",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "NEW": {
+        "applied_hash": "9c9bef0ba437862b3ed5f71f618cdcb20ee35ef552a6b0439ad8c57cc89b5b2d",
+        "applied_id": "slope_anchored_cubic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 750
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                },
+                                {
+                                  "name": "r",
+                                  "type": "var"
+                                }
+                              ],
+                              "op": "mul",
+                              "type": "op"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "args": [
+                        {
+                          "type": "lit",
+                          "value": 300
+                        },
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "add",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": -3600
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "slope_anchored_cubic_fit",
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "slope_anchored_cubic_fit",
+        "ledger": [
+          {
+            "graph_hash": "97adabf555acfab35c48be12cc1cc7ce7f0f9fbd228ce1bdff0e4018c200e9cb",
+            "point": {
+              "r": 5
+            },
+            "values": {
+              "m": 83251,
+              "r": 5,
+              "y": 83254
+            }
+          }
+        ],
+        "point": 5,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "6334870032",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "OLD": {
+        "applied_hash": "067c1b9f154d5239d8054c6ccc8f3812cc2874b736bde1f0c115f089d6665a17",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 600
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [
+          {
+            "graph_hash": "97adabf555acfab35c48be12cc1cc7ce7f0f9fbd228ce1bdff0e4018c200e9cb",
+            "point": {
+              "r": 3
+            },
+            "values": {
+              "m": 10531,
+              "r": 3,
+              "y": 10534
+            }
+          }
+        ],
+        "point": 3,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "109386674532",
+        "status": "rolled_back",
+        "validations": 5
+      }
+    },
+    "G-PN-12": {
+      "F5": {
+        "applied_hash": "9f95cbe8e0a91b555953a597c93105ab38b37217d85a35753e3d0ef7998bcc8a",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 24
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 2
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [
+          {
+            "graph_hash": "e911bf3ba64a53ee08a6c248483773391dae1de9a42f9dcdc85b6fd4945c5f2c",
+            "point": {
+              "r": 5
+            },
+            "values": {
+              "m": 9002,
+              "r": 5,
+              "y": 9005
+            }
+          }
+        ],
+        "point": 5,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "1306787904",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "M0": {
+        "applied_hash": "9f95cbe8e0a91b555953a597c93105ab38b37217d85a35753e3d0ef7998bcc8a",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 24
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 2
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [],
+        "point": null,
+        "predicts": 72,
+        "replay_env_calls": 0,
+        "replay_ok": true,
+        "replay_points": 0,
+        "score": "1306787904",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "NEW": {
+        "applied_hash": "9f95cbe8e0a91b555953a597c93105ab38b37217d85a35753e3d0ef7998bcc8a",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 24
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 2
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [
+          {
+            "graph_hash": "e911bf3ba64a53ee08a6c248483773391dae1de9a42f9dcdc85b6fd4945c5f2c",
+            "point": {
+              "r": 3
+            },
+            "values": {
+              "m": 1298,
+              "r": 3,
+              "y": 1301
+            }
+          }
+        ],
+        "point": 3,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "1306787904",
+        "status": "rolled_back",
+        "validations": 5
+      },
+      "OLD": {
+        "applied_hash": "9f95cbe8e0a91b555953a597c93105ab38b37217d85a35753e3d0ef7998bcc8a",
+        "applied_id": "quadratic_fit",
+        "applied_m": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 24
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 2
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "candidates": [
+          "quadratic_fit",
+          "counterexample_offset",
+          "affine_fit",
+          "slope_anchored_cubic_fit",
+          "reduced_quartic_fit"
+        ],
+        "first_passed": "quadratic_fit",
+        "ledger": [
+          {
+            "graph_hash": "e911bf3ba64a53ee08a6c248483773391dae1de9a42f9dcdc85b6fd4945c5f2c",
+            "point": {
+              "r": 3
+            },
+            "values": {
+              "m": 1298,
+              "r": 3,
+              "y": 1301
+            }
+          }
+        ],
+        "point": 3,
+        "predicts": 72,
+        "replay_env_calls": 1,
+        "replay_ok": true,
+        "replay_points": 1,
+        "score": "1306787904",
+        "status": "rolled_back",
+        "validations": 5
+      }
+    }
+  },
+  "implementation": {
+    "contract": "9ee7aa2c7c96e6162bd157d2b7dfa7d72874cef432d8d385fc76c9935a79bb58",
+    "driver": "bf83b3c5d55fb2f82b1347d5cdf1afb778ca0fe6aa56c8413a8f4ac69ac5599b"
+  },
+  "metrics": {
+    "applied_old_new_same": {
+      "G-P3-12": true,
+      "G-P4-14": false,
+      "G-P4-18": false,
+      "G-P5-138": false,
+      "G-PN-12": true
+    },
+    "delta_fixed_choice": {
+      "G-P3-12": "210371904",
+      "G-P4-14": "32909184",
+      "G-P4-18": "54400896",
+      "G-P5-138": "0",
+      "G-PN-12": "0"
+    },
+    "delta_info": {
+      "G-P3-12": "0",
+      "G-P4-14": "0",
+      "G-P4-18": "0",
+      "G-P5-138": "103051804500",
+      "G-PN-12": "0"
+    },
+    "delta_old_new": {
+      "G-P3-12": "0",
+      "G-P4-14": "32909184",
+      "G-P4-18": "54400896",
+      "G-P5-138": "103051804500",
+      "G-PN-12": "0"
+    },
+    "gain_positive_count": 3,
+    "gains_positive_families": [
+      "G-P4-14",
+      "G-P4-18",
+      "G-P5-138"
+    ],
+    "no_regression": {
+      "G-P3-12": true,
+      "G-P4-14": true,
+      "G-P4-18": true,
+      "G-P5-138": true,
+      "G-PN-12": true
+    },
+    "no_regression_all": true,
+    "no_regression_count": 5,
+    "normalized_gain_old_new": {
+      "G-P3-12": "0",
+      "G-P4-14": "18656/58473",
+      "G-P4-18": "18656/58473",
+      "G-P5-138": "35340125/37512577",
+      "G-PN-12": "0"
+    },
+    "p4_p5_positive": true,
+    "partial": true,
+    "pass": true,
+    "pn_applied_same": true
+  },
+  "mutation_witness": {
+    "V1": true,
+    "V2": true,
+    "V3": true,
+    "V4": true,
+    "V5": true,
+    "V6": true,
+    "V7": true
+  },
+  "schema": "causal-rsi-B-4-g4-swap-run-v1",
+  "tree": {
+    "feature": 0,
+    "left": {
+      "leaf": "3"
+    },
+    "right": {
+      "feature": 0,
+      "left": {
+        "leaf": "4"
+      },
+      "right": {
+        "feature": 0,
+        "left": {
+          "leaf": "5"
+        },
+        "right": {
+          "leaf": "NONE"
+        },
+        "threshold": "37199/9781876"
+      },
+      "threshold": "-22963/58613126"
+    },
+    "threshold": "-29068/14067813"
+  },
+  "tree_sha256": "152dfa98cc24d79315106764f8f2fd0e1fb9a52b5ee677e6162cb0df5412dac7",
+  "unit": "B-4",
+  "verdict": "MODIFIER_GAIN_PASS_SCOPED"
+}

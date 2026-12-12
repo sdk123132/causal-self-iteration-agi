@@ -1,0 +1,195 @@
+{
+  "schema": "causal-rsi-0567-nongreedy-full-train-v1",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-FULL-TRAIN-01",
+  "doc": "0567",
+  "training_set": "T0+T1+T2",
+  "n_train": 12,
+  "eval_set": "H_labeled",
+  "n_eval": 8,
+  "g0_frozen_leaf": 3,
+  "g0_frozen_sse": "73534728146108/529",
+  "g0_reoptimized_leaf": 5,
+  "g0_reopt_train_sse": "3683487099343/529",
+  "g0_reopt_eval_sse": "5726548208346/529",
+  "generations": [
+    {
+      "gen": 0,
+      "tree": {
+        "leaf": 5
+      },
+      "sse_eval": "5726548208346/529",
+      "leaf": 5,
+      "frozen_sse": "73534728146108/529",
+      "split": null
+    },
+    {
+      "gen": 1,
+      "tree": {
+        "feature": 0,
+        "threshold": "-9545095/24350182932",
+        "left": {
+          "leaf": 4
+        },
+        "right": {
+          "leaf": 5
+        }
+      },
+      "sse_eval": "4892988434906/529",
+      "split": {
+        "fi": 0,
+        "thr": "-9545095/24350182932",
+        "Lm": 4,
+        "Rm": 5,
+        "gain": "1094979968",
+        "path": []
+      },
+      "gain": "1094979968"
+    },
+    {
+      "gen": 2,
+      "tree": {
+        "feature": 0,
+        "threshold": "-9545095/24350182932",
+        "left": {
+          "leaf": 4
+        },
+        "right": {
+          "feature": 0,
+          "threshold": "9868015/6593098148",
+          "left": {
+            "leaf": 5
+          },
+          "right": {
+            "leaf": 3
+          }
+        }
+      },
+      "sse_eval": "4125422706458/529",
+      "split": {
+        "fi": 0,
+        "thr": "9868015/6593098148",
+        "Lm": 5,
+        "Rm": 3,
+        "gain": "495454848",
+        "path": [
+          "R"
+        ]
+      },
+      "gain": "495454848"
+    },
+    {
+      "gen": 3,
+      "tree": {
+        "feature": 0,
+        "threshold": "-9545095/24350182932",
+        "left": {
+          "feature": 0,
+          "threshold": "-7323927/3543922502",
+          "left": {
+            "leaf": 3
+          },
+          "right": {
+            "leaf": 4
+          }
+        },
+        "right": {
+          "feature": 0,
+          "threshold": "9868015/6593098148",
+          "left": {
+            "leaf": 5
+          },
+          "right": {
+            "leaf": 3
+          }
+        }
+      },
+      "sse_eval": "3588912091418/529",
+      "split": {
+        "fi": 0,
+        "thr": "-7323927/3543922502",
+        "Lm": 3,
+        "Rm": 4,
+        "gain": "414014976",
+        "path": [
+          "L"
+        ]
+      },
+      "gain": "414014976"
+    }
+  ],
+  "split_history": [
+    {
+      "fi": 0,
+      "thr": "-9545095/24350182932",
+      "Lm": 4,
+      "Rm": 5,
+      "gain": "1094979968",
+      "path": []
+    },
+    {
+      "fi": 0,
+      "thr": "9868015/6593098148",
+      "Lm": 5,
+      "Rm": 3,
+      "gain": "495454848",
+      "path": [
+        "R"
+      ]
+    },
+    {
+      "fi": 0,
+      "thr": "-7323927/3543922502",
+      "Lm": 3,
+      "Rm": 4,
+      "gain": "414014976",
+      "path": [
+        "L"
+      ]
+    }
+  ],
+  "final_tree": {
+    "feature": 0,
+    "threshold": "-9545095/24350182932",
+    "left": {
+      "feature": 0,
+      "threshold": "-7323927/3543922502",
+      "left": {
+        "leaf": 3
+      },
+      "right": {
+        "leaf": 4
+      }
+    },
+    "right": {
+      "feature": 0,
+      "threshold": "9868015/6593098148",
+      "left": {
+        "leaf": 5
+      },
+      "right": {
+        "leaf": 3
+      }
+    }
+  },
+  "final_sse": "3588912091418/529",
+  "hit_count": 8,
+  "picks": {
+    "H-P3-26": 3,
+    "H-P3-28": 3,
+    "H-P4-27": 4,
+    "H-P4-29": 4,
+    "H-P5-85": 5,
+    "H-P5-95": 5,
+    "H-P6-4": 3,
+    "H-P6-5": 3
+  },
+  "g1_sse": "4892988434906/529",
+  "g2_sse": "4125422706458/529",
+  "g3_sse": "3588912091418/529",
+  "delta_g3_minus_g2": "-1014197760",
+  "g3_tree_equals_g2_tree": false,
+  "g0_frozen_matches_baseline": true,
+  "final_matches_baseline": true,
+  "verdict": "MODIFIER_NONGREEDY_FULL_TRAIN_G3_GAINS_SCOPED",
+  "byte_identical": true
+}

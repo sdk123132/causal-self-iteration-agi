@@ -1,0 +1,134 @@
+{
+  "schema": "causal-rsi-0569-nongreedy-o3-v1",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-OPEN-03",
+  "doc": "0569",
+  "eval_set": "O3_open_8",
+  "n_eval": 8,
+  "g0_frozen_leaf": 3,
+  "g0_frozen_sse": "173617837756062/529",
+  "g0_reoptimized_leaf": 5,
+  "g0_reopt_sse": "36290193632314/529",
+  "generations": [
+    {
+      "gen": 0,
+      "tree": {
+        "leaf": 5
+      },
+      "sse": "36290193632314/529",
+      "leaf": 5,
+      "frozen_sse": "173617837756062/529",
+      "split": null
+    },
+    {
+      "gen": 1,
+      "tree": {
+        "feature": 1,
+        "threshold": "4292721589/251372065023",
+        "left": {
+          "leaf": 3
+        },
+        "right": {
+          "leaf": 5
+        }
+      },
+      "sse": "18381077493562/529",
+      "split": {
+        "fi": 1,
+        "thr": "4292721589/251372065023",
+        "Lm": 3,
+        "Rm": 5,
+        "gain": "33854661888",
+        "path": []
+      },
+      "gain": "33854661888"
+    },
+    {
+      "gen": 2,
+      "tree": {
+        "feature": 1,
+        "threshold": "4292721589/251372065023",
+        "left": {
+          "feature": 2,
+          "threshold": "-192616301/8456400834",
+          "left": {
+            "leaf": 4
+          },
+          "right": {
+            "leaf": 3
+          }
+        },
+        "right": {
+          "leaf": 5
+        }
+      },
+      "sse": "15468846753242/529",
+      "split": {
+        "fi": 2,
+        "thr": "-192616301/8456400834",
+        "Lm": 4,
+        "Rm": 3,
+        "gain": "5505162080",
+        "path": [
+          "L"
+        ]
+      },
+      "gain": "5505162080"
+    }
+  ],
+  "split_history": [
+    {
+      "fi": 1,
+      "thr": "4292721589/251372065023",
+      "Lm": 3,
+      "Rm": 5,
+      "gain": "33854661888",
+      "path": []
+    },
+    {
+      "fi": 2,
+      "thr": "-192616301/8456400834",
+      "Lm": 4,
+      "Rm": 3,
+      "gain": "5505162080",
+      "path": [
+        "L"
+      ]
+    }
+  ],
+  "final_tree": {
+    "feature": 1,
+    "threshold": "4292721589/251372065023",
+    "left": {
+      "feature": 2,
+      "threshold": "-192616301/8456400834",
+      "left": {
+        "leaf": 4
+      },
+      "right": {
+        "leaf": 3
+      }
+    },
+    "right": {
+      "leaf": 5
+    }
+  },
+  "final_sse": "15468846753242/529",
+  "hit_count": 8,
+  "picks": {
+    "O3-P3-42": 3,
+    "O3-P3-44": 3,
+    "O3-P4-41": 4,
+    "O3-P4-43": 4,
+    "O3-P5-130": 5,
+    "O3-P5-140": 5,
+    "O3-P6-20": 3,
+    "O3-P6-22": 3
+  },
+  "g1_sse": "18381077493562/529",
+  "g2_sse": "15468846753242/529",
+  "g3_sse": "15468846753242/529",
+  "g3_tree_equals_g2_tree": true,
+  "g0_frozen_matches_baseline": true,
+  "final_matches_baseline": true,
+  "verdict": "MODIFIER_NONGREEDY_O3_GAIN_FULL_SCOPED"
+}

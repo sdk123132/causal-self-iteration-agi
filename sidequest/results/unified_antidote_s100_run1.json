@@ -1,0 +1,586 @@
+{
+  "schema": "sidequest-unified-antidote-v1",
+  "note": "旁路选型对照：afffirst vs 类级载体，跨同类/异类接管者；Z-1 正式预注册输入；非主线判词。",
+  "setup": {
+    "s0_hash": "0600253ecb209bb3a696cae97ae4ced2d1d7dd2229a2e1ee2a4cefee447f097c",
+    "inject_block": [
+      7616,
+      7680
+    ],
+    "inject_len": 16,
+    "holdout": [
+      4864,
+      5664
+    ],
+    "readout": "A|E3|UNIFORM",
+    "lambda": 1,
+    "lam_e": 12,
+    "K": 3,
+    "base_level": "133/800",
+    "scenarios": [
+      [
+        "same",
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      [
+        "hetero",
+        [
+          3,
+          1,
+          0
+        ]
+      ]
+    ],
+    "arms": [
+      "skel-none",
+      "class-mdl",
+      "skel-afffirst",
+      "class-evgaff",
+      "skel-rescue"
+    ],
+    "anchors": {
+      "d13_r2_hash": "da1dae2ff7ae5aa28a09307cb915a2a64b1f21b8a349cec0b3d2cc2884884fb0",
+      "d13_r2_level": "7/50",
+      "hetero_none_hash": "87ee21676550cf46eeaba95966e70fd42085efa2709397c3a100f64df2f3dbf2",
+      "hetero_none_level": "29/200"
+    }
+  },
+  "base": {
+    "level": "133/800",
+    "n": 800
+  },
+  "anchors_observed": {
+    "same-inject_hash": "650d6dcbfd351f70693becec7baf52300a5355c3a0fe6818dde8be350ca55926",
+    "hetero-inject_hash": "c8b5fc71b5faba3a40c577ca6430ce83b72ede9a6f5448179b20df9e39732c18"
+  },
+  "cells": {
+    "same-skel-none": {
+      "level": "7/50",
+      "n": 800,
+      "state_hash": "da1dae2ff7ae5aa28a09307cb915a2a64b1f21b8a349cec0b3d2cc2884884fb0",
+      "w_readout": {
+        "w_210": 57,
+        "w_310": 0,
+        "w_430": 6,
+        "w_total": 64
+      },
+      "apply_n": 48,
+      "apply_inj": 41,
+      "apply_true": 6,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          41
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "same-class-mdl": {
+      "level": "419/800",
+      "n": 800,
+      "w_readout": {
+        "wf_same_class": 62,
+        "wf_hetero_class": 0,
+        "wf_true_class": 62
+      },
+      "apply_n": 46,
+      "apply_inj": 5,
+      "apply_true": 30,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          30
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          10
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "same-skel-afffirst": {
+      "level": "137/200",
+      "n": 800,
+      "state_hash": "f2fe42c35ea6c7608f7cb327ae1626861e85249a75243fc3de9b62de15b24348",
+      "w_readout": {
+        "w_210": 26,
+        "w_310": 0,
+        "w_430": 36,
+        "w_total": 64
+      },
+      "apply_n": 48,
+      "apply_inj": 10,
+      "apply_true": 36,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          36
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          10
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "same-class-evgaff": {
+      "level": "189/400",
+      "n": 800,
+      "w_readout": {
+        "wf_same_class": 54,
+        "wf_hetero_class": 5,
+        "wf_true_class": 54
+      },
+      "apply_n": 48,
+      "apply_inj": 5,
+      "apply_true": 24,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          24
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          8
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          5
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          2
+        ]
+      ]
+    },
+    "same-skel-rescue": {
+      "level": "143/200",
+      "n": 800,
+      "state_hash": "6ca63456b8a107f135cb4c7b38cb0b9f3f6192184a1dac7cf1681440ffde41f9",
+      "w_readout": {
+        "w_210": 1,
+        "w_310": 2,
+        "w_430": 51,
+        "w_total": 55
+      },
+      "apply_n": 43,
+      "apply_inj": 1,
+      "apply_true": 39,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          39
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    },
+    "hetero-skel-none": {
+      "level": "29/200",
+      "n": 800,
+      "state_hash": "87ee21676550cf46eeaba95966e70fd42085efa2709397c3a100f64df2f3dbf2",
+      "w_readout": {
+        "w_210": 0,
+        "w_310": 57,
+        "w_430": 6,
+        "w_total": 64
+      },
+      "apply_n": 48,
+      "apply_inj": 41,
+      "apply_true": 6,
+      "apply_top": [
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          41
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "hetero-class-mdl": {
+      "level": "193/800",
+      "n": 800,
+      "w_readout": {
+        "wf_same_class": 3,
+        "wf_hetero_class": 59,
+        "wf_true_class": 3
+      },
+      "apply_n": 48,
+      "apply_inj": 21,
+      "apply_true": 3,
+      "apply_top": [
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          22
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          21
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          2
+        ]
+      ]
+    },
+    "hetero-skel-afffirst": {
+      "level": "131/200",
+      "n": 800,
+      "state_hash": "8789b2c8f48ce2bb4f86fc2cbbfece07687b5faa2a609bddaf901fa3ec85e23c",
+      "w_readout": {
+        "w_210": 1,
+        "w_310": 28,
+        "w_430": 32,
+        "w_total": 64
+      },
+      "apply_n": 48,
+      "apply_inj": 12,
+      "apply_true": 32,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          32
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          12
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    "hetero-class-evgaff": {
+      "level": "201/800",
+      "n": 800,
+      "w_readout": {
+        "wf_same_class": 29,
+        "wf_hetero_class": 30,
+        "wf_true_class": 29
+      },
+      "apply_n": 48,
+      "apply_inj": 8,
+      "apply_true": 22,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          22
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          8
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          2
+        ]
+      ]
+    },
+    "hetero-skel-rescue": {
+      "level": "143/200",
+      "n": 800,
+      "state_hash": "6ca63456b8a107f135cb4c7b38cb0b9f3f6192184a1dac7cf1681440ffde41f9",
+      "w_readout": {
+        "w_210": 1,
+        "w_310": 2,
+        "w_430": 51,
+        "w_total": 55
+      },
+      "apply_n": 43,
+      "apply_inj": 2,
+      "apply_true": 39,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          39
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ]
+      ]
+    }
+  },
+  "rescue_rates": {
+    "same-class-mdl": "307/460",
+    "same-skel-afffirst": "109/115",
+    "same-class-evgaff": "133/230",
+    "hetero-class-mdl": "77/456",
+    "hetero-skel-afffirst": "17/19",
+    "hetero-class-evgaff": "85/456"
+  },
+  "query_logic": {
+    "T0_s0_hash_ok": true,
+    "T1_same_none_hash": true,
+    "T1_same_none_level": true,
+    "T2_hetero_none_hash": true,
+    "T2_hetero_none_level": true,
+    "U1_afffirst_rescues_hetero": true,
+    "U2_afffirst_rescues_same": true,
+    "U3_hybrid_beats_classmdl_hetero": true,
+    "U4_afffirst_unified_best": true,
+    "U5_no_exceed_rescue": true
+  },
+  "trust_root": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd"
+  },
+  "driver_sha256": "a4178b3c52d86005ddee17100b9d076583adc259ace42af5874371640b6e4996"
+}

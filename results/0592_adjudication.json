@@ -1,0 +1,60 @@
+{
+  "schema": "causal-rsi-0592-adjudication-v1",
+  "doc": "0592",
+  "passed": true,
+  "n_pass": 10,
+  "n_total": 10,
+  "witnesses": [
+    {
+      "name": "W1_byte_identical",
+      "pass": true,
+      "detail": "2751 B both, sha bb7566158c47b89b"
+    },
+    {
+      "name": "W_o1_L_L_maxgain",
+      "pass": true,
+      "detail": "indep max_gain=0 driver=0 mixed=False"
+    },
+    {
+      "name": "W_o1_L_R_maxgain",
+      "pass": true,
+      "detail": "indep max_gain=0 driver=0 mixed=False"
+    },
+    {
+      "name": "W_o1_R_maxgain",
+      "pass": true,
+      "detail": "indep max_gain=0 driver=0 mixed=True"
+    },
+    {
+      "name": "W_o2_L_R_maxgain",
+      "pass": true,
+      "detail": "indep max_gain=0 driver=0 mixed=False"
+    },
+    {
+      "name": "W_o2_L_L_maxgain",
+      "pass": true,
+      "detail": "indep max_gain=0 driver=0 mixed=False"
+    },
+    {
+      "name": "W_o2_R_maxgain",
+      "pass": true,
+      "detail": "indep max_gain=0 driver=0 mixed=False"
+    },
+    {
+      "name": "W4_h_verified",
+      "pass": true,
+      "detail": "h_verified=True"
+    },
+    {
+      "name": "W5_o1_mixed_present",
+      "pass": true,
+      "detail": "[['O-P5-80', 'O-P5-90', 'O-P6-24', 'O-P6-26']]"
+    },
+    {
+      "name": "W6_o2_no_mixed",
+      "pass": true,
+      "detail": "O2 leaves all pure (P3+P6 same label=3)"
+    }
+  ],
+  "verdict": "APPARATUS_CLASS_ZERO_GAIN_STRUCTURAL_SCOPED"
+}

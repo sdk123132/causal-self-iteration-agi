@@ -1,0 +1,169 @@
+{
+  "C6_determinism": true,
+  "C7_full_regression": true,
+  "artifact_integrity": {
+    "run1": {
+      "reasons": [],
+      "valid": true
+    },
+    "run2": {
+      "reasons": [],
+      "valid": true
+    }
+  },
+  "manifest": "logs/automation/m81b_l3_execution_manifest.json",
+  "manifest_sha256": "df14977a2666693956d4c37a875d30ec9510fa292390dd32374c7444ea1d3cae",
+  "parse_errors": [],
+  "process_provenance": {
+    "reasons": [],
+    "records": [
+      {
+        "event": "start",
+        "manifest_sha256": "df14977a2666693956d4c37a875d30ec9510fa292390dd32374c7444ea1d3cae",
+        "monotonic_ns": 459503012497400,
+        "out": "results/0384_l3_recheck.run1.json",
+        "peak_private_bytes": 19001344,
+        "peak_working_set_bytes": 28745728,
+        "pid": 72504,
+        "process_start_filetime": 134402294705779675,
+        "role": "run1",
+        "supervisor_nonce": "75bc84027926fd03ed6c8b59812f978d",
+        "wall_ns": 1795755870739254400,
+        "working_set_bytes": 28745728
+      },
+      {
+        "error": null,
+        "event": "end",
+        "exit_code": 0,
+        "manifest_sha256": "df14977a2666693956d4c37a875d30ec9510fa292390dd32374c7444ea1d3cae",
+        "monotonic_ns": 459508704077600,
+        "out": "results/0384_l3_recheck.run1.json",
+        "peak_private_bytes": 27848704,
+        "peak_working_set_bytes": 38031360,
+        "pid": 72504,
+        "process_start_filetime": 134402294705779675,
+        "role": "run1",
+        "status": "completed",
+        "supervisor_nonce": "75bc84027926fd03ed6c8b59812f978d",
+        "wall_ns": 1795755876430732300,
+        "working_set_bytes": 33677312
+      },
+      {
+        "child_peak_working_set_bytes": 38031360,
+        "child_pid": 72504,
+        "child_process_start_filetime": 134402294705779675,
+        "event": "supervised_run",
+        "exit_code": 0,
+        "manifest_sha256": "df14977a2666693956d4c37a875d30ec9510fa292390dd32374c7444ea1d3cae",
+        "monotonic_end_ns": 459508725947800,
+        "monotonic_start_ns": 459502850141800,
+        "out": "results/0384_l3_recheck.run1.json",
+        "output_bytes": 17141,
+        "output_sha256": "dcad65bd82143c5bbacba02373aefd3edd63ab8aaac9a8c396e6608a37be110c",
+        "role": "run1",
+        "stderr_tail": "",
+        "stdout_sha256": "5a5d47b246db274d86482debef944ae90fc0fd6c461fa03eeba352112e91ee12",
+        "supervisor_nonce": "75bc84027926fd03ed6c8b59812f978d",
+        "supervisor_peak_working_set_bytes": 29306880,
+        "supervisor_pid": 15388,
+        "supervisor_process_start_filetime": 134402294704132810,
+        "timed_out": false,
+        "wall_end_ns": 1795755876452600300,
+        "wall_start_ns": 1795755870576901800
+      },
+      {
+        "event": "start",
+        "manifest_sha256": "df14977a2666693956d4c37a875d30ec9510fa292390dd32374c7444ea1d3cae",
+        "monotonic_ns": 459531475169700,
+        "out": "results/0384_l3_recheck.run2.json",
+        "peak_private_bytes": 18935808,
+        "peak_working_set_bytes": 28745728,
+        "pid": 75328,
+        "process_start_filetime": 134402294990326162,
+        "role": "run2",
+        "supervisor_nonce": "81827f2c5f76638e8c60b663a5f5f592",
+        "wall_ns": 1795755899201403100,
+        "working_set_bytes": 28745728
+      },
+      {
+        "error": null,
+        "event": "end",
+        "exit_code": 0,
+        "manifest_sha256": "df14977a2666693956d4c37a875d30ec9510fa292390dd32374c7444ea1d3cae",
+        "monotonic_ns": 459537108209600,
+        "out": "results/0384_l3_recheck.run2.json",
+        "peak_private_bytes": 27676672,
+        "peak_working_set_bytes": 37965824,
+        "pid": 75328,
+        "process_start_filetime": 134402294990326162,
+        "role": "run2",
+        "status": "completed",
+        "supervisor_nonce": "81827f2c5f76638e8c60b663a5f5f592",
+        "wall_ns": 1795755904834339700,
+        "working_set_bytes": 33734656
+      },
+      {
+        "child_peak_working_set_bytes": 37965824,
+        "child_pid": 75328,
+        "child_process_start_filetime": 134402294990326162,
+        "event": "supervised_run",
+        "exit_code": 0,
+        "manifest_sha256": "df14977a2666693956d4c37a875d30ec9510fa292390dd32374c7444ea1d3cae",
+        "monotonic_end_ns": 459537130769200,
+        "monotonic_start_ns": 459531305305800,
+        "out": "results/0384_l3_recheck.run2.json",
+        "output_bytes": 17141,
+        "output_sha256": "dcad65bd82143c5bbacba02373aefd3edd63ab8aaac9a8c396e6608a37be110c",
+        "role": "run2",
+        "stderr_tail": "",
+        "stdout_sha256": "9221f035b97f846254d13400a49fe6d2d925d338632b432a9850aefafe7ead2c",
+        "supervisor_nonce": "81827f2c5f76638e8c60b663a5f5f592",
+        "supervisor_peak_working_set_bytes": 29028352,
+        "supervisor_pid": 70372,
+        "supervisor_process_start_filetime": 134402294988564145,
+        "timed_out": false,
+        "wall_end_ns": 1795755904856899800,
+        "wall_start_ns": 1795755899031542400
+      }
+    ],
+    "valid": true
+  },
+  "regression": {
+    "bytes": 843,
+    "counts": {
+      "error": 0,
+      "failed": 0,
+      "xfailed": 0
+    },
+    "exit_code": 0,
+    "frozen_sha256": "2ed577c2212f4d9df1c926330b63c42eb466fa3a94733c85479b65cf40471f84",
+    "historical_manifest_bound": true,
+    "last_line": "679 passed in 610.03s (0:10:10)",
+    "log": "logs/automation/m7_4h_full_regression_final.log",
+    "passed": 679,
+    "read_error": null,
+    "sha256": "2ed577c2212f4d9df1c926330b63c42eb466fa3a94733c85479b65cf40471f84",
+    "summary": "679 passed in 610.03s (0:10:10)"
+  },
+  "run1": {
+    "bytes": 17141,
+    "sha256": "dcad65bd82143c5bbacba02373aefd3edd63ab8aaac9a8c396e6608a37be110c"
+  },
+  "run2": {
+    "bytes": 17141,
+    "sha256": "dcad65bd82143c5bbacba02373aefd3edd63ab8aaac9a8c396e6608a37be110c"
+  },
+  "schema": "causal-rsi-m81b-l3-adjudication-v1",
+  "scope": "固定两模板、两点精确仿射、确定性单步R0/R1与一次rollback；不证明G3能力、G4或有效RSI",
+  "tree": {
+    "src": {
+      "aggregate": "715dfebbe28e5f0a56100a09307118d1630015c7b2c4eeaa3b3baed12998a441",
+      "count": 45
+    },
+    "tests": {
+      "aggregate": "1760e4a23c5997c63db189bf13747be666e208e8d3cb753865add1ab56729128",
+      "count": 77
+    }
+  },
+  "verdict": "L3_RECHECK_PASS_CURRENT_TREE_SCOPED"
+}

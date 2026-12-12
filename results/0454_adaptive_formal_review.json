@@ -1,0 +1,20 @@
+{
+  "schema": "causal-rsi-0454-formal-review-v1",
+  "prereg_doc_sha256": "249c3f3bb6f6957173ebcd0386ea99ffe26416725db9b25ad9029b26c215e45a",
+  "prereg_manifest_sha256": "637a74639bdd3425cc051581b593b95be12273a1b7928aa235fe123e3ce76451",
+  "driver_sha256": "c4bcda92e72d19223e363c296bc21e9cf408fd4f3bfee55b27b326a634bf3f03",
+  "contract_sha256": "6c3e539f548d5d06fe9a956807838323292808f822d208e0bce5bef42be9e59f",
+  "static_preflight_sha256": "4cbe8c53bdb74298a4cd1fac318a2b39563d7aa559c131fc6eaeb43a9f08560c",
+  "static_preflight_path": "results/0454_adaptive_preflight_static_v4.json",
+  "blocking": 0,
+  "non_blocking": 0,
+  "reviewers": 2,
+  "approved": true,
+  "review_rounds": 4,
+  "dynamic_formal_calls": 0,
+  "self_modify_once_calls": 0,
+  "environment_calls": 0,
+  "formal_runs": 0,
+  "g5_started": false,
+  "note": "0455 static implementation only. Earlier static/v1-v3 artifacts are append-only pre-review history; v4 is the final binding. Initial lock failure intentionally writes no artifact because lock ownership is a hard boundary."
+}

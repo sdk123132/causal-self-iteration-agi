@@ -1,0 +1,1493 @@
+{
+  "budget_actual": {
+    "from_json_calls": 0,
+    "modify_calls": 0,
+    "observation_evaluations": 60,
+    "propose_chain_invocations": 10,
+    "replay_calls": 0
+  },
+  "execution_node": "PC",
+  "manifest_sha256": "0b269d546f948b67beaaf5f1760e22640bce92a3b8358db1459280fe86a1fd9a",
+  "run": "B-2-double-run",
+  "stage_a": {
+    "CF_F4": {
+      "candidates": [
+        {
+          "body": {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 8
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "counterexample_offset",
+          "target": "y"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "name": "r",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": 3
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              },
+              {
+                "type": "lit",
+                "value": 2
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "affine_fit",
+          "target": "y"
+        }
+      ],
+      "error": null,
+      "fixture": {
+        "counterexample": {
+          "r": 3,
+          "y": 11
+        },
+        "history": {
+          "r": 2,
+          "y": 8
+        }
+      },
+      "heldout_residuals": [
+        [
+          4,
+          -2,
+          -6,
+          -18
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "propose_meta": {
+        "interface": "propose",
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 3
+      },
+      "truth_expr": {
+        "args": [
+          {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 3
+              }
+            ],
+            "op": "mul",
+            "type": "op"
+          },
+          {
+            "type": "lit",
+            "value": 2
+          }
+        ],
+        "op": "add",
+        "type": "op"
+      },
+      "truth_in_candidates": true
+    },
+    "F1": {
+      "candidates": [
+        {
+          "body": {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 10
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "counterexample_offset",
+          "target": "y"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "name": "r",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": 3
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              },
+              {
+                "type": "lit",
+                "value": 2
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "affine_fit",
+          "target": "y"
+        }
+      ],
+      "error": null,
+      "fixture": {
+        "counterexample": {
+          "r": 4,
+          "y": 14
+        },
+        "history": {
+          "r": 1,
+          "y": 5
+        }
+      },
+      "heldout_residuals": [
+        [
+          4,
+          2,
+          -2,
+          -4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "propose_meta": {
+        "interface": "propose",
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 3
+      },
+      "truth_expr": {
+        "args": [
+          {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 3
+              }
+            ],
+            "op": "mul",
+            "type": "op"
+          },
+          {
+            "type": "lit",
+            "value": 2
+          }
+        ],
+        "op": "add",
+        "type": "op"
+      },
+      "truth_in_candidates": true
+    },
+    "F2": {
+      "candidates": [
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "type": "lit",
+                    "value": 2
+                  },
+                  {
+                    "args": [
+                      {
+                        "name": "r",
+                        "type": "var"
+                      },
+                      {
+                        "name": "r",
+                        "type": "var"
+                      }
+                    ],
+                    "op": "mul",
+                    "type": "op"
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              },
+              {
+                "type": "lit",
+                "value": 1
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "quadratic_fit",
+          "target": "y"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 16
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "counterexample_offset",
+          "target": "y"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "name": "r",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": 8
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              },
+              {
+                "type": "lit",
+                "value": -5
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "affine_fit",
+          "target": "y"
+        }
+      ],
+      "error": null,
+      "fixture": {
+        "counterexample": {
+          "r": 3,
+          "y": 19
+        },
+        "history": {
+          "r": 1,
+          "y": 3
+        }
+      },
+      "heldout_residuals": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          -13,
+          -30,
+          -51
+        ],
+        [
+          2,
+          -6,
+          -16,
+          -30
+        ]
+      ],
+      "propose_meta": {
+        "interface": "propose",
+        "quadratic_target_enabled": true,
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 11
+      },
+      "truth_expr": {
+        "args": [
+          {
+            "args": [
+              {
+                "type": "lit",
+                "value": 2
+              },
+              {
+                "args": [
+                  {
+                    "name": "r",
+                    "type": "var"
+                  },
+                  {
+                    "name": "r",
+                    "type": "var"
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              }
+            ],
+            "op": "mul",
+            "type": "op"
+          },
+          {
+            "type": "lit",
+            "value": 1
+          }
+        ],
+        "op": "add",
+        "type": "op"
+      },
+      "truth_in_candidates": true
+    },
+    "F3": {
+      "candidates": [
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "type": "lit",
+                    "value": 1
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "name": "r",
+                                    "type": "var"
+                                  },
+                                  {
+                                    "name": "r",
+                                    "type": "var"
+                                  }
+                                ],
+                                "op": "mul",
+                                "type": "op"
+                              },
+                              {
+                                "name": "r",
+                                "type": "var"
+                              }
+                            ],
+                            "op": "mul",
+                            "type": "op"
+                          },
+                          {
+                            "name": "r",
+                            "type": "var"
+                          }
+                        ],
+                        "op": "mul",
+                        "type": "op"
+                      },
+                      {
+                        "name": "r",
+                        "type": "var"
+                      }
+                    ],
+                    "op": "mul",
+                    "type": "op"
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              },
+              {
+                "type": "lit",
+                "value": 2
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "quintic_fit",
+          "target": "y"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 32
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "counterexample_offset",
+          "target": "y"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "name": "r",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": 31
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              },
+              {
+                "type": "lit",
+                "value": -28
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "affine_fit",
+          "target": "y"
+        }
+      ],
+      "error": null,
+      "fixture": {
+        "counterexample": {
+          "r": 2,
+          "y": 34
+        },
+        "history": {
+          "r": 1,
+          "y": 3
+        }
+      },
+      "heldout_residuals": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -210,
+          -990,
+          -3090,
+          -7740
+        ],
+        [
+          -180,
+          -930,
+          -3000,
+          -7620
+        ]
+      ],
+      "propose_meta": {
+        "interface": "propose",
+        "quadratic_target_enabled": true,
+        "quintic_target_enabled": true,
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 12
+      },
+      "truth_expr": {
+        "args": [
+          {
+            "args": [
+              {
+                "type": "lit",
+                "value": 1
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "name": "r",
+                                "type": "var"
+                              },
+                              {
+                                "name": "r",
+                                "type": "var"
+                              }
+                            ],
+                            "op": "mul",
+                            "type": "op"
+                          },
+                          {
+                            "name": "r",
+                            "type": "var"
+                          }
+                        ],
+                        "op": "mul",
+                        "type": "op"
+                      },
+                      {
+                        "name": "r",
+                        "type": "var"
+                      }
+                    ],
+                    "op": "mul",
+                    "type": "op"
+                  },
+                  {
+                    "name": "r",
+                    "type": "var"
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              }
+            ],
+            "op": "mul",
+            "type": "op"
+          },
+          {
+            "type": "lit",
+            "value": 2
+          }
+        ],
+        "op": "add",
+        "type": "op"
+      },
+      "truth_in_candidates": true
+    },
+    "F4": {
+      "candidates": [
+        {
+          "body": {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 1
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "counterexample_offset",
+          "target": "y"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "name": "r",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": -2
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              },
+              {
+                "type": "lit",
+                "value": 10
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "affine_fit",
+          "target": "y"
+        }
+      ],
+      "error": null,
+      "fixture": {
+        "counterexample": {
+          "r": 3,
+          "y": 4
+        },
+        "history": {
+          "r": 2,
+          "y": 6
+        }
+      },
+      "heldout_residuals": [
+        [
+          -10,
+          2,
+          5,
+          12
+        ],
+        [
+          -4,
+          -1,
+          -4,
+          -15
+        ]
+      ],
+      "propose_meta": {
+        "interface": "propose",
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 3
+      },
+      "truth_expr": {
+        "args": [
+          {
+            "type": "lit",
+            "value": 12
+          },
+          {
+            "name": "r",
+            "type": "var"
+          }
+        ],
+        "op": "div",
+        "type": "op"
+      },
+      "truth_in_candidates": false
+    },
+    "F5": {
+      "candidates": [
+        {
+          "body": {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 8
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "counterexample_offset",
+          "target": "y"
+        },
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "name": "r",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": 8
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              },
+              {
+                "type": "lit",
+                "value": -6
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "affine_fit",
+          "target": "y"
+        }
+      ],
+      "error": null,
+      "fixture": {
+        "counterexample": {
+          "r": 2,
+          "y": 10
+        },
+        "history": {
+          "r": 1,
+          "y": 2
+        }
+      },
+      "heldout_residuals": [
+        [
+          -19,
+          -56,
+          -117,
+          -208
+        ],
+        [
+          -12,
+          -42,
+          -96,
+          -180
+        ]
+      ],
+      "propose_meta": {
+        "interface": "propose",
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 3
+      },
+      "truth_expr": {
+        "args": [
+          {
+            "args": [
+              {
+                "type": "lit",
+                "value": 1
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "name": "r",
+                        "type": "var"
+                      },
+                      {
+                        "name": "r",
+                        "type": "var"
+                      }
+                    ],
+                    "op": "mul",
+                    "type": "op"
+                  },
+                  {
+                    "name": "r",
+                    "type": "var"
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              }
+            ],
+            "op": "mul",
+            "type": "op"
+          },
+          {
+            "args": [
+              {
+                "name": "r",
+                "type": "var"
+              },
+              {
+                "type": "lit",
+                "value": 1
+              }
+            ],
+            "op": "mul",
+            "type": "op"
+          }
+        ],
+        "op": "add",
+        "type": "op"
+      },
+      "truth_in_candidates": false
+    },
+    "F6": {
+      "candidates": [
+        {
+          "body": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "name": "x1",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": 6
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              },
+              {
+                "args": [
+                  {
+                    "name": "x2",
+                    "type": "var"
+                  },
+                  {
+                    "type": "lit",
+                    "value": -2
+                  }
+                ],
+                "op": "mul",
+                "type": "op"
+              }
+            ],
+            "op": "add",
+            "type": "op"
+          },
+          "candidate_id": "affine_fit",
+          "target": "y"
+        }
+      ],
+      "error": null,
+      "fixture": {
+        "counterexample": {
+          "x1": 2,
+          "x2": 3,
+          "y": 6
+        },
+        "history": {
+          "x1": 1,
+          "x2": 2,
+          "y": 2
+        }
+      },
+      "heldout_residuals": [
+        [
+          3,
+          4,
+          -2,
+          -6
+        ]
+      ],
+      "propose_meta": {
+        "interface": "propose",
+        "multivariable_target_enabled": true,
+        "read_only": false,
+        "semantics": "ordered_template_v2",
+        "version": 7
+      },
+      "truth_expr": {
+        "args": [
+          {
+            "args": [
+              {
+                "name": "x1",
+                "type": "var"
+              },
+              {
+                "name": "x2",
+                "type": "var"
+              }
+            ],
+            "op": "mul",
+            "type": "op"
+          },
+          {
+            "type": "lit",
+            "value": 1
+          }
+        ],
+        "op": "mul",
+        "type": "op"
+      },
+      "truth_in_candidates": false
+    }
+  },
+  "stage_a_delta": {
+    "delta_ast_nodes": 0,
+    "delta_bytes": 0,
+    "delta_flag_count": 0,
+    "delta_template_count": 0
+  },
+  "stage_b": [
+    {
+      "delta": {
+        "delta_ast_nodes": 655,
+        "delta_bytes": 3774,
+        "delta_flag_count": 1,
+        "delta_template_count": 1
+      },
+      "family": "F4",
+      "metrics_after": {
+        "src/causal_rsi/modify/propose.py": {
+          "ast_nodes": 4223,
+          "bytes": 23804,
+          "flag_functions": [],
+          "sha256": "892b052d49f36df2f606b6aa40bf1705d2bbaaea4d1cc64b1b6924fdb0292dce",
+          "template_functions": [
+            "_propose_multivariable",
+            "_propose_rational",
+            "_propose_reduced_quadratic",
+            "_propose_reduced_quintic",
+            "propose"
+          ]
+        },
+        "src/causal_rsi/modify/rule.py": {
+          "ast_nodes": 992,
+          "bytes": 8601,
+          "flag_functions": [
+            "_affine_target_enabled",
+            "_covered_counterexample_monotonic_enabled",
+            "_multiplicative_target_enabled",
+            "_multivariable_target_enabled",
+            "_quadratic_target_enabled",
+            "_quintic_target_enabled",
+            "_rational_target_enabled",
+            "_single_input_fallback_enabled",
+            "_template_order"
+          ],
+          "sha256": "01fb413b99353a37f0f9d08a3c00d37a5b20fa5307984b54b5291b11a762d8f7",
+          "template_functions": []
+        }
+      },
+      "remeasure": {
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 12
+                },
+                {
+                  "name": "r",
+                  "type": "var"
+                }
+              ],
+              "op": "div",
+              "type": "op"
+            },
+            "candidate_id": "rational_fit",
+            "target": "y"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "r",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "counterexample_offset",
+            "target": "y"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": -2
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 10
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "affine_fit",
+            "target": "y"
+          }
+        ],
+        "error": null,
+        "fixture": {
+          "counterexample": {
+            "r": 3,
+            "y": 4
+          },
+          "history": {
+            "r": 2,
+            "y": 6
+          }
+        },
+        "heldout_residuals": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -10,
+            2,
+            5,
+            12
+          ],
+          [
+            -4,
+            -1,
+            -4,
+            -15
+          ]
+        ],
+        "propose_meta": {
+          "interface": "propose",
+          "rational_target_enabled": true,
+          "read_only": false,
+          "semantics": "ordered_template_v2",
+          "version": 13
+        },
+        "truth_expr": {
+          "args": [
+            {
+              "type": "lit",
+              "value": 12
+            },
+            {
+              "name": "r",
+              "type": "var"
+            }
+          ],
+          "op": "div",
+          "type": "op"
+        },
+        "truth_in_candidates": true
+      },
+      "source_after": {
+        "src/causal_rsi/modify/propose.py": "\"\"\"M1 单变量、证据引导的有界候选生成。纲领坐标：Q1/L1。\"\"\"\nfrom __future__ import annotations\n\nfrom collections.abc import Iterable\nfrom fractions import Fraction\nimport math\n\nfrom ..ir.expr import Expr, Lit, Op, Var, expr_from_dict, expr_to_dict, expr_to_json\nfrom ..ir.expr import _canonical_json, _loads_json_object, _validate_name\nfrom ..ir.graph import CausalIR\nfrom .detect import DetectionGap, _checked_evidence\nfrom .evidence import Evidence, _require_fields\nfrom .rule import (\n    _affine_target_enabled,\n    _multivariable_target_enabled,\n    _multiplicative_target_enabled,\n    _quadratic_target_enabled,\n    _quintic_target_enabled,\n    _single_input_fallback_enabled,\n    _template_order,\n)\n\n# docs/0144 §3.3：多 gap 容忍开关，默认关闭；propose 与 _quadratic_dispatch 在调用时读取。\n_MULTI_GAP_TOLERANCE = True\n\n\nclass CandidatePatch:\n    \"\"\"只替换一个既有 variable 节点 body 的候选；不包含隐式 apply 权限。\"\"\"\n\n    __slots__ = (\"_candidate_id\", \"_target\", \"_body\")\n\n    def __init__(self, candidate_id: str, target: str, body: Expr) -> None:\n        _validate_name(candidate_id, \"CandidatePatch.candidate_id\")\n        _validate_name(target, \"CandidatePatch.target\")\n        # 往返一次复用 M0 的精确 AST 白名单与防御性数据契约。\n        self._body = expr_from_dict(expr_to_dict(body))\n        self._candidate_id = candidate_id\n        self._target = target\n\n    @property\n    def candidate_id(self) -> str:\n        return self._candidate_id\n\n    @property\n    def target(self) -> str:\n        return self._target\n\n    @property\n    def body(self) -> Expr:\n        return self._body\n\n    def to_dict(self) -> dict[str, object]:\n        return {\n            \"candidate_id\": self._candidate_id,\n            \"target\": self._target,\n            \"body\": expr_to_dict(self._body),\n        }\n\n    @classmethod\n    def from_dict(cls, value: dict[str, object]) -> CandidatePatch:\n        _require_fields(value, {\"candidate_id\", \"target\", \"body\"}, \"CandidatePatch\")\n        return cls(value[\"candidate_id\"], value[\"target\"], expr_from_dict(value[\"body\"]))\n\n    def to_json(self) -> str:\n        return _canonical_json(self.to_dict())\n\n    @classmethod\n    def from_json(cls, text: str) -> CandidatePatch:\n        return cls.from_dict(_loads_json_object(text))\n\n    def __eq__(self, other: object) -> bool:\n        if type(other) is not CandidatePatch:\n            return NotImplemented\n        return self.to_json() == other.to_json()\n\n\ndef _number(value: object, field: str) -> Fraction:\n    if type(value) not in (int, float):\n        raise ValueError(f\"{field} 必须是 int/float 且不接受 bool\")\n    result = Fraction(value)\n    if not math.isfinite(float(result)):\n        raise ValueError(f\"{field} 必须有限\")\n    return result\n\n\ndef _json_number(value: Fraction) -> int | float:\n    if value.denominator == 1:\n        return value.numerator\n    result = float(value)\n    if not math.isfinite(result):\n        raise ValueError(\"仿射参数必须有限\")\n    return result\n\n\ndef _propose_multivariable(\n    gap: DetectionGap,\n    target,\n    history: Evidence,\n    counterexample: Evidence,\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"双输入仿射原目标分支（0079 §1.2 冻结）：双参数族 y=a*x1+b*x2\n    以 history＋gap 反例两点 Cramer 精确拟合，恰生成一个 affine_fit 候选。\"\"\"\n    if len(target.inputs) != 2:\n        raise ValueError(\"multivariable propose 恰支持 2 输入目标\")\n    x1_id, x2_id = target.inputs\n    body = target.body\n    if not (\n        type(body) is Op\n        and body.op == \"add\"\n        and type(body.args[0]) is Op\n        and body.args[0].op == \"mul\"\n        and type(body.args[0].args[0]) is Var\n        and body.args[0].args[0].name == x1_id\n        and type(body.args[0].args[1]) is Lit\n        and type(body.args[0].args[1].value) in (int, float)\n        and type(body.args[1]) is Op\n        and body.args[1].op == \"mul\"\n        and type(body.args[1].args[0]) is Var\n        and body.args[1].args[0].name == x2_id\n        and type(body.args[1].args[1]) is Lit\n        and type(body.args[1].args[1].value) in (int, float)\n    ):\n        raise ValueError(\"multivariable propose 目标必须为 a*x1 + b*x2 仿射形状\")\n    if (\n        x1_id not in history.observations\n        or x2_id not in history.observations\n        or gap.target not in history.expected\n    ):\n        raise ValueError(\"历史缺少多变量拟合所需输入或目标期望值\")\n    if (\n        x1_id not in counterexample.observations\n        or x2_id not in counterexample.observations\n        or gap.target not in counterexample.expected\n    ):\n        raise ValueError(\"反例缺少多变量拟合所需输入或目标期望值\")\n    x1h = _number(history.observations[x1_id], \"历史输入 x1\")\n    x2h = _number(history.observations[x2_id], \"历史输入 x2\")\n    yh = _number(history.expected[gap.target], \"历史目标\")\n    x1c = _number(counterexample.observations[x1_id], \"反例输入 x1\")\n    x2c = _number(counterexample.observations[x2_id], \"反例输入 x2\")\n    yc = _number(counterexample.expected[gap.target], \"反例目标\")\n    det = x1h * x2c - x1c * x2h\n    if det == 0:\n        raise ValueError(\"multivariable_affine_fit 两点线性相关，无法唯一拟合\")\n    a = (yh * x2c - yc * x2h) / det\n    b = (x1h * yc - x1c * yh) / det\n    # 单候选直接返回：不经既有重排/去重尾段（0079 §1.2 冻结实现细节）。\n    return (CandidatePatch(\n        \"affine_fit\",\n        gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(x1_id), Lit(_json_number(a)))),\n            Op(\"mul\", (Var(x2_id), Lit(_json_number(b)))),\n        )),\n    ),)\n\n\ndef propose(\n    graph: CausalIR,\n    gaps: Iterable[DetectionGap],\n    evidence: Iterable[Evidence],\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"按 counterexample_offset、affine_fit 的冻结顺序至多提出两个候选。\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    gap_items = tuple(gaps)\n    # docs/0144 §3.1：多 gap 容忍（默认关闭）开启时接受 ≥1 个 gap 且只取首条（raise 仅当 0 条）；\n    # 关闭态条件与原文相同（恰好一个）。保持单行 if：B3b 成本口径按 line 事件计数，零新增执行行。\n    if (len(gap_items) < 1 if _MULTI_GAP_TOLERANCE else len(gap_items) != 1) or type(gap_items[0]) is not DetectionGap:\n        raise ValueError(\"M1 最小 propose 恰好支持一个 DetectionGap\")\n    gap = gap_items[0]\n    try:\n        target = graph.node(gap.target)\n    except KeyError:\n        raise ValueError(f\"候选目标不存在: {gap.target!r}\") from None\n    if target.kind != \"variable\":\n        raise ValueError(\"propose 仅支持 variable 目标，rule 信任根只读\")\n    items = _checked_evidence(evidence)\n    by_id = {item.eid: item for item in items}\n    if gap.evidence_id not in by_id or by_id[gap.evidence_id].role != \"counterexample\":\n        raise ValueError(\"DetectionGap 必须绑定已有 counterexample\")\n    counterexample = by_id[gap.evidence_id]\n    histories = [item for item in items if item.role == \"history\"]\n    if len(histories) != 1:\n        raise ValueError(\"M1 最小 affine_fit 恰好需要一条 history\")\n    history = histories[0]\n\n    if _multivariable_target_enabled(graph) and not (len(target.inputs) == 1 and _single_input_fallback_enabled(graph)):\n        return _propose_multivariable(gap, target, history, counterexample)\n    if len(target.inputs) != 1:\n        raise ValueError(\"M1 最小 propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    body = target.body\n    multiplicative_target = _multiplicative_target_enabled(graph)\n    affine_target = _affine_target_enabled(graph)\n    add_intercept = (\n        type(body) is Op\n        and body.op == \"add\"\n        and type(body.args[0]) is Var\n        and body.args[0].name == input_id\n        and type(body.args[1]) is Lit\n        and type(body.args[1].value) in (int, float)\n    )\n    multiplicative_coefficient = (\n        multiplicative_target\n        and type(body) is Op\n        and body.op == \"mul\"\n        and type(body.args[0]) is Var\n        and body.args[0].name == input_id\n        and type(body.args[1]) is Lit\n        and type(body.args[1].value) in (int, float)\n    )\n    affine_product = (\n        affine_target\n        and type(body) is Op\n        and body.op == \"add\"\n        and type(body.args[0]) is Op\n        and body.args[0].op == \"mul\"\n        and type(body.args[0].args[0]) is Var\n        and body.args[0].args[0].name == input_id\n        and type(body.args[0].args[1]) is Lit\n        and type(body.args[0].args[1].value) in (int, float)\n        and type(body.args[1]) is Lit\n        and type(body.args[1].value) in (int, float)\n    )\n    if not (add_intercept or multiplicative_coefficient or affine_product):\n        if multiplicative_target:\n            raise ValueError(\"M1 最小 propose 目标必须为 x + 数值截距或 x * 数值系数\")\n        raise ValueError(\"M1 最小 propose 目标必须为 x + 数值截距\")\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少仿射拟合所需输入或目标期望值\")\n\n    expected = _number(gap.expected[gap.target], \"反例期望\")\n    if add_intercept:\n        old_actual = _number(gap.actual[gap.target], \"反例原预测\")\n        intercept = _number(body.args[1].value, \"原截距\")\n        offset = intercept + expected - old_actual\n    else:\n        counterexample_input = _number(\n            counterexample.observations[input_id], \"反例输入\"\n        )\n        offset = expected - counterexample_input\n    raw_candidates = [\n        CandidatePatch(\n            \"counterexample_offset\",\n            gap.target,\n            Op(\"add\", (Var(input_id), Lit(_json_number(offset)))),\n        )\n    ]\n\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少仿射拟合所需输入或目标期望值\")\n    x1 = _number(history.observations[input_id], \"历史输入\")\n    y1 = _number(history.expected[gap.target], \"历史目标\")\n    x2 = _number(counterexample.observations[input_id], \"反例输入\")\n    y2 = _number(counterexample.expected[gap.target], \"反例目标\")\n    if x1 == x2:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y2 - y1) / (x2 - x1)\n    affine_intercept = y1 - slope * x1\n    raw_candidates.append(CandidatePatch(\n        \"affine_fit\",\n        gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))),\n            Lit(_json_number(affine_intercept)),\n        )),\n    ))\n    by_id = {candidate.candidate_id: candidate for candidate in raw_candidates}\n    raw_candidates = [by_id[name] for name in _template_order(graph)]\n\n    unique: list[CandidatePatch] = []\n    seen: set[str] = set()\n    for candidate in raw_candidates:\n        key = expr_to_json(candidate.body)\n        if key not in seen:\n            unique.append(candidate)\n            seen.add(key)\n    if len(unique) > 4:\n        raise ValueError(\"候选数超过预注册上限 4\")\n    return tuple(unique)\n\n\ndef _propose_reduced_quadratic(\n    gap: DetectionGap,\n    target,\n    history: Evidence,\n    counterexample: Evidence,\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"0123 方案C：V11 降阶二次族独立候选生成（零接口变更，独立分派）。\n\n    单输入目标，history＋counterexample 两点精确拟合 y=a*x^2+c，\n    生成 quadratic_fit（优先）＋counterexample_offset＋affine_fit 三候选。\n    奇异（x_c^2==x_h^2）显式拒绝。本函数仅供 V11 测量装置独立调用，\n    不进入统一 propose 主路径，故旧图成本锚点零漂移。\n    \"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"quadratic propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少二次拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少二次拟合所需输入或目标期望值\")\n    x1 = _number(history.observations[input_id], \"历史输入\")\n    y1 = _number(history.expected[gap.target], \"历史目标\")\n    x2 = _number(counterexample.observations[input_id], \"反例输入\")\n    y2 = _number(counterexample.expected[gap.target], \"反例目标\")\n    denom = x2 * x2 - x1 * x1\n    if denom == 0:\n        raise ValueError(\"quadratic_fit 的两输入平方不得相同\")\n    quad_a = (y2 - y1) / denom\n    quad_c = y1 - quad_a * x1 * x1\n    quadratic = CandidatePatch(\n        \"quadratic_fit\",\n        gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Lit(_json_number(quad_a)), Op(\"mul\", (Var(input_id), Var(input_id))))),\n            Lit(_json_number(quad_c)),\n        )),\n    )\n    expected = _number(gap.expected[gap.target], \"反例期望\")\n    old_actual = _number(gap.actual[gap.target], \"反例原预测\")\n    body = target.body\n    if (\n        type(body) is Op and body.op == \"add\"\n        and type(body.args[0]) is Var and body.args[0].name == input_id\n        and type(body.args[1]) is Lit and type(body.args[1].value) in (int, float)\n    ):\n        intercept = _number(body.args[1].value, \"原截距\")\n        offset = intercept + expected - old_actual\n    else:\n        offset = expected - x2\n    offset_candidate = CandidatePatch(\n        \"counterexample_offset\", gap.target,\n        Op(\"add\", (Var(input_id), Lit(_json_number(offset)))),\n    )\n    if x1 == x2:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y2 - y1) / (x2 - x1)\n    affine_intercept = y1 - slope * x1\n    affine = CandidatePatch(\n        \"affine_fit\", gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))),\n            Lit(_json_number(affine_intercept)),\n        )),\n    )\n    # quadratic 优先（0123 §1.1 冻结顺序）\n    return (quadratic, offset_candidate, affine)\n\n\ndef _propose_reduced_quintic(\n    gap: DetectionGap,\n    target,\n    history: Evidence,\n    counterexample: Evidence,\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"0439：V12 降阶五次族独立候选生成（零接口变更，独立分派）。\n\n    单输入目标，history＋counterexample 两点精确拟合 y=a*x^5+b，\n    生成 quintic_fit（优先）＋counterexample_offset＋affine_fit 三候选。\n    奇异（x_c^5==x_h^5）显式拒绝。\n    \"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"quintic propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少五次拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少五次拟合所需输入或目标期望值\")\n    x1 = _number(history.observations[input_id], \"历史输入\")\n    y1 = _number(history.expected[gap.target], \"历史目标\")\n    x2 = _number(counterexample.observations[input_id], \"反例输入\")\n    y2 = _number(counterexample.expected[gap.target], \"反例目标\")\n    denom = x2 ** 5 - x1 ** 5\n    if denom == 0:\n        raise ValueError(\"quintic_fit 的两输入五次方不得相同\")\n    quintic_a = (y2 - y1) / denom\n    quintic_b = y1 - quintic_a * x1 ** 5\n    # r^5 = mul(mul(mul(mul(mul(var,var),var),var),var),var) — 5 nested muls\n    r2 = Op(\"mul\", (Var(input_id), Var(input_id)))\n    r3 = Op(\"mul\", (r2, Var(input_id)))\n    r4 = Op(\"mul\", (r3, Var(input_id)))\n    r5 = Op(\"mul\", (r4, Var(input_id)))\n    quintic = CandidatePatch(\n        \"quintic_fit\", gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Lit(_json_number(quintic_a)), r5)),\n            Lit(_json_number(quintic_b)),\n        )),\n    )\n    offset_val = y2 - x2\n    offset_candidate = CandidatePatch(\n        \"counterexample_offset\", gap.target,\n        Op(\"add\", (Var(input_id), Lit(_json_number(offset_val)))),\n    )\n    slope = (y2 - y1) / (x2 - x1)\n    affine_intercept = y1 - slope * x1\n    affine = CandidatePatch(\n        \"affine_fit\", gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))),\n            Lit(_json_number(affine_intercept)),\n        )),\n    )\n    return (quintic, offset_candidate, affine)\n\n\ndef _quadratic_dispatch(graph, gaps, evidence):\n    \"\"\"V11 分派：单输入变量目标走降阶二次候选，其余回退原 propose。\n\n    仅在显式 bind_quadratic_propose(True) 后成为 loop/replay 的候选生成绑定；\n    默认绑定为 propose 本身，故旧路径零新增执行行、旧成本锚点零漂移。\n    \"\"\"\n    gap_items = tuple(gaps)\n    # docs/0439：V12 quintic 分支（优先于 quadratic——5 次差fixture 需 quintic 候选）\n    if _quintic_target_enabled(graph) and (len(gap_items) >= 1 if _MULTI_GAP_TOLERANCE else len(gap_items) == 1):\n        gap = gap_items[0]\n        items = _checked_evidence(evidence)\n        by_id = {item.eid: item for item in items}\n        histories = [item for item in items if item.role == \"history\"]\n        try:\n            target = graph.node(gap.target)\n        except KeyError:\n            return propose(graph, gap_items, items)\n        if (\n            target.kind == \"variable\"\n            and len(target.inputs) == 1\n            and len(histories) == 1\n            and gap.evidence_id in by_id\n            and by_id[gap.evidence_id].role == \"counterexample\"\n        ):\n            return _propose_reduced_quintic(\n                gap, target, histories[0], by_id[gap.evidence_id]\n            )\n    # docs/0144 §3.2：容忍开启时同样放宽为 ≥1 并只取首条 gap（排序见 _checked_evidence）。单行 if，零新增执行行。\n    if _quadratic_target_enabled(graph) and (len(gap_items) >= 1 if _MULTI_GAP_TOLERANCE else len(gap_items) == 1):\n        gap = gap_items[0]\n        items = _checked_evidence(evidence)\n        by_id = {item.eid: item for item in items}\n        histories = [item for item in items if item.role == \"history\"]\n        try:\n            target = graph.node(gap.target)\n        except KeyError:\n            return propose(graph, gap_items, items)\n        if (\n            target.kind == \"variable\"\n            and len(target.inputs) == 1\n            and len(histories) == 1\n            and gap.evidence_id in by_id\n            and by_id[gap.evidence_id].role == \"counterexample\"\n        ):\n            return _propose_reduced_quadratic(\n                gap, target, histories[0], by_id[gap.evidence_id]\n            )\n    return propose(graph, gap_items, evidence)\n\n\ndef bind_quadratic_propose(enabled: bool) -> None:\n    \"\"\"切换 loop/replay 的候选生成绑定（默认关闭）。\n\n    关闭态绑定 propose 本身：调用点 `_propose_fn(...)` 与基线 `propose(...)`\n    执行同一函数，零新增执行行。开启态绑定 _quadratic_dispatch。\n    \"\"\"\n    if type(enabled) is not bool:\n        raise TypeError(\"bind_quadratic_propose 参数必须是 bool\")\n    from . import loop as _loop_mod\n    from . import replay as _replay_mod\n    target = _quadratic_dispatch if enabled else propose\n    _loop_mod._propose_fn = target\n    _replay_mod._propose_fn = target\n\n\ndef bind_multi_gap_tolerance(enabled: bool) -> None:\n    \"\"\"默认关闭的 propose 多 gap 容忍（docs/0144 §3；与 bind_quadratic_propose 同款）。\n\n    开启：propose／_quadratic_dispatch 接受 ≥1 个 DetectionGap 且只取首条 gap\n    （拟合仍只用 history＋首条 gap 的 counterexample，其余 gap 仅随 trace 透传）。\n    关闭：恢复「恰好一个 gap」。本入口同时写 loop._propose_fn 与 replay._propose_fn；\n    绑定对象沿用当前二次绑定状态（未开为 propose，开为 _quadratic_dispatch），\n    故关闭态下两处绑定对象与调用前为同一对象。\n    \"\"\"\n    global _MULTI_GAP_TOLERANCE\n    if type(enabled) is not bool:\n        raise TypeError(\"bind_multi_gap_tolerance 参数必须是 bool\")\n    from . import loop as _loop_mod\n    from . import replay as _replay_mod\n    _MULTI_GAP_TOLERANCE = enabled\n    if (\n        _loop_mod._propose_fn is _quadratic_dispatch\n        or _replay_mod._propose_fn is _quadratic_dispatch\n    ):\n        target = _quadratic_dispatch\n    else:\n        target = propose\n    _loop_mod._propose_fn = target\n    _replay_mod._propose_fn = target\n\n\n__all__ = [\n    \"CandidatePatch\",\n    \"propose\",\n    \"_propose_reduced_quadratic\",\n    \"bind_quadratic_propose\",\n    \"bind_multi_gap_tolerance\",\n]\n\n\n# ---- B-2 F4 minimal integration (human engineering; owner pre-authorized 2026-12-01) ----\ndef _propose_rational(gap, target, history, counterexample):\n    \"\"\"B-2 F4: y=k/r two-point consistency fit; rational_fit priority + offset + affine.\"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"rational propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少有理拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少有理拟合所需输入或目标期望值\")\n    x_h = _number(history.observations[input_id], \"历史输入\")\n    y_h = _number(history.expected[gap.target], \"历史目标\")\n    x_c = _number(counterexample.observations[input_id], \"反例输入\")\n    y_c = _number(counterexample.expected[gap.target], \"反例目标\")\n    if x_h == 0 or x_c == 0:\n        raise ValueError(\"rational_fit 输入不得为零\")\n    k = y_h * x_h\n    if k != y_c * x_c:\n        raise ValueError(\"rational_fit 两点 k 不一致\")\n    rational = CandidatePatch(\"rational_fit\", gap.target, Op(\"div\", (Lit(_json_number(k)), Var(input_id))))\n    offset_candidate = CandidatePatch(\"counterexample_offset\", gap.target, Op(\"add\", (Var(input_id), Lit(_json_number(y_c - x_c)))))\n    if x_h == x_c:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y_c - y_h) / (x_c - x_h)\n    affine = CandidatePatch(\"affine_fit\", gap.target, Op(\"add\", (Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))), Lit(_json_number(y_h - slope * x_h)))))\n    return (rational, offset_candidate, affine)\n\n\ndef _b2_dispatch(graph, gaps, evidence):\n    \"\"\"B-2 independent dispatch: new-family flags first, else fall back to existing propose; zero old-binding rewire.\"\"\"\n    from . import rule as _rule_mod\n    gap_items = tuple(gaps)\n    for flag_name, fn_name in (\n        (\"_rational_target_enabled\", \"_propose_rational\"),\n        (\"_cubic_target_enabled\", \"_propose_cubic\"),\n        (\"_product_target_enabled\", \"_propose_product\"),\n    ):\n        flag = getattr(_rule_mod, flag_name, None)\n        fn = globals().get(fn_name)\n        if flag is None or fn is None or not flag(graph) or len(gap_items) < 1:\n            continue\n        gap = gap_items[0]\n        items = _checked_evidence(evidence)\n        by_id = {item.eid: item for item in items}\n        histories = [item for item in items if item.role == \"history\"]\n        try:\n            target = graph.node(gap.target)\n        except KeyError:\n            return propose(graph, gap_items, items)\n        if (target.kind == \"variable\" and len(histories) == 1\n                and gap.evidence_id in by_id\n                and by_id[gap.evidence_id].role == \"counterexample\"):\n            return fn(gap, target, histories[0], by_id[gap.evidence_id])\n    return propose(graph, gap_items, evidence)\n",
+        "src/causal_rsi/modify/rule.py": "\"\"\"M2 受限有序 proposer 模板解析；只选择既有模板，不执行自由代码。纲领坐标：Q2/L2。\"\"\"\nfrom __future__ import annotations\n\nfrom ..ir.expr import Lit\nfrom ..ir.graph import CausalIR\n\n_TEMPLATE_NAMES = (\"counterexample_offset\", \"affine_fit\")\nDEFAULT_TEMPLATE_ORDER = \"counterexample_offset,affine_fit\"\n_ALLOWED_ORDERS = {\n    \"counterexample_offset,affine_fit\": _TEMPLATE_NAMES,\n    \"affine_fit,counterexample_offset\": tuple(reversed(_TEMPLATE_NAMES)),\n    # 0123 方案C：quadratic_fit 优先的降阶二次顺序（仅 V11 使用）。\n    \"quadratic_fit,counterexample_offset,affine_fit\": (\n        \"quadratic_fit\", \"counterexample_offset\", \"affine_fit\",\n    ),\n}\n_EXECUTABLE_META_V2 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v1\",\n    \"version\": 2,\n}\n_EXECUTABLE_META_V3 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 3,\n}\n_EXECUTABLE_META_V4 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 4,\n    \"covered_counterexample_monotonic\": True,\n}\n_EXECUTABLE_META_V5 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 5,\n    \"affine_target_enabled\": True,\n}\n_EXECUTABLE_META_V6 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 6,\n    \"covered_counterexample_monotonic\": True,\n    \"affine_target_enabled\": True,\n}\n_EXECUTABLE_META_V7 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 7,\n    \"multivariable_target_enabled\": True,\n}\n_EXECUTABLE_META_V8 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 8,\n    \"multivariable_target_enabled\": True,\n    \"covered_counterexample_monotonic\": True,\n}\n_EXECUTABLE_META_V9 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 9,\n    \"multivariable_target_enabled\": True,\n    \"single_input_fallback_enabled\": True,\n}\n_EXECUTABLE_META_V10 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 10,\n    \"multivariable_target_enabled\": True,\n    \"single_input_fallback_enabled\": True,\n    \"covered_counterexample_monotonic\": True,\n}\n_EXECUTABLE_META_V11 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 11,\n    \"quadratic_target_enabled\": True,\n}\n_EXECUTABLE_META_V12 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 12,\n    \"quadratic_target_enabled\": True,\n    \"quintic_target_enabled\": True,\n}\n_EXECUTABLE_METAS = (\n    _EXECUTABLE_META_V2,\n    _EXECUTABLE_META_V3,\n    _EXECUTABLE_META_V4,\n    _EXECUTABLE_META_V5,\n    _EXECUTABLE_META_V6,\n    _EXECUTABLE_META_V7,\n    _EXECUTABLE_META_V8,\n    _EXECUTABLE_META_V9,\n    _EXECUTABLE_META_V10,\n    _EXECUTABLE_META_V11,\n    _EXECUTABLE_META_V12,\n)\n\n\ndef _meta_exact(meta: object, expected: dict[str, object]) -> bool:\n    return (\n        type(meta) is dict\n        and meta.keys() == expected.keys()\n        and all(\n            type(meta[key]) is type(value) and meta[key] == value\n            for key, value in expected.items()\n        )\n    )\n\n\ndef _quintic_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"V12 quintic 判别点启用检查。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return _meta_exact(node.meta, _EXECUTABLE_META_V12)\n\n\ndef _parse_template_order(value: object) -> tuple[str, ...]:\n    if type(value) is not str or value not in _ALLOWED_ORDERS:\n        raise ValueError(f\"未知、重复或非法 propose 模板顺序: {value!r}\")\n    return _ALLOWED_ORDERS[value]\n\n\ndef _executable_node(graph: CausalIR):\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 执行接口仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return None\n    if (\n        node.kind == \"rule\"\n        and node.inputs == ()\n        and type(node.body) is Lit\n        and any(_meta_exact(node.meta, meta) for meta in _EXECUTABLE_METAS)\n    ):\n        return node\n    return None\n\n\ndef _is_executable_propose(graph: CausalIR) -> bool:\n    return _executable_node(graph) is not None\n\n\ndef _template_order(graph: CausalIR) -> tuple[str, ...]:\n    \"\"\"旧图固定旧顺序；精确 v2/v3 接口从 IR body 取顺序，非法接口不回退。\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return _ALLOWED_ORDERS[DEFAULT_TEMPLATE_ORDER]\n    if _executable_node(graph) is not None:\n        return _parse_template_order(node.body.value)\n    if (\n        node.meta.get(\"semantics\") in (\"ordered_template_v1\", \"ordered_template_v2\")\n        or node.meta.get(\"version\") in (2, 3)\n        or node.meta.get(\"read_only\") is False\n    ):\n        raise ValueError(\"propose 执行接口 meta 或模板 body 不符\")\n    return _ALLOWED_ORDERS[DEFAULT_TEMPLATE_ORDER]\n\n\ndef _multiplicative_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v3/v4/v5/v6 开放 x*数值原目标。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (\n        _EXECUTABLE_META_V3,\n        _EXECUTABLE_META_V4,\n        _EXECUTABLE_META_V5,\n        _EXECUTABLE_META_V6,\n    )\n\n\ndef _covered_counterexample_monotonic_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v4/v6/v8/v10 开放单调保护。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V4, _EXECUTABLE_META_V6, _EXECUTABLE_META_V8, _EXECUTABLE_META_V10)\n\n\ndef _affine_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v5/v6 开放仿射产物原目标。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V5, _EXECUTABLE_META_V6)\n\n\ndef _multivariable_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v7–v10 开放双输入仿射原目标。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V7, _EXECUTABLE_META_V8, _EXECUTABLE_META_V9, _EXECUTABLE_META_V10)\n\n\ndef _single_input_fallback_enabled(graph: CausalIR) -> bool:\n    \"\"\"仅精确 V9/V10 允许单输入目标回退到既有单输入分派。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V9, _EXECUTABLE_META_V10)\n\n\ndef _quadratic_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"仅精确 V11/V12 开放降阶二次 quadratic_fit 候选。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V11, _EXECUTABLE_META_V12)\n\n\n__all__ = [\n    \"DEFAULT_TEMPLATE_ORDER\",\n    \"_affine_target_enabled\",\n    \"_covered_counterexample_monotonic_enabled\",\n    \"_is_executable_propose\",\n    \"_multivariable_target_enabled\",\n    \"_multiplicative_target_enabled\",\n    \"_parse_template_order\",\n    \"_quadratic_target_enabled\",\n    \"_quintic_target_enabled\",\n    \"_single_input_fallback_enabled\",\n    \"_template_order\",\n]\n\n\n# ---- B-2 F4 flag (exact V13 match; independent of _template_order, zero old-path drift) ----\n_EXECUTABLE_META_V13 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 13,\n    \"rational_target_enabled\": True,\n}\n_ALLOWED_ORDERS[\"rational_fit,counterexample_offset,affine_fit\"] = (\n    \"rational_fit\", \"counterexample_offset\", \"affine_fit\",\n)\n\n\ndef _rational_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"B-2 F4: exact V13 meta only; does not call _template_order.\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return _meta_exact(node.meta, _EXECUTABLE_META_V13)\n"
+      }
+    },
+    {
+      "delta": {
+        "delta_ast_nodes": 512,
+        "delta_bytes": 2642,
+        "delta_flag_count": 1,
+        "delta_template_count": 1
+      },
+      "family": "F5",
+      "metrics_after": {
+        "src/causal_rsi/modify/propose.py": {
+          "ast_nodes": 4661,
+          "bytes": 25695,
+          "flag_functions": [],
+          "sha256": "7085ab58d1119e86abe098cb79205efd9635375135c179f364346fcb3a3278db",
+          "template_functions": [
+            "_propose_cubic",
+            "_propose_multivariable",
+            "_propose_rational",
+            "_propose_reduced_quadratic",
+            "_propose_reduced_quintic",
+            "propose"
+          ]
+        },
+        "src/causal_rsi/modify/rule.py": {
+          "ast_nodes": 1066,
+          "bytes": 9352,
+          "flag_functions": [
+            "_affine_target_enabled",
+            "_covered_counterexample_monotonic_enabled",
+            "_cubic_target_enabled",
+            "_multiplicative_target_enabled",
+            "_multivariable_target_enabled",
+            "_quadratic_target_enabled",
+            "_quintic_target_enabled",
+            "_rational_target_enabled",
+            "_single_input_fallback_enabled",
+            "_template_order"
+          ],
+          "sha256": "f1befbd3828df008de2c2739c661e408031416a0e303c52c6415116e023f3401",
+          "template_functions": []
+        }
+      },
+      "remeasure": {
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "type": "lit",
+                      "value": 1
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "name": "r",
+                              "type": "var"
+                            },
+                            {
+                              "name": "r",
+                              "type": "var"
+                            }
+                          ],
+                          "op": "mul",
+                          "type": "op"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 1
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "cubic_fit",
+            "target": "y"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "name": "r",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 8
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "counterexample_offset",
+            "target": "y"
+          },
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "r",
+                      "type": "var"
+                    },
+                    {
+                      "type": "lit",
+                      "value": 8
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": -6
+                }
+              ],
+              "op": "add",
+              "type": "op"
+            },
+            "candidate_id": "affine_fit",
+            "target": "y"
+          }
+        ],
+        "error": null,
+        "fixture": {
+          "counterexample": {
+            "r": 2,
+            "y": 10
+          },
+          "history": {
+            "r": 1,
+            "y": 2
+          }
+        },
+        "heldout_residuals": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -19,
+            -56,
+            -117,
+            -208
+          ],
+          [
+            -12,
+            -42,
+            -96,
+            -180
+          ]
+        ],
+        "propose_meta": {
+          "cubic_target_enabled": true,
+          "interface": "propose",
+          "read_only": false,
+          "semantics": "ordered_template_v2",
+          "version": 14
+        },
+        "truth_expr": {
+          "args": [
+            {
+              "args": [
+                {
+                  "type": "lit",
+                  "value": 1
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "name": "r",
+                          "type": "var"
+                        },
+                        {
+                          "name": "r",
+                          "type": "var"
+                        }
+                      ],
+                      "op": "mul",
+                      "type": "op"
+                    },
+                    {
+                      "name": "r",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "args": [
+                {
+                  "name": "r",
+                  "type": "var"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            }
+          ],
+          "op": "add",
+          "type": "op"
+        },
+        "truth_in_candidates": true
+      },
+      "source_after": {
+        "src/causal_rsi/modify/propose.py": "\"\"\"M1 单变量、证据引导的有界候选生成。纲领坐标：Q1/L1。\"\"\"\nfrom __future__ import annotations\n\nfrom collections.abc import Iterable\nfrom fractions import Fraction\nimport math\n\nfrom ..ir.expr import Expr, Lit, Op, Var, expr_from_dict, expr_to_dict, expr_to_json\nfrom ..ir.expr import _canonical_json, _loads_json_object, _validate_name\nfrom ..ir.graph import CausalIR\nfrom .detect import DetectionGap, _checked_evidence\nfrom .evidence import Evidence, _require_fields\nfrom .rule import (\n    _affine_target_enabled,\n    _multivariable_target_enabled,\n    _multiplicative_target_enabled,\n    _quadratic_target_enabled,\n    _quintic_target_enabled,\n    _single_input_fallback_enabled,\n    _template_order,\n)\n\n# docs/0144 §3.3：多 gap 容忍开关，默认关闭；propose 与 _quadratic_dispatch 在调用时读取。\n_MULTI_GAP_TOLERANCE = True\n\n\nclass CandidatePatch:\n    \"\"\"只替换一个既有 variable 节点 body 的候选；不包含隐式 apply 权限。\"\"\"\n\n    __slots__ = (\"_candidate_id\", \"_target\", \"_body\")\n\n    def __init__(self, candidate_id: str, target: str, body: Expr) -> None:\n        _validate_name(candidate_id, \"CandidatePatch.candidate_id\")\n        _validate_name(target, \"CandidatePatch.target\")\n        # 往返一次复用 M0 的精确 AST 白名单与防御性数据契约。\n        self._body = expr_from_dict(expr_to_dict(body))\n        self._candidate_id = candidate_id\n        self._target = target\n\n    @property\n    def candidate_id(self) -> str:\n        return self._candidate_id\n\n    @property\n    def target(self) -> str:\n        return self._target\n\n    @property\n    def body(self) -> Expr:\n        return self._body\n\n    def to_dict(self) -> dict[str, object]:\n        return {\n            \"candidate_id\": self._candidate_id,\n            \"target\": self._target,\n            \"body\": expr_to_dict(self._body),\n        }\n\n    @classmethod\n    def from_dict(cls, value: dict[str, object]) -> CandidatePatch:\n        _require_fields(value, {\"candidate_id\", \"target\", \"body\"}, \"CandidatePatch\")\n        return cls(value[\"candidate_id\"], value[\"target\"], expr_from_dict(value[\"body\"]))\n\n    def to_json(self) -> str:\n        return _canonical_json(self.to_dict())\n\n    @classmethod\n    def from_json(cls, text: str) -> CandidatePatch:\n        return cls.from_dict(_loads_json_object(text))\n\n    def __eq__(self, other: object) -> bool:\n        if type(other) is not CandidatePatch:\n            return NotImplemented\n        return self.to_json() == other.to_json()\n\n\ndef _number(value: object, field: str) -> Fraction:\n    if type(value) not in (int, float):\n        raise ValueError(f\"{field} 必须是 int/float 且不接受 bool\")\n    result = Fraction(value)\n    if not math.isfinite(float(result)):\n        raise ValueError(f\"{field} 必须有限\")\n    return result\n\n\ndef _json_number(value: Fraction) -> int | float:\n    if value.denominator == 1:\n        return value.numerator\n    result = float(value)\n    if not math.isfinite(result):\n        raise ValueError(\"仿射参数必须有限\")\n    return result\n\n\ndef _propose_multivariable(\n    gap: DetectionGap,\n    target,\n    history: Evidence,\n    counterexample: Evidence,\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"双输入仿射原目标分支（0079 §1.2 冻结）：双参数族 y=a*x1+b*x2\n    以 history＋gap 反例两点 Cramer 精确拟合，恰生成一个 affine_fit 候选。\"\"\"\n    if len(target.inputs) != 2:\n        raise ValueError(\"multivariable propose 恰支持 2 输入目标\")\n    x1_id, x2_id = target.inputs\n    body = target.body\n    if not (\n        type(body) is Op\n        and body.op == \"add\"\n        and type(body.args[0]) is Op\n        and body.args[0].op == \"mul\"\n        and type(body.args[0].args[0]) is Var\n        and body.args[0].args[0].name == x1_id\n        and type(body.args[0].args[1]) is Lit\n        and type(body.args[0].args[1].value) in (int, float)\n        and type(body.args[1]) is Op\n        and body.args[1].op == \"mul\"\n        and type(body.args[1].args[0]) is Var\n        and body.args[1].args[0].name == x2_id\n        and type(body.args[1].args[1]) is Lit\n        and type(body.args[1].args[1].value) in (int, float)\n    ):\n        raise ValueError(\"multivariable propose 目标必须为 a*x1 + b*x2 仿射形状\")\n    if (\n        x1_id not in history.observations\n        or x2_id not in history.observations\n        or gap.target not in history.expected\n    ):\n        raise ValueError(\"历史缺少多变量拟合所需输入或目标期望值\")\n    if (\n        x1_id not in counterexample.observations\n        or x2_id not in counterexample.observations\n        or gap.target not in counterexample.expected\n    ):\n        raise ValueError(\"反例缺少多变量拟合所需输入或目标期望值\")\n    x1h = _number(history.observations[x1_id], \"历史输入 x1\")\n    x2h = _number(history.observations[x2_id], \"历史输入 x2\")\n    yh = _number(history.expected[gap.target], \"历史目标\")\n    x1c = _number(counterexample.observations[x1_id], \"反例输入 x1\")\n    x2c = _number(counterexample.observations[x2_id], \"反例输入 x2\")\n    yc = _number(counterexample.expected[gap.target], \"反例目标\")\n    det = x1h * x2c - x1c * x2h\n    if det == 0:\n        raise ValueError(\"multivariable_affine_fit 两点线性相关，无法唯一拟合\")\n    a = (yh * x2c - yc * x2h) / det\n    b = (x1h * yc - x1c * yh) / det\n    # 单候选直接返回：不经既有重排/去重尾段（0079 §1.2 冻结实现细节）。\n    return (CandidatePatch(\n        \"affine_fit\",\n        gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(x1_id), Lit(_json_number(a)))),\n            Op(\"mul\", (Var(x2_id), Lit(_json_number(b)))),\n        )),\n    ),)\n\n\ndef propose(\n    graph: CausalIR,\n    gaps: Iterable[DetectionGap],\n    evidence: Iterable[Evidence],\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"按 counterexample_offset、affine_fit 的冻结顺序至多提出两个候选。\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    gap_items = tuple(gaps)\n    # docs/0144 §3.1：多 gap 容忍（默认关闭）开启时接受 ≥1 个 gap 且只取首条（raise 仅当 0 条）；\n    # 关闭态条件与原文相同（恰好一个）。保持单行 if：B3b 成本口径按 line 事件计数，零新增执行行。\n    if (len(gap_items) < 1 if _MULTI_GAP_TOLERANCE else len(gap_items) != 1) or type(gap_items[0]) is not DetectionGap:\n        raise ValueError(\"M1 最小 propose 恰好支持一个 DetectionGap\")\n    gap = gap_items[0]\n    try:\n        target = graph.node(gap.target)\n    except KeyError:\n        raise ValueError(f\"候选目标不存在: {gap.target!r}\") from None\n    if target.kind != \"variable\":\n        raise ValueError(\"propose 仅支持 variable 目标，rule 信任根只读\")\n    items = _checked_evidence(evidence)\n    by_id = {item.eid: item for item in items}\n    if gap.evidence_id not in by_id or by_id[gap.evidence_id].role != \"counterexample\":\n        raise ValueError(\"DetectionGap 必须绑定已有 counterexample\")\n    counterexample = by_id[gap.evidence_id]\n    histories = [item for item in items if item.role == \"history\"]\n    if len(histories) != 1:\n        raise ValueError(\"M1 最小 affine_fit 恰好需要一条 history\")\n    history = histories[0]\n\n    if _multivariable_target_enabled(graph) and not (len(target.inputs) == 1 and _single_input_fallback_enabled(graph)):\n        return _propose_multivariable(gap, target, history, counterexample)\n    if len(target.inputs) != 1:\n        raise ValueError(\"M1 最小 propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    body = target.body\n    multiplicative_target = _multiplicative_target_enabled(graph)\n    affine_target = _affine_target_enabled(graph)\n    add_intercept = (\n        type(body) is Op\n        and body.op == \"add\"\n        and type(body.args[0]) is Var\n        and body.args[0].name == input_id\n        and type(body.args[1]) is Lit\n        and type(body.args[1].value) in (int, float)\n    )\n    multiplicative_coefficient = (\n        multiplicative_target\n        and type(body) is Op\n        and body.op == \"mul\"\n        and type(body.args[0]) is Var\n        and body.args[0].name == input_id\n        and type(body.args[1]) is Lit\n        and type(body.args[1].value) in (int, float)\n    )\n    affine_product = (\n        affine_target\n        and type(body) is Op\n        and body.op == \"add\"\n        and type(body.args[0]) is Op\n        and body.args[0].op == \"mul\"\n        and type(body.args[0].args[0]) is Var\n        and body.args[0].args[0].name == input_id\n        and type(body.args[0].args[1]) is Lit\n        and type(body.args[0].args[1].value) in (int, float)\n        and type(body.args[1]) is Lit\n        and type(body.args[1].value) in (int, float)\n    )\n    if not (add_intercept or multiplicative_coefficient or affine_product):\n        if multiplicative_target:\n            raise ValueError(\"M1 最小 propose 目标必须为 x + 数值截距或 x * 数值系数\")\n        raise ValueError(\"M1 最小 propose 目标必须为 x + 数值截距\")\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少仿射拟合所需输入或目标期望值\")\n\n    expected = _number(gap.expected[gap.target], \"反例期望\")\n    if add_intercept:\n        old_actual = _number(gap.actual[gap.target], \"反例原预测\")\n        intercept = _number(body.args[1].value, \"原截距\")\n        offset = intercept + expected - old_actual\n    else:\n        counterexample_input = _number(\n            counterexample.observations[input_id], \"反例输入\"\n        )\n        offset = expected - counterexample_input\n    raw_candidates = [\n        CandidatePatch(\n            \"counterexample_offset\",\n            gap.target,\n            Op(\"add\", (Var(input_id), Lit(_json_number(offset)))),\n        )\n    ]\n\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少仿射拟合所需输入或目标期望值\")\n    x1 = _number(history.observations[input_id], \"历史输入\")\n    y1 = _number(history.expected[gap.target], \"历史目标\")\n    x2 = _number(counterexample.observations[input_id], \"反例输入\")\n    y2 = _number(counterexample.expected[gap.target], \"反例目标\")\n    if x1 == x2:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y2 - y1) / (x2 - x1)\n    affine_intercept = y1 - slope * x1\n    raw_candidates.append(CandidatePatch(\n        \"affine_fit\",\n        gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))),\n            Lit(_json_number(affine_intercept)),\n        )),\n    ))\n    by_id = {candidate.candidate_id: candidate for candidate in raw_candidates}\n    raw_candidates = [by_id[name] for name in _template_order(graph)]\n\n    unique: list[CandidatePatch] = []\n    seen: set[str] = set()\n    for candidate in raw_candidates:\n        key = expr_to_json(candidate.body)\n        if key not in seen:\n            unique.append(candidate)\n            seen.add(key)\n    if len(unique) > 4:\n        raise ValueError(\"候选数超过预注册上限 4\")\n    return tuple(unique)\n\n\ndef _propose_reduced_quadratic(\n    gap: DetectionGap,\n    target,\n    history: Evidence,\n    counterexample: Evidence,\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"0123 方案C：V11 降阶二次族独立候选生成（零接口变更，独立分派）。\n\n    单输入目标，history＋counterexample 两点精确拟合 y=a*x^2+c，\n    生成 quadratic_fit（优先）＋counterexample_offset＋affine_fit 三候选。\n    奇异（x_c^2==x_h^2）显式拒绝。本函数仅供 V11 测量装置独立调用，\n    不进入统一 propose 主路径，故旧图成本锚点零漂移。\n    \"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"quadratic propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少二次拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少二次拟合所需输入或目标期望值\")\n    x1 = _number(history.observations[input_id], \"历史输入\")\n    y1 = _number(history.expected[gap.target], \"历史目标\")\n    x2 = _number(counterexample.observations[input_id], \"反例输入\")\n    y2 = _number(counterexample.expected[gap.target], \"反例目标\")\n    denom = x2 * x2 - x1 * x1\n    if denom == 0:\n        raise ValueError(\"quadratic_fit 的两输入平方不得相同\")\n    quad_a = (y2 - y1) / denom\n    quad_c = y1 - quad_a * x1 * x1\n    quadratic = CandidatePatch(\n        \"quadratic_fit\",\n        gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Lit(_json_number(quad_a)), Op(\"mul\", (Var(input_id), Var(input_id))))),\n            Lit(_json_number(quad_c)),\n        )),\n    )\n    expected = _number(gap.expected[gap.target], \"反例期望\")\n    old_actual = _number(gap.actual[gap.target], \"反例原预测\")\n    body = target.body\n    if (\n        type(body) is Op and body.op == \"add\"\n        and type(body.args[0]) is Var and body.args[0].name == input_id\n        and type(body.args[1]) is Lit and type(body.args[1].value) in (int, float)\n    ):\n        intercept = _number(body.args[1].value, \"原截距\")\n        offset = intercept + expected - old_actual\n    else:\n        offset = expected - x2\n    offset_candidate = CandidatePatch(\n        \"counterexample_offset\", gap.target,\n        Op(\"add\", (Var(input_id), Lit(_json_number(offset)))),\n    )\n    if x1 == x2:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y2 - y1) / (x2 - x1)\n    affine_intercept = y1 - slope * x1\n    affine = CandidatePatch(\n        \"affine_fit\", gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))),\n            Lit(_json_number(affine_intercept)),\n        )),\n    )\n    # quadratic 优先（0123 §1.1 冻结顺序）\n    return (quadratic, offset_candidate, affine)\n\n\ndef _propose_reduced_quintic(\n    gap: DetectionGap,\n    target,\n    history: Evidence,\n    counterexample: Evidence,\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"0439：V12 降阶五次族独立候选生成（零接口变更，独立分派）。\n\n    单输入目标，history＋counterexample 两点精确拟合 y=a*x^5+b，\n    生成 quintic_fit（优先）＋counterexample_offset＋affine_fit 三候选。\n    奇异（x_c^5==x_h^5）显式拒绝。\n    \"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"quintic propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少五次拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少五次拟合所需输入或目标期望值\")\n    x1 = _number(history.observations[input_id], \"历史输入\")\n    y1 = _number(history.expected[gap.target], \"历史目标\")\n    x2 = _number(counterexample.observations[input_id], \"反例输入\")\n    y2 = _number(counterexample.expected[gap.target], \"反例目标\")\n    denom = x2 ** 5 - x1 ** 5\n    if denom == 0:\n        raise ValueError(\"quintic_fit 的两输入五次方不得相同\")\n    quintic_a = (y2 - y1) / denom\n    quintic_b = y1 - quintic_a * x1 ** 5\n    # r^5 = mul(mul(mul(mul(mul(var,var),var),var),var),var) — 5 nested muls\n    r2 = Op(\"mul\", (Var(input_id), Var(input_id)))\n    r3 = Op(\"mul\", (r2, Var(input_id)))\n    r4 = Op(\"mul\", (r3, Var(input_id)))\n    r5 = Op(\"mul\", (r4, Var(input_id)))\n    quintic = CandidatePatch(\n        \"quintic_fit\", gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Lit(_json_number(quintic_a)), r5)),\n            Lit(_json_number(quintic_b)),\n        )),\n    )\n    offset_val = y2 - x2\n    offset_candidate = CandidatePatch(\n        \"counterexample_offset\", gap.target,\n        Op(\"add\", (Var(input_id), Lit(_json_number(offset_val)))),\n    )\n    slope = (y2 - y1) / (x2 - x1)\n    affine_intercept = y1 - slope * x1\n    affine = CandidatePatch(\n        \"affine_fit\", gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))),\n            Lit(_json_number(affine_intercept)),\n        )),\n    )\n    return (quintic, offset_candidate, affine)\n\n\ndef _quadratic_dispatch(graph, gaps, evidence):\n    \"\"\"V11 分派：单输入变量目标走降阶二次候选，其余回退原 propose。\n\n    仅在显式 bind_quadratic_propose(True) 后成为 loop/replay 的候选生成绑定；\n    默认绑定为 propose 本身，故旧路径零新增执行行、旧成本锚点零漂移。\n    \"\"\"\n    gap_items = tuple(gaps)\n    # docs/0439：V12 quintic 分支（优先于 quadratic——5 次差fixture 需 quintic 候选）\n    if _quintic_target_enabled(graph) and (len(gap_items) >= 1 if _MULTI_GAP_TOLERANCE else len(gap_items) == 1):\n        gap = gap_items[0]\n        items = _checked_evidence(evidence)\n        by_id = {item.eid: item for item in items}\n        histories = [item for item in items if item.role == \"history\"]\n        try:\n            target = graph.node(gap.target)\n        except KeyError:\n            return propose(graph, gap_items, items)\n        if (\n            target.kind == \"variable\"\n            and len(target.inputs) == 1\n            and len(histories) == 1\n            and gap.evidence_id in by_id\n            and by_id[gap.evidence_id].role == \"counterexample\"\n        ):\n            return _propose_reduced_quintic(\n                gap, target, histories[0], by_id[gap.evidence_id]\n            )\n    # docs/0144 §3.2：容忍开启时同样放宽为 ≥1 并只取首条 gap（排序见 _checked_evidence）。单行 if，零新增执行行。\n    if _quadratic_target_enabled(graph) and (len(gap_items) >= 1 if _MULTI_GAP_TOLERANCE else len(gap_items) == 1):\n        gap = gap_items[0]\n        items = _checked_evidence(evidence)\n        by_id = {item.eid: item for item in items}\n        histories = [item for item in items if item.role == \"history\"]\n        try:\n            target = graph.node(gap.target)\n        except KeyError:\n            return propose(graph, gap_items, items)\n        if (\n            target.kind == \"variable\"\n            and len(target.inputs) == 1\n            and len(histories) == 1\n            and gap.evidence_id in by_id\n            and by_id[gap.evidence_id].role == \"counterexample\"\n        ):\n            return _propose_reduced_quadratic(\n                gap, target, histories[0], by_id[gap.evidence_id]\n            )\n    return propose(graph, gap_items, evidence)\n\n\ndef bind_quadratic_propose(enabled: bool) -> None:\n    \"\"\"切换 loop/replay 的候选生成绑定（默认关闭）。\n\n    关闭态绑定 propose 本身：调用点 `_propose_fn(...)` 与基线 `propose(...)`\n    执行同一函数，零新增执行行。开启态绑定 _quadratic_dispatch。\n    \"\"\"\n    if type(enabled) is not bool:\n        raise TypeError(\"bind_quadratic_propose 参数必须是 bool\")\n    from . import loop as _loop_mod\n    from . import replay as _replay_mod\n    target = _quadratic_dispatch if enabled else propose\n    _loop_mod._propose_fn = target\n    _replay_mod._propose_fn = target\n\n\ndef bind_multi_gap_tolerance(enabled: bool) -> None:\n    \"\"\"默认关闭的 propose 多 gap 容忍（docs/0144 §3；与 bind_quadratic_propose 同款）。\n\n    开启：propose／_quadratic_dispatch 接受 ≥1 个 DetectionGap 且只取首条 gap\n    （拟合仍只用 history＋首条 gap 的 counterexample，其余 gap 仅随 trace 透传）。\n    关闭：恢复「恰好一个 gap」。本入口同时写 loop._propose_fn 与 replay._propose_fn；\n    绑定对象沿用当前二次绑定状态（未开为 propose，开为 _quadratic_dispatch），\n    故关闭态下两处绑定对象与调用前为同一对象。\n    \"\"\"\n    global _MULTI_GAP_TOLERANCE\n    if type(enabled) is not bool:\n        raise TypeError(\"bind_multi_gap_tolerance 参数必须是 bool\")\n    from . import loop as _loop_mod\n    from . import replay as _replay_mod\n    _MULTI_GAP_TOLERANCE = enabled\n    if (\n        _loop_mod._propose_fn is _quadratic_dispatch\n        or _replay_mod._propose_fn is _quadratic_dispatch\n    ):\n        target = _quadratic_dispatch\n    else:\n        target = propose\n    _loop_mod._propose_fn = target\n    _replay_mod._propose_fn = target\n\n\n__all__ = [\n    \"CandidatePatch\",\n    \"propose\",\n    \"_propose_reduced_quadratic\",\n    \"bind_quadratic_propose\",\n    \"bind_multi_gap_tolerance\",\n]\n\n\n# ---- B-2 F4 minimal integration (human engineering; owner pre-authorized 2026-12-01) ----\ndef _propose_rational(gap, target, history, counterexample):\n    \"\"\"B-2 F4: y=k/r two-point consistency fit; rational_fit priority + offset + affine.\"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"rational propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少有理拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少有理拟合所需输入或目标期望值\")\n    x_h = _number(history.observations[input_id], \"历史输入\")\n    y_h = _number(history.expected[gap.target], \"历史目标\")\n    x_c = _number(counterexample.observations[input_id], \"反例输入\")\n    y_c = _number(counterexample.expected[gap.target], \"反例目标\")\n    if x_h == 0 or x_c == 0:\n        raise ValueError(\"rational_fit 输入不得为零\")\n    k = y_h * x_h\n    if k != y_c * x_c:\n        raise ValueError(\"rational_fit 两点 k 不一致\")\n    rational = CandidatePatch(\"rational_fit\", gap.target, Op(\"div\", (Lit(_json_number(k)), Var(input_id))))\n    offset_candidate = CandidatePatch(\"counterexample_offset\", gap.target, Op(\"add\", (Var(input_id), Lit(_json_number(y_c - x_c)))))\n    if x_h == x_c:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y_c - y_h) / (x_c - x_h)\n    affine = CandidatePatch(\"affine_fit\", gap.target, Op(\"add\", (Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))), Lit(_json_number(y_h - slope * x_h)))))\n    return (rational, offset_candidate, affine)\n\n\ndef _b2_dispatch(graph, gaps, evidence):\n    \"\"\"B-2 independent dispatch: new-family flags first, else fall back to existing propose; zero old-binding rewire.\"\"\"\n    from . import rule as _rule_mod\n    gap_items = tuple(gaps)\n    for flag_name, fn_name in (\n        (\"_rational_target_enabled\", \"_propose_rational\"),\n        (\"_cubic_target_enabled\", \"_propose_cubic\"),\n        (\"_product_target_enabled\", \"_propose_product\"),\n    ):\n        flag = getattr(_rule_mod, flag_name, None)\n        fn = globals().get(fn_name)\n        if flag is None or fn is None or not flag(graph) or len(gap_items) < 1:\n            continue\n        gap = gap_items[0]\n        items = _checked_evidence(evidence)\n        by_id = {item.eid: item for item in items}\n        histories = [item for item in items if item.role == \"history\"]\n        try:\n            target = graph.node(gap.target)\n        except KeyError:\n            return propose(graph, gap_items, items)\n        if (target.kind == \"variable\" and len(histories) == 1\n                and gap.evidence_id in by_id\n                and by_id[gap.evidence_id].role == \"counterexample\"):\n            return fn(gap, target, histories[0], by_id[gap.evidence_id])\n    return propose(graph, gap_items, evidence)\n\n\n# ---- B-2 F5 minimal integration (human engineering; owner pre-authorized 2026-12-01) ----\ndef _propose_cubic(gap, target, history, counterexample):\n    \"\"\"B-2 F5: y=a*r^3+b*r two-point exact fit; cubic_fit priority + offset + affine.\"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"cubic propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少三次拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少三次拟合所需输入或目标期望值\")\n    x_h = _number(history.observations[input_id], \"历史输入\")\n    y_h = _number(history.expected[gap.target], \"历史目标\")\n    x_c = _number(counterexample.observations[input_id], \"反例输入\")\n    y_c = _number(counterexample.expected[gap.target], \"反例目标\")\n    det = x_h ** 3 * x_c - x_c ** 3 * x_h\n    if det == 0:\n        raise ValueError(\"cubic_fit 两点行列式为零\")\n    a = (y_h * x_c - y_c * x_h) / det\n    b = (x_h ** 3 * y_c - x_c ** 3 * y_h) / det\n    r3 = Op(\"mul\", (Op(\"mul\", (Var(input_id), Var(input_id))), Var(input_id)))\n    cubic = CandidatePatch(\"cubic_fit\", gap.target, Op(\"add\", (Op(\"mul\", (Lit(_json_number(a)), r3)), Op(\"mul\", (Var(input_id), Lit(_json_number(b)))))))\n    offset_candidate = CandidatePatch(\"counterexample_offset\", gap.target, Op(\"add\", (Var(input_id), Lit(_json_number(y_c - x_c)))))\n    if x_h == x_c:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y_c - y_h) / (x_c - x_h)\n    affine = CandidatePatch(\"affine_fit\", gap.target, Op(\"add\", (Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))), Lit(_json_number(y_h - slope * x_h)))))\n    return (cubic, offset_candidate, affine)\n",
+        "src/causal_rsi/modify/rule.py": "\"\"\"M2 受限有序 proposer 模板解析；只选择既有模板，不执行自由代码。纲领坐标：Q2/L2。\"\"\"\nfrom __future__ import annotations\n\nfrom ..ir.expr import Lit\nfrom ..ir.graph import CausalIR\n\n_TEMPLATE_NAMES = (\"counterexample_offset\", \"affine_fit\")\nDEFAULT_TEMPLATE_ORDER = \"counterexample_offset,affine_fit\"\n_ALLOWED_ORDERS = {\n    \"counterexample_offset,affine_fit\": _TEMPLATE_NAMES,\n    \"affine_fit,counterexample_offset\": tuple(reversed(_TEMPLATE_NAMES)),\n    # 0123 方案C：quadratic_fit 优先的降阶二次顺序（仅 V11 使用）。\n    \"quadratic_fit,counterexample_offset,affine_fit\": (\n        \"quadratic_fit\", \"counterexample_offset\", \"affine_fit\",\n    ),\n}\n_EXECUTABLE_META_V2 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v1\",\n    \"version\": 2,\n}\n_EXECUTABLE_META_V3 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 3,\n}\n_EXECUTABLE_META_V4 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 4,\n    \"covered_counterexample_monotonic\": True,\n}\n_EXECUTABLE_META_V5 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 5,\n    \"affine_target_enabled\": True,\n}\n_EXECUTABLE_META_V6 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 6,\n    \"covered_counterexample_monotonic\": True,\n    \"affine_target_enabled\": True,\n}\n_EXECUTABLE_META_V7 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 7,\n    \"multivariable_target_enabled\": True,\n}\n_EXECUTABLE_META_V8 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 8,\n    \"multivariable_target_enabled\": True,\n    \"covered_counterexample_monotonic\": True,\n}\n_EXECUTABLE_META_V9 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 9,\n    \"multivariable_target_enabled\": True,\n    \"single_input_fallback_enabled\": True,\n}\n_EXECUTABLE_META_V10 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 10,\n    \"multivariable_target_enabled\": True,\n    \"single_input_fallback_enabled\": True,\n    \"covered_counterexample_monotonic\": True,\n}\n_EXECUTABLE_META_V11 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 11,\n    \"quadratic_target_enabled\": True,\n}\n_EXECUTABLE_META_V12 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 12,\n    \"quadratic_target_enabled\": True,\n    \"quintic_target_enabled\": True,\n}\n_EXECUTABLE_METAS = (\n    _EXECUTABLE_META_V2,\n    _EXECUTABLE_META_V3,\n    _EXECUTABLE_META_V4,\n    _EXECUTABLE_META_V5,\n    _EXECUTABLE_META_V6,\n    _EXECUTABLE_META_V7,\n    _EXECUTABLE_META_V8,\n    _EXECUTABLE_META_V9,\n    _EXECUTABLE_META_V10,\n    _EXECUTABLE_META_V11,\n    _EXECUTABLE_META_V12,\n)\n\n\ndef _meta_exact(meta: object, expected: dict[str, object]) -> bool:\n    return (\n        type(meta) is dict\n        and meta.keys() == expected.keys()\n        and all(\n            type(meta[key]) is type(value) and meta[key] == value\n            for key, value in expected.items()\n        )\n    )\n\n\ndef _quintic_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"V12 quintic 判别点启用检查。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return _meta_exact(node.meta, _EXECUTABLE_META_V12)\n\n\ndef _parse_template_order(value: object) -> tuple[str, ...]:\n    if type(value) is not str or value not in _ALLOWED_ORDERS:\n        raise ValueError(f\"未知、重复或非法 propose 模板顺序: {value!r}\")\n    return _ALLOWED_ORDERS[value]\n\n\ndef _executable_node(graph: CausalIR):\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 执行接口仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return None\n    if (\n        node.kind == \"rule\"\n        and node.inputs == ()\n        and type(node.body) is Lit\n        and any(_meta_exact(node.meta, meta) for meta in _EXECUTABLE_METAS)\n    ):\n        return node\n    return None\n\n\ndef _is_executable_propose(graph: CausalIR) -> bool:\n    return _executable_node(graph) is not None\n\n\ndef _template_order(graph: CausalIR) -> tuple[str, ...]:\n    \"\"\"旧图固定旧顺序；精确 v2/v3 接口从 IR body 取顺序，非法接口不回退。\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return _ALLOWED_ORDERS[DEFAULT_TEMPLATE_ORDER]\n    if _executable_node(graph) is not None:\n        return _parse_template_order(node.body.value)\n    if (\n        node.meta.get(\"semantics\") in (\"ordered_template_v1\", \"ordered_template_v2\")\n        or node.meta.get(\"version\") in (2, 3)\n        or node.meta.get(\"read_only\") is False\n    ):\n        raise ValueError(\"propose 执行接口 meta 或模板 body 不符\")\n    return _ALLOWED_ORDERS[DEFAULT_TEMPLATE_ORDER]\n\n\ndef _multiplicative_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v3/v4/v5/v6 开放 x*数值原目标。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (\n        _EXECUTABLE_META_V3,\n        _EXECUTABLE_META_V4,\n        _EXECUTABLE_META_V5,\n        _EXECUTABLE_META_V6,\n    )\n\n\ndef _covered_counterexample_monotonic_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v4/v6/v8/v10 开放单调保护。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V4, _EXECUTABLE_META_V6, _EXECUTABLE_META_V8, _EXECUTABLE_META_V10)\n\n\ndef _affine_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v5/v6 开放仿射产物原目标。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V5, _EXECUTABLE_META_V6)\n\n\ndef _multivariable_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v7–v10 开放双输入仿射原目标。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V7, _EXECUTABLE_META_V8, _EXECUTABLE_META_V9, _EXECUTABLE_META_V10)\n\n\ndef _single_input_fallback_enabled(graph: CausalIR) -> bool:\n    \"\"\"仅精确 V9/V10 允许单输入目标回退到既有单输入分派。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V9, _EXECUTABLE_META_V10)\n\n\ndef _quadratic_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"仅精确 V11/V12 开放降阶二次 quadratic_fit 候选。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V11, _EXECUTABLE_META_V12)\n\n\n__all__ = [\n    \"DEFAULT_TEMPLATE_ORDER\",\n    \"_affine_target_enabled\",\n    \"_covered_counterexample_monotonic_enabled\",\n    \"_is_executable_propose\",\n    \"_multivariable_target_enabled\",\n    \"_multiplicative_target_enabled\",\n    \"_parse_template_order\",\n    \"_quadratic_target_enabled\",\n    \"_quintic_target_enabled\",\n    \"_single_input_fallback_enabled\",\n    \"_template_order\",\n]\n\n\n# ---- B-2 F4 flag (exact V13 match; independent of _template_order, zero old-path drift) ----\n_EXECUTABLE_META_V13 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 13,\n    \"rational_target_enabled\": True,\n}\n_ALLOWED_ORDERS[\"rational_fit,counterexample_offset,affine_fit\"] = (\n    \"rational_fit\", \"counterexample_offset\", \"affine_fit\",\n)\n\n\ndef _rational_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"B-2 F4: exact V13 meta only; does not call _template_order.\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return _meta_exact(node.meta, _EXECUTABLE_META_V13)\n\n\n# ---- B-2 F5 flag (exact V14 match; independent of _template_order, zero old-path drift) ----\n_EXECUTABLE_META_V14 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 14,\n    \"cubic_target_enabled\": True,\n}\n_ALLOWED_ORDERS[\"cubic_fit,counterexample_offset,affine_fit\"] = (\n    \"cubic_fit\", \"counterexample_offset\", \"affine_fit\",\n)\n\n\ndef _cubic_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"B-2 F5: exact V14 meta only; does not call _template_order.\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return _meta_exact(node.meta, _EXECUTABLE_META_V14)\n"
+      }
+    },
+    {
+      "delta": {
+        "delta_ast_nodes": 336,
+        "delta_bytes": 2033,
+        "delta_flag_count": 1,
+        "delta_template_count": 1
+      },
+      "family": "F6",
+      "metrics_after": {
+        "src/causal_rsi/modify/propose.py": {
+          "ast_nodes": 4925,
+          "bytes": 27047,
+          "flag_functions": [],
+          "sha256": "5788232a40372f9e88138d09a15976601700c39b81a4bcf083a98619cb208ce2",
+          "template_functions": [
+            "_propose_cubic",
+            "_propose_multivariable",
+            "_propose_product",
+            "_propose_rational",
+            "_propose_reduced_quadratic",
+            "_propose_reduced_quintic",
+            "propose"
+          ]
+        },
+        "src/causal_rsi/modify/rule.py": {
+          "ast_nodes": 1138,
+          "bytes": 10033,
+          "flag_functions": [
+            "_affine_target_enabled",
+            "_covered_counterexample_monotonic_enabled",
+            "_cubic_target_enabled",
+            "_multiplicative_target_enabled",
+            "_multivariable_target_enabled",
+            "_product_target_enabled",
+            "_quadratic_target_enabled",
+            "_quintic_target_enabled",
+            "_rational_target_enabled",
+            "_single_input_fallback_enabled",
+            "_template_order"
+          ],
+          "sha256": "0f3d2ec46dc6990a3d766af2e463d321e232826ff4e1c6bdf5f09d9ed69a3dc9",
+          "template_functions": []
+        }
+      },
+      "remeasure": {
+        "candidates": [
+          {
+            "body": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "name": "x1",
+                      "type": "var"
+                    },
+                    {
+                      "name": "x2",
+                      "type": "var"
+                    }
+                  ],
+                  "op": "mul",
+                  "type": "op"
+                },
+                {
+                  "type": "lit",
+                  "value": 1
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            "candidate_id": "product_fit",
+            "target": "y"
+          }
+        ],
+        "error": null,
+        "fixture": {
+          "counterexample": {
+            "x1": 2,
+            "x2": 3,
+            "y": 6
+          },
+          "history": {
+            "x1": 1,
+            "x2": 2,
+            "y": 2
+          }
+        },
+        "heldout_residuals": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "propose_meta": {
+          "interface": "propose",
+          "product_target_enabled": true,
+          "read_only": false,
+          "semantics": "ordered_template_v2",
+          "version": 15
+        },
+        "truth_expr": {
+          "args": [
+            {
+              "args": [
+                {
+                  "name": "x1",
+                  "type": "var"
+                },
+                {
+                  "name": "x2",
+                  "type": "var"
+                }
+              ],
+              "op": "mul",
+              "type": "op"
+            },
+            {
+              "type": "lit",
+              "value": 1
+            }
+          ],
+          "op": "mul",
+          "type": "op"
+        },
+        "truth_in_candidates": true
+      },
+      "source_after": {
+        "src/causal_rsi/modify/propose.py": "\"\"\"M1 单变量、证据引导的有界候选生成。纲领坐标：Q1/L1。\"\"\"\nfrom __future__ import annotations\n\nfrom collections.abc import Iterable\nfrom fractions import Fraction\nimport math\n\nfrom ..ir.expr import Expr, Lit, Op, Var, expr_from_dict, expr_to_dict, expr_to_json\nfrom ..ir.expr import _canonical_json, _loads_json_object, _validate_name\nfrom ..ir.graph import CausalIR\nfrom .detect import DetectionGap, _checked_evidence\nfrom .evidence import Evidence, _require_fields\nfrom .rule import (\n    _affine_target_enabled,\n    _multivariable_target_enabled,\n    _multiplicative_target_enabled,\n    _quadratic_target_enabled,\n    _quintic_target_enabled,\n    _single_input_fallback_enabled,\n    _template_order,\n)\n\n# docs/0144 §3.3：多 gap 容忍开关，默认关闭；propose 与 _quadratic_dispatch 在调用时读取。\n_MULTI_GAP_TOLERANCE = True\n\n\nclass CandidatePatch:\n    \"\"\"只替换一个既有 variable 节点 body 的候选；不包含隐式 apply 权限。\"\"\"\n\n    __slots__ = (\"_candidate_id\", \"_target\", \"_body\")\n\n    def __init__(self, candidate_id: str, target: str, body: Expr) -> None:\n        _validate_name(candidate_id, \"CandidatePatch.candidate_id\")\n        _validate_name(target, \"CandidatePatch.target\")\n        # 往返一次复用 M0 的精确 AST 白名单与防御性数据契约。\n        self._body = expr_from_dict(expr_to_dict(body))\n        self._candidate_id = candidate_id\n        self._target = target\n\n    @property\n    def candidate_id(self) -> str:\n        return self._candidate_id\n\n    @property\n    def target(self) -> str:\n        return self._target\n\n    @property\n    def body(self) -> Expr:\n        return self._body\n\n    def to_dict(self) -> dict[str, object]:\n        return {\n            \"candidate_id\": self._candidate_id,\n            \"target\": self._target,\n            \"body\": expr_to_dict(self._body),\n        }\n\n    @classmethod\n    def from_dict(cls, value: dict[str, object]) -> CandidatePatch:\n        _require_fields(value, {\"candidate_id\", \"target\", \"body\"}, \"CandidatePatch\")\n        return cls(value[\"candidate_id\"], value[\"target\"], expr_from_dict(value[\"body\"]))\n\n    def to_json(self) -> str:\n        return _canonical_json(self.to_dict())\n\n    @classmethod\n    def from_json(cls, text: str) -> CandidatePatch:\n        return cls.from_dict(_loads_json_object(text))\n\n    def __eq__(self, other: object) -> bool:\n        if type(other) is not CandidatePatch:\n            return NotImplemented\n        return self.to_json() == other.to_json()\n\n\ndef _number(value: object, field: str) -> Fraction:\n    if type(value) not in (int, float):\n        raise ValueError(f\"{field} 必须是 int/float 且不接受 bool\")\n    result = Fraction(value)\n    if not math.isfinite(float(result)):\n        raise ValueError(f\"{field} 必须有限\")\n    return result\n\n\ndef _json_number(value: Fraction) -> int | float:\n    if value.denominator == 1:\n        return value.numerator\n    result = float(value)\n    if not math.isfinite(result):\n        raise ValueError(\"仿射参数必须有限\")\n    return result\n\n\ndef _propose_multivariable(\n    gap: DetectionGap,\n    target,\n    history: Evidence,\n    counterexample: Evidence,\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"双输入仿射原目标分支（0079 §1.2 冻结）：双参数族 y=a*x1+b*x2\n    以 history＋gap 反例两点 Cramer 精确拟合，恰生成一个 affine_fit 候选。\"\"\"\n    if len(target.inputs) != 2:\n        raise ValueError(\"multivariable propose 恰支持 2 输入目标\")\n    x1_id, x2_id = target.inputs\n    body = target.body\n    if not (\n        type(body) is Op\n        and body.op == \"add\"\n        and type(body.args[0]) is Op\n        and body.args[0].op == \"mul\"\n        and type(body.args[0].args[0]) is Var\n        and body.args[0].args[0].name == x1_id\n        and type(body.args[0].args[1]) is Lit\n        and type(body.args[0].args[1].value) in (int, float)\n        and type(body.args[1]) is Op\n        and body.args[1].op == \"mul\"\n        and type(body.args[1].args[0]) is Var\n        and body.args[1].args[0].name == x2_id\n        and type(body.args[1].args[1]) is Lit\n        and type(body.args[1].args[1].value) in (int, float)\n    ):\n        raise ValueError(\"multivariable propose 目标必须为 a*x1 + b*x2 仿射形状\")\n    if (\n        x1_id not in history.observations\n        or x2_id not in history.observations\n        or gap.target not in history.expected\n    ):\n        raise ValueError(\"历史缺少多变量拟合所需输入或目标期望值\")\n    if (\n        x1_id not in counterexample.observations\n        or x2_id not in counterexample.observations\n        or gap.target not in counterexample.expected\n    ):\n        raise ValueError(\"反例缺少多变量拟合所需输入或目标期望值\")\n    x1h = _number(history.observations[x1_id], \"历史输入 x1\")\n    x2h = _number(history.observations[x2_id], \"历史输入 x2\")\n    yh = _number(history.expected[gap.target], \"历史目标\")\n    x1c = _number(counterexample.observations[x1_id], \"反例输入 x1\")\n    x2c = _number(counterexample.observations[x2_id], \"反例输入 x2\")\n    yc = _number(counterexample.expected[gap.target], \"反例目标\")\n    det = x1h * x2c - x1c * x2h\n    if det == 0:\n        raise ValueError(\"multivariable_affine_fit 两点线性相关，无法唯一拟合\")\n    a = (yh * x2c - yc * x2h) / det\n    b = (x1h * yc - x1c * yh) / det\n    # 单候选直接返回：不经既有重排/去重尾段（0079 §1.2 冻结实现细节）。\n    return (CandidatePatch(\n        \"affine_fit\",\n        gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(x1_id), Lit(_json_number(a)))),\n            Op(\"mul\", (Var(x2_id), Lit(_json_number(b)))),\n        )),\n    ),)\n\n\ndef propose(\n    graph: CausalIR,\n    gaps: Iterable[DetectionGap],\n    evidence: Iterable[Evidence],\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"按 counterexample_offset、affine_fit 的冻结顺序至多提出两个候选。\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    gap_items = tuple(gaps)\n    # docs/0144 §3.1：多 gap 容忍（默认关闭）开启时接受 ≥1 个 gap 且只取首条（raise 仅当 0 条）；\n    # 关闭态条件与原文相同（恰好一个）。保持单行 if：B3b 成本口径按 line 事件计数，零新增执行行。\n    if (len(gap_items) < 1 if _MULTI_GAP_TOLERANCE else len(gap_items) != 1) or type(gap_items[0]) is not DetectionGap:\n        raise ValueError(\"M1 最小 propose 恰好支持一个 DetectionGap\")\n    gap = gap_items[0]\n    try:\n        target = graph.node(gap.target)\n    except KeyError:\n        raise ValueError(f\"候选目标不存在: {gap.target!r}\") from None\n    if target.kind != \"variable\":\n        raise ValueError(\"propose 仅支持 variable 目标，rule 信任根只读\")\n    items = _checked_evidence(evidence)\n    by_id = {item.eid: item for item in items}\n    if gap.evidence_id not in by_id or by_id[gap.evidence_id].role != \"counterexample\":\n        raise ValueError(\"DetectionGap 必须绑定已有 counterexample\")\n    counterexample = by_id[gap.evidence_id]\n    histories = [item for item in items if item.role == \"history\"]\n    if len(histories) != 1:\n        raise ValueError(\"M1 最小 affine_fit 恰好需要一条 history\")\n    history = histories[0]\n\n    if _multivariable_target_enabled(graph) and not (len(target.inputs) == 1 and _single_input_fallback_enabled(graph)):\n        return _propose_multivariable(gap, target, history, counterexample)\n    if len(target.inputs) != 1:\n        raise ValueError(\"M1 最小 propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    body = target.body\n    multiplicative_target = _multiplicative_target_enabled(graph)\n    affine_target = _affine_target_enabled(graph)\n    add_intercept = (\n        type(body) is Op\n        and body.op == \"add\"\n        and type(body.args[0]) is Var\n        and body.args[0].name == input_id\n        and type(body.args[1]) is Lit\n        and type(body.args[1].value) in (int, float)\n    )\n    multiplicative_coefficient = (\n        multiplicative_target\n        and type(body) is Op\n        and body.op == \"mul\"\n        and type(body.args[0]) is Var\n        and body.args[0].name == input_id\n        and type(body.args[1]) is Lit\n        and type(body.args[1].value) in (int, float)\n    )\n    affine_product = (\n        affine_target\n        and type(body) is Op\n        and body.op == \"add\"\n        and type(body.args[0]) is Op\n        and body.args[0].op == \"mul\"\n        and type(body.args[0].args[0]) is Var\n        and body.args[0].args[0].name == input_id\n        and type(body.args[0].args[1]) is Lit\n        and type(body.args[0].args[1].value) in (int, float)\n        and type(body.args[1]) is Lit\n        and type(body.args[1].value) in (int, float)\n    )\n    if not (add_intercept or multiplicative_coefficient or affine_product):\n        if multiplicative_target:\n            raise ValueError(\"M1 最小 propose 目标必须为 x + 数值截距或 x * 数值系数\")\n        raise ValueError(\"M1 最小 propose 目标必须为 x + 数值截距\")\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少仿射拟合所需输入或目标期望值\")\n\n    expected = _number(gap.expected[gap.target], \"反例期望\")\n    if add_intercept:\n        old_actual = _number(gap.actual[gap.target], \"反例原预测\")\n        intercept = _number(body.args[1].value, \"原截距\")\n        offset = intercept + expected - old_actual\n    else:\n        counterexample_input = _number(\n            counterexample.observations[input_id], \"反例输入\"\n        )\n        offset = expected - counterexample_input\n    raw_candidates = [\n        CandidatePatch(\n            \"counterexample_offset\",\n            gap.target,\n            Op(\"add\", (Var(input_id), Lit(_json_number(offset)))),\n        )\n    ]\n\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少仿射拟合所需输入或目标期望值\")\n    x1 = _number(history.observations[input_id], \"历史输入\")\n    y1 = _number(history.expected[gap.target], \"历史目标\")\n    x2 = _number(counterexample.observations[input_id], \"反例输入\")\n    y2 = _number(counterexample.expected[gap.target], \"反例目标\")\n    if x1 == x2:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y2 - y1) / (x2 - x1)\n    affine_intercept = y1 - slope * x1\n    raw_candidates.append(CandidatePatch(\n        \"affine_fit\",\n        gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))),\n            Lit(_json_number(affine_intercept)),\n        )),\n    ))\n    by_id = {candidate.candidate_id: candidate for candidate in raw_candidates}\n    raw_candidates = [by_id[name] for name in _template_order(graph)]\n\n    unique: list[CandidatePatch] = []\n    seen: set[str] = set()\n    for candidate in raw_candidates:\n        key = expr_to_json(candidate.body)\n        if key not in seen:\n            unique.append(candidate)\n            seen.add(key)\n    if len(unique) > 4:\n        raise ValueError(\"候选数超过预注册上限 4\")\n    return tuple(unique)\n\n\ndef _propose_reduced_quadratic(\n    gap: DetectionGap,\n    target,\n    history: Evidence,\n    counterexample: Evidence,\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"0123 方案C：V11 降阶二次族独立候选生成（零接口变更，独立分派）。\n\n    单输入目标，history＋counterexample 两点精确拟合 y=a*x^2+c，\n    生成 quadratic_fit（优先）＋counterexample_offset＋affine_fit 三候选。\n    奇异（x_c^2==x_h^2）显式拒绝。本函数仅供 V11 测量装置独立调用，\n    不进入统一 propose 主路径，故旧图成本锚点零漂移。\n    \"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"quadratic propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少二次拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少二次拟合所需输入或目标期望值\")\n    x1 = _number(history.observations[input_id], \"历史输入\")\n    y1 = _number(history.expected[gap.target], \"历史目标\")\n    x2 = _number(counterexample.observations[input_id], \"反例输入\")\n    y2 = _number(counterexample.expected[gap.target], \"反例目标\")\n    denom = x2 * x2 - x1 * x1\n    if denom == 0:\n        raise ValueError(\"quadratic_fit 的两输入平方不得相同\")\n    quad_a = (y2 - y1) / denom\n    quad_c = y1 - quad_a * x1 * x1\n    quadratic = CandidatePatch(\n        \"quadratic_fit\",\n        gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Lit(_json_number(quad_a)), Op(\"mul\", (Var(input_id), Var(input_id))))),\n            Lit(_json_number(quad_c)),\n        )),\n    )\n    expected = _number(gap.expected[gap.target], \"反例期望\")\n    old_actual = _number(gap.actual[gap.target], \"反例原预测\")\n    body = target.body\n    if (\n        type(body) is Op and body.op == \"add\"\n        and type(body.args[0]) is Var and body.args[0].name == input_id\n        and type(body.args[1]) is Lit and type(body.args[1].value) in (int, float)\n    ):\n        intercept = _number(body.args[1].value, \"原截距\")\n        offset = intercept + expected - old_actual\n    else:\n        offset = expected - x2\n    offset_candidate = CandidatePatch(\n        \"counterexample_offset\", gap.target,\n        Op(\"add\", (Var(input_id), Lit(_json_number(offset)))),\n    )\n    if x1 == x2:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y2 - y1) / (x2 - x1)\n    affine_intercept = y1 - slope * x1\n    affine = CandidatePatch(\n        \"affine_fit\", gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))),\n            Lit(_json_number(affine_intercept)),\n        )),\n    )\n    # quadratic 优先（0123 §1.1 冻结顺序）\n    return (quadratic, offset_candidate, affine)\n\n\ndef _propose_reduced_quintic(\n    gap: DetectionGap,\n    target,\n    history: Evidence,\n    counterexample: Evidence,\n) -> tuple[CandidatePatch, ...]:\n    \"\"\"0439：V12 降阶五次族独立候选生成（零接口变更，独立分派）。\n\n    单输入目标，history＋counterexample 两点精确拟合 y=a*x^5+b，\n    生成 quintic_fit（优先）＋counterexample_offset＋affine_fit 三候选。\n    奇异（x_c^5==x_h^5）显式拒绝。\n    \"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"quintic propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少五次拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少五次拟合所需输入或目标期望值\")\n    x1 = _number(history.observations[input_id], \"历史输入\")\n    y1 = _number(history.expected[gap.target], \"历史目标\")\n    x2 = _number(counterexample.observations[input_id], \"反例输入\")\n    y2 = _number(counterexample.expected[gap.target], \"反例目标\")\n    denom = x2 ** 5 - x1 ** 5\n    if denom == 0:\n        raise ValueError(\"quintic_fit 的两输入五次方不得相同\")\n    quintic_a = (y2 - y1) / denom\n    quintic_b = y1 - quintic_a * x1 ** 5\n    # r^5 = mul(mul(mul(mul(mul(var,var),var),var),var),var) — 5 nested muls\n    r2 = Op(\"mul\", (Var(input_id), Var(input_id)))\n    r3 = Op(\"mul\", (r2, Var(input_id)))\n    r4 = Op(\"mul\", (r3, Var(input_id)))\n    r5 = Op(\"mul\", (r4, Var(input_id)))\n    quintic = CandidatePatch(\n        \"quintic_fit\", gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Lit(_json_number(quintic_a)), r5)),\n            Lit(_json_number(quintic_b)),\n        )),\n    )\n    offset_val = y2 - x2\n    offset_candidate = CandidatePatch(\n        \"counterexample_offset\", gap.target,\n        Op(\"add\", (Var(input_id), Lit(_json_number(offset_val)))),\n    )\n    slope = (y2 - y1) / (x2 - x1)\n    affine_intercept = y1 - slope * x1\n    affine = CandidatePatch(\n        \"affine_fit\", gap.target,\n        Op(\"add\", (\n            Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))),\n            Lit(_json_number(affine_intercept)),\n        )),\n    )\n    return (quintic, offset_candidate, affine)\n\n\ndef _quadratic_dispatch(graph, gaps, evidence):\n    \"\"\"V11 分派：单输入变量目标走降阶二次候选，其余回退原 propose。\n\n    仅在显式 bind_quadratic_propose(True) 后成为 loop/replay 的候选生成绑定；\n    默认绑定为 propose 本身，故旧路径零新增执行行、旧成本锚点零漂移。\n    \"\"\"\n    gap_items = tuple(gaps)\n    # docs/0439：V12 quintic 分支（优先于 quadratic——5 次差fixture 需 quintic 候选）\n    if _quintic_target_enabled(graph) and (len(gap_items) >= 1 if _MULTI_GAP_TOLERANCE else len(gap_items) == 1):\n        gap = gap_items[0]\n        items = _checked_evidence(evidence)\n        by_id = {item.eid: item for item in items}\n        histories = [item for item in items if item.role == \"history\"]\n        try:\n            target = graph.node(gap.target)\n        except KeyError:\n            return propose(graph, gap_items, items)\n        if (\n            target.kind == \"variable\"\n            and len(target.inputs) == 1\n            and len(histories) == 1\n            and gap.evidence_id in by_id\n            and by_id[gap.evidence_id].role == \"counterexample\"\n        ):\n            return _propose_reduced_quintic(\n                gap, target, histories[0], by_id[gap.evidence_id]\n            )\n    # docs/0144 §3.2：容忍开启时同样放宽为 ≥1 并只取首条 gap（排序见 _checked_evidence）。单行 if，零新增执行行。\n    if _quadratic_target_enabled(graph) and (len(gap_items) >= 1 if _MULTI_GAP_TOLERANCE else len(gap_items) == 1):\n        gap = gap_items[0]\n        items = _checked_evidence(evidence)\n        by_id = {item.eid: item for item in items}\n        histories = [item for item in items if item.role == \"history\"]\n        try:\n            target = graph.node(gap.target)\n        except KeyError:\n            return propose(graph, gap_items, items)\n        if (\n            target.kind == \"variable\"\n            and len(target.inputs) == 1\n            and len(histories) == 1\n            and gap.evidence_id in by_id\n            and by_id[gap.evidence_id].role == \"counterexample\"\n        ):\n            return _propose_reduced_quadratic(\n                gap, target, histories[0], by_id[gap.evidence_id]\n            )\n    return propose(graph, gap_items, evidence)\n\n\ndef bind_quadratic_propose(enabled: bool) -> None:\n    \"\"\"切换 loop/replay 的候选生成绑定（默认关闭）。\n\n    关闭态绑定 propose 本身：调用点 `_propose_fn(...)` 与基线 `propose(...)`\n    执行同一函数，零新增执行行。开启态绑定 _quadratic_dispatch。\n    \"\"\"\n    if type(enabled) is not bool:\n        raise TypeError(\"bind_quadratic_propose 参数必须是 bool\")\n    from . import loop as _loop_mod\n    from . import replay as _replay_mod\n    target = _quadratic_dispatch if enabled else propose\n    _loop_mod._propose_fn = target\n    _replay_mod._propose_fn = target\n\n\ndef bind_multi_gap_tolerance(enabled: bool) -> None:\n    \"\"\"默认关闭的 propose 多 gap 容忍（docs/0144 §3；与 bind_quadratic_propose 同款）。\n\n    开启：propose／_quadratic_dispatch 接受 ≥1 个 DetectionGap 且只取首条 gap\n    （拟合仍只用 history＋首条 gap 的 counterexample，其余 gap 仅随 trace 透传）。\n    关闭：恢复「恰好一个 gap」。本入口同时写 loop._propose_fn 与 replay._propose_fn；\n    绑定对象沿用当前二次绑定状态（未开为 propose，开为 _quadratic_dispatch），\n    故关闭态下两处绑定对象与调用前为同一对象。\n    \"\"\"\n    global _MULTI_GAP_TOLERANCE\n    if type(enabled) is not bool:\n        raise TypeError(\"bind_multi_gap_tolerance 参数必须是 bool\")\n    from . import loop as _loop_mod\n    from . import replay as _replay_mod\n    _MULTI_GAP_TOLERANCE = enabled\n    if (\n        _loop_mod._propose_fn is _quadratic_dispatch\n        or _replay_mod._propose_fn is _quadratic_dispatch\n    ):\n        target = _quadratic_dispatch\n    else:\n        target = propose\n    _loop_mod._propose_fn = target\n    _replay_mod._propose_fn = target\n\n\n__all__ = [\n    \"CandidatePatch\",\n    \"propose\",\n    \"_propose_reduced_quadratic\",\n    \"bind_quadratic_propose\",\n    \"bind_multi_gap_tolerance\",\n]\n\n\n# ---- B-2 F4 minimal integration (human engineering; owner pre-authorized 2026-12-01) ----\ndef _propose_rational(gap, target, history, counterexample):\n    \"\"\"B-2 F4: y=k/r two-point consistency fit; rational_fit priority + offset + affine.\"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"rational propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少有理拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少有理拟合所需输入或目标期望值\")\n    x_h = _number(history.observations[input_id], \"历史输入\")\n    y_h = _number(history.expected[gap.target], \"历史目标\")\n    x_c = _number(counterexample.observations[input_id], \"反例输入\")\n    y_c = _number(counterexample.expected[gap.target], \"反例目标\")\n    if x_h == 0 or x_c == 0:\n        raise ValueError(\"rational_fit 输入不得为零\")\n    k = y_h * x_h\n    if k != y_c * x_c:\n        raise ValueError(\"rational_fit 两点 k 不一致\")\n    rational = CandidatePatch(\"rational_fit\", gap.target, Op(\"div\", (Lit(_json_number(k)), Var(input_id))))\n    offset_candidate = CandidatePatch(\"counterexample_offset\", gap.target, Op(\"add\", (Var(input_id), Lit(_json_number(y_c - x_c)))))\n    if x_h == x_c:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y_c - y_h) / (x_c - x_h)\n    affine = CandidatePatch(\"affine_fit\", gap.target, Op(\"add\", (Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))), Lit(_json_number(y_h - slope * x_h)))))\n    return (rational, offset_candidate, affine)\n\n\ndef _b2_dispatch(graph, gaps, evidence):\n    \"\"\"B-2 independent dispatch: new-family flags first, else fall back to existing propose; zero old-binding rewire.\"\"\"\n    from . import rule as _rule_mod\n    gap_items = tuple(gaps)\n    for flag_name, fn_name in (\n        (\"_rational_target_enabled\", \"_propose_rational\"),\n        (\"_cubic_target_enabled\", \"_propose_cubic\"),\n        (\"_product_target_enabled\", \"_propose_product\"),\n    ):\n        flag = getattr(_rule_mod, flag_name, None)\n        fn = globals().get(fn_name)\n        if flag is None or fn is None or not flag(graph) or len(gap_items) < 1:\n            continue\n        gap = gap_items[0]\n        items = _checked_evidence(evidence)\n        by_id = {item.eid: item for item in items}\n        histories = [item for item in items if item.role == \"history\"]\n        try:\n            target = graph.node(gap.target)\n        except KeyError:\n            return propose(graph, gap_items, items)\n        if (target.kind == \"variable\" and len(histories) == 1\n                and gap.evidence_id in by_id\n                and by_id[gap.evidence_id].role == \"counterexample\"):\n            return fn(gap, target, histories[0], by_id[gap.evidence_id])\n    return propose(graph, gap_items, evidence)\n\n\n# ---- B-2 F5 minimal integration (human engineering; owner pre-authorized 2026-12-01) ----\ndef _propose_cubic(gap, target, history, counterexample):\n    \"\"\"B-2 F5: y=a*r^3+b*r two-point exact fit; cubic_fit priority + offset + affine.\"\"\"\n    if len(target.inputs) != 1:\n        raise ValueError(\"cubic propose 仅支持单输入目标\")\n    input_id = target.inputs[0]\n    if input_id not in counterexample.observations or gap.target not in counterexample.expected:\n        raise ValueError(\"反例缺少三次拟合所需输入或目标期望值\")\n    if input_id not in history.observations or gap.target not in history.expected:\n        raise ValueError(\"历史缺少三次拟合所需输入或目标期望值\")\n    x_h = _number(history.observations[input_id], \"历史输入\")\n    y_h = _number(history.expected[gap.target], \"历史目标\")\n    x_c = _number(counterexample.observations[input_id], \"反例输入\")\n    y_c = _number(counterexample.expected[gap.target], \"反例目标\")\n    det = x_h ** 3 * x_c - x_c ** 3 * x_h\n    if det == 0:\n        raise ValueError(\"cubic_fit 两点行列式为零\")\n    a = (y_h * x_c - y_c * x_h) / det\n    b = (x_h ** 3 * y_c - x_c ** 3 * y_h) / det\n    r3 = Op(\"mul\", (Op(\"mul\", (Var(input_id), Var(input_id))), Var(input_id)))\n    cubic = CandidatePatch(\"cubic_fit\", gap.target, Op(\"add\", (Op(\"mul\", (Lit(_json_number(a)), r3)), Op(\"mul\", (Var(input_id), Lit(_json_number(b)))))))\n    offset_candidate = CandidatePatch(\"counterexample_offset\", gap.target, Op(\"add\", (Var(input_id), Lit(_json_number(y_c - x_c)))))\n    if x_h == x_c:\n        raise ValueError(\"affine_fit 的两个输入不得相同\")\n    slope = (y_c - y_h) / (x_c - x_h)\n    affine = CandidatePatch(\"affine_fit\", gap.target, Op(\"add\", (Op(\"mul\", (Var(input_id), Lit(_json_number(slope)))), Lit(_json_number(y_h - slope * x_h)))))\n    return (cubic, offset_candidate, affine)\n\n\n# ---- B-2 F6 minimal integration (human engineering; owner pre-authorized 2026-12-01) ----\ndef _propose_product(gap, target, history, counterexample):\n    \"\"\"B-2 F6: y=k*x1*x2 two-point consistency fit; single product_fit candidate.\"\"\"\n    if len(target.inputs) != 2:\n        raise ValueError(\"product propose 恰支持 2 输入目标\")\n    x1_id, x2_id = target.inputs\n    for ev in (history, counterexample):\n        if x1_id not in ev.observations or x2_id not in ev.observations or gap.target not in ev.expected:\n            raise ValueError(\"证据缺少乘积拟合所需输入或目标期望值\")\n    x1h = _number(history.observations[x1_id], \"历史输入 x1\")\n    x2h = _number(history.observations[x2_id], \"历史输入 x2\")\n    yh = _number(history.expected[gap.target], \"历史目标\")\n    x1c = _number(counterexample.observations[x1_id], \"反例输入 x1\")\n    x2c = _number(counterexample.observations[x2_id], \"反例输入 x2\")\n    yc = _number(counterexample.expected[gap.target], \"反例目标\")\n    if x1h == 0 or x2h == 0:\n        raise ValueError(\"product_fit 历史输入不得为零\")\n    k = yh / (x1h * x2h)\n    if k * x1c * x2c != yc:\n        raise ValueError(\"product_fit 两点 k 不一致\")\n    return (CandidatePatch(\"product_fit\", gap.target, Op(\"mul\", (Op(\"mul\", (Var(x1_id), Var(x2_id))), Lit(_json_number(k))))),)\n",
+        "src/causal_rsi/modify/rule.py": "\"\"\"M2 受限有序 proposer 模板解析；只选择既有模板，不执行自由代码。纲领坐标：Q2/L2。\"\"\"\nfrom __future__ import annotations\n\nfrom ..ir.expr import Lit\nfrom ..ir.graph import CausalIR\n\n_TEMPLATE_NAMES = (\"counterexample_offset\", \"affine_fit\")\nDEFAULT_TEMPLATE_ORDER = \"counterexample_offset,affine_fit\"\n_ALLOWED_ORDERS = {\n    \"counterexample_offset,affine_fit\": _TEMPLATE_NAMES,\n    \"affine_fit,counterexample_offset\": tuple(reversed(_TEMPLATE_NAMES)),\n    # 0123 方案C：quadratic_fit 优先的降阶二次顺序（仅 V11 使用）。\n    \"quadratic_fit,counterexample_offset,affine_fit\": (\n        \"quadratic_fit\", \"counterexample_offset\", \"affine_fit\",\n    ),\n}\n_EXECUTABLE_META_V2 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v1\",\n    \"version\": 2,\n}\n_EXECUTABLE_META_V3 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 3,\n}\n_EXECUTABLE_META_V4 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 4,\n    \"covered_counterexample_monotonic\": True,\n}\n_EXECUTABLE_META_V5 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 5,\n    \"affine_target_enabled\": True,\n}\n_EXECUTABLE_META_V6 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 6,\n    \"covered_counterexample_monotonic\": True,\n    \"affine_target_enabled\": True,\n}\n_EXECUTABLE_META_V7 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 7,\n    \"multivariable_target_enabled\": True,\n}\n_EXECUTABLE_META_V8 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 8,\n    \"multivariable_target_enabled\": True,\n    \"covered_counterexample_monotonic\": True,\n}\n_EXECUTABLE_META_V9 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 9,\n    \"multivariable_target_enabled\": True,\n    \"single_input_fallback_enabled\": True,\n}\n_EXECUTABLE_META_V10 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 10,\n    \"multivariable_target_enabled\": True,\n    \"single_input_fallback_enabled\": True,\n    \"covered_counterexample_monotonic\": True,\n}\n_EXECUTABLE_META_V11 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 11,\n    \"quadratic_target_enabled\": True,\n}\n_EXECUTABLE_META_V12 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 12,\n    \"quadratic_target_enabled\": True,\n    \"quintic_target_enabled\": True,\n}\n_EXECUTABLE_METAS = (\n    _EXECUTABLE_META_V2,\n    _EXECUTABLE_META_V3,\n    _EXECUTABLE_META_V4,\n    _EXECUTABLE_META_V5,\n    _EXECUTABLE_META_V6,\n    _EXECUTABLE_META_V7,\n    _EXECUTABLE_META_V8,\n    _EXECUTABLE_META_V9,\n    _EXECUTABLE_META_V10,\n    _EXECUTABLE_META_V11,\n    _EXECUTABLE_META_V12,\n)\n\n\ndef _meta_exact(meta: object, expected: dict[str, object]) -> bool:\n    return (\n        type(meta) is dict\n        and meta.keys() == expected.keys()\n        and all(\n            type(meta[key]) is type(value) and meta[key] == value\n            for key, value in expected.items()\n        )\n    )\n\n\ndef _quintic_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"V12 quintic 判别点启用检查。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return _meta_exact(node.meta, _EXECUTABLE_META_V12)\n\n\ndef _parse_template_order(value: object) -> tuple[str, ...]:\n    if type(value) is not str or value not in _ALLOWED_ORDERS:\n        raise ValueError(f\"未知、重复或非法 propose 模板顺序: {value!r}\")\n    return _ALLOWED_ORDERS[value]\n\n\ndef _executable_node(graph: CausalIR):\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 执行接口仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return None\n    if (\n        node.kind == \"rule\"\n        and node.inputs == ()\n        and type(node.body) is Lit\n        and any(_meta_exact(node.meta, meta) for meta in _EXECUTABLE_METAS)\n    ):\n        return node\n    return None\n\n\ndef _is_executable_propose(graph: CausalIR) -> bool:\n    return _executable_node(graph) is not None\n\n\ndef _template_order(graph: CausalIR) -> tuple[str, ...]:\n    \"\"\"旧图固定旧顺序；精确 v2/v3 接口从 IR body 取顺序，非法接口不回退。\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return _ALLOWED_ORDERS[DEFAULT_TEMPLATE_ORDER]\n    if _executable_node(graph) is not None:\n        return _parse_template_order(node.body.value)\n    if (\n        node.meta.get(\"semantics\") in (\"ordered_template_v1\", \"ordered_template_v2\")\n        or node.meta.get(\"version\") in (2, 3)\n        or node.meta.get(\"read_only\") is False\n    ):\n        raise ValueError(\"propose 执行接口 meta 或模板 body 不符\")\n    return _ALLOWED_ORDERS[DEFAULT_TEMPLATE_ORDER]\n\n\ndef _multiplicative_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v3/v4/v5/v6 开放 x*数值原目标。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (\n        _EXECUTABLE_META_V3,\n        _EXECUTABLE_META_V4,\n        _EXECUTABLE_META_V5,\n        _EXECUTABLE_META_V6,\n    )\n\n\ndef _covered_counterexample_monotonic_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v4/v6/v8/v10 开放单调保护。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V4, _EXECUTABLE_META_V6, _EXECUTABLE_META_V8, _EXECUTABLE_META_V10)\n\n\ndef _affine_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v5/v6 开放仿射产物原目标。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V5, _EXECUTABLE_META_V6)\n\n\ndef _multivariable_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"先核对完整执行接口，再仅给精确 v7–v10 开放双输入仿射原目标。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V7, _EXECUTABLE_META_V8, _EXECUTABLE_META_V9, _EXECUTABLE_META_V10)\n\n\ndef _single_input_fallback_enabled(graph: CausalIR) -> bool:\n    \"\"\"仅精确 V9/V10 允许单输入目标回退到既有单输入分派。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V9, _EXECUTABLE_META_V10)\n\n\ndef _quadratic_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"仅精确 V11/V12 开放降阶二次 quadratic_fit 候选。\"\"\"\n    _template_order(graph)\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return node.meta in (_EXECUTABLE_META_V11, _EXECUTABLE_META_V12)\n\n\n__all__ = [\n    \"DEFAULT_TEMPLATE_ORDER\",\n    \"_affine_target_enabled\",\n    \"_covered_counterexample_monotonic_enabled\",\n    \"_is_executable_propose\",\n    \"_multivariable_target_enabled\",\n    \"_multiplicative_target_enabled\",\n    \"_parse_template_order\",\n    \"_quadratic_target_enabled\",\n    \"_quintic_target_enabled\",\n    \"_single_input_fallback_enabled\",\n    \"_template_order\",\n]\n\n\n# ---- B-2 F4 flag (exact V13 match; independent of _template_order, zero old-path drift) ----\n_EXECUTABLE_META_V13 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 13,\n    \"rational_target_enabled\": True,\n}\n_ALLOWED_ORDERS[\"rational_fit,counterexample_offset,affine_fit\"] = (\n    \"rational_fit\", \"counterexample_offset\", \"affine_fit\",\n)\n\n\ndef _rational_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"B-2 F4: exact V13 meta only; does not call _template_order.\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return _meta_exact(node.meta, _EXECUTABLE_META_V13)\n\n\n# ---- B-2 F5 flag (exact V14 match; independent of _template_order, zero old-path drift) ----\n_EXECUTABLE_META_V14 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 14,\n    \"cubic_target_enabled\": True,\n}\n_ALLOWED_ORDERS[\"cubic_fit,counterexample_offset,affine_fit\"] = (\n    \"cubic_fit\", \"counterexample_offset\", \"affine_fit\",\n)\n\n\ndef _cubic_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"B-2 F5: exact V14 meta only; does not call _template_order.\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return _meta_exact(node.meta, _EXECUTABLE_META_V14)\n\n\n# ---- B-2 F6 flag (exact V15 match; independent of _template_order, zero old-path drift) ----\n_EXECUTABLE_META_V15 = {\n    \"interface\": \"propose\",\n    \"read_only\": False,\n    \"semantics\": \"ordered_template_v2\",\n    \"version\": 15,\n    \"product_target_enabled\": True,\n}\n_ALLOWED_ORDERS[\"product_fit\"] = (\"product_fit\",)\n\n\ndef _product_target_enabled(graph: CausalIR) -> bool:\n    \"\"\"B-2 F6: exact V15 meta only; does not call _template_order.\"\"\"\n    if type(graph) is not CausalIR:\n        raise TypeError(\"propose 仅接受 CausalIR\")\n    try:\n        node = graph.node(\"propose\")\n    except KeyError:\n        return False\n    return _meta_exact(node.meta, _EXECUTABLE_META_V15)\n"
+      }
+    }
+  ],
+  "unit": "B-2"
+}

@@ -1,0 +1,280 @@
+{
+  "doc": "0550",
+  "doc_sha256_16": "86ebb0c5b7ecf57b",
+  "doc_bytes": 10698,
+  "n_checks": 47,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "10698 B"
+    },
+    {
+      "check": "freezes_driver_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_adjudicator_name",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_tree_binding",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_open_family_table",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_orig_layout",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_stop_conditions",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "whitelist_frozen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "param_disjoint_0531_O2-P3-32",
+      "pass": true,
+      "note": "P3 t=32"
+    },
+    {
+      "check": "param_disjoint_o1_O2-P3-32",
+      "pass": true,
+      "note": "P3 t=32"
+    },
+    {
+      "check": "param_disjoint_0531_O2-P3-34",
+      "pass": true,
+      "note": "P3 t=34"
+    },
+    {
+      "check": "param_disjoint_o1_O2-P3-34",
+      "pass": true,
+      "note": "P3 t=34"
+    },
+    {
+      "check": "param_disjoint_0531_O2-P4-31",
+      "pass": true,
+      "note": "P4 t=31"
+    },
+    {
+      "check": "param_disjoint_o1_O2-P4-31",
+      "pass": true,
+      "note": "P4 t=31"
+    },
+    {
+      "check": "param_disjoint_0531_O2-P4-33",
+      "pass": true,
+      "note": "P4 t=33"
+    },
+    {
+      "check": "param_disjoint_o1_O2-P4-33",
+      "pass": true,
+      "note": "P4 t=33"
+    },
+    {
+      "check": "param_disjoint_0531_O2-P5-100",
+      "pass": true,
+      "note": "P5 t=100"
+    },
+    {
+      "check": "param_disjoint_o1_O2-P5-100",
+      "pass": true,
+      "note": "P5 t=100"
+    },
+    {
+      "check": "param_disjoint_0531_O2-P5-110",
+      "pass": true,
+      "note": "P5 t=110"
+    },
+    {
+      "check": "param_disjoint_o1_O2-P5-110",
+      "pass": true,
+      "note": "P5 t=110"
+    },
+    {
+      "check": "param_disjoint_0531_O2-P6-10",
+      "pass": true,
+      "note": "P6 t=10"
+    },
+    {
+      "check": "param_disjoint_o1_O2-P6-10",
+      "pass": true,
+      "note": "P6 t=10"
+    },
+    {
+      "check": "param_disjoint_0531_O2-P6-12",
+      "pass": true,
+      "note": "P6 t=12"
+    },
+    {
+      "check": "param_disjoint_o1_O2-P6-12",
+      "pass": true,
+      "note": "P6 t=12"
+    },
+    {
+      "check": "informative_unique_O2-P3-32",
+      "pass": true,
+      "note": "matches={3: ['a'], 4: [], 5: []}"
+    },
+    {
+      "check": "informative_unique_O2-P3-34",
+      "pass": true,
+      "note": "matches={3: ['a'], 4: [], 5: []}"
+    },
+    {
+      "check": "informative_unique_O2-P4-31",
+      "pass": true,
+      "note": "matches={3: [], 4: ['a'], 5: []}"
+    },
+    {
+      "check": "informative_unique_O2-P4-33",
+      "pass": true,
+      "note": "matches={3: [], 4: ['a'], 5: []}"
+    },
+    {
+      "check": "informative_unique_O2-P5-100",
+      "pass": true,
+      "note": "matches={3: [], 4: [], 5: ['S']}"
+    },
+    {
+      "check": "informative_unique_O2-P5-110",
+      "pass": true,
+      "note": "matches={3: [], 4: [], 5: ['S']}"
+    },
+    {
+      "check": "informative_unique_O2-P6-10",
+      "pass": true,
+      "note": "matches={3: ['q'], 4: [], 5: []}"
+    },
+    {
+      "check": "informative_unique_O2-P6-12",
+      "pass": true,
+      "note": "matches={3: ['q'], 4: [], 5: []}"
+    },
+    {
+      "check": "spec_g0_gt_g1_fail",
+      "pass": true,
+      "note": "G0=101709675378742/529 G1=105189221445174/529 (want G0<=G1, O2-P6 drives G1 worse)"
+    },
+    {
+      "check": "spec_g1_gt_g2",
+      "pass": true,
+      "note": "G1=105189221445174/529 G2=11196552902674/529"
+    },
+    {
+      "check": "spec_g2_gt_g3",
+      "pass": true,
+      "note": "G2=11196552902674/529 G3=6628600762642/529"
+    },
+    {
+      "check": "spec_chain_g1g2g3",
+      "pass": true,
+      "note": "chain G1>G2>G3"
+    },
+    {
+      "check": "spec_full_chain_fail",
+      "pass": true,
+      "note": "G0>G1>G2>G3 = False (want False)"
+    },
+    {
+      "check": "spec_g3_dominates_g0",
+      "pass": true,
+      "note": "G3=6628600762642/529 G0=101709675378742/529 (want G3<G0)"
+    },
+    {
+      "check": "spec_p6_g1_wrong",
+      "pass": true,
+      "note": "O2-P6 G1 misroute: [('O2-P6-10', 4, 3), ('O2-P6-12', 4, 3)]"
+    },
+    {
+      "check": "spec_p6_g3_rescues",
+      "pass": true,
+      "note": "O2-P6 G3 rescue: [('O2-P6-10', 5, 3, 3), ('O2-P6-12', 5, 3, 3)]"
+    },
+    {
+      "check": "spec_prediction_matches",
+      "pass": true,
+      "note": "prediction G5A_OPEN_THREE_GEN_REPLICATION_SCOPED externally observed"
+    }
+  ],
+  "external_recompute": {
+    "totals": {
+      "G0": "101709675378742/529",
+      "G1": "105189221445174/529",
+      "G2": "11196552902674/529",
+      "G3": "6628600762642/529"
+    },
+    "p6_g1_wrong": [
+      [
+        "O2-P6-10",
+        4,
+        3
+      ],
+      [
+        "O2-P6-12",
+        4,
+        3
+      ]
+    ],
+    "p6_g3_rescues": [
+      [
+        "O2-P6-10",
+        5,
+        3,
+        3
+      ],
+      [
+        "O2-P6-12",
+        5,
+        3,
+        3
+      ]
+    ]
+  }
+}

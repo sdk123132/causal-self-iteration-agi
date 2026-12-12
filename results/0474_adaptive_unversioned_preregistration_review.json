@@ -1,0 +1,116 @@
+{
+ "approved": true,
+ "artifacts": {
+  "builder": {
+   "bytes": 41838,
+   "path": "logs/automation/m7_4i_90_unversioned_manifest_builder.py",
+   "sha256": "ce177e26af3a1e51afdfe0ce2110520699b45a57391e8f6479bba69a06b66f9a"
+  },
+  "manifest": {
+   "bytes": 395149,
+   "path": "results/0474_adaptive_unversioned_preregistration_manifest.json",
+   "sha256": "b3d76619ed6a4986710ddf74d0ab044bb8d5cbe53b4c51a7dad068773d57e995"
+  },
+  "prereg_doc": {
+   "bytes": 24002,
+   "path": "docs/0474_更正预注册_无版本清单绑定与顺序封存协议_2026-11-29.md",
+   "sha256": "3134e9a01044c252da4acbbaeb0bf96c532765e4f6c35c68661c0998696d01c7"
+  }
+ },
+ "axis_reviews": {
+  "implementation": {
+   "approved": true,
+   "blocking": 0,
+   "final_result": "0/0",
+   "non_blocking": 0,
+   "summary": "The single unversioned manifest path is exact in all current bindings; derived AST and path preview contain no current-namespace _vN manifest. 38 mappings (35 active/3 audit), five patches, seven constants, 14 node dependencies, 16 trace/partial inputs as a subset of 18 failure artifacts, 47 src files, 236 paths/nine classes, 42 preserved artifacts and 35/47/65/19 all verify. Namespace/L14/lock negatives remain discriminative. No 0475 driver, contract, log, pytest or dynamic call exists."
+  },
+  "specification": {
+   "approved": true,
+   "blocking": 0,
+   "final_result": "0/0",
+   "non_blocking": 0,
+   "summary": "The 0473 contradiction is resolved by one actual unversioned manifest and an explicit current-namespace version-suffix prohibition. Historical 0472 v1/v2/v3 artifacts and verdicts remain unchanged. N1-N4, scores, budget, trust roots, G5 boundary, preregistration-only scope, 0475 execution order, verdict tree and stop conditions are preserved."
+  }
+ },
+ "blocking": 0,
+ "final_result": "0/0/2/true",
+ "git": {
+  "committed": false,
+  "pre_review_status_entries": 437,
+  "pushed": false,
+  "staged_files": 0
+ },
+ "mechanical_checks": {
+  "active_literal_replacements": 35,
+  "added_contract_tests_sha256": "f79cb00d2609ca252557233feb17350a9dfd9f7150b1ff64c5089a7eefb3b152",
+  "contract_seal_fields": 19,
+  "current_namespace_versioned_outputs": 0,
+  "driver_ast_only_string_constants_changed": true,
+  "expected_boolean_keys": 65,
+  "failure_artifacts": 18,
+  "full_expected_passed_cases": 47,
+  "function_dependency_rows": 14,
+  "inactive_literal_replacements": 3,
+  "literal_replacement_rows": 38,
+  "manifest_path": "results/0474_adaptive_unversioned_preregistration_manifest.json",
+  "manifest_path_unified_without_v3": true,
+  "namespace_baseline_true": true,
+  "l14_old_prefix_mutation_rejected": true,
+  "lock_baseline_true": true,
+  "old_lock_environment_mutation_rejected": true,
+  "old_manifest_lock_mutation_rejected": true,
+  "old_schema_negatives_preserved": true,
+  "o1_o5_names_and_hash_exact": true,
+  "path_classes": [
+   "existing_anchor",
+   "prereg_manifest",
+   "future_output",
+   "temp_output_name",
+   "directory",
+   "glob_pattern",
+   "absence_glob",
+   "sentinel_absent",
+   "source_guard_literal"
+  ],
+  "path_dependency_rows": 236,
+  "preseal_expected_passed_cases": 35,
+  "preseal_node_ids": 14,
+  "preserved_artifacts": 42,
+  "seven_allowed_constants_exact": true,
+  "src_inventory_files": 47,
+  "trace_partial_inputs": 16,
+  "trace_partial_subset_of_failure_artifacts": true,
+  "unresolved_path_fragments": 0
+ },
+ "non_blocking": 0,
+ "prereg_doc": {
+  "bytes": 24002,
+  "path": "docs/0474_更正预注册_无版本清单绑定与顺序封存协议_2026-11-29.md",
+  "sha256": "3134e9a01044c252da4acbbaeb0bf96c532765e4f6c35c68661c0998696d01c7"
+ },
+ "process_deviations": [
+  "Task prompt remained at 0446/0447; repository breakpoint 0473/0474 took precedence and the drift was reported.",
+  "handoff.json remained a stale 2026-11-22 M2 snapshot and was not inherited."
+ ],
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0474-unversioned-preregistration-review-v1",
+ "scope": "PREREGISTRATION_ONLY",
+ "ts": "2026-11-29T07:19:17.873666+08:00",
+ "verdict": "PREREG_REVIEW_PASS",
+ "zero_execution": {
+  "environment_calls": 0,
+  "formal_review_created": false,
+  "formal_runs": 0,
+  "full_pytest_run": 0,
+  "g5_started": false,
+  "new_contract_created": false,
+  "new_driver_created": false,
+  "self_modify_once_calls": 0,
+  "tests_run": 0
+ }
+}

@@ -1,0 +1,111 @@
+{
+  "schema": "causal-rsi-0598-formal-g5-x5-v1",
+  "unit": "M7-5a.G5A-SCOPED-TO-FORMAL-06",
+  "doc": "0598",
+  "eval_set": "O1_six_base_plus_MANY_two_x5",
+  "n_eval": 8,
+  "candidates": [
+    "q",
+    "a",
+    "S",
+    "Q4",
+    "Q5"
+  ],
+  "many_witness": {
+    "MANY-1": {
+      "pt3": [
+        "Q5"
+      ],
+      "pt4": [],
+      "pt5": [],
+      "sse_label3": "229436260/81",
+      "sse_label4": "211875556/81",
+      "sse_label5": "1882384/81"
+    },
+    "MANY-2": {
+      "pt3": [
+        "Q5"
+      ],
+      "pt4": [],
+      "pt5": [],
+      "sse_label3": "917745040/81",
+      "sse_label4": "847502224/81",
+      "sse_label5": "7529536/81"
+    }
+  },
+  "g0_frozen_sse": "5273265542466422/42849",
+  "g0_reopt_sse": "3984728559151/529",
+  "g1_sse": "3372035579183/529",
+  "g2_sse": "228416180176514/42849",
+  "g3_sse": "228416180176514/42849",
+  "g2_tree": "{\"feature\": 0, \"left\": {\"feature\": 0, \"left\": {\"leaf\": 3}, \"right\": {\"leaf\": 4}, \"threshold\": \"-87187769/210938800002\"}, \"right\": {\"leaf\": 5}, \"threshold\": \"-281751125/3593775725046\"}",
+  "g3_tree": "{\"feature\": 0, \"left\": {\"feature\": 0, \"left\": {\"leaf\": 3}, \"right\": {\"leaf\": 4}, \"threshold\": \"-87187769/210938800002\"}, \"right\": {\"leaf\": 5}, \"threshold\": \"-281751125/3593775725046\"}",
+  "g2_leaf_members": {
+    "('L', 'L')": [
+      "O-P3-24",
+      "O-P3-30",
+      "MANY-1",
+      "MANY-2"
+    ],
+    "('L', 'R')": [
+      "O-P4-23",
+      "O-P4-25"
+    ],
+    "('R',)": [
+      "O-P5-80",
+      "O-P5-90"
+    ]
+  },
+  "g3_leaf_members": {
+    "('L', 'L')": [
+      "O-P3-24",
+      "O-P3-30",
+      "MANY-1",
+      "MANY-2"
+    ],
+    "('L', 'R')": [
+      "O-P4-23",
+      "O-P4-25"
+    ],
+    "('R',)": [
+      "O-P5-80",
+      "O-P5-90"
+    ]
+  },
+  "equal_budget_sse": "3984728559151/529",
+  "final_hits": 6,
+  "picks": {
+    "O-P3-24": 3,
+    "O-P3-30": 3,
+    "O-P4-23": 4,
+    "O-P4-25": 4,
+    "O-P5-80": 5,
+    "O-P5-90": 5,
+    "MANY-1": 3,
+    "MANY-2": 3
+  },
+  "split_history": [
+    {
+      "fi": 0,
+      "thr": "-281751125/3593775725046",
+      "Lm": 4,
+      "Rm": 5,
+      "gain": "1158209792",
+      "path": []
+    },
+    {
+      "fi": 0,
+      "thr": "-87187769/210938800002",
+      "Lm": 3,
+      "Rm": 4,
+      "gain": "84534407821/81",
+      "path": [
+        "L"
+      ]
+    }
+  ],
+  "env_calls": 104,
+  "modify_calls": 48,
+  "replay_calls": 48,
+  "byte_identical": true
+}

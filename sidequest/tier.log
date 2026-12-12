@@ -1,0 +1,11 @@
+世界B E3 证据下 legacy 同类四骨架 status 分布（共80任务）:
+  (4, 3, 0)  unique=41  family=0   inconsistent=39 
+  (4, 1, 0)  unique=34  family=0   inconsistent=46 
+  (3, 2, 0)  unique=74  family=0   inconsistent=6  
+  (2, 1, 0)  unique=80  family=0   inconsistent=0  
+
+真骨架 (3,2,0) unique 率: 74/80
+家族骨架 (2,1,0) unique 率: 80/80
+A骨架 (4,3,0) 在世界B unique 率: 41/80
+{"abort_reason": null, "elapsed_seconds": 240.572, "event": "end", "fan_pwm": 255, "fan_rpm": 9636, "max_temp_c": 36.083, "pid": 52255, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 34.787, "pvt_cmn_pvtc1_t1": 35.897, "pvt_cmn_pvtc1_t2": 36.083, "pvt_mcu_pvtc1_t1": 33.507, "pvt_mcu_pvtc1_t2": 33.137}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261208_192104_585e882a.log", "remote_trace": "logs/automation/remote_thermal/20261208_192104_585e882a.jsonl", "returncode": 0, "run_id": "20261208_192104_585e882a"}

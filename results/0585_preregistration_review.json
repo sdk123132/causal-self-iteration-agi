@@ -1,0 +1,658 @@
+{
+  "schema": "causal-rsi-0585-prereg-review-v1",
+  "doc": "0585",
+  "doc_sha256": "bf715483919ace05b73c3c0f6725cfedbfce68cf1d5f26d50383be9f1b057a61",
+  "doc_size_bytes": 12806,
+  "spec_axis": {
+    "n_checks": 55,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "S1_16_scan_arms_present",
+        "pass": true,
+        "detail": "16 scan arms in doc"
+      },
+      {
+        "name": "S2_A4-050_break_effective",
+        "pass": true,
+        "detail": "A4-050 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A4-050_other_break_effective",
+        "pass": true,
+        "detail": "A4-050 b25_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A4-075_break_effective",
+        "pass": true,
+        "detail": "A4-075 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A4-075_other_break_effective",
+        "pass": true,
+        "detail": "A4-075 b25_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A4-090_break_effective",
+        "pass": true,
+        "detail": "A4-090 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A4-090_other_break_effective",
+        "pass": true,
+        "detail": "A4-090 b25_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A4-100_orig_unique",
+        "pass": true,
+        "detail": "A4-100 orig_matches=['a'] expected=[a]"
+      },
+      {
+        "name": "S2_A4-110_break_effective",
+        "pass": true,
+        "detail": "A4-110 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A4-110_other_break_effective",
+        "pass": true,
+        "detail": "A4-110 b25_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A4-125_break_effective",
+        "pass": true,
+        "detail": "A4-125 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A4-125_other_break_effective",
+        "pass": true,
+        "detail": "A4-125 b25_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A4-150_break_effective",
+        "pass": true,
+        "detail": "A4-150 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A4-150_other_break_effective",
+        "pass": true,
+        "detail": "A4-150 b25_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A4-200_break_effective",
+        "pass": true,
+        "detail": "A4-200 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A4-200_other_break_effective",
+        "pass": true,
+        "detail": "A4-200 b25_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A5-050_break_effective",
+        "pass": true,
+        "detail": "A5-050 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A5-050_other_break_effective",
+        "pass": true,
+        "detail": "A5-050 b90_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A5-075_break_effective",
+        "pass": true,
+        "detail": "A5-075 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A5-075_other_break_effective",
+        "pass": true,
+        "detail": "A5-075 b90_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A5-090_break_effective",
+        "pass": true,
+        "detail": "A5-090 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A5-090_other_break_effective",
+        "pass": true,
+        "detail": "A5-090 b90_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A5-100_orig_unique",
+        "pass": true,
+        "detail": "A5-100 orig_matches=['S'] expected=[S]"
+      },
+      {
+        "name": "S2_A5-110_break_effective",
+        "pass": true,
+        "detail": "A5-110 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A5-110_other_break_effective",
+        "pass": true,
+        "detail": "A5-110 b90_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A5-125_break_effective",
+        "pass": true,
+        "detail": "A5-125 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A5-125_other_break_effective",
+        "pass": true,
+        "detail": "A5-125 b90_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A5-150_break_effective",
+        "pass": true,
+        "detail": "A5-150 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A5-150_other_break_effective",
+        "pass": true,
+        "detail": "A5-150 b90_break_effective expected=[]"
+      },
+      {
+        "name": "S2_A5-200_break_effective",
+        "pass": true,
+        "detail": "A5-200 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_A5-200_other_break_effective",
+        "pass": true,
+        "detail": "A5-200 b90_break_effective expected=[]"
+      },
+      {
+        "name": "S3_A4-050_B_multiplied",
+        "pass": true,
+        "detail": "B_break=46 expected=46"
+      },
+      {
+        "name": "S3_A4-075_B_multiplied",
+        "pass": true,
+        "detail": "B_break=69 expected=69"
+      },
+      {
+        "name": "S3_A4-090_B_multiplied",
+        "pass": true,
+        "detail": "B_break=414/5 expected=414/5"
+      },
+      {
+        "name": "S3_A4-100_B_multiplied",
+        "pass": true,
+        "detail": "B_break=92 expected=92"
+      },
+      {
+        "name": "S3_A4-110_B_multiplied",
+        "pass": true,
+        "detail": "B_break=506/5 expected=506/5"
+      },
+      {
+        "name": "S3_A4-125_B_multiplied",
+        "pass": true,
+        "detail": "B_break=115 expected=115"
+      },
+      {
+        "name": "S3_A4-150_B_multiplied",
+        "pass": true,
+        "detail": "B_break=138 expected=138"
+      },
+      {
+        "name": "S3_A4-200_B_multiplied",
+        "pass": true,
+        "detail": "B_break=184 expected=184"
+      },
+      {
+        "name": "S3_A5-050_B_multiplied",
+        "pass": true,
+        "detail": "B_break=1000/23 expected=1000/23"
+      },
+      {
+        "name": "S3_A5-075_B_multiplied",
+        "pass": true,
+        "detail": "B_break=1500/23 expected=1500/23"
+      },
+      {
+        "name": "S3_A5-090_B_multiplied",
+        "pass": true,
+        "detail": "B_break=1800/23 expected=1800/23"
+      },
+      {
+        "name": "S3_A5-100_B_multiplied",
+        "pass": true,
+        "detail": "B_break=2000/23 expected=2000/23"
+      },
+      {
+        "name": "S3_A5-110_B_multiplied",
+        "pass": true,
+        "detail": "B_break=2200/23 expected=2200/23"
+      },
+      {
+        "name": "S3_A5-125_B_multiplied",
+        "pass": true,
+        "detail": "B_break=2500/23 expected=2500/23"
+      },
+      {
+        "name": "S3_A5-150_B_multiplied",
+        "pass": true,
+        "detail": "B_break=3000/23 expected=3000/23"
+      },
+      {
+        "name": "S3_A5-200_B_multiplied",
+        "pass": true,
+        "detail": "B_break=4000/23 expected=4000/23"
+      },
+      {
+        "name": "S4_o1_other_preserved",
+        "pass": true,
+        "detail": "O1 other family groups in doc"
+      },
+      {
+        "name": "S5_verdict_tree_present",
+        "pass": true,
+        "detail": "universal verdict leaves in doc"
+      },
+      {
+        "name": "S6_prediction_is_universal_isolated",
+        "pass": true,
+        "detail": "prediction = UNIVERSAL_ISOLATED_POINT"
+      },
+      {
+        "name": "S7_anchors_check_declared",
+        "pass": true,
+        "detail": "anchors_check declared"
+      },
+      {
+        "name": "S8_boundary_probe_declared",
+        "pass": true,
+        "detail": "boundary_probe field declared"
+      },
+      {
+        "name": "S9_universality_probe_declared",
+        "pass": true,
+        "detail": "universality_probe field declared"
+      },
+      {
+        "name": "S10_no_driver_implemented",
+        "pass": true,
+        "detail": "driver_exists=False"
+      },
+      {
+        "name": "S11_no_test_implemented",
+        "pass": true,
+        "detail": "test_exists=False"
+      }
+    ]
+  },
+  "impl_axis": {
+    "n_checks": 10,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "I1_doc_exists",
+        "pass": true,
+        "detail": "size=12806 B sha=bf715483919ace05…"
+      },
+      {
+        "name": "I2_doc_contains_unit",
+        "pass": true,
+        "detail": "unit tag"
+      },
+      {
+        "name": "I3_doc_contains_qcoord",
+        "pass": true,
+        "detail": "纲领坐标"
+      },
+      {
+        "name": "I4_no_src_drift",
+        "pass": true,
+        "detail": "zero src/tests change this unit (whitelist)"
+      },
+      {
+        "name": "I5_whitelist_declared",
+        "pass": true,
+        "detail": "whitelist"
+      },
+      {
+        "name": "I6_dual_review_required",
+        "pass": true,
+        "detail": "dual review gate"
+      },
+      {
+        "name": "I7_dual_run_required",
+        "pass": true,
+        "detail": "dual run byte-identical"
+      },
+      {
+        "name": "I8_independent_adjudicator",
+        "pass": true,
+        "detail": "independent adjudicator"
+      },
+      {
+        "name": "I9_budget_declared",
+        "pass": true,
+        "detail": "budget"
+      },
+      {
+        "name": "I10_no_backfill_declared",
+        "pass": true,
+        "detail": "no-backfill clause"
+      }
+    ]
+  },
+  "approved": true,
+  "independent_spec_derivation": {
+    "A4-050": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "23",
+      "u": "-138",
+      "k": "-2208",
+      "B_orig": "92",
+      "B_break": "46",
+      "B25": "50",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [],
+      "b25_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b25_break_effective": true
+    },
+    "A4-075": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "23",
+      "u": "-138",
+      "k": "-2208",
+      "B_orig": "92",
+      "B_break": "69",
+      "B25": "75",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [],
+      "b25_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b25_break_effective": true
+    },
+    "A4-090": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "23",
+      "u": "-138",
+      "k": "-2208",
+      "B_orig": "92",
+      "B_break": "414/5",
+      "B25": "90",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [],
+      "b25_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b25_break_effective": true
+    },
+    "A4-100": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "23",
+      "u": "-138",
+      "k": "-2208",
+      "B_orig": "92",
+      "B_break": "92",
+      "B25": "100",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [
+        "a"
+      ],
+      "b25_matches": [
+        "a"
+      ],
+      "orig_unique": true,
+      "break_effective": false,
+      "b25_break_effective": false
+    },
+    "A4-110": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "23",
+      "u": "-138",
+      "k": "-2208",
+      "B_orig": "92",
+      "B_break": "506/5",
+      "B25": "110",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [],
+      "b25_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b25_break_effective": true
+    },
+    "A4-125": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "23",
+      "u": "-138",
+      "k": "-2208",
+      "B_orig": "92",
+      "B_break": "115",
+      "B25": "125",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [],
+      "b25_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b25_break_effective": true
+    },
+    "A4-150": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "23",
+      "u": "-138",
+      "k": "-2208",
+      "B_orig": "92",
+      "B_break": "138",
+      "B25": "150",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [],
+      "b25_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b25_break_effective": true
+    },
+    "A4-200": {
+      "class": "P4",
+      "r": 4,
+      "signature": "a",
+      "t": "23",
+      "u": "-138",
+      "k": "-2208",
+      "B_orig": "92",
+      "B_break": "184",
+      "B25": "200",
+      "orig_matches": [
+        "a"
+      ],
+      "break_matches": [],
+      "b25_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b25_break_effective": true
+    },
+    "A5-050": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "80",
+      "u": "-320/23",
+      "k": "-48000/23",
+      "B_orig": "2000/23",
+      "B_break": "1000/23",
+      "B90": "1125/23",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [],
+      "b90_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b90_break_effective": true
+    },
+    "A5-075": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "80",
+      "u": "-320/23",
+      "k": "-48000/23",
+      "B_orig": "2000/23",
+      "B_break": "1500/23",
+      "B90": "16875/46",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [],
+      "b90_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b90_break_effective": true
+    },
+    "A5-090": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "80",
+      "u": "-320/23",
+      "k": "-48000/23",
+      "B_orig": "2000/23",
+      "B_break": "1800/23",
+      "B90": "2025/23",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [],
+      "b90_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b90_break_effective": true
+    },
+    "A5-100": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "80",
+      "u": "-320/23",
+      "k": "-48000/23",
+      "B_orig": "2000/23",
+      "B_break": "2000/23",
+      "B90": "2250/23",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [
+        "S"
+      ],
+      "b90_matches": [
+        "S"
+      ],
+      "orig_unique": true,
+      "break_effective": false,
+      "b90_break_effective": false
+    },
+    "A5-110": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "80",
+      "u": "-320/23",
+      "k": "-48000/23",
+      "B_orig": "2000/23",
+      "B_break": "2200/23",
+      "B90": "2475/23",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [],
+      "b90_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b90_break_effective": true
+    },
+    "A5-125": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "80",
+      "u": "-320/23",
+      "k": "-48000/23",
+      "B_orig": "2000/23",
+      "B_break": "2500/23",
+      "B90": "28125/46",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [],
+      "b90_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b90_break_effective": true
+    },
+    "A5-150": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "80",
+      "u": "-320/23",
+      "k": "-48000/23",
+      "B_orig": "2000/23",
+      "B_break": "3000/23",
+      "B90": "3375/23",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [],
+      "b90_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b90_break_effective": true
+    },
+    "A5-200": {
+      "class": "P5",
+      "r": 5,
+      "signature": "S",
+      "t": "80",
+      "u": "-320/23",
+      "k": "-48000/23",
+      "B_orig": "2000/23",
+      "B_break": "4000/23",
+      "B90": "4500/23",
+      "orig_matches": [
+        "S"
+      ],
+      "break_matches": [],
+      "b90_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b90_break_effective": true
+    }
+  }
+}

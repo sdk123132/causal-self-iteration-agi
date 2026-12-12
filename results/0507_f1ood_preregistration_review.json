@@ -1,0 +1,122 @@
+{
+ "approved": true,
+ "checks": [
+  {
+   "axis": "spec",
+   "desc": "doc clause present: F1_OUT_OF_DIST_CLASS_ABSENT_SCOPED",
+   "detail": "",
+   "id": "D-F1_OUT_OF_DIST_CLA",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: F1_OUT_OF_DIST_CLASS_PRESENT_SCOPED",
+   "detail": "",
+   "id": "D-F1_OUT_OF_DIST_CLA",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: APPARATUS_FAIL",
+   "detail": "",
+   "id": "D-APPARATUS_FAIL",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: 不回填",
+   "detail": "",
+   "id": "D-不回填",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: 深度-4",
+   "detail": "",
+   "id": "D-深度-4",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: f1 越界",
+   "detail": "",
+   "id": "D-f1 越界",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: 双轴 0/0",
+   "detail": "",
+   "id": "D-双轴 0/0",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: 3.6e-5",
+   "detail": "",
+   "id": "D-3.6e-5",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: -0.01091",
+   "detail": "",
+   "id": "D--0.01091",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: PREREGISTERED_NOT_EXECUTED",
+   "detail": "",
+   "id": "D-PREREGISTERED_NOT_",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "label distribution is pure P5",
+   "detail": "indep={'5': 100}",
+   "id": "I-dist-onlyP5",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "P4 count in this ansatz is 0",
+   "detail": "in-dist P4=0",
+   "id": "I-p4-count-zero",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "f1-OOD P4 count is 0",
+   "detail": "f1-OOD P4=0",
+   "id": "I-p4-ood-zero",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "enumeration range matches doc (t in [1,80))",
+   "detail": "t∈[1,80), u∈(-80,80), B=(625t+125u)/555, k=-24B",
+   "id": "I-enum-range-consistent",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "feature defs identical to a_0503_simulate",
+   "detail": "",
+   "id": "I-feature-defs-match-0503",
+   "ok": true
+  }
+ ],
+ "checks_total": 15,
+ "doc": "0507_预注册_f1越界轴枚举证伪_深度4树轴选择_2026-12-01.md",
+ "doc_sha256": "27681350c4f499f5edeb26ff4488dbc508a256b07cef542026ddf01fb93e0531",
+ "impl_blocking": 0,
+ "indep_label_distribution": {
+  "5": 100
+ },
+ "indep_p4_f1_ood": 0,
+ "indep_p4_in_dist": 0,
+ "non_blocking": 0,
+ "reviewers": 2,
+ "spec_blocking": 0
+}

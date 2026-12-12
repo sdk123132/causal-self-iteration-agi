@@ -1,0 +1,15 @@
+{
+  "commands_return_codes": [
+    0,
+    0,
+    0
+  ],
+  "completed_at": "2026-12-04T12:41:20+08:00",
+  "correction_doc": 836,
+  "driver_sha256": "2a696088fe0f91dca1b05da077d34d7c79f56745cc040652734b09c840df5339",
+  "full_regression_returncode": 0,
+  "independent_sha256": "81d9401a7fcbeeccb8e33d7e6cff418f83f46294c11fec31f83c533b7b7ded26",
+  "note": "Execution only. Result interpretation, PROGRESS/AUTOWORK and iteration must be completed by the owning research session after reading actual outputs.",
+  "result_doc_reserved": 837,
+  "review_doc_reserved": 838
+}

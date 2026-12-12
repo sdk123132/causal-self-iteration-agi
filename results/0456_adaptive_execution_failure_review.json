@@ -1,0 +1,38 @@
+{
+ "anchors": {
+  "diagnosis": {
+   "path": "results/0456_adaptive_execution_failure_diagnosis.json",
+   "sha256": "9bb54c95f1c5ad74b973fdf9666ba167cab1aa4e0b32cc3eb3221c76b751c46a"
+  },
+  "run1": {
+   "path": "results/0454_adaptive_formal_run1.json",
+   "sha256": "da6eba45448e1984e19f9fc385ae08a7df3a4d2070064c57231fc72f6e331a56"
+  },
+  "run2": {
+   "path": "results/0454_adaptive_formal_run2.json",
+   "sha256": "2f700e1f91cbe97866ec03902b28cf3f07fe26e622b5d5391fa23003b4ab5b74"
+  }
+ },
+ "approved_for_positive_claim": false,
+ "formal_post_review_schema_used": false,
+ "g5_started": false,
+ "git_add_commit_push": false,
+ "implementation_axis": {
+  "blocking": 1,
+  "finding": "write_json_new规范尾换行与verify_run的raw==raw.strip()冲突，run2动态调用前fail-closed；未发现其他执行时阻断。",
+  "non_blocking": 0
+ },
+ "positive_evidence_claim": false,
+ "post_review_status": "FORMAL_POST_REVIEW_BLOCKED",
+ "primary_verdict": "APPARATUS_FAIL",
+ "reviewers": 2,
+ "schema": "causal-rsi-0456-execution-failure-review-v1",
+ "spec_axis": {
+  "blocking": 0,
+  "finding": "0454停止条件与判词遵守；run1中间读数未作正式正证据；未跑adjudicate；边界保持。",
+  "non_blocking": 0
+ },
+ "src_tests_modified": false,
+ "ts": "2026-11-29T03:04:17.158590+08:00",
+ "unit": "M7-4i.75"
+}

@@ -1,0 +1,97 @@
+{
+  "budget": {
+    "env_calls": 50,
+    "from_json_calls": 0,
+    "modify_calls": 20,
+    "replay_calls": 20
+  },
+  "byte_identical": true,
+  "checks": {
+    "G10_derivation": true,
+    "G1_anchors": true,
+    "G2_families": true,
+    "G3_features": true,
+    "G4_tree": true,
+    "G5_point_policy": true,
+    "G6_replay": true,
+    "G7_budget": true,
+    "G8_isolation": true,
+    "G9_mutations": true
+  },
+  "implementation_match": true,
+  "metrics": {
+    "applied_old_new_same": {
+      "G-P3-12": true,
+      "G-P4-14": false,
+      "G-P4-18": false,
+      "G-P5-138": false,
+      "G-PN-12": true
+    },
+    "delta_fixed_choice": {
+      "G-P3-12": "210371904",
+      "G-P4-14": "32909184",
+      "G-P4-18": "54400896",
+      "G-P5-138": "0",
+      "G-PN-12": "0"
+    },
+    "delta_info": {
+      "G-P3-12": "0",
+      "G-P4-14": "0",
+      "G-P4-18": "0",
+      "G-P5-138": "103051804500",
+      "G-PN-12": "0"
+    },
+    "delta_old_new": {
+      "G-P3-12": "0",
+      "G-P4-14": "32909184",
+      "G-P4-18": "54400896",
+      "G-P5-138": "103051804500",
+      "G-PN-12": "0"
+    },
+    "gain_positive_count": 3,
+    "gains_positive_families": [
+      "G-P4-14",
+      "G-P4-18",
+      "G-P5-138"
+    ],
+    "no_regression": {
+      "G-P3-12": true,
+      "G-P4-14": true,
+      "G-P4-18": true,
+      "G-P5-138": true,
+      "G-PN-12": true
+    },
+    "no_regression_all": true,
+    "no_regression_count": 5,
+    "normalized_gain_old_new": {
+      "G-P3-12": "0",
+      "G-P4-14": "18656/58473",
+      "G-P4-18": "18656/58473",
+      "G-P5-138": "35340125/37512577",
+      "G-PN-12": "0"
+    },
+    "p4_p5_positive": true,
+    "partial": true,
+    "pass": true,
+    "pn_applied_same": true
+  },
+  "metrics_recompute_match": true,
+  "mutation_witness": {
+    "V1": true,
+    "V2": true,
+    "V3": true,
+    "V4": true,
+    "V5": true,
+    "V6": true,
+    "V7": true
+  },
+  "passed": true,
+  "predicted_verdict": "MODIFIER_GAIN_PASS_SCOPED",
+  "prediction_match": true,
+  "run_sha256": "114649839be7f8a77d0bdd673152df27ebe1322e29af2c8000d8d7ecc2599218",
+  "schema": "causal-rsi-B-4-g4-swap-adjudication-v1",
+  "tree_recompute_match": true,
+  "tree_sha256": "152dfa98cc24d79315106764f8f2fd0e1fb9a52b5ee677e6162cb0df5412dac7",
+  "unit": "B-4",
+  "verdict": "MODIFIER_GAIN_PASS_SCOPED"
+}

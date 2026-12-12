@@ -1,0 +1,84 @@
+{
+  "schema": "causal-rsi-0594-prereg-review-v1",
+  "doc": "0594",
+  "doc_bytes": 7232,
+  "doc_sha256": "bb6a1f3ec0a12b1bd15b608613ebc59ac7d8a54daa312f73d9c38e9d448cfc6b",
+  "spec_pass": 10,
+  "spec_total": 10,
+  "impl_pass": 4,
+  "impl_total": 4,
+  "checks": [
+    {
+      "name": "S1_doc_exists",
+      "pass": true,
+      "detail": "7232 B / sha bb6a1f3ec0a12b1b"
+    },
+    {
+      "name": "S2_unit_coord",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "S3_H_many_label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "S4_fail_criteria",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "S5_verdict_tree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "S6_prediction_L1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "S7_probes_registered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "S8_no_backfill",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "S9_apparatus_spec",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "S10_boundary_not_formal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I1_zero_src",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "I2_zero_tests",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "I3_no_driver",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I4_no_STOP",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "blocking": [],
+  "approved": true
+}

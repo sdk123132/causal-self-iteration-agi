@@ -1,0 +1,24 @@
+{
+  "schema": "causal-rsi-0485-option-a-prereg-review-v1",
+  "unit": "M7-4i.100",
+  "axis": "specification",
+  "approved": false,
+  "blocking": 3,
+  "non_blocking": 0,
+  "verdict": "PREREG_REVIEW_BLOCKED",
+  "findings": [
+    {
+      "id": "B1",
+      "summary": "manifest immutable_gate_functions 与方案A允许修改 available_physical_bytes/resource_snapshot/validate_lock/hold_read_only 矛盾"
+    },
+    {
+      "id": "B2",
+      "summary": "P0/P3/P8/P9 缺逐项失败输入与预期判词"
+    },
+    {
+      "id": "B3",
+      "summary": "schema/正式review绑定/单元映射不完整，future_paths 漏动态run/partial/trace/ledger/replay路径"
+    }
+  ],
+  "note": "实现轴审计工具被用户中断，未产生实现轴结论；本review仅记录已完成规格轴阻断。v2修订后需重新双轴审计。"
+}

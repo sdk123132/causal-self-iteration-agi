@@ -1,0 +1,18 @@
+{
+ "T": 0.3,
+ "new": {
+  "applied_eval": null,
+  "arm": "M_new_piecewise",
+  "candidates": [],
+  "gates": [],
+  "status": "propose_failed"
+ },
+ "old": {
+  "applied_eval": null,
+  "arm": "M_old_propose",
+  "candidates": [],
+  "gates": [],
+  "status": "propose_failed"
+ },
+ "schema": "causal-rsi-0699-src-exchange-v1"
+}

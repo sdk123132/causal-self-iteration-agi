@@ -1,0 +1,118 @@
+{
+ "chosen": {
+  "ast": 16,
+  "max_node": 12,
+  "ops": 6
+ },
+ "definition": "pipeline-level minimal sufficient budget (per task: cheapest passing candidate; across tasks: pointwise max)",
+ "margin": {
+  "ast": 0,
+  "max_node": 0,
+  "ops": 1
+ },
+ "minimal_sufficient": {
+  "ast": 16,
+  "max_node": 12,
+  "ops": 5
+ },
+ "one_lower": [
+  {
+   "applied": 0,
+   "config": {
+    "ast": 15,
+    "max_node": 12,
+    "ops": 5
+   },
+   "dim": "ast"
+  },
+  {
+   "applied": 0,
+   "config": {
+    "ast": 16,
+    "max_node": 11,
+    "ops": 5
+   },
+   "dim": "max_node"
+  },
+  {
+   "applied": 0,
+   "config": {
+    "ast": 16,
+    "max_node": 12,
+    "ops": 4
+   },
+   "dim": "ops"
+  }
+ ],
+ "per_task_minima": [
+  {
+   "ast": 16,
+   "candidate": "decompose_at_4",
+   "max_node": 12,
+   "ops": 5,
+   "task": "s257_d1"
+  },
+  {
+   "ast": 16,
+   "candidate": "decompose_at_2",
+   "max_node": 12,
+   "ops": 5,
+   "task": "s257_d2"
+  },
+  {
+   "ast": 16,
+   "candidate": "decompose_at_4",
+   "max_node": 12,
+   "ops": 5,
+   "task": "s257_d3"
+  },
+  {
+   "ast": 16,
+   "candidate": "decompose_at_4",
+   "max_node": 12,
+   "ops": 5,
+   "task": "s263_d1"
+  },
+  {
+   "ast": 16,
+   "candidate": "decompose_at_2",
+   "max_node": 12,
+   "ops": 5,
+   "task": "s263_d2"
+  },
+  {
+   "ast": 16,
+   "candidate": "decompose_at_4",
+   "max_node": 12,
+   "ops": 5,
+   "task": "s263_d3"
+  }
+ ],
+ "pipeline_applied_at_minimal": 6,
+ "pipeline_detail_at_minimal": [
+  {
+   "status": "decomposed_applied",
+   "task": "s257_d1"
+  },
+  {
+   "status": "decomposed_applied",
+   "task": "s257_d2"
+  },
+  {
+   "status": "decomposed_applied",
+   "task": "s257_d3"
+  },
+  {
+   "status": "decomposed_applied",
+   "task": "s263_d1"
+  },
+  {
+   "status": "decomposed_applied",
+   "task": "s263_d2"
+  },
+  {
+   "status": "decomposed_applied",
+   "task": "s263_d3"
+  }
+ ]
+}

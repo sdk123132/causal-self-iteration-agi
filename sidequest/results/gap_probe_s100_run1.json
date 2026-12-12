@@ -1,0 +1,188 @@
+{
+  "cells": {
+    "PEAKED-A|class-force": {
+      "applied_family": 347,
+      "applied_none": 20,
+      "applied_true": 422,
+      "chosen_has_truth": "1",
+      "hit_given_nopool": "0",
+      "hit_given_pool": "37/80",
+      "level": "37/80",
+      "n": 800,
+      "n_nopool": 0,
+      "n_pool": 800,
+      "pool_has_truth": "1"
+    },
+    "PEAKED-A|class-lex": {
+      "applied_family": 350,
+      "applied_none": 69,
+      "applied_true": 208,
+      "chosen_has_truth": "41/100",
+      "hit_given_nopool": "75/472",
+      "hit_given_pool": "22/41",
+      "level": "251/800",
+      "n": 800,
+      "n_nopool": 472,
+      "n_pool": 328,
+      "pool_has_truth": "41/100"
+    },
+    "PEAKED-A|class-mdl": {
+      "applied_family": 183,
+      "applied_none": 69,
+      "applied_true": 186,
+      "chosen_has_truth": "41/100",
+      "hit_given_nopool": "107/472",
+      "hit_given_pool": "103/164",
+      "level": "313/800",
+      "n": 800,
+      "n_nopool": 472,
+      "n_pool": 328,
+      "pool_has_truth": "41/100"
+    },
+    "PEAKED-A|skel-Baligned": {
+      "applied_family": 23,
+      "applied_none": 110,
+      "applied_true": 448,
+      "chosen_has_truth": "31/50",
+      "hit_given_nopool": "3/19",
+      "hit_given_pool": "345/496",
+      "level": "393/800",
+      "n": 800,
+      "n_nopool": 304,
+      "n_pool": 496,
+      "pool_has_truth": "31/50"
+    },
+    "PEAKED-A|skel-base": {
+      "applied_family": 83,
+      "applied_none": 233,
+      "applied_true": 40,
+      "chosen_has_truth": "53/800",
+      "hit_given_nopool": "43/249",
+      "hit_given_pool": "29/53",
+      "level": "79/400",
+      "n": 800,
+      "n_nopool": 747,
+      "n_pool": 53,
+      "pool_has_truth": "53/800"
+    },
+    "UNIFORM|class-force": {
+      "applied_family": 305,
+      "applied_none": 32,
+      "applied_true": 443,
+      "chosen_has_truth": "1",
+      "hit_given_nopool": "0",
+      "hit_given_pool": "387/800",
+      "level": "387/800",
+      "n": 800,
+      "n_nopool": 0,
+      "n_pool": 800,
+      "pool_has_truth": "1"
+    },
+    "UNIFORM|class-lex": {
+      "applied_family": 388,
+      "applied_none": 75,
+      "applied_true": 226,
+      "chosen_has_truth": "207/400",
+      "hit_given_nopool": "25/193",
+      "hit_given_pool": "97/207",
+      "level": "61/200",
+      "n": 800,
+      "n_nopool": 386,
+      "n_pool": 414,
+      "pool_has_truth": "207/400"
+    },
+    "UNIFORM|class-mdl": {
+      "applied_family": 193,
+      "applied_none": 75,
+      "applied_true": 272,
+      "chosen_has_truth": "207/400",
+      "hit_given_nopool": "71/386",
+      "hit_given_pool": "44/69",
+      "level": "67/160",
+      "n": 800,
+      "n_nopool": 386,
+      "n_pool": 414,
+      "pool_has_truth": "207/400"
+    },
+    "UNIFORM|skel-Baligned": {
+      "applied_family": 17,
+      "applied_none": 116,
+      "applied_true": 551,
+      "chosen_has_truth": "151/200",
+      "hit_given_nopool": "25/196",
+      "hit_given_pool": "209/302",
+      "level": "443/800",
+      "n": 800,
+      "n_nopool": 196,
+      "n_pool": 604,
+      "pool_has_truth": "151/200"
+    },
+    "UNIFORM|skel-base": {
+      "applied_family": 88,
+      "applied_none": 328,
+      "applied_true": 62,
+      "chosen_has_truth": "23/200",
+      "hit_given_nopool": "33/236",
+      "hit_given_pool": "14/23",
+      "level": "31/160",
+      "n": 800,
+      "n_nopool": 708,
+      "n_pool": 92,
+      "pool_has_truth": "23/200"
+    }
+  },
+  "driver_sha256": "f367d9b82031d892fd869a09c66e47bd67e84c06a4463fa051fdff065c91d28d",
+  "gap_logic": {
+    "G1_pool_bottleneck": true,
+    "G2_force_pool_helps": true,
+    "G3_residual_after_force": true
+  },
+  "note": "旁路探索，非主线判词；不升级/降级任何 D 门；不改 src/results/docs/状态/锁。",
+  "schema": "sidequest-gap-probe-v1",
+  "setup": {
+    "arms": [
+      "skel-base",
+      "skel-Baligned",
+      "class-lex",
+      "class-mdl",
+      "class-force"
+    ],
+    "class_w_at_shared": 14,
+    "evname": "E3",
+    "fixed_graph": "所有臂固定同一张类级养成后图 G_Af，隔离图因素，只变 w/排序/入池",
+    "force_pool_note": "class-force 强制真骨架入池，人为 oracle 诊断对照，非系统能力",
+    "holdout_B": [
+      800,
+      1600
+    ],
+    "lambda": 1,
+    "proposers": [
+      "PEAKED-A",
+      "UNIFORM"
+    ],
+    "skeleton_w_align_at_B": 13,
+    "skeleton_w_at_A": 12,
+    "truth_A": [
+      4,
+      3,
+      0
+    ],
+    "truth_B": [
+      3,
+      2,
+      0
+    ]
+  },
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  }
+}

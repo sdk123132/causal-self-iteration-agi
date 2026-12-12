@@ -1,0 +1,33 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "evidence_weight_removed",
+   "target_output": "1 failed in 0.24s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "evidence_selects_min_variance",
+   "target_output": "1 failed in 0.23s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "update_noop",
+   "target_output": "1 failed in 0.22s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "fixed_reads_target",
+   "target_output": "1 failed in 0.23s"
+  }
+ ],
+ "original_sha256": "e35ff060da985d45b03d642d6a079d50bef8a4e585d80cefcb44725d2313fcd1",
+ "restored_sha256": "e35ff060da985d45b03d642d6a079d50bef8a4e585d80cefcb44725d2313fcd1",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "10 passed in 0.23s",
+ "schema": "causal-rsi-0627-c2b-v2-mutations-v1"
+}

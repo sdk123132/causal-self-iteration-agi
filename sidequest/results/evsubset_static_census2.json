@@ -1,0 +1,141 @@
+{
+  "schema": "sidequest-evsubset-census2-v1",
+  "census": {
+    "E3": {
+      "n_tasks": 25,
+      "spec_unique_rate": "24/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "25/25",
+      "spec_rank_mean": 0.76,
+      "bad_rank_mean": 3.24
+    },
+    "E6": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.44
+    },
+    "I0123": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.56
+    },
+    "I0124": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "7/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.2
+    },
+    "I0125": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.44
+    },
+    "I0134": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.56
+    },
+    "I0135": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.56
+    },
+    "I0145": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.44
+    },
+    "I0234": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.56
+    },
+    "I0235": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.6
+    },
+    "I0245": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.44
+    },
+    "I0345": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "9/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 5.76
+    },
+    "I1234": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.04,
+      "bad_rank_mean": 6.6
+    },
+    "I1235": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.64
+    },
+    "I1245": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "9/25",
+      "spec_rank_mean": 0.12,
+      "bad_rank_mean": 6.28
+    },
+    "I1345": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.64
+    },
+    "I2345": {
+      "n_tasks": 25,
+      "spec_unique_rate": "25/25",
+      "spec_satisfiable_rate": "25/25",
+      "bad_satisfiable_rate": "6/25",
+      "spec_rank_mean": 0.0,
+      "bad_rank_mean": 6.6
+    }
+  }
+}

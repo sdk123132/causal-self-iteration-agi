@@ -1,0 +1,56 @@
+{
+  "doc": "0547",
+  "doc_sha256_16": "dbe10aa9ee3a64f4",
+  "doc_bytes": 2755,
+  "n_checks": 9,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "2755 B"
+    },
+    {
+      "check": "freezes_driver",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_adjudicator",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_prediction",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_11gen",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "spec_refs_gen4_explosion",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "spec_refs_gen5_best",
+      "pass": true,
+      "note": ""
+    }
+  ]
+}

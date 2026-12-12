@@ -1,0 +1,26 @@
+{
+  "schema": "causal-rsi-0808-high-precision-sensitivity-v1",
+  "method": "Python decimal.Decimal precision=80; recompute logits/softmax from decimal string values saved in run1; no import of experiment driver",
+  "rows_recomputed": 28800,
+  "selection_flips_vs_binary64": 82,
+  "flips_by_strategy": {
+    "fixed_-0.5": 1,
+    "fixed_-1.0": 41,
+    "fixed_0.5": 2,
+    "fixed_1.0": 28,
+    "random": 9,
+    "strongest_fixed_analytic": 1
+  },
+  "reliability_selection_flips": 0,
+  "reliability_accuracy": 0.9484375,
+  "strongest_fixed_accuracy_high_precision": "0.61458333333333333333333333333333333333333333333333333333333333333333333333333333",
+  "random_accuracy_high_precision": "0.59375",
+  "paired_delta_fixed_mean_high_precision": "0.33385416666666666666666666666666666666666666666666666666666666666666666666666666",
+  "paired_delta_fixed_positive_episodes": 20,
+  "paired_delta_fixed_negative_episodes": 0,
+  "paired_delta_random_mean_high_precision": "0.3546875",
+  "paired_delta_random_positive_episodes": 20,
+  "max_abs_brier_difference_vs_binary64": "1.1568169949359503364382624516659302738471512380013929652691291901E-15",
+  "verdict_effect": "NONE: P1-P7 remain true; original adjudication is binary64 protocol consistency, not exact decimal decision equality",
+  "limitation": "82 near-zero-posterior flips occur only in fixed/random arms; no reliability-arm flips. Do not describe binary64 argmax as exact mathematical tie resolution."
+}

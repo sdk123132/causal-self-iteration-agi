@@ -1,0 +1,28 @@
+{
+  "schema": "causal-rsi-0833-implementation-review-v1",
+  "date": "2026-12-04",
+  "axis": "implementation_axis",
+  "reviewer_agent": "880402fc-6e04-49bf-840e-b12ee8c2967e",
+  "approved": false,
+  "blocking": 5,
+  "nonblocking": 3,
+  "mode": "read-only; no tests, training, writes, or network",
+  "reviewed_driver_state": "interrupted draft identified by the reported line numbers; no pre-fix hash was captured",
+  "findings": [
+    {"id": "B1", "severity": "blocking", "location": "driver:535-536", "issue": "permutation arms also changed model and shuffle seeds"},
+    {"id": "B2", "severity": "blocking", "location": "driver:550-555", "issue": "formal reload omitted abstention and retained the original Python object"},
+    {"id": "B3", "severity": "blocking", "location": "driver:542-562", "issue": "reload/zero checks occurred after final evaluation and zero did not affect verdict"},
+    {"id": "B4", "severity": "blocking", "location": "driver:500-503", "issue": "seed-stability and abstention failures were misclassified as calibration failures"},
+    {"id": "B5", "severity": "blocking", "location": "driver:607-617;0833:149", "issue": "dual-run adjudication and independent recomputation were absent"},
+    {"id": "N1", "severity": "nonblocking", "location": "test:114-118", "issue": "digest change was vacuously satisfied by normalization-only changes"},
+    {"id": "N2", "severity": "nonblocking", "location": "test:16-49", "issue": "invalid-row invariance lacked a mutation witness"},
+    {"id": "N3", "severity": "nonblocking", "location": "driver:580", "issue": "actual permutation seed list was not persisted"}
+  ],
+  "additional_recovery_finding": {
+    "id": "R1",
+    "severity": "blocking-fixed-before-this-review-completed",
+    "issue": "finite differences exposed max/min pooling backpropagation broadcasting across the wrong dimensions",
+    "evidence": "logs/automation/m8_c1_raw_sequence_gradient_red_green.log"
+  },
+  "correction_document": "docs/0835_更正预注册_C1原始记录序列编码器门序与信息边界_2026-12-04.md"
+}

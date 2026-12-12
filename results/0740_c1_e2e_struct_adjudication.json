@@ -1,0 +1,24 @@
+{
+ "schema": "causal-rsi-0740-c1-e2e-struct-adjudication-v1",
+ "recomputed": {
+  "agg": {
+   "train": {
+    "B0": 1.0226194189402766,
+    "B8": 0.0007209271611846505
+   },
+   "heldout": {
+    "B0": 1.0034069094348719,
+    "B8": 0.02692239205649034
+   }
+  },
+  "verdict": "C1_E2E_STRUCTURE_HOLDOUT_WITH_INTERVENTION_SCOPED"
+ },
+ "witnesses": {
+  "byte_identical_run1_run2": true,
+  "agg_recompute_match": true,
+  "verdict_match": true,
+  "heldout_B8_reached(<0.10)": true,
+  "collapse_confirmed_B0>0.8": true
+ },
+ "all_true": true
+}

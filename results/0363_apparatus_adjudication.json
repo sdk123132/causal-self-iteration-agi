@@ -1,0 +1,88 @@
+{
+  "checks": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true,
+    "G6": true,
+    "G7": true,
+    "G8": true,
+    "G9": true
+  },
+  "costs": {
+    "F1_quadratic_multiplicative": {
+      "NEW": {
+        "apply_count": 1,
+        "predict_calls": 48,
+        "validation_count": 3
+      },
+      "OLD": {
+        "apply_count": 1,
+        "predict_calls": 48,
+        "validation_count": 3
+      }
+    },
+    "F2_quadratic_additive": {
+      "NEW": {
+        "apply_count": 1,
+        "predict_calls": 48,
+        "validation_count": 3
+      },
+      "OLD": {
+        "apply_count": 1,
+        "predict_calls": 48,
+        "validation_count": 3
+      }
+    },
+    "F3_affine_additive": {
+      "NEW": {
+        "apply_count": 1,
+        "predict_calls": 48,
+        "validation_count": 3
+      },
+      "OLD": {
+        "apply_count": 1,
+        "predict_calls": 48,
+        "validation_count": 3
+      }
+    }
+  },
+  "deltas_OLD_minus_NEW": {
+    "F1_quadratic_multiplicative": -48,
+    "F2_quadratic_additive": -16,
+    "F3_affine_additive": 24.0
+  },
+  "independent_deltas_OLD_minus_NEW": {
+    "F1_quadratic_multiplicative": -48,
+    "F2_quadratic_additive": -16,
+    "F3_affine_additive": 24
+  },
+  "independent_process_bytes_equal": true,
+  "preregistration": "docs/0363",
+  "preregistration_sha256": "4c2b18e26521e6da5e84b1849dd75328fc5c9737b406f53ff7fe96311c37f6dd",
+  "probe_sha256": "82d2166f29c518d60f00c3fda1d602d1caa68867d8fabf9f2179c972e507d421",
+  "run1_bytes": 558445,
+  "run1_sha256": "cdb902e299c8c5171e74e7e20bbd1b017776751f97b31301f2d5c0aac3c685ad",
+  "run2_bytes": 558445,
+  "run2_sha256": "cdb902e299c8c5171e74e7e20bbd1b017776751f97b31301f2d5c0aac3c685ad",
+  "scope": "双独立进程同形复现只证确定性；三族负向/混合结果不构成L4或有效RSI",
+  "scope_decision": "MODIFIER_GAIN_NEGATIVE_OR_MIXED",
+  "scores": {
+    "F1_quadratic_multiplicative": {
+      "NEW": 48,
+      "OLD": 0
+    },
+    "F2_quadratic_additive": {
+      "NEW": 16,
+      "OLD": 0
+    },
+    "F3_affine_additive": {
+      "NEW": 0,
+      "OLD": 24.0
+    }
+  },
+  "total_delta_OLD_minus_NEW": -40.0,
+  "unit": "M7-4h",
+  "verdict": "MODIFIER_GAIN_NEGATIVE_OR_MIXED"
+}

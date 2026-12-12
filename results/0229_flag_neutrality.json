@@ -1,0 +1,58 @@
+{
+ "caliber": "flag-neutrality differential probe; no source change",
+ "rows": [
+  {
+   "bytes_identical": true,
+   "delta": 1,
+   "seed": 257,
+   "status_off": "no_valid_candidate",
+   "status_on": "no_valid_candidate"
+  },
+  {
+   "bytes_identical": true,
+   "delta": 2,
+   "seed": 257,
+   "status_off": "no_valid_candidate",
+   "status_on": "no_valid_candidate"
+  },
+  {
+   "bytes_identical": true,
+   "delta": 3,
+   "seed": 257,
+   "status_off": "no_valid_candidate",
+   "status_on": "no_valid_candidate"
+  },
+  {
+   "bytes_identical": true,
+   "delta": 1,
+   "seed": 263,
+   "status_off": "no_valid_candidate",
+   "status_on": "no_valid_candidate"
+  },
+  {
+   "bytes_identical": true,
+   "delta": 2,
+   "seed": 263,
+   "status_off": "no_valid_candidate",
+   "status_on": "no_valid_candidate"
+  },
+  {
+   "bytes_identical": true,
+   "delta": 3,
+   "seed": 263,
+   "status_off": "no_valid_candidate",
+   "status_on": "no_valid_candidate"
+  }
+ ],
+ "summary": {
+  "byte_identical": 6,
+  "flag_restored": true,
+  "status_pairs": [
+   [
+    "no_valid_candidate",
+    "no_valid_candidate"
+   ]
+  ],
+  "tasks": 6
+ }
+}

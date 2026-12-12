@@ -1,0 +1,8 @@
+{
+  "schema": "sidequest-evdepth-verify-v1",
+  "note": "独立重算（不 import evidence_depth_probe）；20 格 level + state_hash。",
+  "result_file": "sidequest/results/evidence_depth_s100_run1.json",
+  "fields_checked": 36,
+  "mismatch_count": 0,
+  "mismatches": []
+}

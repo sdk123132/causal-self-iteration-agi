@@ -1,0 +1,125 @@
+{
+  "schema": "causal-rsi-0600-many-param-redesign-v1",
+  "unit": "M7-5a.G5A-SCOPED-TO-FORMAL-07",
+  "doc": "0600",
+  "eval_set": "O1_six_base_plus_MANY_two_fi0pos",
+  "n_eval": 8,
+  "candidates": [
+    "q",
+    "a",
+    "S",
+    "Q4",
+    "Q5"
+  ],
+  "many_witness": {
+    "MANY-1": {
+      "pt3": [
+        "Q5"
+      ],
+      "pt4": [],
+      "pt5": [],
+      "sse_label3": "79207780",
+      "sse_label4": "72058660",
+      "sse_label5": "53778064",
+      "fi0": "1/3124"
+    },
+    "MANY-2": {
+      "pt3": [
+        "Q5"
+      ],
+      "pt4": [],
+      "pt5": [],
+      "sse_label3": "316831120",
+      "sse_label4": "288234640",
+      "sse_label5": "215112256",
+      "fi0": "2/6249"
+    }
+  },
+  "g0_frozen_sse": "65244225245462/529",
+  "g0_reopt_sse": "4297191994631/529",
+  "g1_sse": "3574827332962/529",
+  "g2_sse": "3242996212962/529",
+  "g3_sse": "2962134352994/529",
+  "g2_tree": "{\"feature\": 1, \"left\": {\"feature\": 1, \"left\": {\"leaf\": 3}, \"right\": {\"leaf\": 4}, \"threshold\": \"-9466941/4136054902\"}, \"right\": {\"leaf\": 5}, \"threshold\": \"-64687716/29948116667\"}",
+  "g3_tree": "{\"feature\": 1, \"left\": {\"feature\": 1, \"left\": {\"leaf\": 3}, \"right\": {\"leaf\": 4}, \"threshold\": \"-9466941/4136054902\"}, \"right\": {\"feature\": 0, \"left\": {\"leaf\": 4}, \"right\": {\"leaf\": 5}, \"threshold\": \"-281751125/3593775725046\"}, \"threshold\": \"-64687716/29948116667\"}",
+  "g2_leaf_members": {
+    "('L', 'L')": [
+      "O-P3-24",
+      "O-P3-30",
+      "MANY-1",
+      "MANY-2"
+    ],
+    "('R',)": [
+      "O-P4-23",
+      "O-P5-80",
+      "O-P5-90"
+    ],
+    "('L', 'R')": [
+      "O-P4-25"
+    ]
+  },
+  "g3_leaf_members": {
+    "('L', 'L')": [
+      "O-P3-24",
+      "O-P3-30",
+      "MANY-1",
+      "MANY-2"
+    ],
+    "('R', 'L')": [
+      "O-P4-23"
+    ],
+    "('L', 'R')": [
+      "O-P4-25"
+    ],
+    "('R', 'R')": [
+      "O-P5-80",
+      "O-P5-90"
+    ]
+  },
+  "equal_budget_sse": "4297191994631/529",
+  "final_hits": 6,
+  "picks": {
+    "O-P3-24": 3,
+    "O-P3-30": 3,
+    "O-P4-23": 4,
+    "O-P4-25": 4,
+    "O-P5-80": 5,
+    "O-P5-90": 5,
+    "MANY-1": 3,
+    "MANY-2": 3
+  },
+  "split_history": [
+    {
+      "fi": 1,
+      "thr": "-64687716/29948116667",
+      "Lm": 3,
+      "Rm": 5,
+      "gain": "1365528661",
+      "path": []
+    },
+    {
+      "fi": 1,
+      "thr": "-9466941/4136054902",
+      "Lm": 3,
+      "Rm": 4,
+      "gain": "627280000",
+      "path": [
+        "L"
+      ]
+    },
+    {
+      "fi": 0,
+      "thr": "-281751125/3593775725046",
+      "Lm": 4,
+      "Rm": 5,
+      "gain": "530929792",
+      "path": [
+        "R"
+      ]
+    }
+  ],
+  "env_calls": 104,
+  "modify_calls": 48,
+  "replay_calls": 48,
+  "byte_identical": true
+}

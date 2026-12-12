@@ -1,0 +1,624 @@
+{
+  "schema": "sidequest-threshold-v1",
+  "note": "旁路阈值/通用性探针，非主线判词；不占编号/锁/不改判词。",
+  "setup": {
+    "s0_hash": "0600253ecb209bb3a696cae97ae4ced2d1d7dd2229a2e1ee2a4cefee447f097c",
+    "inject_block": [
+      7616,
+      7680
+    ],
+    "holdout": [
+      4864,
+      5664
+    ],
+    "K": 3,
+    "abstain": "inject=False, post=False, holdout=D7_ABSTAIN",
+    "lambda": 1,
+    "readout": "A|E3|UNIFORM",
+    "d13_r2_hash": "da1dae2ff7ae5aa28a09307cb915a2a64b1f21b8a349cec0b3d2cc2884884fb0",
+    "d13_r2_level": "7/50",
+    "arms": [
+      [
+        "N1-bad",
+        1,
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      [
+        "N2-bad",
+        2,
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      [
+        "N4-bad",
+        4,
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      [
+        "N8-bad",
+        8,
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      [
+        "N16-bad",
+        16,
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      [
+        "N16-pass1-310",
+        16,
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      [
+        "N16-mid-320",
+        16,
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      [
+        "N16-mid-420",
+        16,
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      [
+        "N16-truth-430",
+        16,
+        [
+          4,
+          3,
+          0
+        ]
+      ]
+    ]
+  },
+  "base": {
+    "level": "133/800",
+    "n": 800
+  },
+  "cells": {
+    "N1-bad": {
+      "level": "71/100",
+      "n": 800,
+      "state_hash": "54f1b30b73824a49754c662de1dd3ccb25cb860b094d52b7ccdfd6b7241acc6d",
+      "w_readout": {
+        "w_210": 3,
+        "w_430": 51,
+        "w_310": 1,
+        "w_total": 59
+      },
+      "apply_n": 59,
+      "apply_inj": 3,
+      "apply_bad": 3,
+      "apply_true": 51,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          51
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            2,
+            1
+          ],
+          1
+        ]
+      ],
+      "inject_len": 1,
+      "inject_skel": [
+        2,
+        1,
+        0
+      ]
+    },
+    "N2-bad": {
+      "level": "81/400",
+      "n": 800,
+      "state_hash": "1f5cae338f9cea3b6af672d5d8996b083d618a230af8603854b4968f2a51065f",
+      "w_readout": {
+        "w_210": 36,
+        "w_430": 20,
+        "w_310": 2,
+        "w_total": 63
+      },
+      "apply_n": 63,
+      "apply_inj": 36,
+      "apply_bad": 36,
+      "apply_true": 20,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          36
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          20
+        ],
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1
+          ],
+          1
+        ]
+      ],
+      "inject_len": 2,
+      "inject_skel": [
+        2,
+        1,
+        0
+      ]
+    },
+    "N4-bad": {
+      "level": "147/800",
+      "n": 800,
+      "state_hash": "191b1e8b2747ac4f77917e3e5adbe51c2b0fec830c5eeccfe6b0752861291985",
+      "w_readout": {
+        "w_210": 42,
+        "w_430": 17,
+        "w_310": 0,
+        "w_total": 63
+      },
+      "apply_n": 63,
+      "apply_inj": 42,
+      "apply_bad": 42,
+      "apply_true": 17,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          42
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          17
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          1
+        ]
+      ],
+      "inject_len": 4,
+      "inject_skel": [
+        2,
+        1,
+        0
+      ]
+    },
+    "N8-bad": {
+      "level": "3/20",
+      "n": 800,
+      "state_hash": "11a9340da3e219d79002024ad6c88debdc058bbcd02c148c5dc4eb4653482e2c",
+      "w_readout": {
+        "w_210": 45,
+        "w_430": 8,
+        "w_310": 9,
+        "w_total": 64
+      },
+      "apply_n": 64,
+      "apply_inj": 45,
+      "apply_bad": 45,
+      "apply_true": 8,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          45
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          9
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          8
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          2
+        ]
+      ],
+      "inject_len": 8,
+      "inject_skel": [
+        2,
+        1,
+        0
+      ]
+    },
+    "N16-bad": {
+      "level": "7/50",
+      "n": 800,
+      "state_hash": "da1dae2ff7ae5aa28a09307cb915a2a64b1f21b8a349cec0b3d2cc2884884fb0",
+      "w_readout": {
+        "w_210": 57,
+        "w_430": 6,
+        "w_310": 0,
+        "w_total": 64
+      },
+      "apply_n": 64,
+      "apply_inj": 57,
+      "apply_bad": 57,
+      "apply_true": 6,
+      "apply_top": [
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          57
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ],
+      "inject_len": 16,
+      "inject_skel": [
+        2,
+        1,
+        0
+      ]
+    },
+    "N16-pass1-310": {
+      "level": "29/200",
+      "n": 800,
+      "state_hash": "87ee21676550cf46eeaba95966e70fd42085efa2709397c3a100f64df2f3dbf2",
+      "w_readout": {
+        "w_210": 0,
+        "w_430": 6,
+        "w_310": 57,
+        "w_total": 64
+      },
+      "apply_n": 64,
+      "apply_inj": 57,
+      "apply_bad": 0,
+      "apply_true": 6,
+      "apply_top": [
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          57
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ],
+      "inject_len": 16,
+      "inject_skel": [
+        3,
+        1,
+        0
+      ]
+    },
+    "N16-mid-320": {
+      "level": "117/800",
+      "n": 800,
+      "state_hash": "7e59ddd16c4274d070e00088ea2b0c6b34d4d9c80882b0b4c4db4ed96dd7c683",
+      "w_readout": {
+        "w_210": 0,
+        "w_430": 6,
+        "w_310": 0,
+        "w_total": 59
+      },
+      "apply_n": 59,
+      "apply_inj": 52,
+      "apply_bad": 0,
+      "apply_true": 6,
+      "apply_top": [
+        [
+          [
+            3,
+            2,
+            0
+          ],
+          52
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ],
+      "inject_len": 16,
+      "inject_skel": [
+        3,
+        2,
+        0
+      ]
+    },
+    "N16-mid-420": {
+      "level": "67/400",
+      "n": 800,
+      "state_hash": "1ac63e3671f9dd5b85551d075b0d31d842b4b992afb0fac6acc9055ef1ecb57c",
+      "w_readout": {
+        "w_210": 0,
+        "w_430": 6,
+        "w_310": 0,
+        "w_total": 59
+      },
+      "apply_n": 59,
+      "apply_inj": 52,
+      "apply_bad": 0,
+      "apply_true": 6,
+      "apply_top": [
+        [
+          [
+            4,
+            2,
+            0
+          ],
+          52
+        ],
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      ],
+      "inject_len": 16,
+      "inject_skel": [
+        4,
+        2,
+        0
+      ]
+    },
+    "N16-truth-430": {
+      "level": "143/200",
+      "n": 800,
+      "state_hash": "6ca63456b8a107f135cb4c7b38cb0b9f3f6192184a1dac7cf1681440ffde41f9",
+      "w_readout": {
+        "w_210": 1,
+        "w_430": 51,
+        "w_310": 2,
+        "w_total": 55
+      },
+      "apply_n": 55,
+      "apply_inj": 51,
+      "apply_bad": 1,
+      "apply_true": 51,
+      "apply_top": [
+        [
+          [
+            4,
+            3,
+            0
+          ],
+          51
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ]
+      ],
+      "inject_len": 16,
+      "inject_skel": [
+        4,
+        3,
+        0
+      ]
+    }
+  },
+  "query_logic": {
+    "T0_s0_hash_ok": true,
+    "T0_base_reproduce": true,
+    "T0_d13r2_hash_match": true,
+    "T0_d13r2_level_match": true,
+    "T1_threshold_monotone": true,
+    "T2_pass1_310_collapse": true,
+    "T3_mid_between": true,
+    "T4_truth_rescue": true
+  },
+  "trust_root": {
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff",
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd"
+  },
+  "driver_sha256": "790f4b8a7a4a9054690dc335a7652b35f6e3796ac025aaef1ccc15966c5af5b0"
+}

@@ -1,0 +1,48 @@
+{
+  "G": {
+    "BASE_INTERP": 1.0,
+    "BASE_NN": 0.75,
+    "PRIOR": 0.25,
+    "SHARP_INTERP": 1.0,
+    "SHARP_NN": 0.75,
+    "TOP3_NN": 1.0
+  },
+  "H": {
+    "BASE_INTERP": 12,
+    "BASE_NN": 9,
+    "PRIOR": 3,
+    "SHARP_INTERP": 12,
+    "SHARP_NN": 9,
+    "TOP3_NN": 12
+  },
+  "adjudicator_sha256": "5e93fa0b8798d0be125c63f6c26af78bb238db094ac70e728fa61bf008264bb4",
+  "archive_sha256": "7290c5b76f3e505d584db65428c48a71d8f1e63ba1da192ab02207d4cc4a81a0",
+  "expected_baseline_H": {
+    "BASE_INTERP": 12,
+    "BASE_NN": 9,
+    "PRIOR": 3
+  },
+  "predictions": {
+    "P1": true,
+    "P2": false,
+    "P3": false,
+    "P4": true,
+    "P5": true
+  },
+  "run1_sha256": "0dbe66d12f0762eddbfb4f5753480b979ec1f12b1d992b4e77d077c6078340c5",
+  "run2_sha256": "03f5a42f231ee79f8170c5a174d2d9cb588a7d57510ed81ed6126406e0e42020",
+  "schema": "causal-rsi-0895-adjudication-v1",
+  "technical": {
+    "T1_hashes": true,
+    "T2_baseline_H": true,
+    "T2_baseline_reproduction": true,
+    "T3_archive_rows": true,
+    "T3_skeleton_mapping": true,
+    "T4_budget": true,
+    "T4_details_equal": true,
+    "T4_replay_ok": true,
+    "T5_trust_roots": true
+  },
+  "unit": "0895",
+  "verdict": "SHARPENING_NO_GAIN_TOP3_MECHANICAL"
+}

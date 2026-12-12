@@ -1,0 +1,485 @@
+{
+ "absent_before_implementation": [
+  "logs/automation/m7_4i_93_trusted_execution_gate.py",
+  "logs/automation/test_m7_4i_93_trusted_execution_gate.py",
+  "results/0474_adaptive_unversioned_review.json",
+  "results/0474_adaptive_unversioned_preflight_execution.json",
+  "results/0474_adaptive_unversioned_run1.json",
+  "results/0474_adaptive_unversioned_run2.json",
+  "results/0474_adaptive_unversioned_adjudication.json",
+  "results/0477_adaptive_terminal_review.json",
+  "results/0477_adaptive_trusted_gate_dry_run.json",
+  "results/0477_adaptive_trusted_gate_implementation_manifest.json"
+ ],
+ "anchor_files": [
+  {
+   "bytes": 21369,
+   "path": "docs/0454_预注册_自适应委员会正式双跑与裁决协议_2026-11-29.md",
+   "sha256": "249c3f3bb6f6957173ebcd0386ea99ffe26416725db9b25ad9029b26c215e45a"
+  },
+  {
+   "bytes": 24002,
+   "path": "docs/0474_更正预注册_无版本清单绑定与顺序封存协议_2026-11-29.md",
+   "sha256": "3134e9a01044c252da4acbbaeb0bf96c532765e4f6c35c68661c0998696d01c7"
+  },
+  {
+   "bytes": 5956,
+   "path": "docs/0475_结果_无版本清单绑定与顺序封存更正静态链_2026-11-29.md",
+   "sha256": "799b99efc5e807ac076e8846d58eaa427b380e3d97ffcd8e012e5af5116634ec"
+  },
+  {
+   "bytes": 9985,
+   "path": "results/0454_adaptive_preregistration_manifest.json",
+   "sha256": "637a74639bdd3425cc051581b593b95be12273a1b7928aa235fe123e3ce76451"
+  },
+  {
+   "bytes": 4207,
+   "path": "docs/0448_更正预注册_0446四族评分算术漂移_2026-11-28.md",
+   "sha256": "32d364ffc1a083d61f6b435908b570a89d6c3cc8f7d456ff2c3b46cdf6680bea"
+  },
+  {
+   "bytes": 5502,
+   "path": "results/0448_expected_score_ledger.json",
+   "sha256": "557d3925c49f832c3d2d746ad49f4c76cf359ba81fb0458aefdef8fa75b5a1d3"
+  },
+  {
+   "bytes": 16128,
+   "path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+   "sha256": "8a3321bf87e91885a3e1f493c395f5bbe719cf4197f62eee0b7bd2319176a873"
+  },
+  {
+   "bytes": 395149,
+   "path": "results/0474_adaptive_unversioned_preregistration_manifest.json",
+   "sha256": "b3d76619ed6a4986710ddf74d0ab044bb8d5cbe53b4c51a7dad068773d57e995"
+  },
+  {
+   "bytes": 72130,
+   "path": "logs/automation/m7_4i_91_unversioned_adaptive_committee.py",
+   "sha256": "b58c71e34e541809d7b5abe5879c6c8bf2b14887a0798574b39096fda9021fd0"
+  },
+  {
+   "bytes": 34369,
+   "path": "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py",
+   "sha256": "0d317b55f1201d3f0797ef7576a0b75a7fd2b0ff4806850ebf29d6a53e9bae29"
+  },
+  {
+   "bytes": 925,
+   "path": "logs/automation/m7_4i_91_unversioned_red_missing.log",
+   "sha256": "39ada77411966bde85107d3494b0e2dca82fb80957db704b0053886c76757adf"
+  },
+  {
+   "bytes": 102,
+   "path": "logs/automation/m7_4i_91_unversioned_preseal_green.log",
+   "sha256": "8840815845102ca75a490bc83c2f162ffd92911ac6f5601e08fe5967bc87904e"
+  },
+  {
+   "bytes": 5110,
+   "path": "results/0474_adaptive_unversioned_contract_seal.json",
+   "sha256": "c468b04dc54b0a6a4e7789980d7b90b5295109dd89da71360ad77b92e18d63f2"
+  },
+  {
+   "bytes": 7771,
+   "path": "results/0474_adaptive_unversioned_implementation_manifest.json",
+   "sha256": "565449c5b71fa5a95cfcc635d0cf4e579512a74fe6303ebd6b52519efddaacef"
+  },
+  {
+   "bytes": 10979,
+   "path": "results/0474_adaptive_unversioned_preflight_static.json",
+   "sha256": "93ce811b2d8fb17ff807424444f93d0ba0560211d0bcf596caf12fe4f2ccdada"
+  },
+  {
+   "bytes": 102,
+   "path": "logs/automation/m7_4i_91_unversioned_green_final.log",
+   "sha256": "d962a9b61d458d1e0b7f956a465685a32cf79aba1d01f8399ed4b1d9755b7acc"
+  },
+  {
+   "bytes": 0,
+   "path": "logs/automation/m7_4i_91_unversioned_compile.log",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "bytes": 1127,
+   "path": "results/0474_adaptive_unversioned_static_review.json",
+   "sha256": "b731ad189cfd9f8e0762a7e20d5a6db2cd7b5e04fdc0db0cf442118d9eae7009"
+  }
+ ],
+ "artifact_templates": {
+  "execution_preflight": "results/0474_adaptive_unversioned_preflight_execution.json",
+  "ledger": "results/0474_adaptive_unversioned_run{1,2}_{N1..N4}_{m2,m3}_ledger.json",
+  "negative_terminal_review": "results/0477_adaptive_terminal_review.json",
+  "positive_post_review": "results/0476_adaptive_formal_post_review.json",
+  "replay_ledger": "results/0474_adaptive_unversioned_run{1,2}_{N1..N4}_{m2,m3}_replay_ledger.json",
+  "replay_trace": "results/0474_adaptive_unversioned_run{1,2}_{N1..N4}_{m2,m3}_replay_trace.json",
+  "run": "results/0474_adaptive_unversioned_run{1,2}.json",
+  "trace": "results/0474_adaptive_unversioned_run{1,2}_{N1..N4}_{m2,m3}_trace.json"
+ },
+ "blocked_v1_review": {
+  "bytes": 1656,
+  "path": "results/0477_adaptive_trusted_gate_preregistration_review_v1.json",
+  "sha256": "70c78dee45bb712ecf8d5bc367f68fad7f2dcf319dcaafdf6bcad614034d8e70"
+ },
+ "blocking_0476_review": {
+  "bytes": 7378,
+  "path": "results/0476_adaptive_formal_execution_preregistration_review.json",
+  "sha256": "a1289021e6e9fb7b980904ea708fe2cd40a4e920b0896f2281a867b367487eae"
+ },
+ "budget": {
+  "actual_costs_from_recomputed_ledger": true,
+  "additional_physical_memory_limit_gib": 10,
+  "environment_calls_main_per_process_expected": 20,
+  "environment_calls_per_arm_stage_limit": 5,
+  "environment_calls_per_process_expected": 40,
+  "environment_calls_replay_per_process_expected": 20,
+  "environment_calls_two_processes_expected": 80,
+  "environment_calls_two_processes_hard_limit": 160,
+  "m2_expected_calls_per_arm": 2,
+  "m3_expected_calls_per_arm": 3,
+  "quality_and_efficiency_reported_separately": true,
+  "replay_per_process": 8,
+  "replay_two_processes_expected": 16,
+  "self_modify_once_per_process": 8,
+  "self_modify_once_two_processes_expected": 16,
+  "single_process_cpu_serial": true
+ },
+ "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "doc": {
+  "bytes": 20034,
+  "path": "docs/0477_更正预注册_外置受信执行门与终态后复审协议_2026-11-29.md",
+  "sha256": "ca3b000bb1f14df41efc8c5a66872cb41e883b9dd34a6f0cd811cb892519843a"
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "execution_sequence": [
+  {
+   "action": "implement gate/contracts/red-green/mutations/read-only dry-run/static review",
+   "dynamic_allowed": false,
+   "fail_verdict": "TRUSTED_GATE_STATIC_BLOCKED",
+   "pass_verdict": "TRUSTED_GATE_STATIC_PASS",
+   "unit": "0479"
+  },
+  {
+   "action": "formal review then gated pre_run1 check",
+   "dynamic_allowed": false,
+   "fail_verdict": "FORMAL_EXECUTION_BLOCKED",
+   "pass_verdict": "FORMAL_PRE_RUN_GATE_PASS",
+   "unit": "0480"
+  },
+  {
+   "action": "gated run1; positive run1 only then run2/adjudicate; post-review actual artifact set",
+   "dynamic_allowed": true,
+   "unit": "0481"
+  }
+ ],
+ "formal_outputs_allowed": false,
+ "formal_review_gate": {
+  "exact_fields": [
+   {
+    "name": "schema",
+    "type": "str",
+    "value": "causal-rsi-0474-unversioned-review-v1"
+   },
+   {
+    "name": "prereg_doc_sha256",
+    "type": "str",
+    "value": "249c3f3bb6f6957173ebcd0386ea99ffe26416725db9b25ad9029b26c215e45a"
+   },
+   {
+    "name": "prereg_manifest_sha256",
+    "type": "str",
+    "value": "b3d76619ed6a4986710ddf74d0ab044bb8d5cbe53b4c51a7dad068773d57e995"
+   },
+   {
+    "name": "driver_sha256",
+    "type": "str",
+    "value": "b58c71e34e541809d7b5abe5879c6c8bf2b14887a0798574b39096fda9021fd0"
+   },
+   {
+    "name": "contract_sha256",
+    "type": "str",
+    "value": "0d317b55f1201d3f0797ef7576a0b75a7fd2b0ff4806850ebf29d6a53e9bae29"
+   },
+   {
+    "name": "static_preflight_sha256",
+    "type": "str",
+    "value": "93ce811b2d8fb17ff807424444f93d0ba0560211d0bcf596caf12fe4f2ccdada"
+   },
+   {
+    "name": "blocking",
+    "type": "int",
+    "value": 0
+   },
+   {
+    "name": "non_blocking",
+    "type": "int",
+    "value": 0
+   },
+   {
+    "name": "reviewers",
+    "type": "int",
+    "value": 2
+   },
+   {
+    "name": "approved",
+    "type": "bool",
+    "value": true
+   },
+   {
+    "name": "execution_prereg_doc_sha256",
+    "type": "str",
+    "value": "fca4324c26dde9495dca2f77ce2e581c6f68e5647038a2bb7b18d045cfcc6ed4"
+   },
+   {
+    "name": "execution_prereg_manifest_sha256",
+    "type": "str",
+    "value": "18869f364c56a45dc3539ef1c1a9ebc238c99afcd9f4a6f6c1d4ad4612eaa525"
+   },
+   {
+    "name": "correction_prereg_doc_sha256",
+    "type": "str",
+    "value": "ca3b000bb1f14df41efc8c5a66872cb41e883b9dd34a6f0cd811cb892519843a"
+   },
+   {
+    "name": "correction_prereg_manifest_sha256",
+    "type": "str",
+    "value": "<EMBEDDED_MANIFEST_SHA256_IN_GATE>"
+   },
+   {
+    "name": "correction_prereg_review_sha256",
+    "type": "str",
+    "value": "<FINAL_REVIEW_SHA256_IN_0479_IMPLEMENTATION_MANIFEST>"
+   },
+   {
+    "name": "static_review_sha256",
+    "type": "str",
+    "value": "b731ad189cfd9f8e0762a7e20d5a6db2cd7b5e04fdc0db0cf442118d9eae7009"
+   },
+   {
+    "name": "implementation_manifest_sha256",
+    "type": "str",
+    "value": "565449c5b71fa5a95cfcc635d0cf4e579512a74fe6303ebd6b52519efddaacef"
+   },
+   {
+    "name": "contract_seal_sha256",
+    "type": "str",
+    "value": "c468b04dc54b0a6a4e7789980d7b90b5295109dd89da71360ad77b92e18d63f2"
+   },
+   {
+    "name": "gate_implementation_manifest_sha256",
+    "type": "str",
+    "value": "<FORMAL_REVIEW_BINDS_0479_IMPLEMENTATION_MANIFEST>"
+   },
+   {
+    "name": "gate_sha256",
+    "type": "str",
+    "value": "<FROM_0479_IMPLEMENTATION_MANIFEST_GATE_SHA256>"
+   },
+   {
+    "name": "gate_contract_sha256",
+    "type": "str",
+    "value": "<FROM_0479_IMPLEMENTATION_MANIFEST_CONTRACT_SHA256>"
+   },
+   {
+    "name": "gate_static_review_sha256",
+    "type": "str",
+    "value": "<FROM_0479_IMPLEMENTATION_MANIFEST_STATIC_REVIEW_SHA256>"
+   },
+   {
+    "name": "reviewer_axes",
+    "type": "list",
+    "value": [
+     "implementation",
+     "specification"
+    ]
+   },
+   {
+    "name": "dynamic_formal_calls",
+    "type": "int",
+    "value": 0
+   },
+   {
+    "name": "self_modify_once_calls",
+    "type": "int",
+    "value": 0
+   },
+   {
+    "name": "environment_calls",
+    "type": "int",
+    "value": 0
+   },
+   {
+    "name": "formal_runs",
+    "type": "int",
+    "value": 0
+   },
+   {
+    "name": "g5_started",
+    "type": "bool",
+    "value": false
+   }
+  ],
+  "extra_fields_forbidden": true,
+  "field_count": 24,
+  "hash_placeholder_resolution": {
+   "correction_prereg_manifest_sha256": "gate embedded SHA of this manifest",
+   "correction_prereg_review_sha256": "0479 implementation manifest prereg_review.sha256 computed after approved review",
+   "gate_contract_sha256": "0479 implementation manifest contract.sha256",
+   "gate_implementation_manifest_sha256": "formal review trust-root field; gate verifies this manifest before self checks",
+   "gate_sha256": "0479 implementation manifest gate.sha256",
+   "gate_static_review_sha256": "0479 implementation manifest static_review.sha256"
+  },
+  "nan_infinity_rejected": true,
+  "path": "results/0474_adaptive_unversioned_review.json",
+  "schema": "causal-rsi-0474-unversioned-review-v1",
+  "strict_json_duplicate_keys_rejected": true
+ },
+ "formal_runs": 0,
+ "g5_started": false,
+ "hard_boundaries": {
+  "driver_contract_modifications_allowed": false,
+  "fixture_candidate_budget_score_evaluator_adoption_trust_root_modifications_allowed": false,
+  "git_add_commit_push_allowed": false,
+  "install_dependencies_allowed": false,
+  "lift_0400_experience_route_stop_allowed": false,
+  "network_or_external_model_allowed": false,
+  "rejudge_0451_allowed": false,
+  "rescue_0438_0444_allowed": false,
+  "round_guard_mutation_allowed": false,
+  "src_tests_modifications_allowed": false
+ },
+ "implementation_plan": {
+  "contract_path": "logs/automation/test_m7_4i_93_trusted_execution_gate.py",
+  "direct_sealed_cli_forbidden_by_protocol_not_os_security_boundary": true,
+  "dry_run_lock_check": "read round.lock token and timestamp only; no status --token or temp file",
+  "dry_run_python_flag": "-B",
+  "dry_run_requires_formal_review": false,
+  "dry_run_witness_path": "results/0477_adaptive_trusted_gate_dry_run.json",
+  "dry_run_writes_project_files": false,
+  "dynamic_entrypoint": "gate CLI only; direct sealed driver CLI forbidden",
+  "formal_review_is_trust_root_for_0479_artifacts": true,
+  "gate_path": "logs/automation/m7_4i_93_trusted_execution_gate.py",
+  "gate_self_hash_recorded_in_0479_implementation_manifest": true,
+  "manifest_hash_embedded_in_gate": true,
+  "new_modules_only": true,
+  "read_only_excluded_paths": [
+   ".git/",
+   "logs/automation/round.lock",
+   "logs/automation/round.guard"
+  ],
+  "required_contracts": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "G5",
+   "G6",
+   "G7",
+   "G8",
+   "G9",
+   "G10"
+  ],
+  "sealed_driver_modified": false,
+  "windows_read_only_shared_handles_required": true
+ },
+ "negative_terminal_protocol": {
+  "adjudication_started": false,
+  "post_review_schema": "causal-rsi-0477-terminal-review-v1",
+  "requires_two_independent_reviewers": true,
+  "requires_zero_blocking_nonblocking": true,
+  "run1_file_count": 32,
+  "run1_verify_run_required": true,
+  "run2_started": false,
+  "terminal_kind": "NEGATIVE_OR_MIXED_RUN1",
+  "verdict": "ADAPTIVE_SCAN_NEGATIVE_OR_MIXED"
+ },
+ "next_unit": "0479实现外置受信门与只读dry-run；不签发正式review、不创建执行preflight、不启动正式G5",
+ "pipeline_shift": 70,
+ "prereg_review": {
+  "blocked_verdict": "PREREG_REVIEW_BLOCKED",
+  "pass_verdict": "PREREG_REVIEW_PASS",
+  "path": "results/0477_adaptive_trusted_gate_preregistration_review.json",
+  "required_approved": true,
+  "required_blocking": 0,
+  "required_non_blocking": 0,
+  "reviewer_axes": [
+   "implementation",
+   "specification"
+  ],
+  "reviewers": 2,
+  "schema": "causal-rsi-0477-trusted-gate-preregistration-review-v1",
+  "sha256_frozen_later_in": "0479 implementation manifest prereg_review.sha256"
+ },
+ "preserved_v1_doc": {
+  "bytes": 17592,
+  "path": "docs/0477_更正预注册_外置受信执行门与终态后复审协议_2026-11-29_v1.md",
+  "sha256": "bb698a83302d683ba58a99d3ab37533fa594dd5f3407c9f6a358f120680c6826"
+ },
+ "replay_accounting": {
+  "external_self_modify_once_per_process": 8,
+  "internal_forward_source": "src/causal_rsi/modify/replay.py:221",
+  "internal_replay_forward_self_modify_once_per_process": 8,
+  "total_call_entries_per_process": 16
+ },
+ "resource_gate": {
+  "additional_physical_memory_hard_limit_gib": 10,
+  "available_physical_memory_floor_gib": 10,
+  "before_after_witness_required": true,
+  "jobs_running_must_be_empty": true,
+  "single_process_cpu_serial": true
+ },
+ "same_start": {
+  "m2_actual_calls": 2,
+  "m3_actual_calls": 3,
+  "only_difference": "M2 no adaptive query; M3 at most one adaptive query",
+  "quality_and_efficiency_separate": true,
+  "shared": [
+   "initial_artifact",
+   "evidence",
+   "probes",
+   "four_candidate_source",
+   "evaluator",
+   "adoption_policy",
+   "budget_upper_bound"
+  ]
+ },
+ "schema": "causal-rsi-0477-trusted-gate-preregistration-manifest-v1",
+ "sealed_static_gate": {
+  "all_boolean_true": true,
+  "dynamic_formal_calls": 0,
+  "environment_calls": 0,
+  "expected_boolean_keys": 65,
+  "formal_runs": 0,
+  "g5_started": false,
+  "path": "results/0474_adaptive_unversioned_preflight_static.json",
+  "self_modify_once_calls": 0,
+  "sha256": "93ce811b2d8fb17ff807424444f93d0ba0560211d0bcf596caf12fe4f2ccdada",
+  "static_review": {
+   "approved": true,
+   "blocking": 0,
+   "is_formal_execution_review": false,
+   "non_blocking": 0,
+   "path": "results/0474_adaptive_unversioned_static_review.json",
+   "reviewers": 2,
+   "sha256": "b731ad189cfd9f8e0762a7e20d5a6db2cd7b5e04fdc0db0cf442118d9eae7009"
+  }
+ },
+ "self_modify_once_calls": 0,
+ "source_inventory": {
+  "current_tree_matches_manifest": true,
+  "manifest_path": "logs/automation/m7_4i_59_integration_manifest_v3.json",
+  "src_aggregate": "5df39684e449275d8169baa25f1c6c83db0215b8ff99a9e5dd347dcf16112bed",
+  "src_count": 47
+ },
+ "status": "PREREGISTERED_NOT_EXECUTED",
+ "unit": "M7-4i.93",
+ "verdict_tree": {
+  "dry_run_write_detected": "READ_ONLY_WITNESS_FAIL",
+  "dynamic_fail": "APPARATUS_FAIL",
+  "negative_complete": "ADAPTIVE_SCAN_NEGATIVE_OR_MIXED",
+  "positive_complete": "ADAPTIVE_SCAN_COMPOUNDING_PASS_SCOPED",
+  "positive_scope": "four frozen N families only; not formal G5/open-domain/general effective RSI",
+  "post_review_fail": "FORMAL_POST_REVIEW_BLOCKED",
+  "pre_dynamic_fail": "FORMAL_EXECUTION_BLOCKED",
+  "prereg_review_fail": "PREREG_REVIEW_BLOCKED",
+  "static_fail": "TRUSTED_GATE_STATIC_BLOCKED"
+ }
+}

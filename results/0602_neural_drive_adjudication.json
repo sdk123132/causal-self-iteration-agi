@@ -1,0 +1,39 @@
+{
+ "boundary": "仅限四维one-hot/纯噪声、两个种子、160步循环MLP；不证明随机优势、因果识别、迁移、修改器增益或RSI。",
+ "case_checks": {
+  "19": {
+   "below_noise": true,
+   "budget_exact": true,
+   "early_learnable": 0.21030747531774438,
+   "goal_nonempty": true,
+   "late_learnable": 0.09127971892873851,
+   "late_noise": 0.38107687206646007,
+   "learning_reduction": true
+  },
+  "7": {
+   "below_noise": true,
+   "budget_exact": true,
+   "early_learnable": 0.2325668899817458,
+   "goal_nonempty": true,
+   "late_learnable": 0.09523254523716,
+   "late_noise": 0.3495051291470851,
+   "learning_reduction": true
+  }
+ },
+ "checks": {
+  "equal_budget": true,
+  "mutation_source_restored": true,
+  "mutations_all_red": true,
+  "nonconstant_internal_goals": true,
+  "normalized_cases_byte_identical": true,
+  "restored_contract_green": true,
+  "two_seed_learning_progress": true
+ },
+ "mutation_sha256": "e5366361c927f8a6ee25924e664c952b0e9a4a3f2b682c156524379a9f7aa60b",
+ "run_sha256": [
+  "79963f97b71c40d4f994082a37455c63ac050d4b1447a6d18dce1b64ed9df21a",
+  "4bee90a05cb32efa23968cb4612d85635547c9c8b7bd7715e3356f76273e1780"
+ ],
+ "schema": "causal-rsi-0602-independent-adjudication-v1",
+ "verdict": "NEURAL_ENDOGENOUS_DRIVE_PASS_SCOPED"
+}

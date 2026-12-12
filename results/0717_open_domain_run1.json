@@ -1,0 +1,55 @@
+{
+ "n": 5,
+ "per_family_gain_positive": 3,
+ "rows": [
+  {
+   "baseline": "740332800",
+   "cls": "P7",
+   "gain": "683179200",
+   "label": "3",
+   "name": "NEW-P7-30",
+   "point": 3,
+   "sse": "57153600"
+  },
+  {
+   "baseline": "842334208",
+   "cls": "P7",
+   "gain": "777306112",
+   "label": "3",
+   "name": "NEW-P7-32",
+   "point": 3,
+   "sse": "65028096"
+  },
+  {
+   "baseline": "895802688",
+   "cls": "P8",
+   "gain": "826646832",
+   "label": "3",
+   "name": "NEW-P8-33",
+   "point": 3,
+   "sse": "69155856"
+  },
+  {
+   "baseline": "2363994000",
+   "cls": "PN2",
+   "gain": "0",
+   "label": "3",
+   "name": "NEW-PN2-15",
+   "point": 3,
+   "sse": "2363994000"
+  },
+  {
+   "baseline": "3036418960",
+   "cls": "PN2",
+   "gain": "0",
+   "label": "3",
+   "name": "NEW-PN2-17",
+   "point": 3,
+   "sse": "3036418960"
+  }
+ ],
+ "schema": "causal-rsi-0717-open-domain-v1",
+ "total_baseline": "7878882656",
+ "total_sse": "5591750512",
+ "verdict": "G5_OPEN_DOMAIN_TRANSFER_SCOPED"
+}

@@ -1,0 +1,388 @@
+{
+  "ctrl_rows": [
+    {
+      "B": 25,
+      "family": "28,-29",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "29,-34",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "30,-39",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "31,-44",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "32,-49",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "33,-54",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "34,-59",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "35,-64",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "36,-69",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "37,-74",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "38,-79",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 50,
+      "family": "56,-58",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 50,
+      "family": "57,-63",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 50,
+      "family": "58,-68",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 50,
+      "family": "59,-73",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 50,
+      "family": "60,-78",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    }
+  ],
+  "g2_ctrl_root": {
+    "feature": 0,
+    "threshold": "3.6092871020061896e-05"
+  },
+  "g2_sat_root": {
+    "feature": 1,
+    "threshold": "-0.0035552149777391246"
+  },
+  "g2_treat_root": {
+    "feature": 0,
+    "threshold": "-0.0007318579801254648"
+  },
+  "pos_rows": [
+    {
+      "family": 21,
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "u": 6
+    },
+    {
+      "family": 22,
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "u": 1
+    },
+    {
+      "family": 20,
+      "hit": 1,
+      "label": "5",
+      "pred": 5,
+      "u": 11
+    }
+  ],
+  "sat_rows": [
+    {
+      "B": 25,
+      "family": "28,-29",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "29,-34",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "30,-39",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "31,-44",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "32,-49",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "33,-54",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "34,-59",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "35,-64",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "36,-69",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "37,-74",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "38,-79",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 50,
+      "family": "56,-58",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 50,
+      "family": "57,-63",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 50,
+      "family": "58,-68",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 50,
+      "family": "59,-73",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 50,
+      "family": "60,-78",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    }
+  ],
+  "summary": {
+    "ctrl_misses": 16,
+    "pos_hits": 3,
+    "sat_hits": 16,
+    "treat_b25_tail_misses": 8,
+    "treat_b50_hits": 5,
+    "treat_hits": 8
+  },
+  "treat_rows": [
+    {
+      "B": 25,
+      "family": "28,-29",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "29,-34",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "30,-39",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 25,
+      "family": "31,-44",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "32,-49",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "33,-54",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "34,-59",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "35,-64",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "36,-69",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "37,-74",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 25,
+      "family": "38,-79",
+      "hit": 0,
+      "label": "5",
+      "pred": 4
+    },
+    {
+      "B": 50,
+      "family": "56,-58",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 50,
+      "family": "57,-63",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 50,
+      "family": "58,-68",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 50,
+      "family": "59,-73",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    },
+    {
+      "B": 50,
+      "family": "60,-78",
+      "hit": 1,
+      "label": "5",
+      "pred": 5
+    }
+  ],
+  "verdict": "EXTRAPOLATION_BOUNDARY_LEARNT_WINDOW_SCOPED"
+}

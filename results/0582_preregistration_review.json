@@ -1,0 +1,382 @@
+{
+  "schema": "causal-rsi-0582-prereg-review-v1",
+  "doc": "0582",
+  "doc_sha256": "6552b66fee52eefce9c7d785f6c53c0211e47f0327233b997cdd8022bd1f6a06",
+  "doc_size_bytes": 11788,
+  "spec_axis": {
+    "n_checks": 31,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "S1_eight_scan_arms_present",
+        "pass": true,
+        "detail": "eight scan arms in doc"
+      },
+      {
+        "name": "S2_N-050_break_effective",
+        "pass": true,
+        "detail": "N-050 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-050_b8_break_effective",
+        "pass": true,
+        "detail": "N-050 B8_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-075_break_effective",
+        "pass": true,
+        "detail": "N-075 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-075_b8_break_effective",
+        "pass": true,
+        "detail": "N-075 B8_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-090_break_effective",
+        "pass": true,
+        "detail": "N-090 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-090_b8_break_effective",
+        "pass": true,
+        "detail": "N-090 B8_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-100_orig_unique",
+        "pass": true,
+        "detail": "N-100 orig_matches=['q'] expected=['q']"
+      },
+      {
+        "name": "S2_N-110_break_effective",
+        "pass": true,
+        "detail": "N-110 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-110_b8_break_effective",
+        "pass": true,
+        "detail": "N-110 B8_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-125_break_effective",
+        "pass": true,
+        "detail": "N-125 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-125_b8_break_effective",
+        "pass": true,
+        "detail": "N-125 B8_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-150_break_effective",
+        "pass": true,
+        "detail": "N-150 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-150_b8_break_effective",
+        "pass": true,
+        "detail": "N-150 B8_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-200_break_effective",
+        "pass": true,
+        "detail": "N-200 break_matches=[] expected=[]"
+      },
+      {
+        "name": "S2_N-200_b8_break_effective",
+        "pass": true,
+        "detail": "N-200 B8_matches=[] expected=[]"
+      },
+      {
+        "name": "S3_N-050_B_multiplied",
+        "pass": true,
+        "detail": "B_break=27 expected=27"
+      },
+      {
+        "name": "S3_N-075_B_multiplied",
+        "pass": true,
+        "detail": "B_break=81/2 expected=81/2"
+      },
+      {
+        "name": "S3_N-090_B_multiplied",
+        "pass": true,
+        "detail": "B_break=243/5 expected=243/5"
+      },
+      {
+        "name": "S3_N-100_B_multiplied",
+        "pass": true,
+        "detail": "B_break=54 expected=54"
+      },
+      {
+        "name": "S3_N-110_B_multiplied",
+        "pass": true,
+        "detail": "B_break=297/5 expected=297/5"
+      },
+      {
+        "name": "S3_N-125_B_multiplied",
+        "pass": true,
+        "detail": "B_break=135/2 expected=135/2"
+      },
+      {
+        "name": "S3_N-150_B_multiplied",
+        "pass": true,
+        "detail": "B_break=81 expected=81"
+      },
+      {
+        "name": "S3_N-200_B_multiplied",
+        "pass": true,
+        "detail": "B_break=108 expected=108"
+      },
+      {
+        "name": "S4_o1_other_six_preserved",
+        "pass": true,
+        "detail": "O1 other six family groups in doc: True"
+      },
+      {
+        "name": "S5_verdict_tree_present",
+        "pass": true,
+        "detail": "verdict leaves in doc"
+      },
+      {
+        "name": "S6_prediction_is_gradual",
+        "pass": true,
+        "detail": "prediction = GRADUAL"
+      },
+      {
+        "name": "S7_anchors_check_declared",
+        "pass": true,
+        "detail": "anchors_check declared"
+      },
+      {
+        "name": "S8_boundary_probe_declared",
+        "pass": true,
+        "detail": "boundary_probe field declared"
+      },
+      {
+        "name": "S9_no_driver_implemented",
+        "pass": true,
+        "detail": "driver_exists=False"
+      },
+      {
+        "name": "S10_no_test_implemented",
+        "pass": true,
+        "detail": "test_exists=False"
+      }
+    ]
+  },
+  "impl_axis": {
+    "n_checks": 10,
+    "n_blocking": 0,
+    "checks": [
+      {
+        "name": "I1_doc_exists",
+        "pass": true,
+        "detail": "size=11788 B sha=6552b66fee52eefc…"
+      },
+      {
+        "name": "I2_doc_contains_unit",
+        "pass": true,
+        "detail": "unit tag"
+      },
+      {
+        "name": "I3_doc_contains_qcoord",
+        "pass": true,
+        "detail": "纲领坐标"
+      },
+      {
+        "name": "I4_no_src_drift",
+        "pass": true,
+        "detail": "zero src/tests change this unit (whitelist)"
+      },
+      {
+        "name": "I5_whitelist_declared",
+        "pass": true,
+        "detail": "whitelist"
+      },
+      {
+        "name": "I6_dual_review_required",
+        "pass": true,
+        "detail": "dual review gate"
+      },
+      {
+        "name": "I7_dual_run_required",
+        "pass": true,
+        "detail": "dual run byte-identical"
+      },
+      {
+        "name": "I8_independent_adjudicator",
+        "pass": true,
+        "detail": "independent adjudicator"
+      },
+      {
+        "name": "I9_budget_declared",
+        "pass": true,
+        "detail": "budget"
+      },
+      {
+        "name": "I10_no_backfill_declared",
+        "pass": true,
+        "detail": "no-backfill clause"
+      }
+    ]
+  },
+  "approved": true,
+  "independent_spec_derivation": {
+    "N-050": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "6",
+      "u": "54",
+      "k": "-600",
+      "B_orig": "54",
+      "B_break": "27",
+      "B8": "36",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [],
+      "b8_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b8_break_effective": true
+    },
+    "N-075": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "6",
+      "u": "54",
+      "k": "-600",
+      "B_orig": "54",
+      "B_break": "81/2",
+      "B8": "54",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [],
+      "b8_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b8_break_effective": true
+    },
+    "N-090": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "6",
+      "u": "54",
+      "k": "-600",
+      "B_orig": "54",
+      "B_break": "243/5",
+      "B8": "324/5",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [],
+      "b8_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b8_break_effective": true
+    },
+    "N-100": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "6",
+      "u": "54",
+      "k": "-600",
+      "B_orig": "54",
+      "B_break": "54",
+      "B8": "72",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [
+        "q"
+      ],
+      "b8_matches": [
+        "q"
+      ],
+      "orig_unique": true,
+      "break_effective": false,
+      "b8_break_effective": false
+    },
+    "N-110": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "6",
+      "u": "54",
+      "k": "-600",
+      "B_orig": "54",
+      "B_break": "297/5",
+      "B8": "396/5",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [],
+      "b8_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b8_break_effective": true
+    },
+    "N-125": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "6",
+      "u": "54",
+      "k": "-600",
+      "B_orig": "54",
+      "B_break": "135/2",
+      "B8": "90",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [],
+      "b8_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b8_break_effective": true
+    },
+    "N-150": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "6",
+      "u": "54",
+      "k": "-600",
+      "B_orig": "54",
+      "B_break": "81",
+      "B8": "108",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [],
+      "b8_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b8_break_effective": true
+    },
+    "N-200": {
+      "class": "P6",
+      "r": 3,
+      "signature": "q",
+      "t": "6",
+      "u": "54",
+      "k": "-600",
+      "B_orig": "54",
+      "B_break": "108",
+      "B8": "144",
+      "orig_matches": [
+        "q"
+      ],
+      "break_matches": [],
+      "b8_matches": [],
+      "orig_unique": true,
+      "break_effective": true,
+      "b8_break_effective": true
+    }
+  }
+}

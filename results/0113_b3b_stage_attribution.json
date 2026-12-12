@@ -1,0 +1,436 @@
+{
+  "analysis_script_sha256": "a635fb0be6c0fbad23e8023e46b7cb130e92d98d3da62e84c71d1df04cb3f621",
+  "boundaries": {
+    "0086_verdict_changed": false,
+    "0088_verdict_changed": false,
+    "0112_verdict_changed": false,
+    "actual_cross_task_amortization_measured": false,
+    "open_domain_or_L5_claim": false
+  },
+  "decision": {
+    "candidate_versions": [],
+    "historical_verdicts_changed": false,
+    "net_value_claim": false,
+    "status": "NARROW_DOMAIN_STOP",
+    "stopped_versions": [
+      "V9",
+      "V10"
+    ]
+  },
+  "dual_family": {
+    "V10": {
+      "differences": [],
+      "status": "DUAL_FAMILY_EXACT_MATCH"
+    },
+    "V9": {
+      "differences": [],
+      "status": "DUAL_FAMILY_EXACT_MATCH"
+    }
+  },
+  "dynamic_closed_loop_or_DWU_measurement": false,
+  "groups": [
+    {
+      "arms": {
+        "direct": {
+          "apply": 32,
+          "loop_overhead": 548876,
+          "predict": 12892,
+          "propose": 42220,
+          "replay": 1097192,
+          "total": 1705232,
+          "validate": 4020
+        },
+        "recursive": {
+          "apply": 64,
+          "loop_overhead": 1910676,
+          "predict": 52678,
+          "propose": 45946,
+          "replay": 3118220,
+          "total": 5145490,
+          "validate": 17906
+        }
+      },
+      "delta": {
+        "apply": 32,
+        "loop_overhead": 1361800,
+        "predict": 39786,
+        "propose": 3726,
+        "replay": 2021028,
+        "validate": 13886
+      },
+      "delta_total": 3440258,
+      "family": "H113",
+      "loop_plus_replay_delta": 3382828,
+      "other_four_delta": 57430,
+      "share_exact": {
+        "apply": "16/1720129",
+        "loop_overhead": "680900/1720129",
+        "predict": "19893/1720129",
+        "propose": "1863/1720129",
+        "replay": "1010514/1720129",
+        "validate": "6943/1720129"
+      },
+      "share_percent_display": {
+        "apply": "0.000930",
+        "loop_overhead": "39.584240",
+        "predict": "1.156483",
+        "propose": "0.108306",
+        "replay": "58.746408",
+        "validate": "0.403633"
+      },
+      "version": "V9"
+    },
+    {
+      "arms": {
+        "direct": {
+          "apply": 32,
+          "loop_overhead": 552164,
+          "predict": 12892,
+          "propose": 42856,
+          "replay": 1101492,
+          "total": 1713456,
+          "validate": 4020
+        },
+        "recursive": {
+          "apply": 64,
+          "loop_overhead": 1922862,
+          "predict": 52678,
+          "propose": 46582,
+          "replay": 3131798,
+          "total": 5171890,
+          "validate": 17906
+        }
+      },
+      "delta": {
+        "apply": 32,
+        "loop_overhead": 1370698,
+        "predict": 39786,
+        "propose": 3726,
+        "replay": 2030306,
+        "validate": 13886
+      },
+      "delta_total": 3458434,
+      "family": "H113",
+      "loop_plus_replay_delta": 3401004,
+      "other_four_delta": 57430,
+      "share_exact": {
+        "apply": "16/1729217",
+        "loop_overhead": "97907/247031",
+        "predict": "19893/1729217",
+        "propose": "1863/1729217",
+        "replay": "1015153/1729217",
+        "validate": "6943/1729217"
+      },
+      "share_percent_display": {
+        "apply": "0.000925",
+        "loop_overhead": "39.633487",
+        "predict": "1.150405",
+        "propose": "0.107737",
+        "replay": "58.705935",
+        "validate": "0.401511"
+      },
+      "version": "V10"
+    },
+    {
+      "arms": {
+        "direct": {
+          "apply": 32,
+          "loop_overhead": 548876,
+          "predict": 12892,
+          "propose": 42220,
+          "replay": 1097192,
+          "total": 1705232,
+          "validate": 4020
+        },
+        "recursive": {
+          "apply": 64,
+          "loop_overhead": 1910676,
+          "predict": 52678,
+          "propose": 45946,
+          "replay": 3118220,
+          "total": 5145490,
+          "validate": 17906
+        }
+      },
+      "delta": {
+        "apply": 32,
+        "loop_overhead": 1361800,
+        "predict": 39786,
+        "propose": 3726,
+        "replay": 2021028,
+        "validate": 13886
+      },
+      "delta_total": 3440258,
+      "family": "H127",
+      "loop_plus_replay_delta": 3382828,
+      "other_four_delta": 57430,
+      "share_exact": {
+        "apply": "16/1720129",
+        "loop_overhead": "680900/1720129",
+        "predict": "19893/1720129",
+        "propose": "1863/1720129",
+        "replay": "1010514/1720129",
+        "validate": "6943/1720129"
+      },
+      "share_percent_display": {
+        "apply": "0.000930",
+        "loop_overhead": "39.584240",
+        "predict": "1.156483",
+        "propose": "0.108306",
+        "replay": "58.746408",
+        "validate": "0.403633"
+      },
+      "version": "V9"
+    },
+    {
+      "arms": {
+        "direct": {
+          "apply": 32,
+          "loop_overhead": 552164,
+          "predict": 12892,
+          "propose": 42856,
+          "replay": 1101492,
+          "total": 1713456,
+          "validate": 4020
+        },
+        "recursive": {
+          "apply": 64,
+          "loop_overhead": 1922862,
+          "predict": 52678,
+          "propose": 46582,
+          "replay": 3131798,
+          "total": 5171890,
+          "validate": 17906
+        }
+      },
+      "delta": {
+        "apply": 32,
+        "loop_overhead": 1370698,
+        "predict": 39786,
+        "propose": 3726,
+        "replay": 2030306,
+        "validate": 13886
+      },
+      "delta_total": 3458434,
+      "family": "H127",
+      "loop_plus_replay_delta": 3401004,
+      "other_four_delta": 57430,
+      "share_exact": {
+        "apply": "16/1729217",
+        "loop_overhead": "97907/247031",
+        "predict": "19893/1729217",
+        "propose": "1863/1729217",
+        "replay": "1015153/1729217",
+        "validate": "6943/1729217"
+      },
+      "share_percent_display": {
+        "apply": "0.000925",
+        "loop_overhead": "39.633487",
+        "predict": "1.150405",
+        "propose": "0.107737",
+        "replay": "58.705935",
+        "validate": "0.401511"
+      },
+      "version": "V10"
+    }
+  ],
+  "mutations": {
+    "M-CLOSURE": "RED",
+    "M-FAMILY": "RED",
+    "M-GATE": "RED_POSITIVE_AND_ALL_NEGATIVE_CONTROLS",
+    "status": "ATTRIBUTION_MUTATIONS_ALL_RED"
+  },
+  "preregistration": "docs/0113_预注册_0112六阶段成本归因与后续B3B2选题_2026-11-22.md",
+  "round_gate_groups": [
+    {
+      "direct_success": {
+        "apply": 32,
+        "loop_overhead": 494760,
+        "predict": 11918,
+        "propose": 42220,
+        "replay": 982284,
+        "total": 1535138,
+        "validate": 3924
+      },
+      "family": "H113",
+      "interpretation": "SCREENING_NECESSARY_CONDITION_ONLY_NOT_AMORTIZATION_MEASUREMENT",
+      "recursive_R0_total": 3498102,
+      "recursive_success_after_R0": {
+        "apply": 32,
+        "loop_overhead": 532316,
+        "predict": 11918,
+        "propose": 42280,
+        "replay": 1056884,
+        "total": 1647388,
+        "validate": 3958
+      },
+      "success_delta": {
+        "apply": 0,
+        "loop_overhead": 37556,
+        "predict": 0,
+        "propose": 60,
+        "replay": 74600,
+        "validate": 34
+      },
+      "success_delta_total": 112250,
+      "version": "V9"
+    },
+    {
+      "direct_success": {
+        "apply": 32,
+        "loop_overhead": 497624,
+        "predict": 11918,
+        "propose": 42856,
+        "replay": 985758,
+        "total": 1542112,
+        "validate": 3924
+      },
+      "family": "H113",
+      "interpretation": "SCREENING_NECESSARY_CONDITION_ONLY_NOT_AMORTIZATION_MEASUREMENT",
+      "recursive_R0_total": 3517236,
+      "recursive_success_after_R0": {
+        "apply": 32,
+        "loop_overhead": 535284,
+        "predict": 11918,
+        "propose": 42916,
+        "replay": 1060546,
+        "total": 1654654,
+        "validate": 3958
+      },
+      "success_delta": {
+        "apply": 0,
+        "loop_overhead": 37660,
+        "predict": 0,
+        "propose": 60,
+        "replay": 74788,
+        "validate": 34
+      },
+      "success_delta_total": 112542,
+      "version": "V10"
+    },
+    {
+      "direct_success": {
+        "apply": 32,
+        "loop_overhead": 494760,
+        "predict": 11918,
+        "propose": 42220,
+        "replay": 982284,
+        "total": 1535138,
+        "validate": 3924
+      },
+      "family": "H127",
+      "interpretation": "SCREENING_NECESSARY_CONDITION_ONLY_NOT_AMORTIZATION_MEASUREMENT",
+      "recursive_R0_total": 3498102,
+      "recursive_success_after_R0": {
+        "apply": 32,
+        "loop_overhead": 532316,
+        "predict": 11918,
+        "propose": 42280,
+        "replay": 1056884,
+        "total": 1647388,
+        "validate": 3958
+      },
+      "success_delta": {
+        "apply": 0,
+        "loop_overhead": 37556,
+        "predict": 0,
+        "propose": 60,
+        "replay": 74600,
+        "validate": 34
+      },
+      "success_delta_total": 112250,
+      "version": "V9"
+    },
+    {
+      "direct_success": {
+        "apply": 32,
+        "loop_overhead": 497624,
+        "predict": 11918,
+        "propose": 42856,
+        "replay": 985758,
+        "total": 1542112,
+        "validate": 3924
+      },
+      "family": "H127",
+      "interpretation": "SCREENING_NECESSARY_CONDITION_ONLY_NOT_AMORTIZATION_MEASUREMENT",
+      "recursive_R0_total": 3517236,
+      "recursive_success_after_R0": {
+        "apply": 32,
+        "loop_overhead": 535284,
+        "predict": 11918,
+        "propose": 42916,
+        "replay": 1060546,
+        "total": 1654654,
+        "validate": 3958
+      },
+      "success_delta": {
+        "apply": 0,
+        "loop_overhead": 37660,
+        "predict": 0,
+        "propose": 60,
+        "replay": 74788,
+        "validate": 34
+      },
+      "success_delta_total": 112542,
+      "version": "V10"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "byte_identical": true,
+    "files": [
+      "0112_b3b_fallback_net_value_run1.jsonl",
+      "0112_b3b_fallback_net_value_run2.jsonl"
+    ],
+    "forward_replay_pairs": 32,
+    "rows": 16,
+    "sha256_after": [
+      "59669ea8d9e90ff896d3f0df35b4cf5eddf13143d0ea3e9ce902e79c498ce811",
+      "59669ea8d9e90ff896d3f0df35b4cf5eddf13143d0ea3e9ce902e79c498ce811"
+    ],
+    "sha256_before": [
+      "59669ea8d9e90ff896d3f0df35b4cf5eddf13143d0ea3e9ce902e79c498ce811",
+      "59669ea8d9e90ff896d3f0df35b4cf5eddf13143d0ea3e9ce902e79c498ce811"
+    ],
+    "source_manifest_sha256": "68c926c01d128f6a200cb7f2f5db6117516959d3005f3ad87f3eb5b183ffa315",
+    "unchanged_during_analysis": true
+  },
+  "stages": [
+    "propose",
+    "predict",
+    "validate",
+    "apply",
+    "loop_overhead",
+    "replay"
+  ],
+  "version_gates": {
+    "V10": {
+      "H113": {
+        "I": 3517236,
+        "SD": 112542
+      },
+      "H127": {
+        "I": 3517236,
+        "SD": 112542
+      },
+      "dual_exact": true,
+      "gate_pass": false,
+      "nonreproducible_success_round_advantage": false,
+      "status": "NARROW_DOMAIN_STOP"
+    },
+    "V9": {
+      "H113": {
+        "I": 3498102,
+        "SD": 112250
+      },
+      "H127": {
+        "I": 3498102,
+        "SD": 112250
+      },
+      "dual_exact": true,
+      "gate_pass": false,
+      "nonreproducible_success_round_advantage": false,
+      "status": "NARROW_DOMAIN_STOP"
+    }
+  }
+}

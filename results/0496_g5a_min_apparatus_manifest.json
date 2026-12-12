@@ -1,0 +1,324 @@
+{
+  "anchor_aggregate_sha256": "96c83c6ac0069305d836cce12cafa74f2223ac8127a00aeb840bf3273aa30c99",
+  "anchor_count": 6,
+  "anchors": [
+    {
+      "bytes": 85047,
+      "path": "results/B_3_location_preregistration_manifest_v4.json",
+      "sha256": "a75e6b3502738c8f4d8b58a4a66ea033bf3f33a08daa41471c8782d4c094eaee"
+    },
+    {
+      "bytes": 32494,
+      "path": "logs/automation/b_3_location_driver.py",
+      "sha256": "70d8e58b8e3ed91427cd4555e9d08b2e366f068f82056964dd0b4dd03dd487b7"
+    },
+    {
+      "bytes": 93434,
+      "path": "results/B_3_location_run1.json",
+      "sha256": "8bc91547cfa8dca010145b1e142bab9a41c2f078d1b355e7b1238f2e5db74869"
+    },
+    {
+      "bytes": 30285,
+      "path": "results/B_4_g4_swap_preregistration_manifest_v3.json",
+      "sha256": "a13ec6ee08323ffab5032bf2f14692d73cf8b6a5081d2b824bfb787c0af9a5c0"
+    },
+    {
+      "bytes": 5465,
+      "path": "docs/0496_预注册_G5a跨代复合最小装置三代三族_2026-12-01.md",
+      "sha256": "e0425e39c931f75695cdac43900c595a2cd346cd232510c66e1284f0e392b165"
+    },
+    {
+      "bytes": 15469,
+      "path": "logs/automation/a_0496_build_manifest.py",
+      "sha256": "0577ee0cdd0b8067a1dd3db1f2cc5d220f25e400f674b834bfe0f661b8e82ef1"
+    }
+  ],
+  "approved": false,
+  "arms": [
+    {
+      "id": "G0_frozen",
+      "interventions_per_family": 1,
+      "point_policy": "fixed_3",
+      "role": "baseline"
+    },
+    {
+      "id": "G1",
+      "interventions_per_family": 1,
+      "point_policy": "tree_G1",
+      "role": "first_generation"
+    },
+    {
+      "id": "G2",
+      "interventions_per_family": 1,
+      "point_policy": "tree_G2",
+      "role": "second_generation"
+    },
+    {
+      "id": "equal_budget_no_update",
+      "interventions_per_family": 0,
+      "role": "equal_budget_control"
+    },
+    {
+      "id": "shuffled_experience",
+      "interventions_per_family": 1,
+      "point_policy": "shuffled_T0",
+      "role": "experience_order_control"
+    },
+    {
+      "id": "random_point",
+      "interventions_per_family": 1,
+      "point_policy": "random_345",
+      "role": "random_point_control"
+    }
+  ],
+  "boundary": [
+    "not formal G5",
+    "not open-domain",
+    "not general effective RSI",
+    "no 0494 backfill",
+    "no B-line G5b backfill",
+    "no new families constructed",
+    "score probes (6,7) only; feature inputs exclude t/u/truth"
+  ],
+  "budget": {
+    "env_calls": 104,
+    "from_json_calls": 0,
+    "modify_calls": 48,
+    "replay_calls": 48
+  },
+  "budget_decomposition": {
+    "arms_per_family": 6,
+    "env_per_family": 8,
+    "families": 8,
+    "interventions_per_family": 5
+  },
+  "builder": {
+    "bytes": 15469,
+    "path": "logs/automation/a_0496_build_manifest.py",
+    "sha256": "0577ee0cdd0b8067a1dd3db1f2cc5d220f25e400f674b834bfe0f661b8e82ef1"
+  },
+  "charter": "00_CHARTER.md §G5; 02_ROADMAP §G5; 00_CHARTER_B.md §4.1/§4.3",
+  "checks": [
+    "G1_anchors",
+    "G2_family_sets",
+    "G3_features",
+    "G4_tree_hashes",
+    "G5_point_policy",
+    "G6_replay",
+    "G7_budget",
+    "G8_isolation",
+    "G9_mutations",
+    "G10_derivation"
+  ],
+  "date": "2026-12-01",
+  "doc": {
+    "bytes": 5465,
+    "path": "docs/0496_预注册_G5a跨代复合最小装置三代三族_2026-12-01.md",
+    "sha256": "e0425e39c931f75695cdac43900c595a2cd346cd232510c66e1284f0e392b165"
+  },
+  "family_sets": {
+    "H_final": [
+      "H-P3-10",
+      "H-P3-8",
+      "H-P4-7",
+      "H-P4-9",
+      "H-P5-115",
+      "H-P5-92",
+      "H-PN-10",
+      "H-PN-8"
+    ],
+    "H_final_count": 8,
+    "T0": [
+      "T-P3-2",
+      "T-P3-4",
+      "T-P3-6",
+      "T-P4-2",
+      "T-P4-3",
+      "T-P4-5",
+      "T-PN-2",
+      "T-PN-4",
+      "T-PN-6"
+    ],
+    "T0_classes": [
+      "P3",
+      "P4",
+      "PN"
+    ],
+    "T0_count": 9,
+    "T1": [
+      "T-P5-23",
+      "T-P5-46",
+      "T-P5-69"
+    ],
+    "T1_classes": [
+      "P5"
+    ],
+    "T1_count": 3,
+    "disjoint_from_b3_train_holdout": "T0/T1/H_final are the B-3 inventory itself (train split + holdout split); no new families",
+    "pairwise_disjoint": true
+  },
+  "generations": {
+    "G0_frozen": {
+      "point_policy": "fixed_3",
+      "role": "baseline",
+      "updates": 0
+    },
+    "G1": {
+      "role": "first_generation",
+      "train_source": "T0",
+      "tree": {
+        "feature": 0,
+        "left": {
+          "leaf": "3"
+        },
+        "right": {
+          "feature": 0,
+          "left": {
+            "leaf": "4"
+          },
+          "right": {
+            "leaf": "NONE"
+          },
+          "threshold": "10309/4696252"
+        },
+        "threshold": "-29068/14067813"
+      },
+      "tree_sha256": "cfbfe1edf5f6033cef4543e2b617f3d3b55cb48b2b31a42ae11e3bbe7361c052"
+    },
+    "G2": {
+      "g2_from_g1_experience": "T1 experience labels are read off the informative-point outcome that G1's policy would collect",
+      "role": "second_generation",
+      "train_source": "T0 + G1-collected T1",
+      "tree": {
+        "feature": 0,
+        "left": {
+          "leaf": "3"
+        },
+        "right": {
+          "feature": 0,
+          "left": {
+            "leaf": "4"
+          },
+          "right": {
+            "feature": 0,
+            "left": {
+              "leaf": "5"
+            },
+            "right": {
+              "leaf": "NONE"
+            },
+            "threshold": "37199/9781876"
+          },
+          "threshold": "-22963/58613126"
+        },
+        "threshold": "-29068/14067813"
+      },
+      "tree_sha256": "152dfa98cc24d79315106764f8f2fd0e1fb9a52b5ee677e6162cb0df5412dac7"
+    }
+  },
+  "inventories": {
+    "src_count": 47,
+    "tests_count": 82,
+    "tests_drift": [
+      "tests/test_s100_exec.py",
+      "tests/test_s100_thermal_guard.py"
+    ],
+    "trust_root_count": 9
+  },
+  "mutations": [
+    "V1_feature_leak",
+    "V2_isolation_break",
+    "V3_score_truth_leak",
+    "V4_intervention_count",
+    "V5_fixed3_bypass",
+    "V6_family_set_drop",
+    "V7_tree_tamper",
+    "V8_g2_from_g1_experience_break"
+  ],
+  "predicted_verdict": "G5A_TWO_GENERATION_GAIN_SCOPED",
+  "schema": "causal-rsi-0496-g5a-min-apparatus-manifest-v1",
+  "static_deduction": {
+    "delta_g0_minus_g1": "21827520",
+    "delta_g1_minus_g2": "117364555125",
+    "hits_strict_increasing": true,
+    "informative_point_hits": {
+      "G0_frozen": 2,
+      "G1": 4,
+      "G2": 6
+    },
+    "per_informative_family": {
+      "H-P3-10": {
+        "G0_frozen_point": 3,
+        "G0_frozen_sse": "6350400",
+        "G1_point": 3,
+        "G1_sse": "6350400",
+        "G2_point": 3,
+        "G2_sse": "6350400",
+        "label": "3"
+      },
+      "H-P3-8": {
+        "G0_frozen_point": 3,
+        "G0_frozen_sse": "4064256",
+        "G1_point": 3,
+        "G1_sse": "4064256",
+        "G2_point": 3,
+        "G2_sse": "4064256",
+        "label": "3"
+      },
+      "H-P4-7": {
+        "G0_frozen_point": 3,
+        "G0_frozen_sse": "25786593",
+        "G1_point": 4,
+        "G1_sse": "17559297",
+        "G2_point": 4,
+        "G2_sse": "17559297",
+        "label": "4"
+      },
+      "H-P4-9": {
+        "G0_frozen_point": 3,
+        "G0_frozen_sse": "42626817",
+        "G1_point": 4,
+        "G1_sse": "29026593",
+        "G2_point": 4,
+        "G2_sse": "29026593",
+        "label": "4"
+      },
+      "H-P5-115": {
+        "G0_frozen_point": 3,
+        "G0_frozen_sse": "75962968425",
+        "G1_point": 4,
+        "G1_sse": "75962968425",
+        "G2_point": 5,
+        "G2_sse": "4399215300",
+        "label": "5"
+      },
+      "H-P5-92": {
+        "G0_frozen_point": 3,
+        "G0_frozen_sse": "48616299792",
+        "G1_point": 4,
+        "G1_sse": "48616299792",
+        "G2_point": 5,
+        "G2_sse": "2815497792",
+        "label": "5"
+      }
+    },
+    "total_sse": {
+      "G0_frozen": "124658096283",
+      "G1": "124636268763",
+      "G2": "7271713638"
+    },
+    "two_generation_strict_sse": true
+  },
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "supersedes": null,
+  "unit": "M7-5a.G5A-MIN-01",
+  "verdict": "PREREG_REVIEW_PENDING",
+  "verdict_tree": [
+    "APPARATUS_FAIL",
+    "G5A_TWO_GENERATION_GAIN_SCOPED",
+    "G5A_ONE_GENERATION_ONLY",
+    "G5A_STABILITY_ONLY",
+    "G5A_NO_GAIN"
+  ],
+  "version": 1
+}

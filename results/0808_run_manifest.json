@@ -1,0 +1,26 @@
+{
+  "schema": "causal-rsi-0808-run-manifest-v1",
+  "execution_node": "PC-Windows",
+  "pre_run_manifest": "results/0808_pre_run_manifest.json",
+  "driver_sha256": "dbfecaf27ba4ac3ed03eb797eda27c7307cc8627718022ea4be934931609137c",
+  "original_prereg_sha256": "7d9dd71e093baa92b502d8874d59bc6544760a4c4eed11baec49ffa02cef4996",
+  "correction_prereg_sha256": "c5a588b3c559c4cfe6f5e67482287bbc4de8ec69f3df0407e4c9ca1d04609bfa",
+  "run1": {
+    "result": "results/0808_local_query_run1.json",
+    "log": "logs/automation/m8_0808_run1.log",
+    "result_created_filesystem_time": "2026-12-04T02:19:40+08:00",
+    "bytes": 11173209,
+    "sha256": "df147b6d0dcededf3f597b20d96fc58eca828453c35fd2e189c9e43efe037cf6"
+  },
+  "run2": {
+    "result": "results/0808_local_query_run2.json",
+    "log": "logs/automation/m8_0808_run2.log",
+    "result_created_filesystem_time": "2026-12-04T02:20:05+08:00",
+    "bytes": 11173209,
+    "sha256": "df147b6d0dcededf3f597b20d96fc58eca828453c35fd2e189c9e43efe037cf6"
+  },
+  "timing_caveat": "Times are result-file CreationTime values from the local filesystem, not independent process attestation. Runs were executed sequentially by the agent; no process-level external witness.",
+  "post_run_changes_to_driver": false,
+  "independent_adjudication": "results/0808_local_query_adjudication.json",
+  "high_precision_sensitivity": "results/0808_high_precision_sensitivity.json"
+}

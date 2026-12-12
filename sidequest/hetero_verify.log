@@ -1,0 +1,3 @@
+VERIFY fields= 37 mismatch= 0 inject_hash= c8b5fc71b5faba3a
+{"abort_reason": null, "elapsed_seconds": 791.747, "event": "end", "fan_pwm": 255, "fan_rpm": 9660, "max_temp_c": 32.406, "pid": 108427, "returncode": 0, "temperatures_c": {"pvt_bpu_pvtc1_t1": 30.375, "pvt_cmn_pvtc1_t1": 32.221, "pvt_cmn_pvtc1_t2": 32.406, "pvt_mcu_pvtc1_t1": 29.83, "pvt_mcu_pvtc1_t2": 29.46}}
+{"event": "remote_run_finished", "log": "logs\\automation\\remote_runs\\20261209_011629_bdaec97b.log", "remote_trace": "logs/automation/remote_thermal/20261209_011629_bdaec97b.jsonl", "returncode": 0, "run_id": "20261209_011629_bdaec97b"}

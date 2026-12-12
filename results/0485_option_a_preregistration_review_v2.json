@@ -1,0 +1,42 @@
+{
+  "schema": "causal-rsi-0485-option-a-prereg-review-v2",
+  "unit": "M7-4i.100",
+  "axes": ["implementation", "specification"],
+  "approved": false,
+  "blocking": 6,
+  "non_blocking": 0,
+  "verdict": "PREREG_REVIEW_BLOCKED",
+  "findings": [
+    {
+      "id": "I1",
+      "axis": "implementation",
+      "summary": "require_lock纯委托不保留冻结preflight要求的M772_LOCK_TOKEN环境访问"
+    },
+    {
+      "id": "I2",
+      "axis": "implementation",
+      "summary": "seq/terminal回退缺跨进程状态载体"
+    },
+    {
+      "id": "I3",
+      "axis": "implementation",
+      "summary": "旧review路径已占用，正式七绑定仍指向v2"
+    },
+    {
+      "id": "S1",
+      "axis": "specification",
+      "summary": "P5需要validate_preflight独立语义重算，但该函数仍在immutable列表"
+    },
+    {
+      "id": "S2",
+      "axis": "specification",
+      "summary": "schema_mapping缺预注册review/新门结果两项，correction manifest仍绑v2"
+    },
+    {
+      "id": "S3",
+      "axis": "specification",
+      "summary": "允许s100_exec.py写见证但基线锚点冻结且未规定派生路径"
+    }
+  ],
+  "note": "v3复审记录；v4需修复后重新双轴审计。"
+}

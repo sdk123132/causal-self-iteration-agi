@@ -1,0 +1,16 @@
+{
+ "caliber": "one world seed 101, profile on predict",
+ "summary": {
+  "C1_total": 146,
+  "C2_dup_rate": 0.63,
+  "C2_unique": 54,
+  "C3_same_rate": true,
+  "top_repeats": [
+   19,
+   14,
+   12,
+   12,
+   9
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "G": {
+    "BASE_INTERP": 1.0,
+    "BASE_NN": 0.75,
+    "PRIOR": 0.25,
+    "SEQ_NN": 0.8333333333333334,
+    "SEQ_SCRAMBLE_NN": 0.9166666666666666,
+    "SHARP_NN": 0.75,
+    "TOP3_NN": 1.0
+  },
+  "H": {
+    "BASE_INTERP": 12,
+    "BASE_NN": 9,
+    "PRIOR": 3,
+    "SEQ_NN": 10,
+    "SEQ_SCRAMBLE_NN": 11,
+    "SHARP_NN": 9,
+    "TOP3_NN": 12
+  },
+  "adj_sha256": "81f373b6d0ab7735",
+  "adjudication_verdict": "SEQUENTIAL_SIGNAL_INERT",
+  "checks": {
+    "T1_hashes": true,
+    "T6_sequential_recompute": true,
+    "T7_recompute_match": true
+  },
+  "diff": [],
+  "diff_count": 0,
+  "schema": "causal-rsi-0898-verify-v1",
+  "shrink_triggered_seq": 10,
+  "status": "CONFIRM",
+  "unit": "0898",
+  "verify_sha256_self": "ca57eaddaa20e8d8"
+}

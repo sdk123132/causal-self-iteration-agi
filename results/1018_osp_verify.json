@@ -1,0 +1,56 @@
+{
+  "eval_loops_total": 4800,
+  "formal_product_sha256": "600061b04118bfff8780ed2d0073d529fc1f21276936f7a2be6a9c57db308e1b",
+  "frozen_inputs_sha256": "9887639d5b7c107785bde83a1a89dfdcf5fce9af72c9ff74c605d114ef899089",
+  "imports_driver": false,
+  "mismatch_total": 0,
+  "ok": true,
+  "pass1_eq_pass2": true,
+  "pass1_mismatches": [],
+  "pass2_mismatches": [],
+  "passes": 2,
+  "recomputed": {
+    "apparatus_ok": true,
+    "deltas": [
+      1,
+      3,
+      3
+    ],
+    "disclosure": {
+      "ci_2p5": 0.0,
+      "ci_97p5": 5.0,
+      "delta_pooled": 3,
+      "u_c2_pooled": 8,
+      "u_osp_pooled": 11
+    },
+    "nc_ok": true,
+    "per_seed_u": [
+      {
+        "base_seed": 921101,
+        "u_c2": 5,
+        "u_osp": 6
+      },
+      {
+        "base_seed": 921102,
+        "u_c2": 5,
+        "u_osp": 8
+      },
+      {
+        "base_seed": 921103,
+        "u_c2": 6,
+        "u_osp": 9
+      }
+    ],
+    "s1": true,
+    "s2_seed_level": {
+      "holds": false,
+      "mean": 2.3333333333333335,
+      "sd": 1.1547005383792515,
+      "t_ci_lower": -0.5351018198329753,
+      "t_crit_df2_975": 4.302652729749464
+    },
+    "verdict": "OSP_P0_REJECTION_DIRECTION_STABLE_SIGNIFICANCE_NOT"
+  },
+  "schema": "a_1018_osp_verify_v1",
+  "unit": "1018 A-OSP D2 稳定性预注册（C-38）"
+}

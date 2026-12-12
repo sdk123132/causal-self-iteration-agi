@@ -1,0 +1,291 @@
+{
+  "blockers": [],
+  "checks": {
+    "F3_H3": true,
+    "F3_action_manifest": true,
+    "F3_apparatus_binding": true,
+    "F3_chronology": true,
+    "F3_driver_binding": true,
+    "F3_dual_process_byte_identical": true,
+    "F3_prereg_binding": true,
+    "F3_prior_audit": true,
+    "F3_verdict": true,
+    "F4_H3": true,
+    "F4_action_manifest": true,
+    "F4_apparatus_binding": true,
+    "F4_canary": true,
+    "F4_chronology": true,
+    "F4_counts": true,
+    "F4_driver_binding": true,
+    "F4_family_action_table": true,
+    "F4_prereg_binding": true,
+    "F4_prior_audit_recorded": true,
+    "F4_slope_action_table_2": true,
+    "F4_slope_action_table_3": true,
+    "F4_verdict": true,
+    "sha256:docs/0373_预注册_G2全新五节点留出世界独立对照_2026-11-27.md": true,
+    "sha256:docs/0376_预注册_G2第二非线性留出世界独立对照_2026-11-27.md": true,
+    "sha256:logs/automation/m7_active_intervention.py": true,
+    "sha256:logs/automation/m7_g2_f3_apparatus_v2.json": true,
+    "sha256:logs/automation/m7_g2_f3_holdout.py": true,
+    "sha256:logs/automation/m7_g2_f4_apparatus_0378.json": true,
+    "sha256:logs/automation/m7_g2_f4_holdout.py": true,
+    "sha256:results/0374_g2_f3_holdout_run1.json": true,
+    "sha256:results/0374_g2_f3_holdout_run2.json": true,
+    "sha256:results/0375_g2_f3_evidence_audit.json": true,
+    "sha256:results/0378_g2_f4_holdout_formal_pair.json": true,
+    "sha256:src/causal_rsi/reason/active.py": true,
+    "sha256:src/causal_rsi/reason/discovery.py": true,
+    "shared_source:logs/automation/m7_active_intervention.py": true,
+    "shared_source:src/causal_rsi/reason/active.py": true,
+    "shared_source:src/causal_rsi/reason/discovery.py": true
+  },
+  "checks_total": 38,
+  "checks_true": 38,
+  "chronology": {
+    "F3": {
+      "docs/0373_预注册_G2全新五节点留出世界独立对照_2026-11-27.md": "2026-11-27T07:34:01.463810+08:00",
+      "logs/automation/m7_g2_f3_apparatus_v2.json": "2026-11-27T07:59:38.460916+08:00",
+      "logs/automation/m7_g2_f3_holdout.py": "2026-11-27T07:57:30.569402+08:00",
+      "results/0374_g2_f3_holdout_run1.json": "2026-11-27T08:00:35.475696+08:00",
+      "results/0374_g2_f3_holdout_run2.json": "2026-11-27T08:00:35.488793+08:00"
+    },
+    "F4": {
+      "docs/0376_预注册_G2第二非线性留出世界独立对照_2026-11-27.md": "2026-11-27T09:23:31.323523+08:00",
+      "logs/automation/m7_g2_f4_apparatus_0378.json": "2026-11-27T10:06:56.387947+08:00",
+      "logs/automation/m7_g2_f4_holdout.py": "2026-11-27T09:55:37.292658+08:00",
+      "results/0378_g2_f4_holdout_formal_pair.json": "2026-11-27T10:07:54.073040+08:00"
+    }
+  },
+  "coordinates": "Q1/Q7/L2",
+  "family_results": {
+    "F3": {
+      "H2_independent": true,
+      "H6_independent": true,
+      "apparatus_checks_true": 11,
+      "cases": 8,
+      "full_permutation_sets": true,
+      "identification_calls": 976,
+      "independent_environment_comparisons": 80,
+      "mutations": {
+        "M1": {
+          "baseline_H2": true,
+          "mutated_H2": false,
+          "recovered_equals_baseline": true,
+          "red": true
+        },
+        "M2": {
+          "baseline_H2": true,
+          "mutated_H2": false,
+          "recovered_equals_baseline": true,
+          "red": true
+        }
+      },
+      "permutations_per_case": 120,
+      "random_records": 960,
+      "recomputed_metrics": {
+        "ADAPTIVE_GATED": {
+          "cases": 8,
+          "class_recovered_rate": 1.0,
+          "correct_abstention_rate": 0.5,
+          "correct_unique_rate": 0.5,
+          "false_unique_accept_rate": 0.0,
+          "mean_actions": 0.75,
+          "mean_real_cost": 0.75,
+          "mean_single_variable_cost": 0.75,
+          "success_rate": 1.0,
+          "unresolved_or_wrong_rate": 0.0
+        },
+        "FIXED_CANONICAL": {
+          "cases": 8,
+          "class_recovered_rate": 1.0,
+          "correct_abstention_rate": 0.5,
+          "correct_unique_rate": 0.5,
+          "false_unique_accept_rate": 0.0,
+          "mean_actions": 3.0,
+          "mean_real_cost": 6.0,
+          "mean_single_variable_cost": 2.25,
+          "success_rate": 1.0,
+          "unresolved_or_wrong_rate": 0.0
+        },
+        "ONE_SHOT_NEGATIVE_CONTROL": {
+          "cases": 8,
+          "class_recovered_rate": 0.25,
+          "correct_abstention_rate": 0.0,
+          "correct_unique_rate": 0.25,
+          "false_unique_accept_rate": 0.75,
+          "mean_actions": 0.0,
+          "mean_real_cost": 0.0,
+          "mean_single_variable_cost": 0.0,
+          "success_rate": 0.25,
+          "unresolved_or_wrong_rate": 0.0
+        },
+        "RANDOM_PERMUTATION": {
+          "cases": 960,
+          "class_recovered_rate": 1.0,
+          "correct_abstention_rate": 0.5,
+          "correct_unique_rate": 0.5,
+          "false_unique_accept_rate": 0.0,
+          "mean_actions": 2.8,
+          "mean_real_cost": 5.0,
+          "mean_single_variable_cost": 2.25,
+          "success_rate": 1.0,
+          "unresolved_or_wrong_rate": 0.0
+        }
+      },
+      "record_costs_and_classification_consistent": true,
+      "records": 24
+    },
+    "F4": {
+      "H2_independent": true,
+      "H6_independent": true,
+      "apparatus_checks_true": 14,
+      "cases": 8,
+      "full_permutation_sets": true,
+      "identification_calls": 976,
+      "independent_environment_comparisons": 64,
+      "mutations": {
+        "M1": {
+          "baseline_H2": true,
+          "mutated_H2": false,
+          "recovered_equals_baseline": true,
+          "red": true
+        },
+        "M2": {
+          "baseline_H2": true,
+          "mutated_H2": false,
+          "recovered_equals_baseline": true,
+          "red": true
+        }
+      },
+      "permutations_per_case": 120,
+      "random_records": 960,
+      "recomputed_metrics": {
+        "ADAPTIVE_GATED": {
+          "cases": 8,
+          "class_recovered_rate": 1.0,
+          "correct_abstention_rate": 0.5,
+          "correct_unique_rate": 0.5,
+          "false_unique_accept_rate": 0.0,
+          "mean_actions": 0.75,
+          "mean_real_cost": 0.75,
+          "mean_single_variable_cost": 0.75,
+          "success_rate": 1.0,
+          "unresolved_or_wrong_rate": 0.0
+        },
+        "FIXED_CANONICAL": {
+          "cases": 8,
+          "class_recovered_rate": 1.0,
+          "correct_abstention_rate": 0.5,
+          "correct_unique_rate": 0.5,
+          "false_unique_accept_rate": 0.0,
+          "mean_actions": 3.0,
+          "mean_real_cost": 6.0,
+          "mean_single_variable_cost": 2.25,
+          "success_rate": 1.0,
+          "unresolved_or_wrong_rate": 0.0
+        },
+        "ONE_SHOT_NEGATIVE_CONTROL": {
+          "cases": 8,
+          "class_recovered_rate": 0.25,
+          "correct_abstention_rate": 0.0,
+          "correct_unique_rate": 0.25,
+          "false_unique_accept_rate": 0.75,
+          "mean_actions": 0.0,
+          "mean_real_cost": 0.0,
+          "mean_single_variable_cost": 0.0,
+          "success_rate": 0.25,
+          "unresolved_or_wrong_rate": 0.0
+        },
+        "RANDOM_PERMUTATION": {
+          "cases": 960,
+          "class_recovered_rate": 1.0,
+          "correct_abstention_rate": 0.5,
+          "correct_unique_rate": 0.5,
+          "false_unique_accept_rate": 0.0,
+          "mean_actions": 3.0,
+          "mean_real_cost": 5.333333333333333,
+          "mean_single_variable_cost": 2.4166666666666665,
+          "success_rate": 1.0,
+          "unresolved_or_wrong_rate": 0.0
+        }
+      },
+      "record_costs_and_classification_consistent": true,
+      "records": 24
+    }
+  },
+  "gate": "G2",
+  "hard_boundaries": {
+    "dynamic_experiment_rerun": false,
+    "git_add_commit_push": false,
+    "holdout_or_trust_root_modified": false,
+    "pytest_run": false,
+    "src_tests_modified": false
+  },
+  "inputs": {
+    "docs/0373_预注册_G2全新五节点留出世界独立对照_2026-11-27.md": {
+      "bytes": 9925,
+      "sha256": "88215fee8fa27be49d26099376a149c6ce85a0d8d6ecf5783f615750d86f7543"
+    },
+    "docs/0376_预注册_G2第二非线性留出世界独立对照_2026-11-27.md": {
+      "bytes": 15130,
+      "sha256": "f802d7e2833b9b422ed91a31f27eaa914a560b748963b3cc6a5bd8dc5959a1d6"
+    },
+    "logs/automation/m7_active_intervention.py": {
+      "bytes": 21770,
+      "sha256": "0c70b0a1bc6eaedf45e81119e13e5a148b4aaabd274dba0a2209ae5f31cb69d5"
+    },
+    "logs/automation/m7_g2_f3_apparatus_v2.json": {
+      "bytes": 14125,
+      "sha256": "dddc799f3a3dfd0ed45a4ab4b57289df24b6fbf48c075bc190f6509fd43d852e"
+    },
+    "logs/automation/m7_g2_f3_holdout.py": {
+      "bytes": 27917,
+      "sha256": "f4bbf9e9ac4b94392455d7587ad97afc296ca4d7cddf0cf593a5a93d333aeb7d"
+    },
+    "logs/automation/m7_g2_f4_apparatus_0378.json": {
+      "bytes": 17904,
+      "sha256": "d3fa2437988de2c0f40886220659a2ded0063492d8f530129a9bc9a3b409953a"
+    },
+    "logs/automation/m7_g2_f4_holdout.py": {
+      "bytes": 39280,
+      "sha256": "0ff9c6aaccdb4d477f2ac52df1ba78500dca6a4ec4372c20a79aa38f62c93115"
+    },
+    "results/0374_g2_f3_holdout_run1.json": {
+      "bytes": 803274,
+      "sha256": "65b704ccacbc6f2f760c980cec1dd8be38aedb14fb290c5677beeb79c792fe6a"
+    },
+    "results/0374_g2_f3_holdout_run2.json": {
+      "bytes": 803274,
+      "sha256": "65b704ccacbc6f2f760c980cec1dd8be38aedb14fb290c5677beeb79c792fe6a"
+    },
+    "results/0375_g2_f3_evidence_audit.json": {
+      "bytes": 5475,
+      "sha256": "6288210a958f4cb0bf190e436ce756d5ba2ea6d616bc7fac28d5565243689c05"
+    },
+    "results/0378_g2_f4_holdout_formal_pair.json": {
+      "bytes": 2289809,
+      "sha256": "b5a2e3b277236fc4fd2bb290006f561085ebdea40e4ec7003bf2f7078e71d798"
+    },
+    "src/causal_rsi/reason/active.py": {
+      "bytes": 3568,
+      "sha256": "f64366f8f5c1bed1074f2c3aa5c0f06a3bf49c26f1e00232a5227e5cf9fa6a01"
+    },
+    "src/causal_rsi/reason/discovery.py": {
+      "bytes": 7978,
+      "sha256": "ee0233f090ed383e5ec6bd6edd8fe101088b6d82e5d64798fb117001af4ec595"
+    }
+  },
+  "method": "只读哈希/时间顺序核对 + 正式记录逐条成本与分类复算 + 随机排列完备性 + 预注册判据机械复算；未重跑动态实验",
+  "non_blocking_findings": [
+    "F3没有运行时canary投影证据；其H4复用P1静态源码/新鲜性检查，隔离结论依赖0375源码调用路径与逐记录复核。",
+    "F3/F4的正式raw stdout均未单独保存；本轮核对驱动器内双进程字节相等元数据、装置绑定和最终JSON哈希，不能从已消失raw bytes独立再算摘要。",
+    "两族三智能策略成功率均为1.0，增益仅为真实成本/单变量成本效率；按00_CHARTER预算规则必须与识别质量分开报告。",
+    "F4正式合并JSON内记录包含visible_true_class字段，但0378的976条canary投影证明选择轨迹不受其替换影响；该字段不得进入选择器。"
+  ],
+  "schema": "causal-rsi-g2-dual-family-evidence-audit-v1",
+  "scope": "两个结构与机制不同人工候选装置上的限定G2留出证据；不等于一般G2通过，不证明自主候选/动作生成、G3/G4、L4或有效RSI",
+  "ts": "2026-11-27T10:25:32.834078+08:00",
+  "unit": "M7-5 G2 F3/F4双族只读合并证据门复核",
+  "verdict": "DUAL_FAMILY_G2_HOLDOUT_PASS_SCOPED"
+}

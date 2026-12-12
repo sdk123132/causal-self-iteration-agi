@@ -1,0 +1,103 @@
+{
+  "schema": "sidequest-verify-evidence-vs-aff-v1",
+  "frozen": "sidequest/results/evidence_vs_aff_run1.json",
+  "n_fields_checked": 76,
+  "n_mismatch": 0,
+  "mismatches": [],
+  "recomputed": {
+    "base_level": "133/800",
+    "base_violations": 0,
+    "Q3_none": {
+      "hash": "154573acda01fdd57c97214033bf4e4dbcdbbfa48677fa92ea7b9cbfdb9c07bb",
+      "D": "11/800",
+      "level_arm": "9/50",
+      "apply_via": 786,
+      "w": [
+        40,
+        1,
+        13
+      ],
+      "applied_count": 58,
+      "violations": 0
+    },
+    "Q3_aff": {
+      "hash": "4f4610a33fe6f56a37bca2e8d32b02b6336e1c96124d36350dd24694d38e33d8",
+      "D": "99/200",
+      "level_arm": "529/800",
+      "apply_via": 726,
+      "w": [
+        5,
+        1,
+        35
+      ],
+      "applied_count": 56,
+      "violations": 0
+    },
+    "Q1_none": {
+      "hash": "3d5ae6470876cfd4c4efb0b1a9ce85ac019a94d2a229bc08e5e62e358ae256d1",
+      "D": "109/200",
+      "level_arm": "569/800",
+      "apply_via": 717,
+      "w": [
+        1,
+        1,
+        51
+      ],
+      "applied_count": 57,
+      "violations": 0
+    },
+    "Q3_up16": {
+      "hash": "1d4fde8e45648d49ba2e005614049c1ad96a91137cb20a7a8dd2b61f5c46ed0a",
+      "D": "12/25",
+      "level_arm": "517/800",
+      "apply_via": 745,
+      "w": [
+        10,
+        0,
+        28
+      ],
+      "applied_count": 44,
+      "violations": 0
+    },
+    "Q3_up64": {
+      "hash": "1b8db278a409a5d9674c9bf0dcde463f612f4dde70c033646600837933a18256",
+      "D": "399/800",
+      "level_arm": "133/200",
+      "apply_via": 704,
+      "w": [
+        0,
+        2,
+        37
+      ],
+      "applied_count": 48,
+      "violations": 0
+    },
+    "Q1_up16": {
+      "hash": "b2e30c8344dca8fe4d27f9521c8c06ffe2680230a8aee992361b5b994ad13219",
+      "D": "213/400",
+      "level_arm": "559/800",
+      "apply_via": 699,
+      "w": [
+        0,
+        0,
+        42
+      ],
+      "applied_count": 47,
+      "violations": 0
+    },
+    "Q1_up64": {
+      "hash": "dfae9099057ce56dab1bf4980ee7195c543c2cd716d5b3d2a5d50459710885c6",
+      "D": "209/400",
+      "level_arm": "551/800",
+      "apply_via": 690,
+      "w": [
+        0,
+        0,
+        40
+      ],
+      "applied_count": 45,
+      "violations": 0
+    }
+  },
+  "driver_sha256": "a6f70e0bb17aed01aec11a130fc92d63a8613fb5c5201280868e8eb1c1851b66"
+}

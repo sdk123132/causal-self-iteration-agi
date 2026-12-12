@@ -1,0 +1,121 @@
+{
+  "schema": "causal-rsi-0598-prereg-review-v1",
+  "doc_sha256": "400125a82a2e7a02cae4dcbe5e8abc3ccfbd6b1e0abfb3340a267bfce360911a",
+  "doc_size": 7296,
+  "checks": [
+    {
+      "name": "S1_doc_exists",
+      "pass": true,
+      "detail": "doc_size=7296"
+    },
+    {
+      "name": "S2_MANY1_pt3_Q5",
+      "pass": true,
+      "detail": "pt3=['Q5']"
+    },
+    {
+      "name": "S3_MANY1_pt4_none",
+      "pass": true,
+      "detail": "pt4=[]"
+    },
+    {
+      "name": "S4_SSE5_lt_SSE4_lt_SSE3",
+      "pass": true,
+      "detail": "@5=1882384/81 @4=211875556/81 @3=229436260/81"
+    },
+    {
+      "name": "S5_MANY1_fi2_neg",
+      "pass": true,
+      "detail": "fi2=-0.083280"
+    },
+    {
+      "name": "S6_MANY2_scaled",
+      "pass": true,
+      "detail": "MANY2=(2,-4,2/9) vs 2*(1,-2,1/9)"
+    },
+    {
+      "name": "S7_MANY2_pt3_Q5",
+      "pass": true,
+      "detail": "pt3=['Q5']"
+    },
+    {
+      "name": "S8_MANY2_SSE5_lt_SSE4_lt_SSE3",
+      "pass": true,
+      "detail": "@5=7529536/81 @4=847502224/81 @3=917745040/81"
+    },
+    {
+      "name": "S9_candidate_6",
+      "pass": true,
+      "detail": "candidate expansion stated"
+    },
+    {
+      "name": "S10_five_leaves",
+      "pass": true,
+      "detail": "doc has L1..L5"
+    },
+    {
+      "name": "S11_prediction_L1",
+      "pass": true,
+      "detail": "prediction=L1"
+    },
+    {
+      "name": "S12_Q5_match_algebra",
+      "pass": true,
+      "detail": "Q5(3)=28 truth(3)=28"
+    },
+    {
+      "name": "I1_base_six_retained",
+      "pass": true,
+      "detail": "six base families retained"
+    },
+    {
+      "name": "I2_replace_OP6",
+      "pass": true,
+      "detail": "OP6 replaced by MANY"
+    },
+    {
+      "name": "I3_mechanism_reuse",
+      "pass": true,
+      "detail": "mechanism reuse stated"
+    },
+    {
+      "name": "I4_gen_chain",
+      "pass": true,
+      "detail": "chain stated"
+    },
+    {
+      "name": "I5_zero_src_changes",
+      "pass": true,
+      "detail": "zero src changes stated"
+    },
+    {
+      "name": "I6_boundary",
+      "pass": true,
+      "detail": "boundary stated"
+    },
+    {
+      "name": "I7_F_criteria",
+      "pass": true,
+      "detail": "F1..F5 frozen"
+    },
+    {
+      "name": "I8_param_isolated",
+      "pass": true,
+      "detail": "overlap=[]"
+    },
+    {
+      "name": "I9_adjudicator_planned",
+      "pass": true,
+      "detail": "adjudicator planned"
+    },
+    {
+      "name": "I10_formal_run_planned",
+      "pass": true,
+      "detail": "0599 planned"
+    }
+  ],
+  "blocking": 0,
+  "non_blocking": 0,
+  "approved": true,
+  "reviewers": 2
+}

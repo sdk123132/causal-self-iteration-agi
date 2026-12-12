@@ -1,0 +1,122 @@
+{
+  "doc": "0559",
+  "unit": "M7-5a.MODIFIER-NONGREEDY-OPEN-01",
+  "driver_verdict": "MODIFIER_NONGREEDY_OPEN_GAIN_FULL_SCOPED",
+  "n_witnesses": 14,
+  "n_passed": 14,
+  "n_failed": 0,
+  "passed_all": true,
+  "witnesses": [
+    {
+      "witness": "W1_g0_frozen_sse",
+      "pass": true,
+      "note": "indep=66035525070982/529 driver=66035525070982/529"
+    },
+    {
+      "witness": "W2_g0_reopt_leaf",
+      "pass": true,
+      "note": "indep=5 driver=5"
+    },
+    {
+      "witness": "W3_g1_split",
+      "pass": true,
+      "note": "indep fi=1 thr=960619856/56252285023 driver fi=1 thr=960619856/56252285023"
+    },
+    {
+      "witness": "W4_g2_split",
+      "pass": true,
+      "note": "indep fi=2 thr=-9209119/404308698 driver fi=2 thr=-9209119/404308698"
+    },
+    {
+      "witness": "W5_g3_no_split",
+      "pass": true,
+      "note": "indep info3=None driver n_splits=2"
+    },
+    {
+      "witness": "W6_picks_match",
+      "pass": true,
+      "note": "indep={'O-P3-24': 3, 'O-P3-30': 3, 'O-P4-23': 4, 'O-P4-25': 4, 'O-P5-80': 5, 'O-P5-90': 5, 'O-P6-6': 3, 'O-P6-8': 3} driver={'O-P3-24': 3, 'O-P3-30': 3, 'O-P4-23': 4, 'O-P4-25': 4, 'O-P5-80': 5, 'O-P5-90': 5, 'O-P6-6': 3, 'O-P6-8': 3}"
+    },
+    {
+      "witness": "W7_hit_count_8",
+      "pass": true,
+      "note": "indep=8 driver=8"
+    },
+    {
+      "witness": "W8_verdict",
+      "pass": true,
+      "note": "driver=MODIFIER_NONGREEDY_OPEN_GAIN_FULL_SCOPED"
+    },
+    {
+      "witness": "W9_n_eval",
+      "pass": true,
+      "note": "n_eval=8"
+    },
+    {
+      "witness": "W10_byte_identical",
+      "pass": true,
+      "note": "run1=e670ab9e74018946 run2=e670ab9e74018946"
+    },
+    {
+      "witness": "W11_g1_lt_g0_frozen",
+      "pass": true,
+      "note": "G1=4366127158482/529 G0_frozen=66035525070982/529 Δ=-61669397912500/529"
+    },
+    {
+      "witness": "W12_final_lt_g0_frozen",
+      "pass": true,
+      "note": "final=3753434178514/529 G0_frozen=66035525070982/529 Δ=-62282090892468/529"
+    },
+    {
+      "witness": "W13_g1_d1_d2",
+      "pass": true,
+      "note": "fi=1"
+    },
+    {
+      "witness": "W14_g2_d1_d2",
+      "pass": true,
+      "note": "fi=2"
+    }
+  ],
+  "external_recompute": {
+    "G0_frozen_sse": "66035525070982/529",
+    "G0_reopt_leaf": 5,
+    "G0_sse": "6780628874706/529",
+    "G1_sse": "4366127158482/529",
+    "G1_split": {
+      "fi": 1,
+      "thr": "960619856/56252285023",
+      "Lm": 3,
+      "Rm": 5,
+      "gain": "4564275456",
+      "path": []
+    },
+    "G2_sse": "3753434178514/529",
+    "G2_split": {
+      "fi": 2,
+      "thr": "-9209119/404308698",
+      "Lm": 4,
+      "Rm": 3,
+      "gain": "1158209792",
+      "path": [
+        "L"
+      ]
+    },
+    "G3_sse": "3753434178514/529",
+    "G3_split": null,
+    "final_sse": "3753434178514/529",
+    "hit_count": 8,
+    "picks": {
+      "O-P3-24": 3,
+      "O-P3-30": 3,
+      "O-P4-23": 4,
+      "O-P4-25": 4,
+      "O-P5-80": 5,
+      "O-P5-90": 5,
+      "O-P6-6": 3,
+      "O-P6-8": 3
+    }
+  },
+  "run1_sha256_16": "e670ab9e74018946",
+  "run2_sha256_16": "e670ab9e74018946"
+}

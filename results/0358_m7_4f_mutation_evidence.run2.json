@@ -1,0 +1,68 @@
+{
+  "schema": "causal-rsi-m7-4f-mutation-v1",
+  "source_sha_before": "9f96f669792f317ff4ba402a5c526251a78f2f2b80438f0ae978177fc4c7b1ac",
+  "mutants": [
+    {
+      "name": "M-source-ignored",
+      "target": "test_explicit_source_is_called_once_and_preserves_pool_exactly",
+      "mode": "none",
+      "red": false,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 213, in <module>\n    child(args.child, args.mode)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 45, in child\n    getattr(module, target)()\n    ~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\tests\\recursive\\test_g3_experience_v11_bridge.py\", line 141, in test_explicit_source_is_called_once_and_preserves_pool_exactly\n    actual = proposer(graph, gaps, evidence)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\src\\causal_rsi\\modify\\experience.py\", line 160, in ranked_propose\n    candidates = propose(graph, gaps, evidence)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\src\\causal_rsi\\modify\\propose.py\", line 269, in propose\n    raw_candidates = [by_id[name] for name in _template_order(graph)]\n                      ~~~~~^^^^^^\nKeyError: 'quadratic_fit'\n"
+    },
+    {
+      "name": "M-source-silent-fallback",
+      "target": "test_candidate_source_boundary_rejects_invalid_values_without_fallback",
+      "mode": "none",
+      "red": true,
+      "exit": 1,
+      "stdout": "",
+      "stderr": " source(graph, gaps, evidence)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\tests\\recursive\\test_g3_experience_v11_bridge.py\", line 181, in broken\n    raise KeyError(\"source failure\")\nKeyError: 'source failure'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\tests\\recursive\\test_g3_experience_v11_bridge.py\", line 184, in test_candidate_source_boundary_rejects_invalid_values_without_fallback\n    experience_proposer(empty, candidate_source=broken)(graph, gaps, evidence)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\src\\causal_rsi\\modify\\experience.py\", line 163, in ranked_propose\n    candidates = propose(graph, gaps, evidence)\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\src\\causal_rsi\\modify\\propose.py\", line 269, in propose\n    raw_candidates = [by_id[name] for name in _template_order(graph)]\n                      ~~~~~^^^^^^\nKeyError: 'quadratic_fit'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 213, in <module>\n    child(args.child, args.mode)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 45, in child\n    getattr(module, target)()\n    ~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\tests\\recursive\\test_g3_experience_v11_bridge.py\", line 183, in test_candidate_source_boundary_rejects_invalid_values_without_fallback\n    with pytest.raises(KeyError, match=\"source failure\"):\n         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\anaconda3\\Lib\\site-packages\\_pytest\\raises.py\", line 721, in __exit__\n    raise AssertionError(self._fail_reason)\nAssertionError: Regex pattern did not match.\n Regex: 'source failure'\n Input: \"'quadratic_fit'\"\n"
+    },
+    {
+      "name": "M-pool-mutation",
+      "target": "test_real_development_experience_only_reorders_v11_candidates",
+      "mode": "none",
+      "red": true,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 213, in <module>\n    child(args.child, args.mode)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 45, in child\n    getattr(module, target)()\n    ~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\tests\\recursive\\test_g3_experience_v11_bridge.py\", line 200, in test_real_development_experience_only_reorders_v11_candidates\n    assert [item.candidate_id for item in baseline] == [\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        \"quadratic_fit\", \"counterexample_offset\", \"affine_fit\"\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ]\n    ^\nAssertionError\n"
+    },
+    {
+      "name": "M-default-enabled",
+      "target": "test_omitted_source_keeps_baseline_propose_even_on_v11_graph",
+      "mode": "none",
+      "red": true,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 213, in <module>\n    child(args.child, args.mode)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 45, in child\n    getattr(module, target)()\n    ~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\tests\\recursive\\test_g3_experience_v11_bridge.py\", line 332, in test_omitted_source_keeps_baseline_propose_even_on_v11_graph\n    with pytest.raises(KeyError, match=\"quadratic_fit\"):\n         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\anaconda3\\Lib\\site-packages\\_pytest\\raises.py\", line 712, in __exit__\n    fail(f\"DID NOT RAISE {self.expected_exceptions[0]!r}\")\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\anaconda3\\Lib\\site-packages\\_pytest\\outcomes.py\", line 177, in fail\n    raise Failed(msg=reason, pytrace=pytrace)\nFailed: DID NOT RAISE <class 'KeyError'>\n"
+    },
+    {
+      "name": "M-private-leak",
+      "target": "test_private_answer_changes_only_independent_score",
+      "mode": "private",
+      "red": false,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "M-replay-shortcut",
+      "target": "test_matching_bridge_replays_and_three_mismatches_drift",
+      "mode": "replay",
+      "red": true,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 213, in <module>\n    child(args.child, args.mode)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\logs\\automation\\m7_4f_mutation_check.py\", line 45, in child\n    getattr(module, target)()\n    ~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\MR\\Desktop\\论文\\13_因果自迭代AGI\\tests\\recursive\\test_g3_experience_v11_bridge.py\", line 305, in test_matching_bridge_replays_and_three_mismatches_drift\n    with pytest.raises(ValueError, match=\"重放漂移\"):\n         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\anaconda3\\Lib\\site-packages\\_pytest\\raises.py\", line 712, in __exit__\n    fail(f\"DID NOT RAISE {self.expected_exceptions[0]!r}\")\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MR\\anaconda3\\Lib\\site-packages\\_pytest\\outcomes.py\", line 177, in fail\n    raise Failed(msg=reason, pytrace=pytrace)\nFailed: DID NOT RAISE <class 'ValueError'>\n"
+    }
+  ],
+  "source_sha_after": "9f96f669792f317ff4ba402a5c526251a78f2f2b80438f0ae978177fc4c7b1ac",
+  "restore_verified": true,
+  "all_red": false,
+  "post_restore_baseline": {
+    "exit": 0,
+    "stdout": "........                                                                 [100%]\n8 passed in 0.67s\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,279 @@
+{
+ "approved": true,
+ "blocking": 0,
+ "checks": [
+  {
+   "axis": "spec",
+   "desc": "doc clause present: EXTRAPOLATION_NEGF0_CLASS_FAIL_SCOPED",
+   "detail": "",
+   "id": "D-EXTRAPOLATION_NEGF0_",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: EXTRAPOLATION_CONTROL_BROKEN",
+   "detail": "",
+   "id": "D-EXTRAPOLATION_CONTRO",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: EXTRAPOLATION_MIXED_SCOPED",
+   "detail": "",
+   "id": "D-EXTRAPOLATION_MIXED_",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: APPARATUS_FAIL",
+   "detail": "",
+   "id": "D-APPARATUS_FAIL",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: 不回填",
+   "detail": "",
+   "id": "D-不回填",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: 冻结 G2 树",
+   "detail": "",
+   "id": "D-冻结 G2 树",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: 双跑逐字节一致",
+   "detail": "",
+   "id": "D-双跑逐字节一致",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "doc clause present: 独立裁决器不 import driver",
+   "detail": "",
+   "id": "D-独立裁决器不 import driver",
+   "ok": true
+  },
+  {
+   "axis": "spec",
+   "desc": "manifest predicted_verdict matches doc",
+   "detail": "",
+   "id": "D-predicted-verdict",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-1 label",
+   "detail": "indep=5 frozen=5",
+   "id": "I-C-P5-pos-1-label",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-1 features[0..1]",
+   "detail": "f0 indep=0.001728 frozen=0.001728",
+   "id": "I-C-P5-pos-1-features",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-1 scores",
+   "detail": "",
+   "id": "I-C-P5-pos-1-scores",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-1 G1 pred",
+   "detail": "indep=4 frozen=4",
+   "id": "I-C-P5-pos-1-g1pred",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-1 G2 pred",
+   "detail": "indep=5 frozen=5",
+   "id": "I-C-P5-pos-1-g2pred",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-1 is P5 class",
+   "detail": "",
+   "id": "I-C-P5-pos-1-isP5",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-2 label",
+   "detail": "indep=5 frozen=5",
+   "id": "I-C-P5-pos-2-label",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-2 features[0..1]",
+   "detail": "f0 indep=0.001472 frozen=0.001472",
+   "id": "I-C-P5-pos-2-features",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-2 scores",
+   "detail": "",
+   "id": "I-C-P5-pos-2-scores",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-2 G1 pred",
+   "detail": "indep=4 frozen=4",
+   "id": "I-C-P5-pos-2-g1pred",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-2 G2 pred",
+   "detail": "indep=5 frozen=5",
+   "id": "I-C-P5-pos-2-g2pred",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "C-P5-pos-2 is P5 class",
+   "detail": "",
+   "id": "I-C-P5-pos-2-isP5",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-1 label",
+   "detail": "indep=5 frozen=5",
+   "id": "I-N-P5X-1-label",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-1 features[0..1]",
+   "detail": "f0 indep=-0.000320 frozen=-0.000320",
+   "id": "I-N-P5X-1-features",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-1 scores",
+   "detail": "",
+   "id": "I-N-P5X-1-scores",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-1 G1 pred",
+   "detail": "indep=4 frozen=4",
+   "id": "I-N-P5X-1-g1pred",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-1 G2 pred",
+   "detail": "indep=4 frozen=4",
+   "id": "I-N-P5X-1-g2pred",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-1 is P5 class",
+   "detail": "",
+   "id": "I-N-P5X-1-isP5",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-2 label",
+   "detail": "indep=5 frozen=5",
+   "id": "I-N-P5X-2-label",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-2 features[0..1]",
+   "detail": "f0 indep=-0.000576 frozen=-0.000576",
+   "id": "I-N-P5X-2-features",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-2 scores",
+   "detail": "",
+   "id": "I-N-P5X-2-scores",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-2 G1 pred",
+   "detail": "indep=4 frozen=4",
+   "id": "I-N-P5X-2-g1pred",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-2 G2 pred",
+   "detail": "indep=4 frozen=4",
+   "id": "I-N-P5X-2-g2pred",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "N-P5X-2 is P5 class",
+   "detail": "",
+   "id": "I-N-P5X-2-isP5",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "NEGF0 class size",
+   "detail": "['O-P5X-2', 'N-P5X-1', 'N-P5X-2']",
+   "id": "A-negf0-count",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "NEGF0 class all miss (G2!=label)",
+   "detail": "hits=0/3",
+   "id": "A-negf0-miss",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "POS control all hit",
+   "detail": "hits=2/2",
+   "id": "A-posctrl-hit",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "O-P5X-2 closure miss",
+   "detail": "{'f0_sign': 'NEG', 'g1_pred': 4, 'g2_hit': False, 'g2_pred': 4, 'label': '5'}",
+   "id": "A-closure-op5x2",
+   "ok": true
+  },
+  {
+   "axis": "impl",
+   "desc": "G1/G2 tree bound to frozen 0501 hashes",
+   "detail": "G1=b49dd97a G2=6b74be4d",
+   "id": "T-tree-sha",
+   "ok": true
+  }
+ ],
+ "checks_total": 38,
+ "doc": "0505_预注册_G5a开放域外推边界_NEGf0P5类_2026-12-01.md",
+ "manifest": "0505_g5a_negspec_manifest.json",
+ "manifest_sha256": "b3ea8768796030e3a8e7f9c4abaf0b2726e186746fcadb257348953fa44ed886",
+ "non_blocking": 0,
+ "reviewers": 2,
+ "spec_blocking": 0
+}

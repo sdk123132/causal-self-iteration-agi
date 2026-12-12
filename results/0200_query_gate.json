@@ -1,0 +1,174 @@
+{
+ "caliber": "query-as-test abstention layer; scoped budget; query not added to evidence",
+ "rows": [
+  {
+   "abstain_identical": true,
+   "abstained": true,
+   "baseline_err_at_6": 1,
+   "delta": 1,
+   "err_at_6": 1,
+   "family": "P",
+   "inner_status": "no_valid_candidate",
+   "query_gain": null,
+   "seed": 257,
+   "status": "no_valid_candidate",
+   "type": "ModificationTrace"
+  },
+  {
+   "abstained": false,
+   "baseline_err_at_6": 2,
+   "delta": 2,
+   "err_at_6": 1,
+   "family": "P",
+   "inner_status": "no_valid_candidate",
+   "query_gain": 1.0,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "abstained": false,
+   "baseline_err_at_6": 3,
+   "delta": 3,
+   "err_at_6": 1,
+   "family": "P",
+   "inner_status": "no_valid_candidate",
+   "query_gain": 2.0,
+   "seed": 257,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "abstain_identical": true,
+   "abstained": true,
+   "baseline_err_at_6": 0,
+   "delta": 1,
+   "err_at_6": 0,
+   "family": "N",
+   "inner_status": "no_valid_candidate",
+   "query_gain": null,
+   "seed": 257,
+   "status": "no_valid_candidate",
+   "type": "ModificationTrace"
+  },
+  {
+   "abstain_identical": true,
+   "abstained": true,
+   "baseline_err_at_6": 0,
+   "delta": 2,
+   "err_at_6": 0,
+   "family": "N",
+   "inner_status": "no_valid_candidate",
+   "query_gain": null,
+   "seed": 257,
+   "status": "no_valid_candidate",
+   "type": "ModificationTrace"
+  },
+  {
+   "abstain_identical": true,
+   "abstained": true,
+   "baseline_err_at_6": 0,
+   "delta": 3,
+   "err_at_6": 0,
+   "family": "N",
+   "inner_status": "no_valid_candidate",
+   "query_gain": null,
+   "seed": 257,
+   "status": "no_valid_candidate",
+   "type": "ModificationTrace"
+  },
+  {
+   "abstain_identical": true,
+   "abstained": true,
+   "baseline_err_at_6": 1,
+   "delta": 1,
+   "err_at_6": 1,
+   "family": "P",
+   "inner_status": "no_valid_candidate",
+   "query_gain": null,
+   "seed": 263,
+   "status": "no_valid_candidate",
+   "type": "ModificationTrace"
+  },
+  {
+   "abstained": false,
+   "baseline_err_at_6": 2,
+   "delta": 2,
+   "err_at_6": 1,
+   "family": "P",
+   "inner_status": "no_valid_candidate",
+   "query_gain": 1.0,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "abstained": false,
+   "baseline_err_at_6": 3,
+   "delta": 3,
+   "err_at_6": 1,
+   "family": "P",
+   "inner_status": "no_valid_candidate",
+   "query_gain": 2.0,
+   "seed": 263,
+   "status": "decomposed_applied",
+   "type": "ComposedTrace"
+  },
+  {
+   "abstain_identical": true,
+   "abstained": true,
+   "baseline_err_at_6": 0,
+   "delta": 1,
+   "err_at_6": 0,
+   "family": "N",
+   "inner_status": "no_valid_candidate",
+   "query_gain": null,
+   "seed": 263,
+   "status": "no_valid_candidate",
+   "type": "ModificationTrace"
+  },
+  {
+   "abstain_identical": true,
+   "abstained": true,
+   "baseline_err_at_6": 0,
+   "delta": 2,
+   "err_at_6": 0,
+   "family": "N",
+   "inner_status": "no_valid_candidate",
+   "query_gain": null,
+   "seed": 263,
+   "status": "no_valid_candidate",
+   "type": "ModificationTrace"
+  },
+  {
+   "abstain_identical": true,
+   "abstained": true,
+   "baseline_err_at_6": 0,
+   "delta": 3,
+   "err_at_6": 0,
+   "family": "N",
+   "inner_status": "no_valid_candidate",
+   "query_gain": null,
+   "seed": 263,
+   "status": "no_valid_candidate",
+   "type": "ModificationTrace"
+  }
+ ],
+ "summary": {
+  "N": {
+   "abstained": 6,
+   "applied": 0,
+   "baseline_total": 0,
+   "err_total": 0,
+   "n": 6
+  },
+  "P": {
+   "abstained": 2,
+   "applied": 4,
+   "baseline_total": 12,
+   "err_total": 6,
+   "n": 6
+  },
+  "abstain_identical_all": true
+ }
+}

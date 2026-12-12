@@ -1,0 +1,62 @@
+{
+ "caliber": "runtime-relaxed probe, zero src change",
+ "rows": [
+  {
+   "case": "three_101",
+   "err": 28,
+   "phase": "strict",
+   "strict_candidate": null,
+   "strict_status": "no_valid_candidate"
+  },
+  {
+   "case": "three_103",
+   "err": 22,
+   "phase": "strict",
+   "strict_candidate": null,
+   "strict_status": "no_valid_candidate"
+  },
+  {
+   "case": "three_107",
+   "err": 32,
+   "phase": "strict",
+   "strict_candidate": null,
+   "strict_status": "no_valid_candidate"
+  },
+  {
+   "candidate": "l2_2_4",
+   "case": "three_101",
+   "covers": true,
+   "err": 0,
+   "phase": "relaxed",
+   "status": "decomposed_applied"
+  },
+  {
+   "candidate": "l2_2_4",
+   "case": "three_103",
+   "covers": true,
+   "err": 0,
+   "phase": "relaxed",
+   "status": "decomposed_applied"
+  },
+  {
+   "candidate": "l2_2_4",
+   "case": "three_107",
+   "covers": true,
+   "err": 0,
+   "phase": "relaxed",
+   "status": "decomposed_applied"
+  },
+  {
+   "candidate": "decompose_at_2",
+   "case": "single_gap",
+   "phase": "relaxed",
+   "status": "decomposed_applied"
+  }
+ ],
+ "summary": {
+  "relaxed_three_applied": 3,
+  "relaxed_three_zero_err": 3,
+  "single_gap_status": "decomposed_applied",
+  "strict_applied": 0
+ }
+}

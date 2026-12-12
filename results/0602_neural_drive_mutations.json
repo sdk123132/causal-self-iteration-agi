@@ -1,0 +1,27 @@
+{
+ "cases": [
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "goal_disconnected",
+   "target_output": "1 failed in 0.25s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "value_disconnected",
+   "target_output": "1 failed in 0.25s"
+  },
+  {
+   "all_red": true,
+   "exit_code": 1,
+   "name": "intrinsic_zero",
+   "target_output": "1 failed in 0.25s"
+  }
+ ],
+ "original_sha256": "07a7170c7c82cea96827e93b7ecf40d2a33281c9fc1dbcdb9ba43ba4e5377499",
+ "restored_sha256": "07a7170c7c82cea96827e93b7ecf40d2a33281c9fc1dbcdb9ba43ba4e5377499",
+ "restored_tests_exit_code": 0,
+ "restored_tests_output": "10 passed in 0.29s",
+ "schema": "causal-rsi-0602-neural-drive-mutations-v1"
+}

@@ -1,0 +1,10 @@
+{
+ "mismatch_count": 0,
+ "mismatches": [],
+ "n_tasks": 104,
+ "recorded_verdict": "THIRD_POINT_SELECTION_PASS_SCOPED",
+ "run1_sha256": "b2bb2ef14c005c4f5678b3488c606474493d2172a6ce64ac844c26a6fd731375",
+ "run_bytes_identical": true,
+ "status": "INDEPENDENT_RECALC_CONFIRMED",
+ "verdict_recomputed": true
+}

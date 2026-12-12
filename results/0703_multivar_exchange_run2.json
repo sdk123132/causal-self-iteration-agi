@@ -1,0 +1,93 @@
+{
+ "M1_offspring_covered": 3,
+ "M2_four_gates": true,
+ "M3_replay_identical": true,
+ "T": 2,
+ "mut_affine_only": {
+  "applied_eval": null,
+  "arm": "M_new_mut_affine_only",
+  "candidates": [
+   "affine_only"
+  ],
+  "gates": [
+   {
+    "cand": "affine_only",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      false,
+      "history_coverage_regressed"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": false
+   }
+  ],
+  "status": "no_valid_candidate"
+ },
+ "mut_status": "no_valid_candidate",
+ "new": {
+  "applied_eval": {
+   "covered": 3,
+   "mae": 0.0,
+   "n": 3
+  },
+  "arm": "M_new_piecewise",
+  "candidates": [
+   "piecewise_fit"
+  ],
+  "gates": [
+   {
+    "cand": "piecewise_fit",
+    "gates": [
+     [
+      "consistency",
+      true,
+      "ok"
+     ],
+     [
+      "explanatory_power",
+      true,
+      "ok"
+     ],
+     [
+      "falsifiability",
+      true,
+      "ok"
+     ],
+     [
+      "invariants",
+      true,
+      "ok"
+     ]
+    ],
+    "passed": true
+   }
+  ],
+  "status": "applied"
+ },
+ "old": {
+  "applied_eval": null,
+  "arm": "M_old_propose",
+  "candidates": [],
+  "gates": [],
+  "status": "propose_failed"
+ },
+ "schema": "causal-rsi-0703-multivar-exchange-v1",
+ "trace_sha": "463b7c26cee9268b7c481e09b3b476beb12dc3722a3d36fcef0e32605b818791",
+ "verdict": "SRC_MODIFIER_EXCHANGE_MULTIVAR_SCOPED"
+}

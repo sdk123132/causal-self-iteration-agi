@@ -1,0 +1,16 @@
+Warning: Permanently added '192.168.214.14' (ED25519) to the list of known hosts.
+Q1_none      level=  569/800 hash=3d5ae6470876 affdiff=0 evpts=[] viol=0
+Q1_p16aff    level=  563/800 hash=5c9855a9ddf6 affdiff=11 evpts=[] viol=0
+Q1_p16ev     level=  283/400 hash=2e65b5964cb4 affdiff=0 evpts=[6, 6, 6] viol=0
+Q3_none      level=     9/50 hash=154573acda01 affdiff=0 evpts=[] viol=0
+Q3_p16aff    level=  277/400 hash=f370b9af9b6e affdiff=8 evpts=[] viol=0
+Q3_p16ev     level=  551/800 hash=e14021739f6f affdiff=0 evpts=[6, 6, 6] viol=0
+anchors_ok = True
+ci_anchor_ok = True {'label': 'D20_Q3_p16_anchor', 'D': '421/800', 'ci': ['12/25', '229/400'], 'excludes_zero': True} {'label': 'D20_cost_anchor', 'cost': '3/400', 'ci': ['-7/800', '19/800'], 'ci_width': '13/400', 'dcount': 32, 'gates': {'underpowered': False, 'degenerate': False, 'near_degenerate': False, 'labels': [], 'triggered': False}, 'noninferior': True}
+
+=== D20 判据树下对撞 ===
+aff   rec D=  421/800 CI=['12/25', '229/400'] excludes0=True
+ev    rec D=  209/400 CI=['381/800', '91/160'] excludes0=True
+aff   cost=    3/400 CI=['-7/800', '19/800'] dcount=32 gates=[] pass=True
+ev    cost=    3/800 CI=['-1/200', '11/800'] dcount=11 gates=[] pass=True
+verdict = PREFIX16_EVIDENCE_EQUIVALENT

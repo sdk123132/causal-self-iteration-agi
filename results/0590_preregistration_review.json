@@ -1,0 +1,149 @@
+{
+  "schema": "causal-rsi-0590-prereg-review-v1",
+  "unit": "M7-5a.G5A-SCOPED-TO-FORMAL-02",
+  "doc": "0590",
+  "doc_sha256": "a66c9ef9836c1a7bbcc927dd91d14f83ba56139df1446eb2d375ee619b2fc751",
+  "doc_size_bytes": 7986,
+  "derived": {
+    "g0_frozen_sse": "101709675378742/529",
+    "g0_reopt_sse": "13086050168594/529",
+    "g0_leaf": 5,
+    "g1_sse": "7717006836242/529",
+    "g2_sse": "6628600762642/529",
+    "g3_sse": "6628600762642/529",
+    "hits": 8,
+    "n_generations": 3
+  },
+  "checks": [
+    {
+      "axis": "spec",
+      "check": "g0_frozen_match_0551_O2",
+      "pass": true,
+      "detail": "101709675378742/529 vs 101709675378742/529"
+    },
+    {
+      "axis": "spec",
+      "check": "g0_reopt_leaf_eq_5",
+      "pass": true,
+      "detail": "leaf=5"
+    },
+    {
+      "axis": "spec",
+      "check": "g0_reopt_sse_match",
+      "pass": true,
+      "detail": "13086050168594/529 vs 13086050168594/529"
+    },
+    {
+      "axis": "spec",
+      "check": "g1_sse_match",
+      "pass": true,
+      "detail": "7717006836242/529 vs 7717006836242/529"
+    },
+    {
+      "axis": "spec",
+      "check": "g2_sse_match",
+      "pass": true,
+      "detail": "6628600762642/529 vs 6628600762642/529"
+    },
+    {
+      "axis": "spec",
+      "check": "g3_equals_g2_predicted",
+      "pass": true,
+      "detail": "G3=6628600762642/529 G2=6628600762642/529"
+    },
+    {
+      "axis": "spec",
+      "check": "eight_hits",
+      "pass": true,
+      "detail": "hits=8/8"
+    },
+    {
+      "axis": "spec",
+      "check": "two_generation_convergence",
+      "pass": true,
+      "detail": "generations=3 (G0,G1,G2)"
+    },
+    {
+      "axis": "impl",
+      "check": "doc_exists",
+      "pass": true,
+      "detail": "0590_预注册_O2开放族集非贪心跨代复合复现_2026-12-02.md"
+    },
+    {
+      "axis": "impl",
+      "check": "doc_sha_matches",
+      "pass": true,
+      "detail": "a66c9ef9836c1a7bbcc927dd91d14f83ba56139df1446eb2d375ee619b2fc751"
+    },
+    {
+      "axis": "impl",
+      "check": "doc_size_7986",
+      "pass": true,
+      "detail": "size=7986"
+    },
+    {
+      "axis": "impl",
+      "check": "unit_tag_present",
+      "pass": true,
+      "detail": "unit tag"
+    },
+    {
+      "axis": "impl",
+      "check": "q_coord_present",
+      "pass": true,
+      "detail": "Q coord"
+    },
+    {
+      "axis": "impl",
+      "check": "prereg_not_executed_tag",
+      "pass": true,
+      "detail": "status tag"
+    },
+    {
+      "axis": "impl",
+      "check": "whitelist_present",
+      "pass": true,
+      "detail": "whitelist"
+    },
+    {
+      "axis": "impl",
+      "check": "decision_tree_L1_L6",
+      "pass": true,
+      "detail": "decision tree L1-L6"
+    },
+    {
+      "axis": "impl",
+      "check": "prediction_L2_stated",
+      "pass": true,
+      "detail": "prediction leaf"
+    },
+    {
+      "axis": "impl",
+      "check": "no_src_change_declared",
+      "pass": true,
+      "detail": "no-src-change"
+    },
+    {
+      "axis": "impl",
+      "check": "no_backfill_listed",
+      "pass": true,
+      "detail": "no-backfill"
+    },
+    {
+      "axis": "impl",
+      "check": "driver_not_yet_implemented",
+      "pass": true,
+      "detail": "driver absent"
+    },
+    {
+      "axis": "impl",
+      "check": "contract_not_yet_written",
+      "pass": true,
+      "detail": "contract absent"
+    }
+  ],
+  "n_blocking_spec": 0,
+  "n_blocking_impl": 0,
+  "approved": true,
+  "verdict": "PREREG_REVIEW_PASS"
+}

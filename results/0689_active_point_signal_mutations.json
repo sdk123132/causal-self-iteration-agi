@@ -1,0 +1,20 @@
+{
+ "schema": "causal-rsi-0689-active-point-signal-mutations-v1",
+ "cases": [
+  {
+   "name": "posterior_uniform",
+   "base_acc8": 0.8333333333333334,
+   "mut_acc8": 0.5416666666666666,
+   "mut_mean_maxp": 0.20000000000000007,
+   "red": true
+  },
+  {
+   "name": "top2_pick_reversed",
+   "base_acc8": 0.8333333333333334,
+   "mut_acc8": 0.75,
+   "red": true,
+   "note": "若 top2 信号有效，反向（选分歧最小）应使识别下降"
+  }
+ ],
+ "all_red": true
+}

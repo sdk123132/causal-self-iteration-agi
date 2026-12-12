@@ -1,0 +1,87 @@
+{
+  "doc": "0514",
+  "doc_sha256_16": "d34eb3db1c1b707c",
+  "doc_bytes": 8130,
+  "n_checks": 14,
+  "impl_blocking": 0,
+  "spec_blocking": 0,
+  "approved": true,
+  "checks": [
+    {
+      "check": "doc_exists",
+      "pass": true,
+      "note": "8130 B"
+    },
+    {
+      "check": "freezes_apparatus",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_controls",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_budget",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "freezes_verdict_tree",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "prediction_pre_registered",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_src_tests_change",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_backfill",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "scoped_boundary",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "no_rejudge_0513",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "census_42_miss",
+      "pass": true,
+      "note": "miss_count=42"
+    },
+    {
+      "check": "control_misses_all_42",
+      "pass": true,
+      "note": "ctrl_misses=42/42"
+    },
+    {
+      "check": "saturation_42_memory",
+      "pass": true,
+      "note": "sat_hits=42/42"
+    },
+    {
+      "check": "pos_controls_unaffected",
+      "pass": true,
+      "note": ""
+    }
+  ],
+  "external_recompute": {
+    "miss_count": 42,
+    "ctrl_misses": 42,
+    "sat_hits": 42,
+    "pos_controls_unaffected": true
+  }
+}

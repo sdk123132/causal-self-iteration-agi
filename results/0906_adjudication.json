@@ -1,0 +1,241 @@
+{
+  "R1": 1.0,
+  "R3": 1.0,
+  "R5": 1.0,
+  "archive_sha256": "522e29d4f510c0077e782e7f59cc034f6ed90b3ebb4b2649f08e17317233ec7e",
+  "budget_cap": {
+    "candidates": 216,
+    "env_calls": 96,
+    "feedback_queries": 216,
+    "validate": 216
+  },
+  "budget_run1": {
+    "candidates": 216,
+    "env_calls": 96,
+    "validate": 216
+  },
+  "budget_run2": {
+    "candidates": 216,
+    "env_calls": 96,
+    "validate": 216
+  },
+  "dual_run_byte_equal": true,
+  "feedback_queries": 72,
+  "n_sk": 41,
+  "per_task": {
+    "Q3-F1-T1": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F1-T2": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F2-T1": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F2-T2": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F3-T1": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F3-T2": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F4-T1": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F4-T2": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F5-T1": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F5-T2": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F6-T1": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    },
+    "Q3-F6-T2": {
+      "nO": 1,
+      "oracle": [
+        17
+      ],
+      "rank_interp": 1,
+      "rank_raw": 1,
+      "top3_raw": true
+    }
+  },
+  "predictions": {
+    "P1_R3_le_11of12": false,
+    "P2_H_BASE_le_10": true,
+    "P3_H_TOP3_ge_11": true,
+    "P4_H_FB_ge_H_BASE": true,
+    "P5_H_FB_gt_H_SCRAMBLE": true,
+    "P6_dual_run_equal_and_budget": true,
+    "P7_oracle_unique_12of12": true
+  },
+  "prereg_sha256": "1debd07019890034cfb55a74b4e8855238ba39df4239c2aeb0c8de3fe62e6e37",
+  "replay_ok": true,
+  "run1": {
+    "BASE_INTERP": {
+      "G": 1.0,
+      "H": 12,
+      "applied": 12
+    },
+    "BASE_NN": {
+      "G": 0.8333333333333334,
+      "H": 10,
+      "applied": 10
+    },
+    "FB_NN": {
+      "G": 1.0,
+      "H": 12,
+      "applied": 12
+    },
+    "FB_SCRAMBLE_NN": {
+      "G": 0.5,
+      "H": 6,
+      "applied": 6
+    },
+    "PRIOR": {
+      "G": 0.0,
+      "H": 0,
+      "applied": 0
+    },
+    "TOP3_NN": {
+      "G": 1.0,
+      "H": 12,
+      "applied": 12
+    }
+  },
+  "run1_sha256": "0ee86a7975296c565343b2a8ed903ab11d69b7c3a80e48b00e17dea2bd3bb8bb",
+  "run2": {
+    "BASE_INTERP": {
+      "G": 1.0,
+      "H": 12,
+      "applied": 12
+    },
+    "BASE_NN": {
+      "G": 0.8333333333333334,
+      "H": 10,
+      "applied": 10
+    },
+    "FB_NN": {
+      "G": 1.0,
+      "H": 12,
+      "applied": 12
+    },
+    "FB_SCRAMBLE_NN": {
+      "G": 0.5,
+      "H": 6,
+      "applied": 6
+    },
+    "PRIOR": {
+      "G": 0.0,
+      "H": 0,
+      "applied": 0
+    },
+    "TOP3_NN": {
+      "G": 1.0,
+      "H": 12,
+      "applied": 12
+    }
+  },
+  "run2_sha256": "93a4b197173c45aac30baa43cda2e915d06c9a242f174522efbcd370bdb3600b",
+  "schema": "causal-rsi-0906-adjudication-v1",
+  "task_count": 12,
+  "train_exp": {
+    "dev": {
+      "n_multi_oracle": 196,
+      "n_pass": 1118,
+      "n_tasks": 300,
+      "n_validate": 12300
+    },
+    "train": {
+      "n_multi_oracle": 2718,
+      "n_pass": 15252,
+      "n_tasks": 4000,
+      "n_validate": 164000
+    }
+  },
+  "train_selected": {
+    "interp": {
+      "H": 128,
+      "dev_top1": 0.9833333333333333,
+      "epochs": 800
+    },
+    "raw": {
+      "H": 64,
+      "dev_top1": 0.8933333333333333,
+      "epochs": 800
+    }
+  },
+  "verdict": "EXPANDED_TOP3_COVERS_SAMPLING_LOSS"
+}

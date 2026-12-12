@@ -1,0 +1,85 @@
+{
+  "budget": {
+    "env_calls": 208,
+    "from_json_calls": 0,
+    "modify_calls": 40,
+    "replay_calls": 40
+  },
+  "byte_identical": true,
+  "checks": {
+    "G10_derivation": true,
+    "G1_anchors": true,
+    "G2_families": true,
+    "G3_features": true,
+    "G4_tree": true,
+    "G5_point_policy": true,
+    "G6_replay": true,
+    "G7_budget": true,
+    "G8_isolation": true,
+    "G9_mutations": true
+  },
+  "implementation_match": true,
+  "metrics": {
+    "class_hits": {
+      "P3": true,
+      "P4": true,
+      "P5": true
+    },
+    "class_positive_gain": {
+      "P3": false,
+      "P4": true,
+      "P5": true
+    },
+    "no_regression": {
+      "H-P3-10": true,
+      "H-P3-8": true,
+      "H-P4-7": true,
+      "H-P4-9": true,
+      "H-P5-115": true,
+      "H-P5-92": true,
+      "H-PN-10": true,
+      "H-PN-8": true
+    },
+    "no_regression_count": 8,
+    "no_regression_required": 8,
+    "normalized_gain_vs_f3": {
+      "H-P3-10": "0",
+      "H-P3-8": "0",
+      "H-P4-7": "18656/58473",
+      "H-P4-9": "18656/58473",
+      "H-P5-115": "35340125/37512577",
+      "H-P5-92": "35340125/37512577",
+      "H-PN-10": "0",
+      "H-PN-8": "0"
+    },
+    "partial": true,
+    "pass": true,
+    "point_hit_count": 6,
+    "point_hit_required": 6,
+    "point_hits": {
+      "H-P3-10": true,
+      "H-P3-8": true,
+      "H-P4-7": true,
+      "H-P4-9": true,
+      "H-P5-115": true,
+      "H-P5-92": true
+    }
+  },
+  "metrics_recompute_match": true,
+  "mutation_witness": {
+    "L1": true,
+    "L2": true,
+    "L3": true,
+    "L4": true,
+    "L5": true
+  },
+  "passed": true,
+  "predicted_verdict": "LOCATION_LEARNING_PASS_SCOPED",
+  "prediction_match": true,
+  "run_sha256": "8bc91547cfa8dca010145b1e142bab9a41c2f078d1b355e7b1238f2e5db74869",
+  "schema": "causal-rsi-B-3-location-adjudication-v1",
+  "tree_recompute_match": true,
+  "tree_sha256": "152dfa98cc24d79315106764f8f2fd0e1fb9a52b5ee677e6162cb0df5412dac7",
+  "unit": "B-3",
+  "verdict": "LOCATION_LEARNING_PASS_SCOPED"
+}

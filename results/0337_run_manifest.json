@@ -1,0 +1,22 @@
+{
+  "unit": "M7-2",
+  "baseline_commit": "d1b03c0",
+  "preregister": "docs/0337",
+  "correction": "docs/0339",
+  "production_module": "src/causal_rsi/reason/discovery.py",
+  "contract": "tests/reason/test_discovery.py",
+  "driver": "logs/automation/m7_candidate_state.py",
+  "red_state": "ModuleNotFoundError: causal_rsi.reason.discovery",
+  "targeted_green_states": ["9 passed in 0.14s", "11 passed in 0.15s"],
+  "full_regressions": [
+    {"log": "logs/automation/m72_full_regression.log", "result": "634 passed in 487.35s"},
+    {"log": "logs/automation/m72_final_regression.log", "result": "636 passed in 451.17s"}
+  ],
+  "final_runs": [
+    {"path": "results/0337_candidate_state.run3.json", "bytes": 8587, "sha256": "BBD49616B45B5E38C9C987A1C60FE5174BB5C0AD7EE08CA889516142A80D1101"},
+    {"path": "results/0337_candidate_state.run4.json", "bytes": 8587, "sha256": "BBD49616B45B5E38C9C987A1C60FE5174BB5C0AD7EE08CA889516142A80D1101"}
+  ],
+  "superseded_runs_preserved": ["run1", "run2"],
+  "verdict": "CAUSAL_STAGEWISE_IDENTIFICATION_PASS_SCOPED",
+  "result_doc": "docs/0338"
+}

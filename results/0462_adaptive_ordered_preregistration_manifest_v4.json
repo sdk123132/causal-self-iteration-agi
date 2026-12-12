@@ -1,0 +1,522 @@
+{
+ "allowed_constant_updates": [
+  "FORMAL_MANIFEST_PATH",
+  "FORMAL_MANIFEST_SHA256",
+  "FORMAL_CONTRACT_PATH",
+  "FORMAL_EXECUTION_PREFLIGHT_PATH",
+  "FORMAL_REVIEW_PATH",
+  "FORMAL_STATIC_PREFLIGHT_PATH",
+  "ARTIFACT_PREFIX"
+ ],
+ "baseline_contract": {
+  "bytes": 28571,
+  "path": "logs/automation/test_m7_4i_78_newline_lockfix_adaptive_committee.py",
+  "sha256": "e4116c53f3e33dbcd74196059c83f6a39ff1efed0dcc5143ea836c68db571f60"
+ },
+ "baseline_driver": {
+  "bytes": 72073,
+  "path": "logs/automation/m7_4i_78_newline_lockfix_adaptive_committee.py",
+  "sha256": "2385ba127a43c9bff83d833369daa11fb44ada53a9df3bd5cde10538bff54cb8"
+ },
+ "baseline_static_preflight": {
+  "bytes": 11332,
+  "path": "results/0458_adaptive_newline_preflight_static_v3.json",
+  "sha256": "c08253f49316ebaa4be040d16b06074049556e4276a70d942c0286bd61609c45"
+ },
+ "draft_manifests": [
+  {
+   "bytes": 16867,
+   "path": "results/0462_adaptive_ordered_preregistration_manifest.json",
+   "sha256": "1f20e6c597cf41e5c134108cbdc6a1b66d4748261dfbdf213d82053e6e8165b7"
+  },
+  {
+   "bytes": 17714,
+   "path": "results/0462_adaptive_ordered_preregistration_manifest_v2.json",
+   "sha256": "3ac714283595cb198171f568e3c61805a1b3dfc27e65a6ea3f9fc36c933cf6b5"
+  },
+  {
+   "bytes": 18355,
+   "path": "results/0462_adaptive_ordered_preregistration_manifest_v3.json",
+   "sha256": "35c56733b7e62d1b7317e8b529cde83ff6ad11fb2ed4a7918ecec50d8464ecdb"
+  }
+ ],
+ "expected_boolean_keys": [
+  "N1_all_typed_int",
+  "N1_coefficients",
+  "N1_corrected_score",
+  "N1_correction_ledger",
+  "N1_four_gates_static",
+  "N1_query",
+  "N1_single_gap",
+  "N2_all_typed_int",
+  "N2_coefficients",
+  "N2_corrected_score",
+  "N2_correction_ledger",
+  "N2_four_gates_static",
+  "N2_query",
+  "N2_single_gap",
+  "N3_all_typed_int",
+  "N3_coefficients",
+  "N3_corrected_score",
+  "N3_correction_ledger",
+  "N3_four_gates_static",
+  "N3_query",
+  "N3_single_gap",
+  "N4_all_typed_int",
+  "N4_coefficients",
+  "N4_corrected_score",
+  "N4_correction_ledger",
+  "N4_four_gates_static",
+  "N4_query",
+  "N4_single_gap",
+  "all",
+  "config",
+  "correction_doc_hash",
+  "correction_ledger_contract",
+  "correction_ledger_hash",
+  "current_prereg_hash",
+  "default_binding",
+  "failure_artifact_aggregate",
+  "failure_artifact_bytes",
+  "failure_artifact_count",
+  "failure_doc_hash",
+  "failure_has_no_ledger_or_replay",
+  "failure_verdict_preserved",
+  "formal_0454_doc_hash",
+  "formal_0454_manifest_hash",
+  "formal_entrypoints_enabled",
+  "formal_lock_binding",
+  "formal_prefix_exclusive",
+  "formal_run_payload_no_run_index",
+  "frozen_0447_artifacts",
+  "frozen_0449_contract",
+  "frozen_0449_driver",
+  "frozen_0453_contract_hash",
+  "frozen_0453_driver_hash",
+  "frozen_0453_preflight_hash",
+  "frozen_algorithm_ast",
+  "frozen_constants",
+  "frozen_function_set",
+  "manifest_hash",
+  "manifest_src_inventory",
+  "pool_wiring_source",
+  "prereg_hash",
+  "query_grid",
+  "recorder_ast",
+  "source_hashes",
+  "stop_absent",
+  "trust_roots"
+ ],
+ "forbidden_dynamic_calls": 0,
+ "formal_outputs_allowed": false,
+ "formal_protocol": {
+  "artifact_prefix": "0462_adaptive_ordered",
+  "contract_path": "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "contract_seal_path": "results/0462_adaptive_ordered_contract_seal.json",
+  "driver_path": "logs/automation/m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "execution_preflight_path": "results/0462_adaptive_ordered_preflight_execution.json",
+  "implementation_manifest_path": "results/0462_adaptive_ordered_implementation_manifest.json",
+  "lock_env": "M760_LOCK_TOKEN",
+  "preflight": {
+   "expected_boolean_key_list": [
+    "N1_all_typed_int",
+    "N1_coefficients",
+    "N1_corrected_score",
+    "N1_correction_ledger",
+    "N1_four_gates_static",
+    "N1_query",
+    "N1_single_gap",
+    "N2_all_typed_int",
+    "N2_coefficients",
+    "N2_corrected_score",
+    "N2_correction_ledger",
+    "N2_four_gates_static",
+    "N2_query",
+    "N2_single_gap",
+    "N3_all_typed_int",
+    "N3_coefficients",
+    "N3_corrected_score",
+    "N3_correction_ledger",
+    "N3_four_gates_static",
+    "N3_query",
+    "N3_single_gap",
+    "N4_all_typed_int",
+    "N4_coefficients",
+    "N4_corrected_score",
+    "N4_correction_ledger",
+    "N4_four_gates_static",
+    "N4_query",
+    "N4_single_gap",
+    "all",
+    "config",
+    "correction_doc_hash",
+    "correction_ledger_contract",
+    "correction_ledger_hash",
+    "current_prereg_hash",
+    "default_binding",
+    "failure_artifact_aggregate",
+    "failure_artifact_bytes",
+    "failure_artifact_count",
+    "failure_doc_hash",
+    "failure_has_no_ledger_or_replay",
+    "failure_verdict_preserved",
+    "formal_0454_doc_hash",
+    "formal_0454_manifest_hash",
+    "formal_entrypoints_enabled",
+    "formal_lock_binding",
+    "formal_prefix_exclusive",
+    "formal_run_payload_no_run_index",
+    "frozen_0447_artifacts",
+    "frozen_0449_contract",
+    "frozen_0449_driver",
+    "frozen_0453_contract_hash",
+    "frozen_0453_driver_hash",
+    "frozen_0453_preflight_hash",
+    "frozen_algorithm_ast",
+    "frozen_constants",
+    "frozen_function_set",
+    "manifest_hash",
+    "manifest_src_inventory",
+    "pool_wiring_source",
+    "prereg_hash",
+    "query_grid",
+    "recorder_ast",
+    "source_hashes",
+    "stop_absent",
+    "trust_roots"
+   ],
+   "expected_boolean_keys": 65
+  },
+  "review_path": "results/0462_adaptive_ordered_review.json",
+  "static_preflight_path": "results/0462_adaptive_ordered_preflight_static.json",
+  "static_review_path": "results/0462_adaptive_ordered_static_review.json"
+ },
+ "literal_replacements": [
+  {
+   "new": "results/0462_adaptive_ordered_preregistration_manifest_v4.json",
+   "old": "results/0460_adaptive_lockfix_preregistration_manifest_v3.json"
+  },
+  {
+   "new": "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py",
+   "old": "logs/automation/test_m7_4i_78_newline_lockfix_adaptive_committee.py"
+  },
+  {
+   "new": "results/0462_adaptive_ordered_preflight_execution.json",
+   "old": "results/0460_adaptive_lockfix_preflight_execution.json"
+  },
+  {
+   "new": "results/0462_adaptive_ordered_review.json",
+   "old": "results/0460_adaptive_lockfix_review.json"
+  },
+  {
+   "new": "results/0462_adaptive_ordered_preflight_static.json",
+   "old": "results/0460_adaptive_lockfix_preflight_static.json"
+  },
+  {
+   "new": "0462_adaptive_ordered",
+   "old": "0460_adaptive_lockfix"
+  },
+  {
+   "new": "logs/automation/m7_4i_80_ordered_lockfix_adaptive_committee.py",
+   "old": "logs/automation/m7_4i_78_newline_lockfix_adaptive_committee.py"
+  },
+  {
+   "new": "0462_adaptive_ordered_preflight_execution.json",
+   "old": "0460_adaptive_lockfix_preflight_execution.json"
+  },
+  {
+   "new": "0462_adaptive_ordered_preflight_static.json",
+   "old": "0460_adaptive_lockfix_preflight_static.json"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-preregistration-manifest-v1",
+   "old": "causal-rsi-0460-lockfix-preregistration-manifest-v1"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-preflight-v1",
+   "old": "causal-rsi-0460-lockfix-preflight-v1"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-run-v1",
+   "old": "causal-rsi-0460-lockfix-run-v1"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-review-v1",
+   "old": "causal-rsi-0460-lockfix-review-v1"
+  },
+  {
+   "new": "causal-rsi-0462-ordered-adjudication-v1",
+   "old": "causal-rsi-0460-lockfix-adjudication-v1"
+  },
+  {
+   "new": "缺少 M760_LOCK_TOKEN",
+   "old": "缺少 M758_LOCK_TOKEN"
+  },
+  {
+   "new": "os.environ.get('M760_LOCK_TOKEN')",
+   "old": "os.environ.get('M758_LOCK_TOKEN')"
+  },
+  {
+   "new": "os.environ.get(\"M760_LOCK_TOKEN\")",
+   "old": "os.environ.get(\"M758_LOCK_TOKEN\")"
+  },
+  {
+   "new": "M760_LOCK_TOKEN",
+   "old": "M758_LOCK_TOKEN"
+  }
+ ],
+ "order_protocol": {
+  "added_contract_tests": [
+   "test_o1_preseal_contract_is_finalizable",
+   "test_o2_manifest_binds_prior_contract_seal",
+   "test_o3_static_gate_binds_same_final_contract",
+   "test_o4_contract_seal_mutations_rejected",
+   "test_o5_implementation_manifest_mutations_rejected"
+  ],
+  "baseline_contract_cases": 42,
+  "baseline_preseal_cases": 34,
+  "contract_seal_schema": "causal-rsi-0462-ordered-contract-seal-v1",
+  "creation_order": [
+   "contract_final",
+   "preseal_green",
+   "contract_seal_xb",
+   "implementation_manifest_xb",
+   "static_preflight_xb",
+   "full_contract_and_mutation",
+   "independent_review"
+  ],
+  "formal_review_created_by_0463": false,
+  "formal_review_schema": "causal-rsi-0462-ordered-review-v1",
+  "full_contract_command": [
+   "C:/Users/MR/anaconda3/python.exe",
+   "-m",
+   "pytest",
+   "-p",
+   "no:cacheprovider",
+   "-q",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py"
+  ],
+  "full_expected_failed_cases": 0,
+  "full_expected_passed_cases": 47,
+  "full_green_log_path": "logs/automation/m7_4i_80_ordered_green_final.log",
+  "implementation_manifest_schema": "causal-rsi-0462-ordered-implementation-manifest-v1",
+  "post_seal_contract_edits_allowed": false,
+  "preseal_command": [
+   "C:/Users/MR/anaconda3/python.exe",
+   "-m",
+   "pytest",
+   "-p",
+   "no:cacheprovider",
+   "-q",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r1_derived_driver_exists",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r2_baseline_and_only_allowed_ast_changes",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r3_writer_and_verifier_agree",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r4_old_run1_is_only_a_read_only_byte_witness",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r5_surrounding_whitespace_rejected",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r6_exact_single_lf_required",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r7_noncanonical_serialization_rejected",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r8_strict_json_rejected_with_specific_reason",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r9_raw_and_object_are_bound_even_for_unchecked_field",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r10_independent_recompute_rejects_canonical_tampering",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r11_verify_run_never_calls_preflight",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r12a_zero_dynamic",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r12c_lock_binding",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_o1_preseal_contract_is_finalizable"
+  ],
+  "preseal_expected_failed_cases": 0,
+  "preseal_expected_passed_cases": 35,
+  "preseal_log_path": "logs/automation/m7_4i_80_ordered_preseal_green.log",
+  "preseal_node_ids": [
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r1_derived_driver_exists",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r2_baseline_and_only_allowed_ast_changes",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r3_writer_and_verifier_agree",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r4_old_run1_is_only_a_read_only_byte_witness",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r5_surrounding_whitespace_rejected",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r6_exact_single_lf_required",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r7_noncanonical_serialization_rejected",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r8_strict_json_rejected_with_specific_reason",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r9_raw_and_object_are_bound_even_for_unchecked_field",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r10_independent_recompute_rejects_canonical_tampering",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r11_verify_run_never_calls_preflight",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r12a_zero_dynamic",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_r12c_lock_binding",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py::test_o1_preseal_contract_is_finalizable"
+  ],
+  "red_missing_command": [
+   "C:/Users/MR/anaconda3/python.exe",
+   "-m",
+   "pytest",
+   "-p",
+   "no:cacheprovider",
+   "-q",
+   "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py"
+  ],
+  "red_missing_expected_exit_code": 2,
+  "red_missing_log_path": "logs/automation/m7_4i_80_ordered_red_missing.log",
+  "reviewer_axes": [
+   "implementation",
+   "specification"
+  ],
+  "static_review_path": "results/0462_adaptive_ordered_static_review.json",
+  "static_review_schema": "causal-rsi-0462-ordered-static-review-v1"
+ },
+ "prereg_doc_sha256": "a214214f603598b295b82f57ca02123bcde55490039660f526542459f8cbfdd2",
+ "preserved_artifacts": [
+  {
+   "bytes": 17052,
+   "path": "docs/0458_预注册_verify_run规范换行契约更正_2026-11-29.md",
+   "sha256": "1fe8ef2a53b40bdbc720f46d0c76421f42714ec665b71dd70b0d2857ebc1387f"
+  },
+  {
+   "bytes": 4940,
+   "path": "docs/0459_结果_规范换行派生驱动静态门规格阻断_2026-11-29.md",
+   "sha256": "63ff0e385722517c9d5900a4e7d81c1770f5f2e5aee2218d47103ae3d46d1327"
+  },
+  {
+   "bytes": 18228,
+   "path": "docs/0460_更正预注册_preflight锁绑定精确常量与R12口径_2026-11-29.md",
+   "sha256": "670d1f030433584e8ff8862bae1cad5614cc9f41ebae627eb7f732bc105fa88e"
+  },
+  {
+   "bytes": 3347,
+   "path": "docs/0461_结果_preflight锁绑定派生实现清单哈希失配_2026-11-29.md",
+   "sha256": "b8c20f47276b4e03c2be2c823d6d2da8369fdfe93f86df8b02668fdaec8cd62f"
+  },
+  {
+   "bytes": 0,
+   "path": "logs/automation/m7_4i_76_compile_final.log",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "bytes": 1503,
+   "path": "logs/automation/m7_4i_76_green_blocked.log",
+   "sha256": "d5aed937b96931e1c561276e0070a59f41f994b280c98e21babb7c440f8d8fb4"
+  },
+  {
+   "bytes": 2516,
+   "path": "logs/automation/m7_4i_76_green_final.log",
+   "sha256": "3ca08923fa2f4f6c010d25bec6f02c84d04cc8450dff3db3ef26668bc0fe2093"
+  },
+  {
+   "bytes": 2397,
+   "path": "logs/automation/m7_4i_76_green_final_v2.log",
+   "sha256": "2237ef7070355e4f1afdc4aa32494f0adc5843483618acf88eb45ec3b4308343"
+  },
+  {
+   "bytes": 32142,
+   "path": "logs/automation/m7_4i_76_green_initial.log",
+   "sha256": "d1d4c16d0be43437b41a393cdedc32c6bbd345cea47f270c64bdf7fa6f198e20"
+  },
+  {
+   "bytes": 2708,
+   "path": "logs/automation/m7_4i_76_green_second.log",
+   "sha256": "784dd432c67977827bdd3450bece03d7d81f347eb937732817013db8a13d8a82"
+  },
+  {
+   "bytes": 72054,
+   "path": "logs/automation/m7_4i_76_newline_adaptive_committee.py",
+   "sha256": "7a9190f54feb970f93ceaac81275cf9b5dc62a061740ccd6052217f69ae1cb76"
+  },
+  {
+   "bytes": 912,
+   "path": "logs/automation/m7_4i_76_red_missing.log",
+   "sha256": "d5600157609c3c702271893b6d097b2a30a7310a3ff5f6c16dbfb0a196e85c46"
+  },
+  {
+   "bytes": 0,
+   "path": "logs/automation/m7_4i_78_compile_attempt1.log",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "bytes": 1027,
+   "path": "logs/automation/m7_4i_78_green_attempt1.log",
+   "sha256": "220625a5be6c8e56609f9d85866d0ff4d292c66bbb0231d9a134ecd351bc8793"
+  },
+  {
+   "bytes": 1522,
+   "path": "logs/automation/m7_4i_78_green_attempt2.log",
+   "sha256": "076da2360bbe63cb300e4cd96a6027e1f77a0f1a471f010de3602a7386421480"
+  },
+  {
+   "bytes": 845,
+   "path": "logs/automation/m7_4i_78_manifest_binding_failure.log",
+   "sha256": "7f8e7d0f1e6ea9993158797efa20345edad6680c1afe05ad46a0dd028b78ea7d"
+  },
+  {
+   "bytes": 72073,
+   "path": "logs/automation/m7_4i_78_newline_lockfix_adaptive_committee.py",
+   "sha256": "2385ba127a43c9bff83d833369daa11fb44ada53a9df3bd5cde10538bff54cb8"
+  },
+  {
+   "bytes": 937,
+   "path": "logs/automation/m7_4i_78_red_missing.log",
+   "sha256": "a550a996012c79907c161e4bdec05078b6103d9cbf957a0a33008877fce99587"
+  },
+  {
+   "bytes": 28571,
+   "path": "logs/automation/test_m7_4i_78_newline_lockfix_adaptive_committee.py",
+   "sha256": "e4116c53f3e33dbcd74196059c83f6a39ff1efed0dcc5143ea836c68db571f60"
+  },
+  {
+   "bytes": 11244,
+   "path": "results/0458_adaptive_newline_preflight_static.json",
+   "sha256": "3359065cebf024087306ccc6954f7d11179f08cca180a394564c3aba036b27de"
+  },
+  {
+   "bytes": 11403,
+   "path": "results/0458_adaptive_newline_preflight_static_v2.json",
+   "sha256": "7dc0165b705f4ba3eab5d67bc97069664129ace40c03516f996f2e68a5905ffd"
+  },
+  {
+   "bytes": 11332,
+   "path": "results/0458_adaptive_newline_preflight_static_v3.json",
+   "sha256": "c08253f49316ebaa4be040d16b06074049556e4276a70d942c0286bd61609c45"
+  },
+  {
+   "bytes": 2484,
+   "path": "results/0458_adaptive_newline_preregistration_manifest.json",
+   "sha256": "d12555892419d2a1b0c347cd02c38436ced2ad35c6196ea72c58b867a247cc75"
+  },
+  {
+   "bytes": 5193,
+   "path": "results/0460_adaptive_lockfix_implementation_manifest.json",
+   "sha256": "08c54d7b4e84c2cc70f35ac4518edcfbd1a8879a95a250104fb8bf7fdb8909bc"
+  },
+  {
+   "bytes": 7045,
+   "path": "results/0460_adaptive_lockfix_preregistration_manifest.json",
+   "sha256": "200d25402b9fc753e9e09b1e4774858625914a44949d167e812f9e7fb35fc822"
+  },
+  {
+   "bytes": 0,
+   "path": "results/0460_adaptive_lockfix_preregistration_manifest_v2.json",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "bytes": 9879,
+   "path": "results/0460_adaptive_lockfix_preregistration_manifest_v3.json",
+   "sha256": "bd95867fbffd28296cb06d594f2fa12d52c684549c5012d3c6563e59f5ea51dc"
+  },
+  {
+   "bytes": 1543,
+   "path": "results/0460_adaptive_lockfix_preregistration_review.json",
+   "sha256": "fa4977cc8a591037a3ae8081c12201c93fd38a2bda757be444ef1ef7c5aa6ffe"
+  },
+  {
+   "bytes": 16867,
+   "path": "results/0462_adaptive_ordered_preregistration_manifest.json",
+   "sha256": "1f20e6c597cf41e5c134108cbdc6a1b66d4748261dfbdf213d82053e6e8165b7"
+  },
+  {
+   "bytes": 17714,
+   "path": "results/0462_adaptive_ordered_preregistration_manifest_v2.json",
+   "sha256": "3ac714283595cb198171f568e3c61805a1b3dfc27e65a6ea3f9fc36c933cf6b5"
+  },
+  {
+   "bytes": 18355,
+   "path": "results/0462_adaptive_ordered_preregistration_manifest_v3.json",
+   "sha256": "35c56733b7e62d1b7317e8b529cde83ff6ad11fb2ed4a7918ecec50d8464ecdb"
+  }
+ ],
+ "schema": "causal-rsi-0462-ordered-preregistration-manifest-v1"
+}

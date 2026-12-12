@@ -1,0 +1,390 @@
+{
+  "caliber_note": "T1/T2b 判据为点估计（0996 §2），其 CI 属次要读数 920002；每臂 seed 数值仅披露。T1/T2b 的 CI 不进入任何判据，判词不受影响。",
+  "independent_recompute_ok": true,
+  "loop_account": {
+    "categories": {
+      "v:measure": 12800,
+      "v:nf": 16,
+      "v:train:A1": 128,
+      "v:train:A16h": 128,
+      "v:train:A16s": 128,
+      "v:train:NFA": 128,
+      "v:train:T1": 128,
+      "v:train:T2a": 128,
+      "v:train:T2b": 128
+    },
+    "expected_pass1": 6856,
+    "expected_total": 13712,
+    "pass1_total": 6856,
+    "self_loops_ok": true,
+    "total": 13712
+  },
+  "run1": {
+    "apparatus_components_v": {
+      "anchors_ok": true,
+      "base_level_ok": true,
+      "budget_ok": true,
+      "engagement_ok": true,
+      "hashes_ok": true,
+      "ledger_ok": true,
+      "nf_control_ok": true,
+      "nondegenerate_ok": true,
+      "trust_root_ok": true
+    },
+    "apparatus_ok_artifact": true,
+    "apparatus_ok_v": true,
+    "caliber": {
+      "T1": {
+        "accept_ci": [
+          "-41/800",
+          "1/100"
+        ],
+        "accept_matches_stored": true,
+        "accept_seed": 920002,
+        "ci_per_arm_seed_disclosure": [
+          "-41/800",
+          "7/800"
+        ],
+        "criterion_uses_ci": false,
+        "per_arm_seed": 920301,
+        "per_arm_would_mismatch": true,
+        "stored": [
+          "-41/800",
+          "1/100"
+        ]
+      },
+      "T2b": {
+        "accept_ci": [
+          "1/400",
+          "7/100"
+        ],
+        "accept_matches_stored": true,
+        "accept_seed": 920002,
+        "ci_per_arm_seed_disclosure": [
+          "3/800",
+          "7/100"
+        ],
+        "criterion_uses_ci": false,
+        "per_arm_seed": 920303,
+        "per_arm_would_mismatch": true,
+        "stored": [
+          "1/400",
+          "7/100"
+        ]
+      }
+    },
+    "checks": {
+      "A16h_D": true,
+      "A16h_ci": true,
+      "A16h_engagement": true,
+      "A16h_hash": true,
+      "A16h_hits_tasks": true,
+      "A16h_ledger_rows": true,
+      "A16h_ledger_rules": true,
+      "A16h_level_arm": true,
+      "A16s_D": true,
+      "A16s_ci": true,
+      "A16s_engagement": true,
+      "A16s_hash": true,
+      "A16s_hits_tasks": true,
+      "A16s_ledger_rows": true,
+      "A16s_ledger_rules": true,
+      "A16s_level_arm": true,
+      "A1_D": true,
+      "A1_ci": true,
+      "A1_engagement": true,
+      "A1_hash": true,
+      "A1_hits_tasks": true,
+      "A1_ledger_rows": true,
+      "A1_ledger_rules": true,
+      "A1_level_arm": true,
+      "NFA_D": true,
+      "NFA_ci": true,
+      "NFA_engagement": true,
+      "NFA_hash": true,
+      "NFA_hits_tasks": true,
+      "NFA_ledger_rows": true,
+      "NFA_ledger_rules": true,
+      "NFA_level_arm": true,
+      "T1_D": true,
+      "T1_ci": true,
+      "T1_hash": true,
+      "T1_hits_tasks": true,
+      "T1_ledger_rows": true,
+      "T1_ledger_rules": true,
+      "T1_level_arm": true,
+      "T2a_D": true,
+      "T2a_ci": true,
+      "T2a_hash": true,
+      "T2a_hits_tasks": true,
+      "T2a_ledger_rows": true,
+      "T2a_ledger_rules": true,
+      "T2a_level_arm": true,
+      "T2b_D": true,
+      "T2b_ci": true,
+      "T2b_hash": true,
+      "T2b_hits_tasks": true,
+      "T2b_ledger_rows": true,
+      "T2b_ledger_rules": true,
+      "T2b_level_arm": true,
+      "anchor_a16h_inj": true,
+      "anchor_a16s_inj": true,
+      "anchor_t1": true,
+      "anchor_t1_level": true,
+      "apparatus_ok": true,
+      "base_hits_tasks": true,
+      "base_level_artifact": true,
+      "base_level_v": true,
+      "budget": true,
+      "driver_sha256": true,
+      "ledger_summary": true,
+      "measure_no_feedback": true,
+      "nf_control": true,
+      "nondegenerate": true,
+      "s0_hash": true,
+      "trust_root_files": true,
+      "verdict": true
+    },
+    "hits_detail": {
+      "A1": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "A16h": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "A16s": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "NFA": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "T1": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "T2a": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "T2b": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "base": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      }
+    },
+    "ledger_diffs": [],
+    "mismatch": 0,
+    "not_covered": [
+      "inputs_ok（封存件 SHA 与 D13 used_ranges 校验）未独立复算"
+    ],
+    "run": "run1",
+    "science_rebuild": {
+      "GB_recs": {
+        "A1": true,
+        "A16h": true,
+        "A16s": true,
+        "NFA": true
+      },
+      "P1": true,
+      "P2": true,
+      "P3": true,
+      "verdict": "D16_接管通用_临界2步_afffirst统一恢复_复现成立"
+    }
+  },
+  "run1_eq_run2_bytes": true,
+  "run2": {
+    "apparatus_components_v": {
+      "anchors_ok": true,
+      "base_level_ok": true,
+      "budget_ok": true,
+      "engagement_ok": true,
+      "hashes_ok": true,
+      "ledger_ok": true,
+      "nf_control_ok": true,
+      "nondegenerate_ok": true,
+      "trust_root_ok": true
+    },
+    "apparatus_ok_artifact": true,
+    "apparatus_ok_v": true,
+    "caliber": {
+      "T1": {
+        "accept_ci": [
+          "-41/800",
+          "1/100"
+        ],
+        "accept_matches_stored": true,
+        "accept_seed": 920002,
+        "ci_per_arm_seed_disclosure": [
+          "-41/800",
+          "7/800"
+        ],
+        "criterion_uses_ci": false,
+        "per_arm_seed": 920301,
+        "per_arm_would_mismatch": true,
+        "stored": [
+          "-41/800",
+          "1/100"
+        ]
+      },
+      "T2b": {
+        "accept_ci": [
+          "1/400",
+          "7/100"
+        ],
+        "accept_matches_stored": true,
+        "accept_seed": 920002,
+        "ci_per_arm_seed_disclosure": [
+          "3/800",
+          "7/100"
+        ],
+        "criterion_uses_ci": false,
+        "per_arm_seed": 920303,
+        "per_arm_would_mismatch": true,
+        "stored": [
+          "1/400",
+          "7/100"
+        ]
+      }
+    },
+    "checks": {
+      "A16h_D": true,
+      "A16h_ci": true,
+      "A16h_engagement": true,
+      "A16h_hash": true,
+      "A16h_hits_tasks": true,
+      "A16h_ledger_rows": true,
+      "A16h_ledger_rules": true,
+      "A16h_level_arm": true,
+      "A16s_D": true,
+      "A16s_ci": true,
+      "A16s_engagement": true,
+      "A16s_hash": true,
+      "A16s_hits_tasks": true,
+      "A16s_ledger_rows": true,
+      "A16s_ledger_rules": true,
+      "A16s_level_arm": true,
+      "A1_D": true,
+      "A1_ci": true,
+      "A1_engagement": true,
+      "A1_hash": true,
+      "A1_hits_tasks": true,
+      "A1_ledger_rows": true,
+      "A1_ledger_rules": true,
+      "A1_level_arm": true,
+      "NFA_D": true,
+      "NFA_ci": true,
+      "NFA_engagement": true,
+      "NFA_hash": true,
+      "NFA_hits_tasks": true,
+      "NFA_ledger_rows": true,
+      "NFA_ledger_rules": true,
+      "NFA_level_arm": true,
+      "T1_D": true,
+      "T1_ci": true,
+      "T1_hash": true,
+      "T1_hits_tasks": true,
+      "T1_ledger_rows": true,
+      "T1_ledger_rules": true,
+      "T1_level_arm": true,
+      "T2a_D": true,
+      "T2a_ci": true,
+      "T2a_hash": true,
+      "T2a_hits_tasks": true,
+      "T2a_ledger_rows": true,
+      "T2a_ledger_rules": true,
+      "T2a_level_arm": true,
+      "T2b_D": true,
+      "T2b_ci": true,
+      "T2b_hash": true,
+      "T2b_hits_tasks": true,
+      "T2b_ledger_rows": true,
+      "T2b_ledger_rules": true,
+      "T2b_level_arm": true,
+      "anchor_a16h_inj": true,
+      "anchor_a16s_inj": true,
+      "anchor_t1": true,
+      "anchor_t1_level": true,
+      "apparatus_ok": true,
+      "base_hits_tasks": true,
+      "base_level_artifact": true,
+      "base_level_v": true,
+      "budget": true,
+      "driver_sha256": true,
+      "ledger_summary": true,
+      "measure_no_feedback": true,
+      "nf_control": true,
+      "nondegenerate": true,
+      "s0_hash": true,
+      "trust_root_files": true,
+      "verdict": true
+    },
+    "hits_detail": {
+      "A1": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "A16h": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "A16s": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "NFA": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "T1": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "T2a": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "T2b": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      },
+      "base": {
+        "len_artifact": 800,
+        "len_recompute": 800
+      }
+    },
+    "ledger_diffs": [],
+    "mismatch": 0,
+    "not_covered": [
+      "inputs_ok（封存件 SHA 与 D13 used_ranges 校验）未独立复算"
+    ],
+    "run": "run2",
+    "science_rebuild": {
+      "GB_recs": {
+        "A1": true,
+        "A16h": true,
+        "A16s": true,
+        "NFA": true
+      },
+      "P1": true,
+      "P2": true,
+      "P3": true,
+      "verdict": "D16_接管通用_临界2步_afffirst统一恢复_复现成立"
+    }
+  },
+  "schema": "causal-rsi-0996-d16-verify-v3",
+  "total_mismatch": 0,
+  "unit": "0996",
+  "verifier": "a_0996_verify_v3.py",
+  "version_chain": {
+    "v1": "a_0996_verify.py（T1/T2b 披露型 CI 套用每臂 seed；两次执行均在写盘处 TypeError 崩溃，从未产出产物）",
+    "v2_draft_blocked": "a_0996_verify_v2_draft_blocked.py（两种口径取一；独立复审判阻断，从未执行）",
+    "v3": "本文件：T1/T2b 唯一按 920002 验收 ＋ 覆盖补齐 ＋ 写盘修正"
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "approved": true,
+ "axis_reviews": {
+  "implementation": {
+   "approved": true,
+   "blocking": 0,
+   "final_result": "0/0",
+   "non_blocking": 0,
+   "summary": "39 exact full-string mappings preserve both 0460 negative literals while updating 0462 positive schemas to 0468; seven constants, O1-O5 name gate, red-first exit 2, 35/47/65/19 and creation order are mechanically executable."
+  },
+  "specification": {
+   "approved": true,
+   "blocking": 0,
+   "final_result": "0/0",
+   "non_blocking": 0,
+   "summary": "Uses only 0467 option 1, preserves gate order and frozen algorithm/budget/trust boundaries, and limits 0468 to preregistration with 0469 static sealing only."
+  }
+ },
+ "baseline_contract": {
+  "bytes": 35195,
+  "path": "logs/automation/test_m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "b8c2b3fecf1d140f219bc335e4fb83a3a00c379fd48e883c44e63ad70eaf0466"
+ },
+ "baseline_driver": {
+  "bytes": 72073,
+  "path": "logs/automation/m7_4i_80_ordered_lockfix_adaptive_committee.py",
+  "sha256": "d4434d90af4ae3e72d92010a4e8d4a5502c3813d0f193d846ffff8db61bd346b"
+ },
+ "blocking": 0,
+ "git": {
+  "committed": false,
+  "pushed": false,
+  "staged_files": 0,
+  "status_entries_before_review": 413
+ },
+ "manifest_builder": {
+  "bytes": 13367,
+  "path": "logs/automation/m7_4i_85_schemasafe_manifest_builder.py",
+  "sha256": "0693bce74e4c69c105c353127092cbb3e44d6bc4809c31723d010d879f17bf9e"
+ },
+ "mechanical_checks": {
+  "active_literal_replacements": 36,
+  "added_contract_tests_sha256": "f79cb00d2609ca252557233feb17350a9dfd9f7150b1ff64c5089a7eefb3b152",
+  "contract_seal_fields": 19,
+  "excluded_old_schema_negative_rows": 2,
+  "expected_boolean_keys": 65,
+  "full_expected_passed_cases": 47,
+  "implementation_paths_present": 0,
+  "inactive_literal_replacements": 3,
+  "literal_replacement_rows": 39,
+  "preseal_expected_passed_cases": 35,
+  "preseal_node_ids": 14,
+  "preserved_artifacts": 19,
+  "preserved_artifacts_mismatched": 0,
+  "schema_negative_preview": {
+   "contract_current": "causal-rsi-0468-schemasafe-contract-seal-v1",
+   "contract_negative": "causal-rsi-0460-lockfix-contract-seal-v1",
+   "implementation_current": "causal-rsi-0468-schemasafe-implementation-manifest-v1",
+   "implementation_negative": "causal-rsi-0460-lockfix-implementation-manifest-v1"
+  },
+  "src_py_count": 47,
+  "tests_py_count": 80
+ },
+ "non_blocking": 0,
+ "prereg_doc": {
+  "bytes": 18525,
+  "path": "docs/0468_更正预注册_旧schema负例排除映射与顺序封存协议_2026-11-29.md",
+  "sha256": "3003b028d6e5023d5e73a9a90eb1039c43c2ca7a1bf0f82e233d5265f354aea5"
+ },
+ "prereg_manifest": {
+  "bytes": 22110,
+  "path": "results/0468_adaptive_schemasafe_preregistration_manifest.json",
+  "sha256": "803c0674096c9e7aaf497c66b175496d58f599d1705ec6924959b403830a3a59"
+ },
+ "process_deviations": [
+  "Task prompt remained at 0446/0447; repository breakpoint 0467/0468 took precedence and the drift was reported.",
+  "0468 selected 0467 option 1 by excluding exactly two old-schema negative mappings; no historical artifact was modified."
+ ],
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0468-schemasafe-preregistration-review-v1",
+ "scope": "PREREGISTRATION_ONLY",
+ "verdict": "PREREGISTERED_NOT_EXECUTED",
+ "zero_execution": {
+  "environment_calls": 0,
+  "formal_review_created": false,
+  "formal_runs": 0,
+  "full_pytest_run": 0,
+  "g5_started": false,
+  "new_contract_created": false,
+  "new_driver_created": false,
+  "self_modify_once_calls": 0,
+  "tests_run": 0
+ }
+}

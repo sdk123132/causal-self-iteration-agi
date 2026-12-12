@@ -1,0 +1,88 @@
+{
+ "approved": true,
+ "axis_results": {
+  "implementation": {
+   "approved": true,
+   "blocking": 0,
+   "non_blocking": 0
+  },
+  "specification": {
+   "approved": true,
+   "blocking": 0,
+   "non_blocking": 0
+  }
+ },
+ "blocking": 0,
+ "contract": {
+  "bytes": 34369,
+  "path": "logs/automation/test_m7_4i_91_unversioned_adaptive_committee.py",
+  "sha256": "0d317b55f1201d3f0797ef7576a0b75a7fd2b0ff4806850ebf29d6a53e9bae29"
+ },
+ "decision": "Approve preregistration only. 0479 may implement the external gate and read-only dry-run; no formal review, execution preflight, dynamic run, or G5 start is authorized by this review.",
+ "doc": {
+  "bytes": 21460,
+  "path": "docs/0477_更正预注册_外置受信执行门与终态后复审协议_2026-11-29.md",
+  "sha256": "942f97a75d59e96c11fdbee1d06c5e704ecbaa9dd2e88ac297deb2dd5adcf89f"
+ },
+ "driver": {
+  "bytes": 72130,
+  "path": "logs/automation/m7_4i_91_unversioned_adaptive_committee.py",
+  "sha256": "b58c71e34e541809d7b5abe5879c6c8bf2b14887a0798574b39096fda9021fd0"
+ },
+ "dynamic_formal_calls": 0,
+ "environment_calls": 0,
+ "findings": [],
+ "formal_runs": 0,
+ "g5_started": false,
+ "history": [
+  {
+   "bytes": 1656,
+   "path": "results/0477_adaptive_trusted_gate_preregistration_review_v1.json",
+   "sha256": "70c78dee45bb712ecf8d5bc367f68fad7f2dcf319dcaafdf6bcad614034d8e70"
+  },
+  {
+   "bytes": 1989,
+   "path": "results/0477_adaptive_trusted_gate_preregistration_review_v2.json",
+   "sha256": "9597187f619fc668ed71c33e8ae370479a045a26afd8bf57f44848b51a016eca"
+  },
+  {
+   "bytes": 1386,
+   "path": "results/0477_adaptive_trusted_gate_preregistration_review_v3.json",
+   "sha256": "b30c4998cadc6fe595fb045d0e99d45a3319c65ecc5dc1047d996a30cb2df6c1"
+  },
+  {
+   "bytes": 1282,
+   "path": "results/0477_adaptive_trusted_gate_preregistration_review_v4.json",
+   "sha256": "c06e78fb9efa08ae5ab2a483f34bc213f5be93cd9c85ca98ccaccef8cbbd2f3d"
+  }
+ ],
+ "manifest": {
+  "bytes": 17979,
+  "path": "results/0477_adaptive_trusted_gate_preregistration_manifest_v5.json",
+  "sha256": "3722730e9bbd24efcdc9e7a7760e83b8388fee70af7cb4c176c1c5ad3941bb97"
+ },
+ "next_unit": "0479按0477 v5实现外置受信门与只读dry-run：先契约后门exit2红态、G1-G10、逐项变异、零写入见证与双轴静态复审0/0/2/true；不签发正式review、不创建执行preflight、不启动正式G5",
+ "non_blocking": 0,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "revision": "v5",
+ "schema": "causal-rsi-0477-trusted-gate-preregistration-review-v1",
+ "self_modify_once_calls": 0,
+ "unit": "M7-4i.93",
+ "verdict": "PREREG_REVIEW_PASS",
+ "verified": {
+  "anchor_files": 18,
+  "formal_review_fields": 28,
+  "future_paths_absent": 10,
+  "sealed_static_all_true": true,
+  "sealed_static_boolean_keys": 65,
+  "src_drift": 0,
+  "src_files": 47,
+  "trust_root_drift": 0,
+  "trust_roots": 9,
+  "v1_v4_preserved": true
+ }
+}

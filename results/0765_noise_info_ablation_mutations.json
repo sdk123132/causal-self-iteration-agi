@@ -1,0 +1,12 @@
+{
+ "delta": -0.18333333333333335,
+ "direction_fail": false,
+ "forward_joint": 0.4,
+ "red_as_expected": true,
+ "reverse_joint": 0.21666666666666667,
+ "schema": "causal-rsi-0765-mutations-v1",
+ "seeds": [
+  89001,
+  89002
+ ]
+}

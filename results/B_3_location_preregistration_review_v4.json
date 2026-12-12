@@ -1,0 +1,90 @@
+{
+  "schema": "causal-rsi-B-3-location-prereg-review-v4",
+  "unit": "B-3",
+  "version": 4,
+  "date": "2026-11-30",
+  "verdict": "PREREG_REVIEW_PASS",
+  "approved": true,
+  "implementation_approved": true,
+  "reviewers": 2,
+  "reviewer_axes": ["specification", "implementation"],
+  "blocking": 0,
+  "non_blocking": 0,
+  "doc": {
+    "path": "docs/B-3_预注册更正_v4_负判词收窄与CART确定化_2026-11-30.md",
+    "bytes": 2443,
+    "sha256": "bcd794946aa1e5adc9eae7a190647b4d5ea4a02387200794cb3e8007daa838e8"
+  },
+  "manifest": {
+    "path": "results/B_3_location_preregistration_manifest_v4.json",
+    "bytes": 85047,
+    "sha256": "a75e6b3502738c8f4d8b58a4a66ea033bf3f33a08daa41471c8782d4c094eaee"
+  },
+  "builder": {
+    "path": "logs/automation/b_3_build_preregistration_manifest.py",
+    "bytes": 23103,
+    "sha256": "f540ff5a07bc55828a0693fd6cb0ac06270993468056b0ce0f3c2b1d18b50b6a"
+  },
+  "supersedes": {
+    "manifest_v1": "results/B_3_location_preregistration_manifest_v1.json",
+    "manifest_v2": "results/B_3_location_preregistration_manifest_v2.json",
+    "manifest_v3": "results/B_3_location_preregistration_manifest_v3.json",
+    "blocked_review_v3": "results/B_3_location_preregistration_review_v3.json",
+    "retained": true
+  },
+  "mechanical_verification": {
+    "builder_verify_passed": true,
+    "anchor_count": 21,
+    "future_paths_absent": 7,
+    "families": 20,
+    "training_families": 12,
+    "holdout_families": 8,
+    "integer_coefficients": true,
+    "unique_hashes_no_d5_d8_collision": true,
+    "full_five_candidate_point_uniqueness": true,
+    "score_probes": [6, 7],
+    "all_scores_positive": true,
+    "p3_p4_p5_selected_better_than_m0": true,
+    "pn_selected_equals_m0": true,
+    "p4_p5_positive_gain_vs_f3": true,
+    "feature_count": 50,
+    "training_fully_disjoint_features": 40,
+    "holdout_used_for_feature_selection": false,
+    "budget": {"env_calls": 208, "modify_calls": 40, "replay_calls": 40, "from_json_calls": 0},
+    "exclusive_xb_creation": true,
+    "byte_reproducible": true
+  },
+  "specification_findings": {
+    "blocking": 0,
+    "non_blocking": 0,
+    "reviewed": [
+      "negative verdict renamed and narrowed to failure to establish P4/P5 cross-class positive gain",
+      "no every-family/external-positioning or representation-wide unlearnability claim remains",
+      "CART Fraction Gini, stopping rules, valid splits, tie-breaks and canonical tree schema/hash are complete",
+      "PASS/PARTIAL/negative thresholds and L1-L5 mutations are falsifiable",
+      "G4 remains under review and G5b remains unstarted with bounded exit language"
+    ]
+  },
+  "implementation_findings": {
+    "blocking": 0,
+    "non_blocking": 0,
+    "reviewed": [
+      "v1/v2/v3 retained with intact supersedes chain and blocked v3 review",
+      "20 family graphs, coefficients, hashes, point uniqueness and score directions reconstruct exactly",
+      "50 ordered features exclude identity/labels/score truth; 40 training-only disjoint dimensions",
+      "budget decomposition sums to 208/40/40/0",
+      "deterministic tree serialization and run1-freeze/run2-no-retrain/adjudicate-retrain rules are implementable",
+      "xb no-overwrite and full-byte --verify prevent silent evidence replacement",
+      "no remaining vacuous pass path found"
+    ]
+  },
+  "counters": {
+    "implementation_artifacts_created": 0,
+    "pytest_runs": 0,
+    "dry_runs": 0,
+    "dynamic_calls": 0,
+    "formal_runs": 0,
+    "g5_started": false
+  },
+  "next_unit": "B-3 execution: first run the contract on S100 with the driver absent and retain exit 2/0 tests red state; then implement deterministic CART, four equal-intervention strategies, L1-L5 mutations and independent adjudication; no src/tests or 0411 changes; no G5a/G5b."
+}

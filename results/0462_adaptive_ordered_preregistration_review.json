@@ -1,0 +1,83 @@
+{
+ "approved": true,
+ "blocking": 0,
+ "draft_manifests": [
+  {
+   "bytes": 16867,
+   "path": "results/0462_adaptive_ordered_preregistration_manifest.json",
+   "sha256": "1f20e6c597cf41e5c134108cbdc6a1b66d4748261dfbdf213d82053e6e8165b7"
+  },
+  {
+   "bytes": 17714,
+   "path": "results/0462_adaptive_ordered_preregistration_manifest_v2.json",
+   "sha256": "3ac714283595cb198171f568e3c61805a1b3dfc27e65a6ea3f9fc36c933cf6b5"
+  },
+  {
+   "bytes": 18355,
+   "path": "results/0462_adaptive_ordered_preregistration_manifest_v3.json",
+   "sha256": "35c56733b7e62d1b7317e8b529cde83ff6ad11fb2ed4a7918ecec50d8464ecdb"
+  }
+ ],
+ "final_manifest": {
+  "bytes": 18725,
+  "path": "results/0462_adaptive_ordered_preregistration_manifest_v4.json",
+  "sha256": "1f56eac3eb89e88f70cff2353004f89abf96b8bc81daec9034ffdec15d98d051"
+ },
+ "non_blocking": 0,
+ "prereg_doc_sha256": "a214214f603598b295b82f57ca02123bcde55490039660f526542459f8cbfdd2",
+ "prereg_manifest_sha256": "1f56eac3eb89e88f70cff2353004f89abf96b8bc81daec9034ffdec15d98d051",
+ "review_rounds": [
+  {
+   "mechanics_blocking": 1,
+   "mechanics_non_blocking": 0,
+   "resolutions": [
+    "参数化用例计数改为基线42/封存前34/新增O1后35/新增O1-O5后47",
+    "缺失红态命令/exit2/日志SHA纳入封存见证",
+    "澄清封存后顺序破坏与普通契约失败的判词边界"
+   ],
+   "round": 1,
+   "spec_blocking": 1,
+   "spec_non_blocking": 1
+  },
+  {
+   "mechanics_blocking": 0,
+   "mechanics_non_blocking": 0,
+   "resolutions": [
+    "静态复审拆到*_static_review.json，正式FORMAL_REVIEW_PATH不在0463创建",
+    "封存前步骤统一35 passed"
+   ],
+   "round": 2,
+   "spec_blocking": 1,
+   "spec_non_blocking": 0
+  },
+  {
+   "mechanics_blocking": 0,
+   "mechanics_non_blocking": 0,
+   "resolutions": [
+    "步骤7残留52 passed统一为47 passed",
+    "v3保留并生成v4"
+   ],
+   "round": 3,
+   "spec_blocking": 1,
+   "spec_non_blocking": 0
+  },
+  {
+   "mechanics_blocking": 0,
+   "mechanics_non_blocking": 0,
+   "resolutions": [
+    "v4同一时点最终复审通过"
+   ],
+   "round": 4,
+   "spec_blocking": 0,
+   "spec_non_blocking": 0
+  }
+ ],
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0462-ordered-preregistration-review-v1",
+ "ts": "2026-11-29T04:21:54+08:00",
+ "verdict": "PREREGISTERED_NOT_EXECUTED"
+}

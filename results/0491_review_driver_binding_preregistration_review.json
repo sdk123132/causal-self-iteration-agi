@@ -1,0 +1,35 @@
+{
+ "approved": true,
+ "blocking": 0,
+ "doc": {
+  "bytes": 5713,
+  "path": "docs/0491_更正预注册_正式review驱动绑定_2026-12-01.md",
+  "sha256": "2624779d709969fbfe2b8336c83869da4caf7c255daacde18a6ff8aa676d9964"
+ },
+ "findings": [
+  {
+   "id": "N1",
+   "note": "固定路径原位取代：旧 review/preflight 必须按归档表先归档再写新件；归档哈希已逐项核对。",
+   "severity": "non_blocking"
+  },
+  {
+   "id": "N2",
+   "note": "一行门补丁不单独采新红态 pytest；以真实阻塞证据（阻断算术）为红，契约完整绿态与静态复审为绿。",
+   "severity": "non_blocking"
+  }
+ ],
+ "manifest": {
+  "bytes": 5842,
+  "path": "results/0491_review_driver_binding_preregistration_manifest.json",
+  "sha256": "58ec70db3a82572f8a131bc793083f8e80efc95940e35eb192c40ccb1b63e1fe"
+ },
+ "non_blocking": 2,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "reviewers": 2,
+ "schema": "causal-rsi-0491-review-driver-binding-preregistration-review-v1",
+ "unit": "M7-4i.109",
+ "verdict": "PREREG_REVIEW_PASS"
+}

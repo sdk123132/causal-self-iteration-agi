@@ -1,0 +1,201 @@
+{
+ "caliber": "v1-outer (scoped-budget arm; not comparable to v0-m1)",
+ "rows": [
+  {
+   "applied_fits_evidence": true,
+   "composed_cost": {
+    "apply": 13,
+    "loop_overhead": 433895,
+    "predict": 15559,
+    "propose": 359,
+    "replay": 0,
+    "total": 453201,
+    "validate": 3375
+   },
+   "composed_status": "decomposed_applied",
+   "composed_type": "ComposedTrace",
+   "delta_costs": {
+    "apply": 13,
+    "loop_overhead": 248562,
+    "predict": 9429,
+    "propose": 121,
+    "replay": 0,
+    "total": 260289,
+    "validate": 2164
+   },
+   "inner_changed_by_scope": false,
+   "inner_cost": {
+    "apply": 0,
+    "loop_overhead": 185333,
+    "predict": 6130,
+    "propose": 238,
+    "replay": 0,
+    "total": 192912,
+    "validate": 1211
+   },
+   "inner_status_default": "no_valid_candidate",
+   "inner_status_scoped": "no_valid_candidate",
+   "passed_candidate_id": "decompose_at_4",
+   "reject_reasons": [
+    "counterexample_not_explained"
+   ],
+   "replay_composed_cost": {
+    "apply": 0,
+    "loop_overhead": 0,
+    "predict": 0,
+    "propose": 0,
+    "replay": 451371,
+    "total": 451371,
+    "validate": 0
+   },
+   "replay_ok": true,
+   "split_points": [
+    2,
+    4
+   ],
+   "task": "s257_d1"
+  },
+  {
+   "applied_fits_evidence": true,
+   "composed_cost": {
+    "apply": 13,
+    "loop_overhead": 441213,
+    "predict": 15928,
+    "propose": 359,
+    "replay": 0,
+    "total": 460930,
+    "validate": 3417
+   },
+   "composed_status": "decomposed_applied",
+   "composed_type": "ComposedTrace",
+   "delta_costs": {
+    "apply": 13,
+    "loop_overhead": 255880,
+    "predict": 9798,
+    "propose": 121,
+    "replay": 0,
+    "total": 268018,
+    "validate": 2206
+   },
+   "inner_changed_by_scope": false,
+   "inner_cost": {
+    "apply": 0,
+    "loop_overhead": 185333,
+    "predict": 6130,
+    "propose": 238,
+    "replay": 0,
+    "total": 192912,
+    "validate": 1211
+   },
+   "inner_status_default": "no_valid_candidate",
+   "inner_status_scoped": "no_valid_candidate",
+   "passed_candidate_id": "decompose_at_2",
+   "reject_reasons": [],
+   "replay_composed_cost": {
+    "apply": 0,
+    "loop_overhead": 0,
+    "predict": 0,
+    "propose": 0,
+    "replay": 459100,
+    "total": 459100,
+    "validate": 0
+   },
+   "replay_ok": true,
+   "split_points": [
+    2,
+    4
+   ],
+   "task": "s257_d2"
+  },
+  {
+   "applied_fits_evidence": true,
+   "composed_cost": {
+    "apply": 13,
+    "loop_overhead": 433953,
+    "predict": 15559,
+    "propose": 359,
+    "replay": 0,
+    "total": 453263,
+    "validate": 3379
+   },
+   "composed_status": "decomposed_applied",
+   "composed_type": "ComposedTrace",
+   "delta_costs": {
+    "apply": 13,
+    "loop_overhead": 248620,
+    "predict": 9429,
+    "propose": 121,
+    "replay": 0,
+    "total": 260351,
+    "validate": 2168
+   },
+   "inner_changed_by_scope": false,
+   "inner_cost": {
+    "apply": 0,
+    "loop_overhead": 185333,
+    "predict": 6130,
+    "propose": 238,
+    "replay": 0,
+    "total": 192912,
+    "validate": 1211
+   },
+   "inner_status_default": "no_valid_candidate",
+   "inner_status_scoped": "no_valid_candidate",
+   "passed_candidate_id": "decompose_at_4",
+   "reject_reasons": [
+    "counterexample_not_explained"
+   ],
+   "replay_composed_cost": {
+    "apply": 0,
+    "loop_overhead": 0,
+    "predict": 0,
+    "propose": 0,
+    "replay": 451433,
+    "total": 451433,
+    "validate": 0
+   },
+   "replay_ok": true,
+   "split_points": [
+    2,
+    4
+   ],
+   "task": "s257_d3"
+  }
+ ],
+ "summary": {
+  "applied_fits_all": true,
+  "composed_applied": 3,
+  "composed_rejected": 0,
+  "cost": {
+   "composed_total": 1367394,
+   "delta_total": 788658,
+   "inner_total": 578736,
+   "per_stage_delta": {
+    "apply": 39,
+    "loop_overhead": 753062,
+    "predict": 28656,
+    "propose": 363,
+    "replay": 0,
+    "total": 788658,
+    "validate": 6538
+   },
+   "replay_composed_total": 1361904
+  },
+  "inner_changed_by_scope": 0,
+  "inner_status_default": {
+   "no_valid_candidate": 3
+  },
+  "inner_status_scoped": {
+   "no_valid_candidate": 3
+  },
+  "replay_ok_all": true,
+  "scoped": {
+   "max_node_ast_nodes": 12,
+   "max_total_ast_nodes": 16,
+   "max_total_ops": 6
+  },
+  "seed": 257,
+  "takeover": 3,
+  "tasks": 3
+ }
+}

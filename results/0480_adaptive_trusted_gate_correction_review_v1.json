@@ -1,0 +1,42 @@
+{
+ "schema": "causal-rsi-0480-trusted-gate-correction-prereg-review-v1",
+ "unit": "M7-4i.95",
+ "pipeline_shift": 72,
+ "charter_coordinates": "Q1/Q2/Q6/L4→L5前置",
+ "verdict": "PREREG_REVIEW_BLOCKED",
+ "approved": false,
+ "blocking": 5,
+ "non_blocking": 2,
+ "reviewers": 2,
+ "reviewer_axes": [
+  "implementation",
+  "specification"
+ ],
+ "doc": {
+  "path": "docs/0480_更正预注册_外置受信门阻断闭合与静态复验协议_2026-11-29.md",
+  "bytes": 21342,
+  "sha256": "8fcb05d26ac68330fcf051cb71ba49239f55ffb0799d488605ffae7c8526af99"
+ },
+ "manifest": {
+  "path": "results/0480_adaptive_trusted_gate_correction_manifest.json",
+  "bytes": 38778,
+  "sha256": "2758c4313b597c950ba9a7449a6a74f17b9f26afca7f1b1cdc0e0373332be3be"
+ },
+ "base_anchor_count": 81,
+ "base_anchor_aggregate_sha256": "079997b135529832df0cafe2a89b48c6ab8b551c8cf5e0afc8a47f6c5c2e1b57",
+ "future_paths_absent": true,
+ "dynamic_formal_calls": 0,
+ "self_modify_once_calls": 0,
+ "environment_calls": 0,
+ "formal_runs": 0,
+ "g5_started": false,
+ "findings": [
+  "实现轴：0479门/契约与0476/0477清单未进入81锚点，阶段计数与AST基线不成立",
+  "规格轴：0479门/契约未进入冻结锚点",
+  "规格轴：正式输入与终态漏static_check和dry_run_witness",
+  "规格轴：未来路径未展开64个trace/ledger/replay与16个partial，且缺席断言未区分时点",
+  "规格轴：调用后漂移、资源blocked与完整负终态同时发生时的优先级未冻结",
+  "实现轴：future_paths_absent/formal_outputs_absent未明确为预注册时点断言",
+  "规格轴：red/green日志路径未冻结"
+ ]
+}

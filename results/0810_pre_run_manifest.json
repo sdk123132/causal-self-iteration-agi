@@ -1,0 +1,15 @@
+{
+    "schema":  "0810-pre-run-manifest-v1",
+    "started_at":  "2026-12-04T04:30:32.2837568+08:00",
+    "execution_node":  "PC-Windows",
+    "driver_sha256":  "1156bd23214ef0b5521ec58a648864e9fcc6a889c7420c23c6ba7f28c3386c64",
+    "preflight_sha256":  "b41818160e63edf764c2c4e493463862e087f62895e3b28b3114102ff8cd123c",
+    "docs":  {
+                 "0810B_更正_PURE支持按切换并集_2026-12-04.md":  "d0ca50b883a9966b532a6be76c5a763183228a0ed6c5fb43f3ca164d82c62a34",
+                 "0810A_更正预注册_q覆盖与纯收益保守规则_2026-12-04.md":  "772b034f2387969a996a49605c54e8e1ae906d1ffcf0a8c111e7f88a254498d3",
+                 "0810_预注册_经验排序精确四关双方合法增益_2026-12-04.md":  "42909ab9932a491fe94264e571492e965d98783f5dd0e0dbbc3e644c4c038610"
+             },
+    "A_review":  "0 BLOCKER",
+    "B_review":  "0 BLOCKER",
+    "tests":  "9 passed"
+}

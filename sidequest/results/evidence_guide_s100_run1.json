@@ -1,0 +1,186 @@
+{
+  "cells": {
+    "PEAKED-A|class-mdl": {
+      "applied_true": 186,
+      "hit_given_nopool": "107/472",
+      "hit_given_pool": "103/164",
+      "level": "313/800",
+      "n": 800,
+      "n_nopool": 472,
+      "n_pool": 328,
+      "pool_has_truth": "41/100"
+    },
+    "PEAKED-A|evguide-12": {
+      "applied_true": 266,
+      "hit_given_nopool": "107/340",
+      "hit_given_pool": "57/92",
+      "level": "49/100",
+      "n": 800,
+      "n_nopool": 340,
+      "n_pool": 460,
+      "pool_has_truth": "23/40"
+    },
+    "PEAKED-A|evguide-2": {
+      "applied_true": 213,
+      "hit_given_nopool": "102/415",
+      "hit_given_pool": "239/385",
+      "level": "341/800",
+      "n": 800,
+      "n_nopool": 415,
+      "n_pool": 385,
+      "pool_has_truth": "77/160"
+    },
+    "PEAKED-A|evguide-6": {
+      "applied_true": 243,
+      "hit_given_nopool": "106/369",
+      "hit_given_pool": "271/431",
+      "level": "377/800",
+      "n": 800,
+      "n_nopool": 369,
+      "n_pool": 431,
+      "pool_has_truth": "431/800"
+    },
+    "PEAKED-A|evguide-pure": {
+      "applied_true": 186,
+      "hit_given_nopool": "166/561",
+      "hit_given_pool": "171/239",
+      "level": "337/800",
+      "n": 800,
+      "n_nopool": 561,
+      "n_pool": 239,
+      "pool_has_truth": "239/800"
+    },
+    "PEAKED-A|skel-Baligned": {
+      "applied_true": 448,
+      "hit_given_nopool": "3/19",
+      "hit_given_pool": "345/496",
+      "level": "393/800",
+      "n": 800,
+      "n_nopool": 304,
+      "n_pool": 496,
+      "pool_has_truth": "31/50"
+    },
+    "UNIFORM|class-mdl": {
+      "applied_true": 272,
+      "hit_given_nopool": "71/386",
+      "hit_given_pool": "44/69",
+      "level": "67/160",
+      "n": 800,
+      "n_nopool": 386,
+      "n_pool": 414,
+      "pool_has_truth": "207/400"
+    },
+    "UNIFORM|evguide-12": {
+      "applied_true": 314,
+      "hit_given_nopool": "7/23",
+      "hit_given_pool": "336/547",
+      "level": "413/800",
+      "n": 800,
+      "n_nopool": 253,
+      "n_pool": 547,
+      "pool_has_truth": "547/800"
+    },
+    "UNIFORM|evguide-2": {
+      "applied_true": 282,
+      "hit_given_nopool": "85/329",
+      "hit_given_pool": "287/471",
+      "level": "93/200",
+      "n": 800,
+      "n_nopool": 329,
+      "n_pool": 471,
+      "pool_has_truth": "471/800"
+    },
+    "UNIFORM|evguide-6": {
+      "applied_true": 308,
+      "hit_given_nopool": "89/277",
+      "hit_given_pool": "317/523",
+      "level": "203/400",
+      "n": 800,
+      "n_nopool": 277,
+      "n_pool": 523,
+      "pool_has_truth": "523/800"
+    },
+    "UNIFORM|evguide-pure": {
+      "applied_true": 189,
+      "hit_given_nopool": "77/274",
+      "hit_given_pool": "25/36",
+      "level": "329/800",
+      "n": 800,
+      "n_nopool": 548,
+      "n_pool": 252,
+      "pool_has_truth": "63/200"
+    },
+    "UNIFORM|skel-Baligned": {
+      "applied_true": 551,
+      "hit_given_nopool": "25/196",
+      "hit_given_pool": "209/302",
+      "level": "443/800",
+      "n": 800,
+      "n_nopool": 196,
+      "n_pool": 604,
+      "pool_has_truth": "151/200"
+    }
+  },
+  "driver_sha256": "7772471c34d3099f99e223e7dadbaf978cc85e6967cf1363d43e68e6457a7714",
+  "note": "旁路探索，非主线判词；不升级/降级任何 D 门；不改 src/results/docs/状态/锁。",
+  "query_logic": {
+    "E1_pool_up_uniform": true,
+    "E2_hit_up_uniform": true,
+    "E3_prior_resistance": false,
+    "E4_no_exceed_oracle": true
+  },
+  "schema": "sidequest-evidence-guide-probe-v1",
+  "setup": {
+    "aff_definition": "aff(S)=1/(1+rank(S)); rank 由证据点 (status分级, 系数L1) 排序, 不碰真值",
+    "arms": [
+      "class-mdl",
+      "evguide-2",
+      "evguide-6",
+      "evguide-12",
+      "evguide-pure",
+      "skel-Baligned"
+    ],
+    "class_w_at_shared": 14,
+    "evname": "E3",
+    "fixed_graph": "所有类级臂固定 G_Af；排序统一 mdl；只变采样阶段的证据亲和度强度",
+    "holdout_B": [
+      800,
+      1600
+    ],
+    "lambda": 1,
+    "lambda_e": {
+      "class-mdl": 0,
+      "evguide-12": 12,
+      "evguide-2": 2,
+      "evguide-6": 6,
+      "evguide-pure": "pure"
+    },
+    "proposers": [
+      "PEAKED-A",
+      "UNIFORM"
+    ],
+    "skeleton_w_align_at_B": 13,
+    "truth_A": [
+      4,
+      3,
+      0
+    ],
+    "truth_B": [
+      3,
+      2,
+      0
+    ]
+  },
+  "trust_root": {
+    "logs/automation/a_0872_driver.py": "402a43901e1b323014eb0fc18071f16fc2b21c451ffbb000590556a8f653cadd",
+    "src/causal_rsi/audit/eventlog.py": "6d39ae35dea343df09b0e2ad9ea722507a8659d3146df96a08c1a8d02de79809",
+    "src/causal_rsi/modify/apply.py": "65652e6d3d90be2ea5fd98824d24a5b0ecca5acf136e7f99967144ee4e19560c",
+    "src/causal_rsi/modify/detect.py": "529aaf79258aa505029ca9316488222832f583bfe95219809539f93462fc7678",
+    "src/causal_rsi/modify/evidence.py": "dfabddc6f2f5d70b7992eac790e8319bbdff3d1f2fca8dfdc404149f08bad7ad",
+    "src/causal_rsi/modify/loop.py": "22d56f228ceee4f2a3eedd5008a0a3998a6b390b2f68f1e5746d2842bfd46a3c",
+    "src/causal_rsi/modify/propose.py": "243dca8e1e7f6fbaa893fe4d25e89e342c33a53abad1f772aaf7d3e640fd90ab",
+    "src/causal_rsi/modify/replay.py": "37e1ba152aa2e4deb856e36f3f66eb48082956e1429e0038212a3fb3a2850957",
+    "src/causal_rsi/modify/rule.py": "6df0974a372cfa8e31d37218a7d1e67f69043f0302b26f5fe169b9a5cba199ac",
+    "src/causal_rsi/modify/validate.py": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  }
+}

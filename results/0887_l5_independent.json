@@ -1,0 +1,187 @@
+{
+  "L1": {
+    "frozen_heads": {
+      "r0": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e",
+      "r1": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7",
+      "rolled_back": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+    },
+    "heads_match_frozen": true,
+    "independent_heads": {
+      "r0": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e",
+      "r1": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7",
+      "rolled_back": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+    },
+    "structural": {
+      "r0_propose_body": "affine_fit,counterexample_offset",
+      "r0_status": "applied",
+      "r1_candidate_ids": [
+        "affine_fit",
+        "counterexample_offset"
+      ],
+      "r1_status": "applied",
+      "rolled_final_equals_original": true,
+      "rolled_status": "rolled_back",
+      "terminal_status": "no_gap"
+    }
+  },
+  "L2": {
+    "agrees_with_driver": true,
+    "eight_match": {
+      "src/causal_rsi/audit/eventlog.py": true,
+      "src/causal_rsi/modify/apply.py": true,
+      "src/causal_rsi/modify/detect.py": true,
+      "src/causal_rsi/modify/evidence.py": true,
+      "src/causal_rsi/modify/loop.py": true,
+      "src/causal_rsi/modify/propose.py": true,
+      "src/causal_rsi/modify/replay.py": true,
+      "src/causal_rsi/modify/rule.py": true
+    },
+    "seal_sha256_actual": "3caabb648a78e05e970d4c2daebbf154f00626d70aed9fc102d34d3a4ed625ec",
+    "seal_sha256_expected": "3caabb648a78e05e970d4c2daebbf154f00626d70aed9fc102d34d3a4ed625ec",
+    "validate_actual": "f34edf3de90f9a601cf6bc3e5e71a1f7d6ee1cad546f0c210900248797a16eff"
+  },
+  "L3": {
+    "artifact_self_consistency": {
+      "disabled": {
+        "chain_links_ok": true,
+        "declared_head": "0aef6f5bc73c0d606a19dd3afe5f69f4bc93739b47914526aa71316c0da53c2b",
+        "event_hashes_ok": true,
+        "match": true,
+        "recomputed_head": "0aef6f5bc73c0d606a19dd3afe5f69f4bc93739b47914526aa71316c0da53c2b"
+      },
+      "r0": {
+        "chain_links_ok": true,
+        "declared_head": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e",
+        "event_hashes_ok": true,
+        "match": true,
+        "recomputed_head": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e"
+      },
+      "r1": {
+        "chain_links_ok": true,
+        "declared_head": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7",
+        "event_hashes_ok": true,
+        "match": true,
+        "recomputed_head": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7"
+      },
+      "rolled_back": {
+        "chain_links_ok": true,
+        "declared_head": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6",
+        "event_hashes_ok": true,
+        "match": true,
+        "recomputed_head": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+      },
+      "terminal": {
+        "chain_links_ok": true,
+        "declared_head": "cd8d835af7c699233fad250b990947d7cb7a6866836d7c12c354317b764e23b8",
+        "event_hashes_ok": true,
+        "match": true,
+        "recomputed_head": "cd8d835af7c699233fad250b990947d7cb7a6866836d7c12c354317b764e23b8"
+      }
+    },
+    "chain_rows": {
+      "r0": {
+        "driver_artifact": {
+          "chain_links_ok": true,
+          "event_count": 7,
+          "event_hashes_ok": true,
+          "head": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e"
+        },
+        "head_equal": true,
+        "independent": {
+          "chain_links_ok": true,
+          "event_count": 7,
+          "event_hashes_ok": true,
+          "head": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e"
+        },
+        "trace_json_byte_equal": true
+      },
+      "r1": {
+        "driver_artifact": {
+          "chain_links_ok": true,
+          "event_count": 5,
+          "event_hashes_ok": true,
+          "head": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7"
+        },
+        "head_equal": true,
+        "independent": {
+          "chain_links_ok": true,
+          "event_count": 5,
+          "event_hashes_ok": true,
+          "head": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7"
+        },
+        "trace_json_byte_equal": true
+      },
+      "rolled_back": {
+        "driver_artifact": {
+          "chain_links_ok": true,
+          "event_count": 8,
+          "event_hashes_ok": true,
+          "head": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+        },
+        "head_equal": true,
+        "independent": {
+          "chain_links_ok": true,
+          "event_count": 8,
+          "event_hashes_ok": true,
+          "head": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+        },
+        "trace_json_byte_equal": true
+      }
+    },
+    "replay_rows": {
+      "r0": {
+        "event_hashes_ok": true,
+        "matches_independent_execution": true,
+        "replayed_head": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e"
+      },
+      "r1": {
+        "event_hashes_ok": true,
+        "matches_independent_execution": true,
+        "replayed_head": "d47b3718c6a822fb5f0cb38e5bc4b34bee50688529d0b7cf9724f221ffd630f7"
+      },
+      "rolled_back": {
+        "event_hashes_ok": true,
+        "matches_independent_execution": true,
+        "replayed_head": "29eacf5015178445b750f0f03bd88f449a17db6939895b18c2a66a67860461a6"
+      }
+    }
+  },
+  "L6": {
+    "byte_identical": true,
+    "sha256": {
+      "run1": "c5f613c7b6bb851678f74e37e8f33fd36d54b6ac9e08118bbd206c6f3a36973e",
+      "run2": "c5f613c7b6bb851678f74e37e8f33fd36d54b6ac9e08118bbd206c6f3a36973e"
+    },
+    "sizes": {
+      "run1": 113550,
+      "run2": 113550
+    }
+  },
+  "checks": {
+    "L1_independent": true,
+    "L2_agrees_with_driver": true,
+    "L2_independent": true,
+    "L3_independent": true,
+    "L6_run1_run2_byte_identical": true,
+    "driver_local_verdict_pass": true,
+    "run2_local_verdict_pass": true,
+    "tamper_discrimination": true
+  },
+  "independence": {
+    "expected_heads_source": "tests/recursive/test_g3_l3_acceptance.py:27-31（独立抄录）",
+    "imports_driver": false,
+    "imports_eventlog": false,
+    "imports_replay": false
+  },
+  "schema": "causal-rsi-0887-l5-independent-v1",
+  "scope": "复核 L1–L3 与 L6 的驱动读数；不判定 L4（完整回归由独立日志承担）",
+  "tamper_discrimination": {
+    "payload_tamper_detected": true,
+    "truncation_detected": true,
+    "truncation_hashes_self_consistent": true,
+    "truncation_head": "eb3be3cb101f71d4696496550d8e52f5fb1fe43312bb3f841b59072c553a6f3e",
+    "truncation_links_ok": true
+  },
+  "unit": "0887",
+  "verdict": "L5_INDEPENDENT_RECOMPUTE_PASS"
+}
